@@ -536,6 +536,10 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .qr-inst input[type=range]{flex:1;accent-color:var(--relic-glow);height:28px}
 .qr-inst .qr-vaxla{display:flex;gap:8px;flex-wrap:wrap}
 .qr-inst .qr-vaxla button{flex:1;min-height:44px;border-radius:12px;border:2px solid rgba(255,255,255,.1);background:var(--bg-card-lo);color:var(--text);font-weight:800;font-size:13px;cursor:pointer}
+.qr-kred{font-size:12px;color:var(--text-dim)}
+.qr-kred summary{cursor:pointer;font-weight:800;font-size:13px;color:var(--text);min-height:32px;display:flex;align-items:center}
+.qr-kred p{margin:6px 0 0;line-height:1.45}
+.qr-kred a{color:var(--oasis-glow)}
 .qr-inst .qr-vaxla button[aria-pressed=true]{border-color:var(--relic-glow);color:var(--relic-glow)}
 /* Introduktionen första gången */
 .qr-intro{position:fixed;inset:0;z-index:9997;display:flex;align-items:center;justify-content:center;background:rgba(4,8,12,.86);backdrop-filter:blur(4px);padding:16px}
@@ -684,6 +688,16 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
           <button type="button" id="qr-lugn-knapp" aria-pressed="false">🧘 Calm motion</button>
         </div>
         <button type="button" id="qr-intro-igen" class="big-btn secondary" style="min-height:44px;font-size:13px">❔ HOW TO PLAY</button>
+        <details class="qr-kred">
+          <summary>📜 Credits &amp; licences</summary>
+          <p>3D models: "Black bear", "Orca" and "Cobra" by <b>Poly by Google</b>; "Male Officer" and "Female Officer" by <b>J-Toastie</b> —
+          licensed under <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a> (via poly.pizza).
+          The bear is recoloured white to depict a polar bear.
+          Shark by <b>Quaternius</b> (CC0). Flamingo, Parrot and Stork from the <b>three.js</b> examples (MIT).
+          The dragon, the hospital and its runaway bed are made in code for this game.
+          Full list: <a href="models/CREDITS.md" target="_blank" rel="noopener">models/CREDITS.md</a>.
+          Music and sound effects are synthesized live in your browser.</p>
+        </details>
       </div>
     </div>
   </div>
@@ -926,7 +940,8 @@ async function extractPDF(file,onProgress){
   if(!pdfjsLib.GlobalWorkerOptions.workerSrc)
     pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
   const data=await file.arrayBuffer();
-  const pdf=await pdfjsLib.getDocument({data}).promise;
+  // isEvalSupported:false härdar mot CVE-2024-4367 (elak PDF kör kod) — granskning 2026-10-17.
+  const pdf=await pdfjsLib.getDocument({data,isEvalSupported:false}).promise;
   const total=pdf.numPages;
   let t='';
   // Process in batches of 10 pages to avoid memory issues on large PDFs
@@ -1767,7 +1782,7 @@ const DEMO_QUESTIONS_SJUKHUS=[
   {question:"Which blood cells carry oxygen around the body?",options:["A) White blood cells","B) Red blood cells","C) Platelets","D) Plasma cells"],correct:1,explanation:"Red blood cells (erythrocytes) carry oxygen bound to haemoglobin"},
   {question:"What does an ECG record?",options:["A) Brain waves","B) Lung volume","C) The heart's electrical activity","D) Blood sugar"],correct:2,explanation:"An electrocardiogram records the electrical activity of the heart"},
   {question:"Which organ produces insulin?",options:["A) Liver","B) Pancreas","C) Kidney","D) Spleen"],correct:1,explanation:"Insulin is made by the beta cells in the pancreas"},
-  {question:"Which is the longest bone in the human body?",options:["A) Femur","B) Tibia","C) Humerus","D) Spine"],correct:0,explanation:"The femur (thigh bone) is the longest bone"},
+  {question:"Which is the longest bone in the human body?",options:["A) Femur","B) Tibia","C) Humerus","D) Radius"],correct:0,explanation:"The femur (thigh bone) is the longest bone"},
   {question:"What is the emergency phone number in Sweden and across the EU?",options:["A) 911","B) 999","C) 112","D) 1177"],correct:2,explanation:"112 is the emergency number in Sweden and the EU; 1177 is Sweden's healthcare advice line"},
   {question:"Which gas do we breathe out as a waste product?",options:["A) Oxygen","B) Nitrogen","C) Carbon dioxide","D) Helium"],correct:2,explanation:"The body gets rid of carbon dioxide through the lungs"},
   {question:"Which part of the blood helps a wound to clot?",options:["A) Platelets","B) Red blood cells","C) Water","D) Antibodies"],correct:0,explanation:"Platelets (thrombocytes) help form a clot"},
@@ -2199,7 +2214,7 @@ class JungleEngine{
     wc=wc||WORLDS.jungle;
     this.scene.add(new THREE.AmbientLight(wc.ambientColor,wc.ambientIntensity*.7));
     // Hemisphere light: sky color from above, ground bounce from below
-    this.scene.add(new THREE.HemisphereLight(wc.bgColor,wc.groundColor,.55));
+    this.scene.add(new THREE.HemisphereLight(wc.bgColor,wc.groundColor,wc.hemi!=null?wc.hemi:.55));
     const sun=new THREE.DirectionalLight(wc.sunColor,wc.sunIntensity!=null?wc.sunIntensity:0.85);sun.position.set(5,20,-10);sun.castShadow=true;
     sun.shadow.mapSize.set(2048,2048);
     sun.shadow.camera.left=-20;sun.shadow.camera.right=20;sun.shadow.camera.top=20;sun.shadow.camera.bottom=-20;
@@ -4454,9 +4469,13 @@ class JungleEngine{
       // Vingarna sitter i en led vid axeln, så de slår upp och ned i stället för att vippa på mitten.
       const wl=new THREE.Group(),wr=new THREE.Group();
       wl.position.set(-.06*stor,.04*stor,0);wr.position.set(.06*stor,.04*stor,0);
-      const vg=new THREE.BoxGeometry(.42*stor,.015,.17*stor);
-      const ml=new THREE.Mesh(vg,vm);ml.position.x=-.21*stor;wl.add(ml);
-      const mr=new THREE.Mesh(vg,vm);mr.position.x=.21*stor;wr.add(mr);
+      // Längre, avsmalnande vingar + stjärt: underifrån läste de förut som
+      // "strumpor" (granskning 2026-10-17, 🟡11).
+      const vg=new THREE.BoxGeometry(.78*stor,.02,.2*stor);
+      const vt=vg.attributes.position;for(let k=0;k<vt.count;k++){const x=vt.getX(k);if(Math.abs(x)>.2*stor)vt.setZ(k,vt.getZ(k)*.45+.03*stor)}
+      const ml=new THREE.Mesh(vg,vm);ml.position.x=-.39*stor;wl.add(ml);
+      const mr=new THREE.Mesh(vg,vm);mr.position.x=.39*stor;wr.add(mr);
+      const stj=new THREE.Mesh(new THREE.ConeGeometry(.09*stor,.3*stor,3),vm);stj.rotation.x=Math.PI/2;stj.scale.z=.25;stj.position.set(0,0,.28*stor);g.add(stj);
       g.add(wl);g.add(wr);
       g.position.set((Math.random()-.5)*9,y0+Math.random()*(y1-y0),-5-Math.random()*60);
       g.rotation.y=Math.random()>.5?Math.PI/2:-Math.PI/2;
@@ -4615,7 +4634,7 @@ class JungleEngine{
   }
   // Paus/fortsätt för hela motorn: bild, sekvenserare och ljud.
   pause(){
-    if(!this.running)return;this.running=false;clearTimeout(this._seqTimer);
+    if(!this.running)return;this.running=false;clearTimeout(this._seqTimer);cancelAnimationFrame(this._raf);
     try{if(this.audioCtx&&this.audioCtx.state==='running')this.audioCtx.suspend()}catch(e){}
   }
   resume(){
@@ -4883,7 +4902,7 @@ class JungleEngine{
       }else if(w==='dragon'){ // roar + fire
         const o=tone('sawtooth',58,96,.9*k,.4*k);const lfo=ctx.createOscillator();const lg=ctx.createGain();lfo.frequency.value=17;lg.gain.value=9;lfo.connect(lg);lg.connect(o.frequency);lfo.start(now);lfo.stop(now+1*k);
         noise(.9*k,'bandpass',900,.6,.45*k);noise(1.2*k,'lowpass',260,.5,.4*k,now+.1);
-      }else if(w==='hospital'){ // sängen: gnisslande hjul, skrammel och Code Blue-klockan
+      }else if(w==='hospital'){ // sängen: gnisslande hjul, skrammel och larmklockan
         tone('triangle',784,784,.22,.22*k,now);tone('triangle',622,622,.3,.22*k,now+.24);
         const f=noise(.5*k,'bandpass',2400,6,.12*k);f.frequency.setValueAtTime(2400,now);f.frequency.linearRampToValueAtTime(3100,now+.3);
         for(let j=0;j<4;j++)noise(.04,'highpass',3500,.7,.18*k,now+.05+j*.07);
@@ -4951,7 +4970,7 @@ class JungleEngine{
   _triggerJump(){if(this.jumping||this.stumbling)return;this.jumping=true;this.jumpTimer=this.jumpMaxTime;this._playSound('jump')}
 
   _animate(){
-    if(!this.running)return;requestAnimationFrame(()=>this._animate());
+    if(!this.running)return;cancelAnimationFrame(this._raf);this._raf=requestAnimationFrame(()=>this._animate());
     const dt=Math.min(this.clock.getDelta(),.05),t=this.clock.getElapsedTime();
 
     // Animated canvas background — redrawn every 2nd frame (halves 2D cost,
@@ -5374,7 +5393,7 @@ class JungleEngine{
   }
   _resize(){if(!this.camera)return;this._bgStorlek();this.camera.aspect=window.innerWidth/window.innerHeight;this.camera.updateProjectionMatrix();this.renderer.setSize(window.innerWidth,window.innerHeight)}
   destroy(){
-    this.running=false;
+    this.running=false;cancelAnimationFrame(this._raf);
     if(this._onResize)window.removeEventListener('resize',this._onResize);
     // Ljudet: den delade kontexten (window._sharedAudioCtx) får INTE stängas — då
     // blev nästa runda (RUN AGAIN) helt tyst. Stoppa i stället rundans egna
@@ -5414,7 +5433,7 @@ class JungleEngine{
 // En nattlig sjukhuskorridor: lysrör i taket (ett par flimrar), golvlinjer,
 // avdelningsskyltar, svängdörrar som slår upp när löparen kommer, väggskåp,
 // EKG-skärmar, röntgenljuslådor och glasväggar mot natthimlen. Jagaren är en
-// skenande sjukhussäng med blåljus — tom, ingen patient — och Code Blue-
+// skenande sjukhussäng med blåljus — tom, ingen patient — och nattskiftets
 // teamet (två bärare i blå arbetskläder) som springer efter och skjuter på.
 // Allt är procedurellt: inga nya filer, inga licenser.
 // ========================================================
@@ -5444,7 +5463,7 @@ JungleEngine.prototype._kakelTextur=function(bas,fog,repX,repY){
 JungleEngine.prototype._sjukhusTile=function(grp,L){
   const M=(c,r=.8,extra)=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:r},extra||{}));
   const box=(w,h,d,mat,x,y,z)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);m.position.set(x,y,z);grp.add(m);return m};
-  const vagg=M(0xd6e4e1,.85),sockel=M(0x3f9d8e,.7),list=M(0x8aa2a7,.5,{metalness:.3}),tak=M(0xb9c9ca,.9);
+  const vagg=M(0xd6e4e1,.85),sockel=M(0x3f9d8e,.7),list=M(0x8aa2a7,.5,{metalness:.3}),tak=M(0x7d8c90,.9);
   // Vänster vägg: vit överdel, mintgrön nederdel (panel), sockel och ledstång.
   box(.3,4.6,L,vagg,-5.4,2.3,0);
   box(.06,1.1,L,sockel,-5.22,.55,0);
@@ -5646,11 +5665,13 @@ JungleEngine.prototype._spawnSjukhus=function(startZ){
     this.scene.add(g);
     let oppnat=false;
     this.scrollObjects.push({mesh:g,baseZ:zd,dynamic:true,upd:(ob,pz)=>{
-      // Öppna mellan 14 och 6 enheter framför löparen; stäng igen bakom kameran.
-      const k=Math.max(0,Math.min(1,(pz+14)/8));const v=k*k*(3-2*k)*1.45;
+      // Världen glider bort från kameran (−z). Dörren kommer in bakom kameran,
+      // står öppen när löparen (z≈4,5) passerar och slår igen framför hen när den
+      // glider vidare — ljudet hörs när den slår igen (granskning 2026-10-17, 🟡6).
+      const k=Math.max(0,Math.min(1,(pz+3)/6));const v=k*k*(3-2*k)*1.45;
       for(const b of blad)b.piv.rotation.y=b.s*v;
-      if(k>.05&&!oppnat){oppnat=true;this._playSound('dorr')}
-      if(pz<-30)oppnat=false;
+      if(k<.6&&k>0&&!oppnat){oppnat=true;this._playSound('dorr')}
+      if(pz>8)oppnat=false;
     }});
   }
   // Avdelningsskyltar i taket — byter avdelning varje varv.
@@ -5698,7 +5719,7 @@ JungleEngine.prototype._bgSjukhus=function(ctx,w,h,hz,u,t,els){
   ctx.fillStyle=!b?'rgba(60,140,255,.9)':'rgba(60,140,255,.15)';ctx.beginPath();ctx.arc(w*.7+7*u,hz-6*u,3*u,0,TAU);ctx.fill();
   if(b){const gl=ctx.createRadialGradient(w*.7,hz-6*u,0,w*.7,hz-6*u,30*u);gl.addColorStop(0,'rgba(60,140,255,.35)');gl.addColorStop(1,'rgba(60,140,255,0)');ctx.fillStyle=gl;ctx.fillRect(w*.7-30*u,hz-36*u,60*u,60*u)}
 };
-// JAGAREN: den skenande sängen och Code Blue-teamet.
+// JAGAREN: den skenande sängen och nattskiftets bärare.
 JungleEngine.prototype._buildBedEnemy=function(){
   const g=new THREE.Group();
   const M=(c,r=.55,m=0,e)=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:r,metalness:m},e||{}));
@@ -5714,12 +5735,12 @@ JungleEngine.prototype._buildBedEnemy=function(){
   const gavel=box(1.5,.9,.08,metall,0,1.1,-1.32,kropp);
   box(1.5,.6,.08,M(0x2f6fd0,.5),0,.95,1.32,kropp);   // fotgavel i blått
   for(const s of[-1,1]){box(.05,.3,1.6,metall,s*.75,1.05,0,kropp);box(.05,.05,1.6,metall,s*.75,1.22,0,kropp)}
-  // Blåljusen "Code Blue" på gaveln.
+  // Blåljusen "nattskift" på gaveln.
   const lampa=(x,c)=>{const l=new THREE.Mesh(new THREE.SphereGeometry(.13,10,8),new THREE.MeshBasicMaterial({color:c}));l.position.set(x,1.66,-1.32);kropp.add(l);return l};
   const lamA=lampa(-.45,0x3a7bff),lamB=lampa(.45,0x3a7bff);
-  // En liten skylt: CODE BLUE
+  // En liten skylt: NIGHT SHIFT
   const cv=document.createElement('canvas');cv.width=256;cv.height=64;const c=cv.getContext('2d');
-  c.fillStyle='#1d4fd8';c.fillRect(0,0,256,64);c.fillStyle='#fff';c.font='900 40px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText('CODE BLUE',128,34);
+  c.fillStyle='#1d4fd8';c.fillRect(0,0,256,64);c.fillStyle='#fff';c.font='900 38px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText('NIGHT SHIFT',128,34);
   const tx=new THREE.CanvasTexture(cv);tx.encoding=THREE.sRGBEncoding;
   const sk=new THREE.Mesh(new THREE.PlaneGeometry(.9,.22),new THREE.MeshBasicMaterial({map:tx}));sk.position.set(0,1.3,-1.27);kropp.add(sk);
   // Monitor på stång och droppåse som gungar.
@@ -5732,7 +5753,7 @@ JungleEngine.prototype._buildBedEnemy=function(){
   // Hjul som snurrar.
   const hjul=[];
   for(const x of[-.62,.62])for(const z of[-1.1,1.1]){const hw=new THREE.Mesh(new THREE.CylinderGeometry(.13,.13,.08,10),svart);hw.rotation.z=Math.PI/2;hw.position.set(x,.14,z);g.add(hw);hjul.push(hw);box(.04,.36,.04,metall,x,.4,z)}
-  // Code Blue-teamet: två bärare i blå arbetskläder, munskydd och mössa.
+  // nattskiftets bärare: två bärare i blå arbetskläder, munskydd och mössa.
   const barare=[];
   for(const s of[-1,1]){
     // Bärarna springer vid sidan om sängen och håller i grindarna — syns bakom den.
@@ -5933,11 +5954,16 @@ class QuizGame{
     const ov=document.getElementById('countdown-ov'),n=document.getElementById('cn');
     ov.classList.remove('hidden');let c=3;n.textContent=c;n.style.animation='none';void n.offsetWidth;n.style.animation='cPulse .8s ease-out';
     if(this.engine)this.engine._playSound('count');
-    const iv=setInterval(()=>{c--;if(c>0){n.textContent=c;n.style.animation='none';void n.offsetWidth;n.style.animation='cPulse .8s ease-out';if(this.engine)this.engine._playSound('count')}
+    // Granskning 2026-10-17 (🟠1): nedräkningen står still medan spelet är pausat,
+    // och timern startas bara härifrån — aldrig av fortsätt() under nedräkningen.
+    const pausad=()=>this.engine&&!this.engine.running&&!this._slut;
+    const iv=setInterval(()=>{if(pausad())return;c--;if(c>0){n.textContent=c;n.style.animation='none';void n.offsetWidth;n.style.animation='cPulse .8s ease-out';if(this.engine)this.engine._playSound('count')}
     else{n.textContent='RUN!';n.style.color='var(--jungle-glow)';n.style.animation='none';void n.offsetWidth;n.style.animation='cPulse .8s ease-out';if(this.engine)this.engine._playSound('go');
-      setTimeout(()=>{ov.classList.add('hidden');n.style.color='';cb()},700);clearInterval(iv)}},900);
+      const klar=()=>{if(this._slut)return;if(pausad()){setTimeout(klar,300);return}ov.classList.add('hidden');n.style.color='';this._timerKord=true;cb()};
+      setTimeout(klar,700);clearInterval(iv)}},900);
   }
   _startTimer(){
+    clearInterval(this.timer);   // aldrig två intervall samtidigt
     this.timer=setInterval(()=>{
       this.left--;this._hud();
       if(this.engine){this.engine.moveBoulderCloser(.25);if(this.engine.boulderDist<15)this.engine.shake=.03+(15-this.engine.boulderDist)*.008}
@@ -6227,11 +6253,11 @@ const WORLDS={
     groundColor:0x2a0800,pathColor:0x1c0400,
     ambientColor:0x1e0500,ambientIntensity:.55,
     sunColor:0xff3800,enemy:'drake'},
-  hospital:{name:'Hospital',emoji:'🏥',price:0,desc:'Night shift! A runaway hospital bed and the Code Blue team are rolling right behind you.',
+  hospital:{name:'Hospital',emoji:'🏥',price:0,desc:'Night shift! A runaway hospital bed and the night-shift porters are rolling right behind you.',
     bgColor:0x0a1426,fogColor:0x6f929b,fogDensity:.021,
     groundColor:0xb9cfca,pathColor:0xcadcd8,
     ambientColor:0xbfdcd8,ambientIntensity:.5,
-    sunColor:0xffffff,sunIntensity:.42,exposure:.74,enemy:'bed',speed:6.4}
+    sunColor:0xffffff,sunIntensity:.42,exposure:.74,hemi:.28,enemy:'bed',speed:6.4}
 };
 
 // ========================================================
@@ -7886,11 +7912,13 @@ refreshWorldSelector();
   }
   function fortsatt(){
     const g=curGame;if(!g||!g.engine||!pausad)return;
+    // Rundan tog slut medan fliken var gömd: släpp pausen men starta inte motorn igen (🟠2).
+    if(g._slut){pausad=false;manuell=false;pausRuta(false);return}
     pausad=false;pausRuta(false);
     // resume() nollställer klockan först, annars kommer första bildrutan med ett
     // dt på flera sekunder och spelaren teleporteras.
     try{g.engine.resume()}catch(e){visaFel('Resume: '+e.message)}
-    if(!g.timer&&g.left>0&&g._startTimer&&!g._slut)g._startTimer();
+    if(g._timerKord&&!g.timer&&g.left>0&&g._startTimer&&!g._slut)g._startTimer();
   }
   let manuell=false;
   function vaxlaPaus(){if(pausad){manuell=false;fortsatt()}else{pausa();manuell=pausad}}
@@ -8160,6 +8188,10 @@ refreshWorldSelector();
     const lb=document.getElementById('qr-lugn-knapp');
     if(lb)lb.addEventListener('click',()=>{const x=vyLas();x.lugn=!x.lugn;LS.set(VY,x);vyTillampa()});
     vyTillampa();
+    // iOS: ett samtal eller appbyte lämnar ljudkontexten "interrupted" (eller
+    // "suspended"). Nästa tryck i spelet väcker den igen — det kräver en gest.
+    const vacka=()=>{try{const g=curGame,e=g&&g.engine,c=e&&e.audioCtx;if(c&&e.running&&c.state!=='running'&&c.state!=='closed')c.resume()}catch(err){}};
+    document.addEventListener('touchend',vacka,{passive:true});document.addEventListener('click',vacka);
     // Svep uppåt på spelplanen = hopp (hoppen sker annars automatiskt vid hinder).
     const yta=document.getElementById('game-canvas-container');
     let sy=null,st=0;

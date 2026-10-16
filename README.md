@@ -17,7 +17,7 @@ Live: <https://quiz-rush-game.vercel.app>
 | arctic | Arctic | isbjörn (GLB, egen päls) |
 | ocean | Deep Ocean | späckhuggare (GLB) |
 | dragon | Dragon Lair | procedurell drake (sedan 2026-10-16) |
-| hospital | Hospital | skenande sjukhussäng + Code Blue-teamet (ny 2026-10-16) |
+| hospital | Hospital | skenande sjukhussäng + nattskiftets bärare (ny 2026-10-16) |
 
 ## Filer
 

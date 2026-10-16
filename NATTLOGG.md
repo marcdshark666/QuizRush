@@ -107,3 +107,36 @@ node natt\fjarrprov.js https://quiz-rush-game.vercel.app
 ```
 Verifiera live med hel fil, inte grep: `curl -s https://quiz-rush-game.vercel.app/ | diff index.html -`.
 GitHub Pages-kopian (origin main) uppdateras först när `natt-opus` slås ihop i main och pushas — gör inte det förrän Vercel-versionen är verifierad.
+
+## Granskningsrättning 2026-10-17 (CK-20261017-quizrushratt)
+
+Backup: git-taggen `fore-fable-ratt`. Åtgärdat ur `FABLE-GRANSKNING.md`:
+- 🟠1 Nedräkningen står still i paus; timern startas bara av nedräkningen (`_timerKord`), `_startTimer` rensar alltid förra intervallet.
+- 🟠2 `fortsatt()` efter `_slut` släpper bara pausen, motorn startas inte om under resultatskärmen.
+- 🟠3 `_animate` sparar `this._raf`; `pause()`/`destroy()` avbryter den → aldrig två rAF-kedjor.
+- 🟠4 "Credits & licences" i inställningskortet (Poly by Google, J-Toastie CC BY 3.0, Quaternius CC0, three.js MIT, länk till models/CREDITS.md).
+- 🟠5 `getDocument({data,isEvalSupported:false})` (CVE-2024-4367). PDF-läsningen provad med `natt/prov.pdf`.
+- 🟡 Dörrarna står öppna när löparen passerar och slår igen framför hen (ljudet då); sjukhustaket 0x7d8c90 + hemisfär .28; "Code Blue" → "Night Shift"/nattskiftets bärare; distraktorn Spine → Radius; iOS: tryck väcker en `interrupted`/`suspended` ljudkontext; fåglarna har längre avsmalnande vingar + stjärt.
+- Inte gjort: QRStudio i Safari (🟡9, kräver iPhone), kvalitetsvaktens loop i menyn (🟡12), rate limit i api/generate.js (🟡14), städning av natt/p_*.py (görs före merge).
+
+Grindar efter rättningen (ett kommando i taget): audit 20/0 · models 10/0 · size 5/0 (1 varning Cobra) ·
+smoke --all 8/8 utan konsolfel · prov 10/10 · perf hospital 104 ms start, 216 anrop (varning >180, känd) ·
+`natt/ux-prov.js` 18/18 (nya: paus under nedräkning, klockan 1 s/s, en rAF-kedja, ingen omstart efter slut, PDF, credits).
+
+### Deploy (oförändrat — kräver Marcs godkännande, auto-läget nekade)
+```
+cd "E:\CHAT-RTX\CLAUDECODE GENERAL BRAIN\APP ideas\quiz-runner"
+git checkout natt-opus
+set XDG_DATA_HOME=%APPDATA%\xdg.data
+npx --yes vercel@latest deploy --yes                  (preview → https-adress; AI svarar no_key där)
+node natt\fjarrprov.js https://<preview-adressen>
+node quizcli.js deploy --ja                            (produktion)
+node natt\fjarrprov.js https://quiz-rush-game.vercel.app
+curl -s https://quiz-rush-game.vercel.app/ | diff index.html -
+curl -s https://quiz-rush-game.vercel.app/api/generate      (ska visa "hasKey":true) + ett riktigt AI-prov
+```
+**Git-koppling:** `vercel project inspect` visar inte om projektet är kopplat till GitHub
+(`marcdshark666/QuizRush`). Kontrollera i Vercels dashboard → Settings → Git INNAN `natt-opus`
+slås ihop i `main`: är det kopplat publicerar en push till main produktion direkt (och GitHub
+Pages-kopian likaså). Projektinställningen säger "Framework Preset: Express" men `vercel.json`
+har `framework: null`, som vinner.

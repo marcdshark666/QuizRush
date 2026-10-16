@@ -5740,7 +5740,7 @@ JungleEngine.prototype._buildBedEnemy=function(){
   const lamA=lampa(-.45,0x3a7bff),lamB=lampa(.45,0x3a7bff);
   // En liten skylt: NIGHT SHIFT
   const cv=document.createElement('canvas');cv.width=256;cv.height=64;const c=cv.getContext('2d');
-  c.fillStyle='#1d4fd8';c.fillRect(0,0,256,64);c.fillStyle='#fff';c.font='900 38px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText('NIGHT SHIFT',128,34);
+  c.fillStyle='#1d4fd8';c.fillRect(0,0,256,64);c.fillStyle='#fff';c.font='900 31px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText('NIGHT SHIFT',128,34);
   const tx=new THREE.CanvasTexture(cv);tx.encoding=THREE.sRGBEncoding;
   const sk=new THREE.Mesh(new THREE.PlaneGeometry(.9,.22),new THREE.MeshBasicMaterial({map:tx}));sk.position.set(0,1.3,-1.27);kropp.add(sk);
   // Monitor på stång och droppåse som gungar.

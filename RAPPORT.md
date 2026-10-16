@@ -1,11 +1,11 @@
 # Quiz Rush — teknisk rapport
 
-Skriven av `quizcli.js` 2026-10-17 00:49:27.
-**0 fel · 1 varningar** över 61 kontroller.
+Skriven av `quizcli.js` 2026-10-17 01:11:06.
+**0 fel · 1 varningar** över 53 kontroller.
 
 ## Statisk hälsokoll — index.html, api och sidhuvudet
 
-- ✓ **index.html läst** — 523.9 kB, 8206 rader
+- ✓ **index.html läst** — 526.9 kB, 8238 rader
 - ✓ **JavaScript-syntax** — 1 inline-block, alla parsar
 - ✓ **Unika id:n** — 114 element
 - ✓ **CDN versionslåsta** — 3 externa resurser
@@ -41,22 +41,22 @@ Skriven av `quizcli.js` 2026-10-17 00:49:27.
 
 ## Viktbudget — vad tittaren laddar ner
 
-- ✓ **index.html** — 523.9 kB → 147.4 kB gzip
+- ✓ **index.html** — 526.9 kB → 148.5 kB gzip
 - ✓ **js-gltfloader.js** — 94.3 kB → 21.4 kB gzip
-- ✓ **Första laddningen** — 168.8 kB gzip (modellerna hämtas per värld)
+- ✓ **Första laddningen** — 170.0 kB gzip (modellerna hämtas per värld)
 - ✓ **Modeller vid behov** — 9 st, 2518.7 kB totalt
 - ! **Tunga modeller** — models/Cobra.glb 811.1 kB
 
 ## Rökprov — spelet startat på riktigt i headless Chrome
 
-- ✓ **jungle** — start 87 ms · ANGLE (Google, Vulkan 1.3.0  · 331 objekt · 286 draw calls
-- ✓ **underwater** — start 100 ms · ANGLE (Google, Vulkan 1.3.0  · 321 objekt · 254 draw calls
-- ✓ **city** — start 158 ms · ANGLE (Google, Vulkan 1.3.0  · 276 objekt · 219 draw calls
-- ✓ **snakepit** — start 94 ms · ANGLE (Google, Vulkan 1.3.0  · 183 objekt · 140 draw calls
-- ✓ **arctic** — start 152 ms · ANGLE (Google, Vulkan 1.3.0  · 305 objekt · 256 draw calls
-- ✓ **ocean** — start 117 ms · ANGLE (Google, Vulkan 1.3.0  · 399 objekt · 324 draw calls
-- ✓ **dragon** — start 102 ms · ANGLE (Google, Vulkan 1.3.0  · 332 objekt · 279 draw calls
-- ✓ **hospital** — start 445 ms · ANGLE (Google, Vulkan 1.3.0  · 259 objekt · 206 draw calls
+- ✓ **jungle** — start 165 ms · ANGLE (Google, Vulkan 1.3.0  · 357 objekt · 305 draw calls
+- ✓ **underwater** — start 445 ms · ANGLE (Google, Vulkan 1.3.0  · 332 objekt · 263 draw calls
+- ✓ **city** — start 107 ms · ANGLE (Google, Vulkan 1.3.0  · 340 objekt · 206 draw calls
+- ✓ **snakepit** — start 427 ms · ANGLE (Google, Vulkan 1.3.0  · 175 objekt · 138 draw calls
+- ✓ **arctic** — start 88 ms · ANGLE (Google, Vulkan 1.3.0  · 315 objekt · 264 draw calls
+- ✓ **ocean** — start 531 ms · ANGLE (Google, Vulkan 1.3.0  · 486 objekt · 393 draw calls
+- ✓ **dragon** — start 135 ms · ANGLE (Google, Vulkan 1.3.0  · 346 objekt · 289 draw calls
+- ✓ **hospital** — start 142 ms · ANGLE (Google, Vulkan 1.3.0  · 255 objekt · 203 draw calls
 
 ## Funktionsprov — tangentbord, repetition, paus, tillgänglighet
 
@@ -65,19 +65,8 @@ Skriven av `quizcli.js` 2026-10-17 00:49:27.
 - ✓ **Alternativ nåbart för tangentbord** — tabIndex=0 role=button
 - ✓ **aria-live på frågan** — polite
 - ✓ **Tangentbordet svarar (1 = A)**
-- ✓ **Missad fråga sparas med schema** — 1 post(er), nästa 2026-10-16T22:57
+- ✓ **Missad fråga sparas med schema** — 1 post(er), nästa 2026-10-16T23:21
 - ✓ **Pausar när fliken göms**
 - ✓ **Fortsätter när fliken syns igen**
 - ✓ **Rekordnyckeln finns**
 - ✓ **Spelet går vidare till nästa fråga**
-
-## Bänk — riktig tid i headless Chrome (412×915, mobilprofil)
-
-- ✓ **jungle** — 5.5 fps · p50 166.7 ms · p95 283.3 ms · 302 anrop · 33 746 tri · 8 ljus (1 skugg) · 15 shaders · 20 MB
-- ✓ **underwater** — 9.7 fps · p50 100 ms · p95 150 ms · 241 anrop · 15 174 tri · 10 ljus (1 skugg) · 21 shaders · 13 MB
-- ✓ **city** — 6.5 fps · p50 149.9 ms · p95 249.9 ms · 191 anrop · 25 592 tri · 11 ljus (1 skugg) · 25 shaders · 19 MB
-- ✓ **snakepit** — 10.2 fps · p50 100 ms · p95 116.7 ms · 135 anrop · 10 772 tri · 11 ljus (1 skugg) · 18 shaders · 17 MB
-- ✓ **arctic** — 9 fps · p50 100.1 ms · p95 150 ms · 240 anrop · 11 480 tri · 10 ljus (1 skugg) · 23 shaders · 20 MB
-- ✓ **ocean** — 9.2 fps · p50 100.1 ms · p95 150.1 ms · 351 anrop · 21 962 tri · 10 ljus (1 skugg) · 20 shaders · 16 MB
-- ✓ **dragon** — 8.3 fps · p50 116.7 ms · p95 166.6 ms · 252 anrop · 11 759 tri · 10 ljus (1 skugg) · 15 shaders · 15 MB
-- ✓ **hospital** — 9.5 fps · p50 100.1 ms · p95 150 ms · 226 anrop · 9 310 tri · 10 ljus (1 skugg) · 13 shaders · 11 MB

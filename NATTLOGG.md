@@ -87,3 +87,23 @@ Modeller 3609 → 2519 kB (Vulture.glb borttagen). Första laddning 143.5 → 16
 ## Deploy
 
 Se slutet av körningen (uppdateras nedan).
+
+**Läge 2026-10-17:** alla grindar gröna, allt committat på `natt-opus` (inte pushat).
+Vercel-CLI inloggad (`mkjonssonpf-7408`, auth i `%APPDATA%\xdg.data`). `GEMINI_API_KEY` finns
+bara i **Production** (inte Preview) — en preview får därför AI-felet `no_key` och faller
+tillbaka på meningsklipparen. **Preview-deployen nekades av auto-läget ("Production Deploy")**
+— den kördes aldrig. Inget är publicerat. Git-historiken är skannad: ingen `.env` och ingen
+`AIza…`-nyckel i någon commit.
+
+**Så publicerar Marc (eller en agent när Marc godkänt i sina inställningar):**
+```
+cd "E:\CHAT-RTX\CLAUDECODE GENERAL BRAIN\APP ideas\quiz-runner"
+git checkout natt-opus
+set XDG_DATA_HOME=%APPDATA%\xdg.data
+npx --yes vercel@latest deploy --yes                 (preview, ger en https-adress)
+node natt\fjarrprov.js https://<preview-adressen>     (alla 8 världar, SW, att natt/ inte publiceras)
+node quizcli.js deploy --ja                           (produktion, quiz-rush-game.vercel.app)
+node natt\fjarrprov.js https://quiz-rush-game.vercel.app
+```
+Verifiera live med hel fil, inte grep: `curl -s https://quiz-rush-game.vercel.app/ | diff index.html -`.
+GitHub Pages-kopian (origin main) uppdateras först när `natt-opus` slås ihop i main och pushas — gör inte det förrän Vercel-versionen är verifierad.

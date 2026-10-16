@@ -38,7 +38,7 @@ const DIR = __dirname;
 const INDEX = path.join(DIR, 'index.html');
 const API = path.join(DIR, 'api', 'generate.js');
 const MODELS = path.join(DIR, 'models');
-const WORLDS = ['jungle', 'underwater', 'city', 'snakepit', 'arctic', 'ocean', 'dragon'];
+const WORLDS = ['jungle', 'underwater', 'city', 'snakepit', 'arctic', 'ocean', 'dragon', 'hospital'];
 const PORT = Number(flag('--port')) || 5217;
 
 // ------------------------------------------------------------------ argument

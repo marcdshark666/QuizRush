@@ -1,0 +1,47 @@
+  5s jungle heap 9.6 MB · geo 259 · tex 10 · canvas 1 · omstarter 0
+  20s jungle heap 9.7 MB · geo 259 · tex 10 · canvas 1 · omstarter 0
+  36s jungle heap 10 MB · geo 259 · tex 10 · canvas 1 · omstarter 0
+  51s underwater heap 12.4 MB · geo 296 · tex 8 · canvas 1 · omstarter 1
+  66s underwater heap 12.6 MB · geo 296 · tex 8 · canvas 1 · omstarter 1
+  82s city heap 11.8 MB · geo 244 · tex 18 · canvas 1 · omstarter 2
+  97s city heap 12 MB · geo 244 · tex 18 · canvas 1 · omstarter 2
+  112s city heap 12 MB · geo 244 · tex 18 · canvas 1 · omstarter 2
+  127s snakepit heap 11.6 MB · geo 142 · tex 8 · canvas 1 · omstarter 3
+  143s snakepit heap 11.6 MB · geo 142 · tex 8 · canvas 1 · omstarter 3
+  158s arctic heap 10.9 MB · geo 259 · tex 7 · canvas 1 · omstarter 4
+  174s arctic heap 11.3 MB · geo 259 · tex 7 · canvas 1 · omstarter 4
+  189s arctic heap 11.2 MB · geo 259 · tex 7 · canvas 1 · omstarter 4
+  204s ocean heap 13.1 MB · geo 397 · tex 6 · canvas 1 · omstarter 5
+  219s ocean heap 13.2 MB · geo 397 · tex 6 · canvas 1 · omstarter 5
+  237s dragon heap 13.2 MB · geo 297 · tex 6 · canvas 1 · omstarter 6
+  252s dragon heap 13.6 MB · geo 299 · tex 6 · canvas 1 · omstarter 6
+  267s dragon heap 13.5 MB · geo 299 · tex 6 · canvas 1 · omstarter 6
+  282s hospital heap 11.5 MB · geo 178 · tex 14 · canvas 1 · omstarter 7
+  297s hospital heap 11.3 MB · geo 178 · tex 15 · canvas 1 · omstarter 7
+  313s jungle heap 12.7 MB · geo 254 · tex 10 · canvas 1 · omstarter 8
+  328s jungle heap 12.9 MB · geo 254 · tex 10 · canvas 1 · omstarter 8
+  343s jungle heap 13 MB · geo 254 · tex 10 · canvas 1 · omstarter 8
+  358s underwater heap 13.8 MB · geo 297 · tex 8 · canvas 1 · omstarter 9
+  373s underwater heap 13.9 MB · geo 297 · tex 8 · canvas 1 · omstarter 9
+  389s city heap 13 MB · geo 245 · tex 18 · canvas 1 · omstarter 10
+  404s city heap 13.4 MB · geo 245 · tex 18 · canvas 1 · omstarter 10
+  419s city heap 13.2 MB · geo 245 · tex 18 · canvas 1 · omstarter 10
+  435s snakepit heap 12.7 MB · geo 142 · tex 8 · canvas 1 · omstarter 11
+  450s snakepit heap 12.7 MB · geo 142 · tex 8 · canvas 1 · omstarter 11
+  466s arctic heap 11.9 MB · geo 257 · tex 7 · canvas 1 · omstarter 12
+  481s arctic heap 12.2 MB · geo 257 · tex 7 · canvas 1 · omstarter 12
+  496s arctic heap 12.3 MB · geo 257 · tex 7 · canvas 1 · omstarter 12
+  511s ocean heap 14 MB · geo 393 · tex 6 · canvas 1 · omstarter 13
+  526s ocean heap 13.9 MB · geo 393 · tex 6 · canvas 1 · omstarter 13
+  542s dragon heap 14.3 MB · geo 317 · tex 6 · canvas 1 · omstarter 14
+  557s dragon heap 14.5 MB · geo 317 · tex 6 · canvas 1 · omstarter 14
+  573s hospital heap 12.3 MB · geo 188 · tex 12 · canvas 1 · omstarter 15
+  588s hospital heap 12.2 MB · geo 190 · tex 14 · canvas 1 · omstarter 15
+  603s hospital heap 12.3 MB · geo 190 · tex 16 · canvas 1 · omstarter 15
+
+Långkörning — minnesläckor
+  ✓ JS-heap  11.6 → 13.0 MB (+1.4) över 10 min, 15 omstarter
+  ✓ Canvas-element  högst 1 samtidigt
+  ✓ Konsolfel  inga
+  ────────────────────────────────────
+  3 kontroller · 0 fel · 0 varningar

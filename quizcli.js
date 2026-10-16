@@ -19,7 +19,7 @@
  *   node quizcli.js shots [--all]         skärmbilder 412×915 → skarmbilder/<värld>.png
  *   node quizcli.js soak [--min 10]       robotspelare i N minuter, mäter minnesläckor
  *   node quizcli.js serve [--port 5217]   lokal server (tar nästa lediga port; --minuter 0 = evig)
- *   node quizcli.js report [--worklist]   allt ovan → RAPPORT.md (+ steg på The Work List)
+ *   node quizcli.js report [--all] [--bench] [--worklist]  allt ovan → RAPPORT.md
  *   node quizcli.js las [--slapp|--puls]  projektlåset mellan noderna (delegerar till worklist.js)
  *   node quizcli.js deploy --ja           vercel --prod (aldrig utan --ja; backoff 6 h efter nekat tak)
  *
@@ -815,6 +815,7 @@ function deploy() {
 // ------------------------------------------------------------------ report
 async function rapport() {
   const delar = [audit(), modeller(), storlek(), await smoke(), await prov()];
+  if (harFlagga('--bench')) delar.push(await bench());
   if (harFlagga('--ai')) delar.push(await ai());
   for (const d of delar) d.skriv();
   const fel = delar.reduce((a, d) => a + d.fel_, 0);

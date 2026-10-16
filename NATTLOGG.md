@@ -1,83 +1,89 @@
 # NATTLOGG — Quiz Rush, nattkörningen 2026-10-16/17 (CK-20261016-quizrushnatt)
 
-Gren: `natt-opus` (utgår från `main` ec0f1ef). Inget pushat, inget deployat förrän
-alla grindar är gröna. En annan agent kan ta över härifrån: läs "Status" och "Nästa steg".
+Gren: `natt-opus` (från `main` ec0f1ef). En annan agent kan ta över härifrån:
+läs "Status", "Mätvärden" och "NÄSTA STEG FÖR FABLE-GRANSKNING".
 
-## Status (uppdateras löpande)
+## Status
 
-- [x] Fas 1 — audit & mätning (baseline nedan, skärmbilder i `natt/fore/`)
-- [ ] Fas 2 — prestanda
-- [ ] Fas 3 — figurer & monster
-- [ ] Fas 4 — miljöer
-- [ ] Fas 5 — sjukhusvärlden
-- [ ] Fas 6 — UX / tillgänglighet / robusthet
-- [ ] Fas 7 — kvalitetsgrindar
-- [ ] Fas 8 — avslut, rapport, deploy
+- [x] Fas 1 — audit & mätning (baseline i `natt/bench-fore.json`, bilder i `natt/fore/`)
+- [x] Fas 2 — prestanda (ljuspool, ingen punktskugga, Lambert, sRGB-marker, delad förhandsrenderare)
+- [x] Fas 3 — figurer & monster (procedurell drake, isbjörn, löpareffekter)
+- [x] Fas 4 — miljöer (världsegna djur, bakgrund i skärmformat, stadsfasader, lava, ljusfärger, exponering)
+- [x] Fas 5 — sjukhusvärlden `hospital`
+- [x] Fas 6 — UX (paus/ljud-knappar, inställningar, intro, svep-hopp, butiksmeny, streak flyttad)
+- [x] Fas 7 — kvalitetsgrindar gröna (se nedan)
+- [ ] Fas 8 — deploy (se "Deploy" längst ned)
 
-## Nya verktyg (quizcli.js)
+## Nya verktyg
 
-`--dump-dom` kör med virtuell tid och kan inte mäta fps. Nytt: en egen CDP-klient
-(Node 24 har WebSocket inbyggt, ingen puppeteer) som kör sidan i RIKTIG tid i
-headless Chrome med SwiftShader (processorn renderar — pixel- och ljuskostnad syns
-tydligt, ett hyggligt ombud för mobil-GPU):
+- `quizcli.js bench [--all] [--sek 6] [--gpu] [--json f]` — egen CDP-klient (Node 24 WebSocket, ingen
+  puppeteer), riktig tid, SwiftShader 412×915: fps, p50/p95, anrop, trianglar, ljus, shaders, heap, konsolfel.
+- `quizcli.js shots [--all] [--vanta ms] [--dist n]` — mobilskärmbilder @2x → `skarmbilder/`.
+- `quizcli.js soak [--min 10]` — robotspelare (80 % rätt), byter värld vid varje omstart, mäter heap/canvas.
+- `quizcli.js report --all --bench` — allt till RAPPORT.md.
+- `natt/ux-prov.js` — intro, pausknapp, ljudknapp, musiken efter paus, ljud i runda två.
+- `natt/fjarrprov.js <https-adress>` — prov mot en publicerad adress (filer, alla världar, SW).
+- `natt/exp*.js` — kostnadsexperiment (vad kostar skuggor/ljus/pixlar).
+- Fällor: CDP måste ta Chromes första flik (ny flik = bakgrund, rAF ~1 fps). `curGame` är `let`.
 
-- `node quizcli.js bench [--all] [--sek 6] [--gpu] [--json fil]` — fps, p50/p95 bildrutetid,
-  draw calls, trianglar, antal ljus (och skuggljus), shaderprogram, JS-heap, konsolfel.
-- `node quizcli.js shots [--all]` — mobilskärmbilder 412×915 @2x → `skarmbilder/<värld>.png` (+ `meny.png`).
-- `node quizcli.js soak [--min 10] [--world w]` — robotspelare (svarar 80 % rätt, startar om i nästa
-  värld när rundan tar slut) och mäter heap/geometrier/texturer/canvas över tid.
+## Mätvärden (SwiftShader, 412×915, dpr 1 — fps är jämförbara, inte upplevda)
 
-Viktigt: CDP måste ansluta till Chromes FÖRSTA flik — en flik från `Target.createTarget`
-räknas som bakgrund och rAF stryps till ~1 fps. `curGame` är en `let` på toppnivå, inte
-`window.curGame` — läs den med `typeof curGame!=='undefined'`.
-
-## Fas 1 — baseline (före)
-
-`audit` 20/0 fel · `models` 11/0 fel · `size` 143.5 kB gzip första laddning, varning tunga
-modeller (Cobra 811 kB, Vulture 1090 kB) · `smoke --all`: 6/7, **city föll på timeout (54 s)**.
-
-Bänk, SwiftShader 412×915 dpr 1 (`natt/bench-fore.json`):
-
-| värld | fps | p50 ms | anrop | tri | ljus (skugg) |
+| värld | före fps | efter fps | före ljus | efter ljus | anrop före→efter |
 |---|---|---|---|---|---|
-| jungle | 2.0 | 567 | 279 | 34 068 | 29 (2) |
-| underwater | 2.3 | 300 | 273 | 17 970 | 26 (2) |
-| city | 0.7 | — | 213 | 29 660 | **75** (2) |
-| snakepit | 3.3 | 267 | 157 | 15 124 | 27 (2) |
-| arctic | 3.0 | 317 | 255 | 15 425 | 26 (2) |
-| ocean | 2.7 | 367 | 338 | 24 004 | 26 (2) |
-| dragon | 4.3 | 217 | 242 | 15 132 | 28 (2) |
+| jungle | 2.0 | 5.5–10 | 29 (2 skugg) | 8 (1) | 279→302 |
+| underwater | 2.3 | 9.7–13 | 26 | 10 | 273→241 |
+| city | 0.7 (smoke timeout) | 6.5–9.8 | **75** | 11 | 213→191 |
+| snakepit | 3.3 | 10.2–11 | 27 | 11 | 157→135 |
+| arctic | 3.0 | 9–11 | 26 | 10 | 255→240 |
+| ocean | 2.7 | 8–9 | 26 | 10 | 338→351 |
+| dragon | 4.3 | 7.7–8.3 | 28 | 10 | 242→252 |
+| hospital | — | 9.5–10.7 | — | 10 | 226 |
 
-Riktig GPU (RTX 4090) ger 60 fps vsync-låst i alla — oanvändbart som jämförelse.
+Spannet = två körningar (datorn var under minnestryck; den lägre siffran är från slutrapporten).
+Modeller 3609 → 2519 kB (Vulture.glb borttagen). Första laddning 143.5 → 168.8 kB gzip (sjukhus + drake + UX i koden).
 
-## Fas 1 — brister, prioriterade
+## Kvalitetsgrindar (slutkörning `report --all --bench`)
 
-**P0 (prestanda/krasch)**
-1. **Varje fackla/gatlykta är en egen PointLight** — 26–75 dynamiska ljus. Varje ljus loopas
-   per pixel i varje upplyst material. Det är den verkliga mobilbromsen (inte draw calls).
-2. **Spelarens PointLight kastar skugga** = kubskuggkarta = 6 extra scenpass per bildruta.
-3. **Butiken och hjälteskärmen skapar 12 + 12 levande WebGL-kontexter** (en per kostymkort),
-   med rAF-loopar som aldrig stoppas. Chrome tillåter ~16 → äldre kontexter (spelets!) tappas.
-4. **Ljudet dör efter första rundan:** `destroy()` stänger `audioCtx`, som är den delade
-   `window._sharedAudioCtx` — nästa runda (RUN AGAIN) får en stängd kontext och blir tyst.
-   Ambientljudens loopande brus-källor stoppas aldrig.
-5. **Fever-ljuden skapar en NY AudioContext varje gång** (`_playFeverSound/_playFeverEndSound`) — läcka, Chrome-tak ~6.
-6. **Paus (PLUS) anropar `engine.audio`/`_stopSong` som inte finns** → ljudet fortsätter under paus,
-   och sekvenseraren dör (den slutar ticka när `running=false`) så musiken kommer aldrig tillbaka.
+- audit 20/0 fel · models 10/0 · size 5/0 fel (1 varning: Cobra.glb 811 kB, fanns före)
+- smoke --all: **8/8 världar utan konsolfel** · prov 10/10 · bench 8/8 utan konsolfel
+- soak 10 min, 15 omstarter genom alla världar: heap 11.6 → 13.0 MB (+1.4), högst 1 canvas, inga konsolfel
+- UX-prov 12/12 (intro, paus, musik tickar efter paus, ljudkontext lever i runda två)
+- Skärmbilder granskade: `skarmbilder/<värld>.png`, `meny.png`, `meny-installningar.png`, `intro.png`, `paus.png`, `resultat.png`
 
-**P1 (grafik/miljö)**
-7. Fel djur i fel värld: flamingo/papegoja/stork + apor + fjärilar i ALLA världar (flamingo under vattnet, papegojor i staden/arktis).
-8. Bakgrundsduken (512×256) sträcks till stående mobilformat: solen blir en lodrät ellips (snakepit), ljusstrålarna blir mörka pelare (underwater/ocean).
-9. Staden: 75 ljus bränner ut husen till rosa, inga fönster syns.
-10. Arktis: överexponerat/urblekt, isbjörnen ser genomskinlig/grå ut.
-11. Draken (gam-GLB) läser som en brun höna, inte en drake.
-12. Streak-pillen syns som spöke bakom frågerutan (överlappar).
+## Vad som ändrats (index.html om inget annat sägs)
 
-**P2 (UX/a11y)**
-13. Ingen ljudknapp/mute/volym. 14. Ingen onboarding första gången. 15. Butikens bottenmeny:
-RANKS/HERO saknar onclick. 16. "PLAY JUNGLE DEMO" startar vald värld (fel etikett).
+1. **Ljuspool**: facklor/gatlyktor/takljus är `_fackla`-positioner; 3 (mobil) / 4 riktiga PointLights flyttas till närmaste (`_fordelaLjus`, mjuk viktning så inget poppar). Fast antal → ingen shaderomkompilering.
+2. Spelarljuset kastar inte skugga; solkarta 1024 + PCF på mobil; `_lattare`: matt sammanslagen kuliss → Lambert.
+3. **`_noiseTexture` sRGB** — markerna var urblekta i alla världar.
+4. Kvalitetsvakten: pr ned till 1 → skuggor av → pr 0,75 (avstängd i `?bench`).
+5. Bakgrundsduken har skärmens proportioner (`_bgStorlek`), allt i `_bgDraw` relativt; sjukhus i `_bgSjukhus`.
+6. Världsegna djur (`_animalsVarld`): fiskstim, duvor, gamar, snögäss, fladdermöss.
+7. Ljud: delad AudioContext stängs aldrig (förut tyst RUN AGAIN), ambientkällor stoppas i `destroy`, `engine.pause/resume/_seqTick`, `QRLjud` (musik/effekter/tyst), fever-ljud skapar inte nya kontexter, `_end` kan inte köras två gånger (mynt dubbelräknades inte heller längre).
+8. `QRStudio`: en WebGL-renderare för butik + hjälte (förut 24 kontexter).
+9. Drake: `_buildDragonEnemy` + `_animDrake`; isbjörn utan textur + ögon/nos; snöboll i arktis; stadsfasader (`_fasadMat`) + neon; lava/eld inte vit.
+10. Löpareffekter (`_spelarFx`): kontaktskugga, röd träffblixt, Fever-puls, gnistor.
+11. **Sjukhuset**: se blocket `// SJUKHUSET` (väggar/tak/linjer i marktilen, dörrar/skyltar/flimmer via `obj.upd`, hinder rullstol/halkskylt/medicinvagn, `_buildBedEnemy`, låt `hospital`, ambient, fiendeljud, `DEMO_QUESTIONS_SJUKHUS`).
+12. UX: `#qr-sido` (paus/ljud), inställningskort, intro (`quizrush_intro`), svep upp = hopp, `quizrush_vy` (stor text, lugn rörelse), skakning av vid lugn rörelse, världsmärket döljs under frågan.
+13. `sw.js` CACHE v2→v3. `.vercelignore` fick NATTLOGG.md, natt, skarmbilder, README.md m.m. (raderna för package.json/server.js orörda).
 
-## Nästa steg
+## NÄSTA STEG FÖR FABLE-GRANSKNING
 
-Fas 2: ljuspool (fast antal PointLights som följer närmaste facklor), ingen punktskugga,
-skuggkarta 1024 på mobil, bakgrund "cover", världsspecifika djur, delad förhandsrenderare.
+**Osäkert / värt en kritisk blick**
+- `_fordelaLjus`: fönster ±22 runt z=−2. Vid snabb fart (fever 12 u/s) kan byten synas som ljusskiften på marken — granska i riktig mobil.
+- `_lattare` byter material efter sammanslagning: Lambert ignorerar `scene.environment`. Jämför `natt/fore/` med `skarmbilder/` — vissa ytor blev ljusare/plattare.
+- sRGB-fixen i `_noiseTexture` ändrade ALLA marker (mörkare, mer mättat). Färgsättningen i `WORLDS` var tidigare kalibrerad mot det felaktiga. Jag justerade djungel/arktis/sjukhus; underwater/ocean/snakepit/dragon är bara granskade på bild.
+- Sjukhusets svängdörrar och skyltar placeras en gång i första chunken (z −22/−70, −6/−46) — slingan är 95 enheter, så mönstret upprepas var ~15 s. Skyltarna byter avdelning varje varv; dörrarna gör det inte.
+- `QRStudio` drawImage från en WebGL-duk med `preserveDrawingBuffer:false` — fungerar i Chrome eftersom kopian sker i samma task; verifiera i Safari/iOS.
+- `launchGame` skrivs om i PLUS-blocket (intro). Allt som anropar `new QuizGame` direkt (RUN AGAIN) går förbi introt — avsiktligt.
+- Fiendeljus/spelarljus färgas per värld i `_lights` — polisernas sirener har egna ljus; kontrollera att stadens röda boulderLight inte konkurrerar.
+
+**Kodkvalitet / hotspots**
+- `index.html` är nu ~525 kB / ~8 000 rader. Sjukhus och drake ligger som `JungleEngine.prototype`-tillägg före `QUIZ GAME` — naturliga kandidater att bryta ut till egna filer om bygget någonsin får ett steg.
+- `_animate` har växt: världsblocket är en lång if-kedja; sjukhus/drake har egna metoder, de gamla världarna inte.
+- `natt/p_*.py` är engångspatchar (spårbarhet), inte verktyg — kan raderas.
+- Draw calls ligger kvar på 135–351; nästa stora vinst är instansering av bubblor (underwater/ocean) och att baka jungle-kulissen per större segment.
+- Cobra.glb (811 kB) är fortfarande tyngst — kandidat för draco/meshopt eller texturkrympning.
+
+## Deploy
+
+Se slutet av körningen (uppdateras nedan).

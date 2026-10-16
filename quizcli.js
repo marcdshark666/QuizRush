@@ -888,4 +888,5 @@ async function main() {
   }
 }
 
-main().then((k) => { process.exitCode = k || 0; }).catch((e) => { console.error(rod(`quizcli: ${e.stack || e.message}`)); process.exitCode = 1; });
+if (require.main === module) main().then((k) => { process.exitCode = k || 0; }).catch((e) => { console.error(rod(`quizcli: ${e.stack || e.message}`)); process.exitCode = 1; });
+else module.exports = { cdpOppna, serva, bas, stoppa, sov, MATUTTRYCK, WORLDS };

@@ -842,6 +842,23 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 
 <script>
 // ========================================================
+// LJUDINSTÄLLNINGAR (natt 2026-10-16): musik och effekter var för sig, plus tyst.
+// Läses av motorn när en runda startar och när reglagen ändras.
+// ========================================================
+const QRLjud={
+  _k:'quizrush_ljud',
+  _las(){const d={musik:.8,effekter:1,tyst:false};try{return Object.assign(d,JSON.parse(localStorage.getItem(this._k)||'{}'))}catch(e){return d}},
+  musik(){const v=this._las();return v.tyst?0:Math.max(0,Math.min(1,+v.musik||0))},
+  effekter(){const v=this._las();return v.tyst?0:Math.max(0,Math.min(1,+v.effekter||0))},
+  tyst(){return !!this._las().tyst},
+  satt(nyckel,varde){
+    const v=this._las();v[nyckel]=varde;
+    try{localStorage.setItem(this._k,JSON.stringify(v))}catch(e){}
+    try{if(typeof curGame!=='undefined'&&curGame&&curGame.engine)curGame.engine._tillampaVolym()}catch(e){}
+    document.querySelectorAll('[data-qr-ljud]').forEach(b=>{b.textContent=v.tyst?'🔇':'🔊';b.setAttribute('aria-pressed',String(!!v.tyst));b.setAttribute('aria-label',v.tyst?'Sound off — tap to turn on':'Sound on — tap to mute')});
+  }
+};
+// ========================================================
 // PDF EXTRACTION
 // ========================================================
 async function extractPDF(file,onProgress){
@@ -1915,112 +1932,140 @@ class JungleEngine{
     v.src='videos/'+this.worldId+'.mp4';
   }
   _initCanvasBG(wc){
-    const cv=document.createElement('canvas');cv.width=512;cv.height=256;
+    // Duken får skärmens proportioner (natt 2026-10-16). Förut var den alltid
+    // 512×256 och sträcktes till ett stående mobilformat: solen blev en lodrät
+    // ellips och ljusstrålarna mörka pelare. Allt i _bgDraw ritas nu relativt
+    // dukens bredd/höjd och horisonten.
+    const cv=document.createElement('canvas');
     this._bgCv=cv;this._bgCtx=cv.getContext('2d');
-    // Persistent drifting elements (fish/clouds/birds/embers/snow)
+    this._bgStorlek();
+    // Persistent drifting elements (fish/clouds/birds/embers/snow) — i andelar 0..1
     const els=[];
-    for(let i=0;i<14;i++)els.push({x:Math.random()*512,y:20+Math.random()*180,s:.5+Math.random(),v:8+Math.random()*20,ph:Math.random()*6.28});
+    for(let i=0;i<14;i++)els.push({x:Math.random(),y:.08+Math.random()*.7,s:.5+Math.random(),v:.016+Math.random()*.04,ph:Math.random()*6.28});
     this._bgEls=els;
     const tex=new THREE.CanvasTexture(cv);
     tex.encoding=THREE.sRGBEncoding;
     this._bgTex=tex;this.scene.background=tex;
     this._bgDraw(0);tex.needsUpdate=true;
   }
+  _bgStorlek(){
+    const cv=this._bgCv;if(!cv)return;
+    const a=Math.max(.3,Math.min(3,(window.innerWidth||1)/(window.innerHeight||1)));
+    // Liten duk räcker: himlen är mjuk och dimman ligger framför. Stående: 360 bred.
+    const W=a>=1?512:360,H=Math.round(Math.min(900,W/a));
+    if(cv.width!==W||cv.height!==H){
+      cv.width=W;cv.height=H;
+      if(this._bgTex){this._bgTex.dispose();const t=new THREE.CanvasTexture(cv);t.encoding=THREE.sRGBEncoding;this._bgTex=t;if(!this._bgVideo)this.scene.background=t;this._bgDraw(this.clock?this.clock.getElapsedTime():0)}
+    }
+  }
   _bgDraw(t){
-    const ctx=this._bgCtx,w=512,h=256,id=this.worldId,els=this._bgEls,wc=this._bgWc;
-    if(!ctx||!wc)return;
+    const ctx=this._bgCtx,cv=this._bgCv,id=this.worldId,els=this._bgEls,wc=this._bgWc;
+    if(!ctx||!wc||!cv)return;
+    const w=cv.width,h=cv.height,portrait=h>w;
+    const hz=h*(portrait?.5:.6);        // horisonten: där banan försvinner i dimman
+    const u=Math.min(w,h)/256;          // skalenhet: storlekar ritade för 256 px
     // Sky gradient from world palette
     const top='#'+new THREE.Color(wc.bgColor).getHexString();
     const bot='#'+new THREE.Color(wc.fogColor).getHexString();
-    const gr=ctx.createLinearGradient(0,0,0,h);gr.addColorStop(0,top);gr.addColorStop(1,bot);
+    const gr=ctx.createLinearGradient(0,0,0,h);gr.addColorStop(0,top);gr.addColorStop(Math.min(1,hz/h+.08),bot);gr.addColorStop(1,bot);
     ctx.fillStyle=gr;ctx.fillRect(0,0,w,h);
     const TAU=Math.PI*2;
+    if(id==='hospital'){this._bgSjukhus(ctx,w,h,hz,u,t,els);return}
     if(id==='underwater'||id==='ocean'){
-      // God rays from the surface
-      ctx.save();ctx.globalAlpha=.10;ctx.fillStyle='#bfe8ff';
-      for(let i=0;i<4;i++){const x=60+i*120+Math.sin(t*.3+i)*18;
-        ctx.beginPath();ctx.moveTo(x-14,0);ctx.lineTo(x+14,0);ctx.lineTo(x+52,h);ctx.lineTo(x-52,h);ctx.fill()}
+      // God rays from the surface — ljusare än vattnet, smala upptill
+      ctx.save();ctx.globalCompositeOperation='lighter';
+      for(let i=0;i<4;i++){const x=w*(.12+i*.25)+Math.sin(t*.3+i)*w*.035;
+        const g2=ctx.createLinearGradient(0,0,0,hz);g2.addColorStop(0,id==='ocean'?'rgba(60,110,220,.16)':'rgba(150,215,255,.16)');g2.addColorStop(1,'rgba(0,0,0,0)');
+        ctx.fillStyle=g2;ctx.beginPath();ctx.moveTo(x-w*.025,0);ctx.lineTo(x+w*.025,0);ctx.lineTo(x+w*.1,hz);ctx.lineTo(x-w*.1,hz);ctx.fill()}
       ctx.restore();
-      // Schools of fish swimming across
+      // Schools of fish swimming across (silhuetter, små)
       els.forEach((e,i)=>{
         const dir=i%2?1:-1;
-        const x=((e.x+dir*t*e.v)%(w+60)+(w+60))%(w+60)-30;
-        const y=e.y+Math.sin(t*1.4+e.ph)*7;
-        ctx.save();ctx.translate(x,y);ctx.scale(dir*e.s,e.s);
-        ctx.fillStyle=i%3?'rgba(20,50,80,.85)':'rgba(200,220,235,.75)';
+        const x=(((e.x+dir*t*e.v)%1.15+1.15)%1.15-.07)*w;
+        const y=e.y*hz*.95+Math.sin(t*1.4+e.ph)*4*u;
+        ctx.save();ctx.translate(x,y);ctx.scale(dir*e.s*u*.6,e.s*u*.6);
+        ctx.fillStyle=id==='ocean'?(i%3?'rgba(10,30,60,.7)':'rgba(90,140,200,.45)'):(i%3?'rgba(20,60,90,.7)':'rgba(190,225,240,.55)');
         ctx.beginPath();ctx.ellipse(0,0,11,4.5,0,0,TAU);ctx.fill();
         ctx.beginPath();ctx.moveTo(-9,0);ctx.lineTo(-16,-5);ctx.lineTo(-16,5);ctx.fill();
         ctx.restore();
       });
       // Rising bubbles
-      for(let i=0;i<10;i++){
-        const bx=(i*53)%w+Math.sin(t+i)*6,by=h-((t*22+i*37)%(h+20));
-        ctx.fillStyle='rgba(220,240,255,.35)';ctx.beginPath();ctx.arc(bx,by,1.5+(i%3),0,TAU);ctx.fill();
+      for(let i=0;i<12;i++){
+        const bx=((i*53)%97)/97*w+Math.sin(t+i)*6*u,by=h-((t*22*u+i*37*u)%(h+20));
+        ctx.fillStyle='rgba(220,240,255,.3)';ctx.beginPath();ctx.arc(bx,by,(1.2+(i%3))*u,0,TAU);ctx.fill();
       }
     }else if(id==='city'){
-      // Skyline with blinking windows
-      els.forEach((e,i)=>{
-        const bw=30+(i%4)*14,bh=60+e.s*90,x=(i/14)*w;
-        ctx.fillStyle='rgba(8,10,22,.9)';ctx.fillRect(x,h-bh,bw,bh);
-        ctx.fillStyle='rgba(255,220,120,.8)';
-        for(let wn=0;wn<5;wn++){
-          if(Math.sin(t*.8+e.ph+wn*2.1)>.2)ctx.fillRect(x+5+(wn%2)*10,h-30-wn*18*e.s,4,5);
+      // Måne + skyline i två lager med blinkande fönster
+      ctx.fillStyle='rgba(235,235,255,.85)';ctx.beginPath();ctx.arc(w*.78,hz*.28,14*u,0,TAU);ctx.fill();
+      ctx.fillStyle=top;ctx.beginPath();ctx.arc(w*.78+6*u,hz*.28-4*u,12*u,0,TAU);ctx.fill();
+      for(let lag=0;lag<2;lag++){
+        const n=lag?11:8;
+        for(let i=0;i<n;i++){
+          const e=els[(i+lag*5)%els.length];
+          const bw=w/n*(.7+(i%3)*.15),bh=hz*(lag?.28:.42)*(.5+e.s*.5),x=(i/n)*w+(lag?w/n*.4:0);
+          ctx.fillStyle=lag?'rgba(16,18,36,1)':'rgba(30,30,58,.9)';ctx.fillRect(x,hz-bh,bw,bh+2);
+          if(lag){ctx.fillStyle='rgba(255,214,120,.85)';
+            for(let wn=0;wn<8;wn++){if(Math.sin(t*.6+e.ph+wn*2.1+i)>.15)ctx.fillRect(x+bw*(.18+(wn%2)*.42),hz-bh+bh*(.1+Math.floor(wn/2)*.2),bw*.16,2.5*u)}}
         }
-      });
+      }
     }else if(id==='arctic'){
       // Aurora borealis bands
       for(let b=0;b<3;b++){
-        ctx.save();ctx.globalAlpha=.16;ctx.strokeStyle=b?'#7dffb0':'#c58cff';ctx.lineWidth=16-b*4;
-        ctx.beginPath();for(let x=0;x<=w;x+=16)ctx.lineTo(x,50+b*22+Math.sin(x*.02+t*(.5+b*.2))*16);
+        ctx.save();ctx.globalAlpha=.2;ctx.strokeStyle=b?'#7dffb0':'#c58cff';ctx.lineWidth=(16-b*4)*u;
+        ctx.beginPath();for(let x=0;x<=w;x+=8*u)ctx.lineTo(x,hz*(.2+b*.09)+Math.sin(x/u*.02+t*(.5+b*.2))*14*u);
         ctx.stroke();ctx.restore();
       }
+      // Fjäll vid horisonten
+      ctx.fillStyle='rgba(150,180,215,.6)';ctx.beginPath();ctx.moveTo(0,hz);
+      for(let i=0;i<=8;i++)ctx.lineTo(i/8*w,hz-(i%2?hz*.16:hz*.05)*(1+Math.sin(i*1.7)*.3));ctx.lineTo(w,hz);ctx.fill();
       // Falling snow
       els.forEach(e=>{
-        const y=(e.y+t*e.v)%h,x=(e.x+Math.sin(t+e.ph)*10+w)%w;
-        ctx.fillStyle='rgba(255,255,255,.8)';ctx.beginPath();ctx.arc(x,y,e.s*1.6,0,TAU);ctx.fill();
+        const y=((e.y+t*e.v)%1)*h,x=((e.x*w+Math.sin(t+e.ph)*10*u)%w+w)%w;
+        ctx.fillStyle='rgba(255,255,255,.85)';ctx.beginPath();ctx.arc(x,y,e.s*1.6*u,0,TAU);ctx.fill();
       });
     }else if(id==='dragon'){
       // Volcano silhouette + pulsing crater + rising embers
-      ctx.fillStyle='rgba(20,6,4,.95)';ctx.beginPath();ctx.moveTo(0,h);
-      ctx.lineTo(140,90);ctx.lineTo(200,120);ctx.lineTo(300,70);ctx.lineTo(380,130);ctx.lineTo(512,h);ctx.fill();
-      ctx.fillStyle='rgba(255,80,20,'+(.4+Math.sin(t*2)*.15).toFixed(2)+')';
-      ctx.beginPath();ctx.ellipse(300,72,26,8,0,0,TAU);ctx.fill();
+      const glo=ctx.createRadialGradient(w*.63,hz*.42,0,w*.63,hz*.42,w*.3);glo.addColorStop(0,'rgba(255,90,20,'+(.45+Math.sin(t*2)*.15).toFixed(2)+')');glo.addColorStop(1,'rgba(255,40,0,0)');
+      ctx.fillStyle=glo;ctx.fillRect(0,0,w,hz);
+      ctx.fillStyle='rgba(20,6,4,.97)';ctx.beginPath();ctx.moveTo(0,hz);
+      ctx.lineTo(w*.27,hz*.62);ctx.lineTo(w*.39,hz*.74);ctx.lineTo(w*.56,hz*.42);ctx.lineTo(w*.7,hz*.42);ctx.lineTo(w*.82,hz*.72);ctx.lineTo(w,hz*.8);ctx.lineTo(w,hz);ctx.fill();
+      ctx.fillStyle='rgba(255,90,20,'+(.6+Math.sin(t*2)*.2).toFixed(2)+')';ctx.beginPath();ctx.ellipse(w*.63,hz*.43,w*.07,3*u,0,0,TAU);ctx.fill();
       els.forEach((e,i)=>{
-        const y=h-((t*e.v+e.ph*40)%(h+10)),x=(e.x+Math.sin(t*2+e.ph)*8+w)%w;
-        ctx.fillStyle='rgba(255,'+(100+(i%3)*40)+',30,.8)';ctx.beginPath();ctx.arc(x,y,e.s*1.4,0,TAU);ctx.fill();
+        const y=h-((t*e.v*1.2+e.ph*.15)%1.05)*h,x=((e.x*w+Math.sin(t*2+e.ph)*8*u)%w+w)%w;
+        ctx.fillStyle='rgba(255,'+(100+(i%3)*40)+',30,.8)';ctx.beginPath();ctx.arc(x,y,e.s*1.4*u,0,TAU);ctx.fill();
       });
     }else if(id==='snakepit'){
       // Desert dunes + shimmering sun + circling vultures
-      ctx.fillStyle='rgba(120,80,40,.5)';ctx.beginPath();ctx.moveTo(0,h);
-      for(let x=0;x<=w;x+=32)ctx.lineTo(x,170+Math.sin(x*.02)*18);
-      ctx.lineTo(w,h);ctx.fill();
-      ctx.fillStyle='rgba(255,200,90,'+(.5+Math.sin(t*3)*.08).toFixed(2)+')';
-      ctx.beginPath();ctx.arc(400,60,24,0,TAU);ctx.fill();
+      ctx.fillStyle='rgba(255,200,90,'+(.55+Math.sin(t*3)*.08).toFixed(2)+')';
+      ctx.beginPath();ctx.arc(w*.75,hz*.3,22*u,0,TAU);ctx.fill();
+      ctx.fillStyle='rgba(120,70,30,.6)';ctx.beginPath();ctx.moveTo(0,hz+4);
+      for(let x=0;x<=w;x+=16*u)ctx.lineTo(x,hz-10*u+Math.sin(x/u*.02)*9*u);
+      ctx.lineTo(w,hz+4);ctx.fill();
       els.forEach((e,i)=>{
-        if(i<4){const x=(e.x+t*e.v*.5)%w;
-          ctx.strokeStyle='rgba(60,40,20,.5)';ctx.lineWidth=1.4;
-          ctx.beginPath();ctx.arc(x,55+i*12,7,3.4,6.0);ctx.stroke()}
+        if(i<4){const x=((e.x+t*e.v*.5)%1)*w;
+          ctx.strokeStyle='rgba(60,30,15,.6)';ctx.lineWidth=1.4*u;
+          ctx.beginPath();ctx.arc(x,hz*(.25+i*.06),7*u,3.4,6.0);ctx.stroke()}
       });
     }else{
       // Jungle/default: sun, drifting clouds, flapping birds, tree line
-      ctx.fillStyle='rgba(255,250,220,.9)';ctx.beginPath();ctx.arc(430,46,22,0,TAU);ctx.fill();
+      ctx.fillStyle='rgba(255,250,220,.9)';ctx.beginPath();ctx.arc(w*.82,hz*.24,22*u,0,TAU);ctx.fill();
       els.forEach((e,i)=>{
         if(i<8){
-          const x=((e.x+t*e.v*.4)%(w+120))-60,y=30+e.ph*10;
+          const x=((e.x+t*e.v*.4)%1.3-.15)*w,y=hz*(.12+e.ph*.05);
           ctx.fillStyle='rgba(255,255,255,.75)';
-          ctx.beginPath();ctx.ellipse(x,y,26*e.s,9*e.s,0,0,TAU);
-          ctx.ellipse(x+18*e.s,y+3,18*e.s,7*e.s,0,0,TAU);ctx.fill();
+          ctx.beginPath();ctx.ellipse(x,y,26*e.s*u,9*e.s*u,0,0,TAU);
+          ctx.ellipse(x+18*e.s*u,y+3*u,18*e.s*u,7*e.s*u,0,0,TAU);ctx.fill();
         }else{
-          const x=((e.x+t*e.v)%(w+40))-20,y=40+Math.sin(t*2+e.ph)*8+(i-8)*14;
-          const f=Math.sin(t*6+e.ph)*3;
-          ctx.strokeStyle='rgba(30,40,30,.7)';ctx.lineWidth=1.6;
-          ctx.beginPath();ctx.moveTo(x-6,y-f);ctx.quadraticCurveTo(x,y+2,x,y);
-          ctx.quadraticCurveTo(x,y+2,x+6,y-f);ctx.stroke();
+          const x=((e.x+t*e.v)%1.1-.05)*w,y=hz*.3+Math.sin(t*2+e.ph)*8*u+(i-8)*10*u;
+          const f=Math.sin(t*6+e.ph)*3*u;
+          ctx.strokeStyle='rgba(30,40,30,.7)';ctx.lineWidth=1.6*u;
+          ctx.beginPath();ctx.moveTo(x-6*u,y-f);ctx.quadraticCurveTo(x,y+2*u,x,y);
+          ctx.quadraticCurveTo(x,y+2*u,x+6*u,y-f);ctx.stroke();
         }
       });
-      ctx.fillStyle='rgba(30,80,35,.55)';ctx.beginPath();ctx.moveTo(0,h);
-      for(let x=0;x<=w;x+=24)ctx.lineTo(x,150+Math.sin(x*.05+1)*12);
-      ctx.lineTo(w,h);ctx.fill();
+      ctx.fillStyle='rgba(30,80,35,.6)';ctx.beginPath();ctx.moveTo(0,hz+6);
+      for(let x=0;x<=w;x+=12*u)ctx.lineTo(x,hz-14*u+Math.sin(x/u*.05+1)*10*u);
+      ctx.lineTo(w,hz+6);ctx.fill();
     }
   }
   // ── IMAGE-BASED LIGHTING ──────────────────────────────────────────────
@@ -2081,8 +2126,47 @@ class JungleEngine{
     sun.shadow.camera.left=-20;sun.shadow.camera.right=20;sun.shadow.camera.top=20;sun.shadow.camera.bottom=-20;
     sun.shadow.camera.far=60;sun.shadow.bias=-0.0005;
     this.scene.add(sun);
-    this.playerLight=new THREE.PointLight(0xff9933,2.5,25);this.playerLight.position.set(0,3,5);this.playerLight.castShadow=true;this.scene.add(this.playerLight);
+    // Spelarljuset kastar INTE skugga (natt 2026-10-16): ett skuggande punktljus är
+    // en kubskuggkarta — sex extra scenpass per bildruta för en skugga som solen
+    // redan ritar. Solens karta är 1024 på telefon (ett fjärdedels minne/fyllnad).
+    this.playerLight=new THREE.PointLight(0xff9933,2.5,25);this.playerLight.position.set(0,3,5);this.scene.add(this.playerLight);
     this.boulderLight=new THREE.PointLight(0xff2200,2,30);this.scene.add(this.boulderLight);
+    if(this._mobil()){sun.shadow.mapSize.set(1024,1024);this.renderer.shadowMap.type=THREE.PCFShadowMap}
+    this._sun=sun;
+    // LJUSPOOLEN. Förut var varje fackla, gatlykta och lampa en egen PointLight:
+    // 26–75 dynamiska ljus, och three loopar ALLA punktljus per pixel i varje
+    // upplyst material. Nu finns ett fast antal riktiga ljus som varje bildruta
+    // flyttas till de facklor som ligger närmast löparen; facklorna själva är
+    // bara positioner (_fackla). Fast antal = ingen shaderomkompilering.
+    this._ljusPool=[];
+    for(let i=0;i<this._poolStorlek();i++){const l=new THREE.PointLight(0xffffff,0,10);l.position.set(0,-50,0);this.scene.add(l);this._ljusPool.push(l)}
+  }
+  _mobil(){
+    if(this._arMobil==null){try{this._arMobil=matchMedia('(pointer:coarse)').matches||Math.min(innerWidth,innerHeight)<700}catch(e){this._arMobil=false}}
+    return this._arMobil;
+  }
+  _poolStorlek(){return this._mobil()?3:4}
+  // En facklas ljus: samma fält som en PointLight (position, intensity, color,
+  // distance) men utan att ligga i scenen. Scrollslingan rör den som förut.
+  _fackla(farg,styrka,avst,x,y,z){
+    return {position:new THREE.Vector3(x,y,z),intensity:styrka,bas:styrka,color:new THREE.Color(farg),distance:avst,isFackla:true};
+  }
+  // Fördela poolens ljus på de facklor som ligger närmast löparen (z≈4). Styrkan
+  // tonas med avståndet så att ett ljus som byter fackla aldrig poppar: vid
+  // bytesgränsen är vikten redan noll.
+  _fordelaLjus(){
+    const pool=this._ljusPool;if(!pool||!pool.length)return;
+    const FOKUS=-2,FONSTER=22;
+    const kand=this._ljusKand||(this._ljusKand=[]);kand.length=0;
+    for(const tc of this.torches){const l=tc.light;if(!l)continue;const d=Math.abs(l.position.z-FOKUS);if(d<FONSTER)kand.push({l,d})}
+    kand.sort((a,b)=>a.d-b.d);
+    for(let i=0;i<pool.length;i++){
+      const p=pool[i],k=kand[i];
+      if(!k){p.intensity=0;continue}
+      const w=1-k.d/FONSTER,v=w*w*(3-2*w);
+      p.position.copy(k.l.position);p.color.copy(k.l.color);p.distance=k.l.distance;
+      p.intensity=k.l.intensity*v*1.6;
+    }
   }
   // SCROLLING GROUND (2 tiles that wrap)
   _ground(wc){
@@ -2196,6 +2280,22 @@ class JungleEngine{
       ? 'b:'+gs+m.side
       : 'f:'+gs+m.side+':'+(Math.round(m.roughness*10)/10).toFixed(1)+':'+(Math.round(m.metalness*10)/10).toFixed(1);
   }
+  // LÄTTARE MATERIAL för den sammanslagna, matta kulissen (natt 2026-10-16).
+  // MeshStandardMaterial räknar fysikalisk belysning per pixel och punktljus;
+  // för matta stenar, löv och bark (ytfinhet ≥ .6, ingen textur) ser Lambert
+  // likadant ut men kostar en bråkdel. Uppmätt i djungeln: p50 150 → 84 ms i
+  // SwiftShader. Blanka, texturerade och genomskinliga material rörs inte.
+  _lattare(m){
+    if(!m||m.type!=='MeshStandardMaterial'||m.map||m.transparent||m.roughness<.6||m.metalness>.3||m.normalMap||m.bumpMap)return m;
+    const c=this._lattCache||(this._lattCache=new Map());
+    let l=c.get(m.uuid);
+    if(!l){
+      l=new THREE.MeshLambertMaterial({color:m.color.clone(),vertexColors:m.vertexColors,side:m.side,
+        emissive:m.emissive?m.emissive.clone():new THREE.Color(0),emissiveIntensity:m.emissiveIntensity==null?1:m.emissiveIntensity});
+      l.name=(m.name||'')+' lambert';c.set(m.uuid,l);
+    }
+    return l;
+  }
   // Ett delat material per signatur — samma shader for alla segment. Ytfinheten
   // tas ur NYCKELN, inte ur mallen: annars hade vilket material som rakade ligga
   // forst i gruppen bestamt hur hela segmentet ser ut, och samma nyckel kunnat
@@ -2294,7 +2394,7 @@ class JungleEngine{
       const vcol=blandat&&(g.mk.charAt(0)==='f'||g.mk.charAt(0)==='b');
       let geo;
       try{geo=this._mergeGeos(bitar,vcol)}catch(e){behall.push(...g.objekt);continue}
-      const mesh=new THREE.Mesh(geo,vcol?this._vcolMat(g.mk,forsta):forsta);
+      const mesh=new THREE.Mesh(geo,this._lattare(vcol?this._vcolMat(g.mk,forsta):forsta));
       mesh.castShadow=skugga;mesh.receiveShadow=tar;
       for(const o of g.objekt)grp.remove(o);
       behall.push(mesh);
@@ -2495,7 +2595,7 @@ class JungleEngine{
       let geo;
       try{geo=this._mergeGeos(bitar,vcol)}catch(e){console.warn('merge hoppades over:',e.message);kvar.push(...g.objekt);efterN+=g.objekt.length;continue}
       geo.translate(0,0,-refZ);
-      const mesh=new THREE.Mesh(geo,vcol?this._vcolMat(g.mk,forsta):forsta);
+      const mesh=new THREE.Mesh(geo,this._lattare(vcol?this._vcolMat(g.mk,forsta):forsta));
       mesh.position.z=refZ;mesh.castShadow=skugga;mesh.receiveShadow=tar;
       mesh.frustumCulled=true;
       for(const o of g.objekt){
@@ -2719,7 +2819,7 @@ class JungleEngine{
         const holder=new THREE.Mesh(new THREE.CylinderGeometry(.04,.07,.6,5),tMat);
         holder.position.set(s*2.2,1.5,z2);this.scene.add(holder);
         this.scrollObjects.push({mesh:holder,baseZ:z2});
-        const fl=new THREE.PointLight(0xff6620,.6,8);fl.position.set(s*2.1,2,z2);this.scene.add(fl);
+        const fl=this._fackla(0xff6620,.6,8,s*2.1,2,z2);
         const fm=new THREE.Object3D();fm.position.copy(fl.position);
         this.torches.push({mesh:fm,light:fl,baseY:2,baseZ:z2,plats:this._flammaPlats(0xff8833),radie:.1});
         this.scrollObjects.push({mesh:fm,baseZ:z2});
@@ -2799,7 +2899,7 @@ class JungleEngine{
         if(z%16<8){for(let s=-1;s<=1;s+=2){
           const pole=new THREE.Mesh(new THREE.CylinderGeometry(.04,.05,.5,5),tMat);pole.position.set(s*2.5,1,z);this.scene.add(pole);self.scrollObjects.push({mesh:pole,baseZ:z});
           const bulb=new THREE.Object3D();bulb.position.set(s*2.5,1.55,z);self.scrollObjects.push({mesh:bulb,baseZ:z});
-          const fl=new THREE.PointLight(0xffffcc,.8,8);fl.position.set(s*2.4,1.6,z);this.scene.add(fl);
+          const fl=this._fackla(0xffffcc,.8,8,s*2.4,1.6,z);
           this.torches.push({mesh:bulb,light:fl,baseY:1.55,baseZ:z,plats:this._flammaPlats(0xffffc0),radie:.08});
         }}
       }
@@ -3044,7 +3144,7 @@ class JungleEngine{
     for(let z2=startZ;z2>startZ-this.CHUNK;z2-=20){
       for(let s=-1;s<=1;s+=2){
         const lightColor={jungle:0xff6620,underwater:0x00aaff,city:0xffffcc,snakepit:0xff3300,arctic:0x88ccff,ocean:0x0055ff,dragon:0xff3300}[this.worldId]||0xff6620;
-        const fl=new THREE.PointLight(lightColor,.5,10);fl.position.set(s*2.2,2,z2);this.scene.add(fl);
+        const fl=this._fackla(lightColor,.5,10,s*2.2,2,z2);
         const fm=new THREE.Object3D();fm.position.copy(fl.position);
         this.torches.push({mesh:fm,light:fl,baseY:2,baseZ:z2,plats:this._flammaPlats(lightColor),radie:.08});
         this.scrollObjects.push({mesh:fm,baseZ:z2});
@@ -3089,8 +3189,8 @@ class JungleEngine{
     else if(et==='drake')eg=this._buildDrakeEnemy();
     else{this._boulder();return}
     eg.position.set(0,2,3-this.boulderDist);this.enemy=eg;this.scene.add(eg);
-    // Reuse boulderLight for enemy light
-    this.boulderLight=new THREE.PointLight(0xff2200,2,30);this.scene.add(this.boulderLight);
+    // boulderLight finns redan från _lights — förut skapades ett andra här och
+    // det första blev ett herrelöst ljus vid origo i varje fiendevärld.
     this._trySwapEnemyGLB(et); // async: replace with a real 3D model when available
   }
   // ── REAL 3D ENEMY MODELS (GLB) ────────────────────────────────────────
@@ -4138,8 +4238,13 @@ class JungleEngine{
     g.position.set(0,2.5,3-this.boulderDist);this.boulder=g;this.scene.add(g);
   }
   _animals(){
-    const colors=[0xff3333,0x33cc33,0x3366ff,0xffff33,0xff33ff,0xff6600];
+    // Djuren hör hemma i sin värld (natt 2026-10-16). Förut flög flamingos och
+    // papegojor i ALLA världar — under vattnet, i staden, över isen — och apor
+    // gungade i lavagrottan. Nu får varje värld sitt eget sällskap.
+    const wid=this.worldId;
     this.mixers=this.mixers||[];
+    if(wid!=='jungle')return this._animalsVarld(wid);
+    const colors=[0xff3333,0x33cc33,0x3366ff,0xffff33,0xff33ff,0xff6600];
     // Birds — REAL animated GLB models (three.js official: Flamingo/Parrot/Stork)
     // with wing-flap animations baked in. Procedural fallback if loading fails.
     const buildProceduralBird=(i)=>{
@@ -4211,6 +4316,61 @@ class JungleEngine{
       this.scene.add(g);
       this.animals.push({mesh:g,type:'butterfly',wingL:wl,wingR:wr,baseY:g.position.y,baseX:g.position.x,speed:1+Math.random(),phase:Math.random()*Math.PI*2});
     }
+  }
+  // Världarnas eget djurliv (inte djungelns): fiskstim, duvor, gamar, måsar,
+  // fladdermöss. Alla är små procedurella figurer som bakas till en mesh var.
+  _animalsVarld(wid){
+    const fagel=(farg,vinge,stor,y0,y1)=>{
+      const g=new THREE.Group();
+      const m=new THREE.MeshStandardMaterial({color:farg,roughness:.75});
+      const vm=new THREE.MeshStandardMaterial({color:vinge,roughness:.8,side:THREE.DoubleSide});
+      const bd=new THREE.Mesh(new THREE.SphereGeometry(.13*stor,6,5),m);bd.scale.set(1,.9,1.6);g.add(bd);
+      const hd=new THREE.Mesh(new THREE.SphereGeometry(.08*stor,6,5),m);hd.position.set(0,.06*stor,-.2*stor);g.add(hd);
+      // Vingarna sitter i en led vid axeln, så de slår upp och ned i stället för att vippa på mitten.
+      const wl=new THREE.Group(),wr=new THREE.Group();
+      wl.position.set(-.06*stor,.04*stor,0);wr.position.set(.06*stor,.04*stor,0);
+      const vg=new THREE.BoxGeometry(.42*stor,.015,.17*stor);
+      const ml=new THREE.Mesh(vg,vm);ml.position.x=-.21*stor;wl.add(ml);
+      const mr=new THREE.Mesh(vg,vm);mr.position.x=.21*stor;wr.add(mr);
+      g.add(wl);g.add(wr);
+      g.position.set((Math.random()-.5)*9,y0+Math.random()*(y1-y0),-5-Math.random()*60);
+      g.rotation.y=Math.random()>.5?Math.PI/2:-Math.PI/2;
+      this._mergeFigure(g,[wl,wr]);this.scene.add(g);
+      this.animals.push({mesh:g,type:'bird',wingL:wl,wingR:wr,flap:'x',baseY:g.position.y,baseX:g.position.x,speed:.25+Math.random()*.4,phase:Math.random()*Math.PI*2});
+    };
+    const fisk=(farg,stor)=>{
+      const g=new THREE.Group();
+      const m=new THREE.MeshStandardMaterial({color:farg,roughness:.45,metalness:.1});
+      const bd=new THREE.Mesh(new THREE.SphereGeometry(.12*stor,7,5),m);bd.scale.set(.45,.8,1.5);g.add(bd);
+      const tail=new THREE.Mesh(new THREE.ConeGeometry(.09*stor,.16*stor,4),m);tail.rotation.x=-Math.PI/2;tail.position.z=.24*stor;g.add(tail);
+      const oga=new THREE.Mesh(new THREE.SphereGeometry(.02*stor,4,3),new THREE.MeshBasicMaterial({color:0x111111}));oga.position.set(0,.03*stor,-.13*stor);g.add(oga);
+      return {g,tail};
+    };
+    if(wid==='underwater'||wid==='ocean'){
+      // Fiskstim: 4 stim à 5 fiskar som simmar tvärs över banan högt upp
+      const farger=wid==='ocean'?[0x5a7aa8,0x8fa8c8,0x3a5a8a]:[0xffa620,0xff5a7a,0x40d0ff,0xffe040];
+      for(let s=0;s<4;s++){
+        const stim=new THREE.Group();const tails=[];
+        for(let i=0;i<5;i++){const f=fisk(farger[(s+i)%farger.length],wid==='ocean'?1.4:1);f.g.position.set((Math.random()-.5)*1.2,(Math.random()-.5)*.6,(Math.random()-.5)*1.2);stim.add(f.g);tails.push(f.tail)}
+        // Hela stimmet bakas till en mesh per material (ett anrop i stället för tjugo).
+        this._mergeFigure(stim);tails.length=0;
+        stim.position.set((Math.random()-.5)*8,2.6+Math.random()*2.4,-8-Math.random()*55);
+        stim.rotation.y=s%2?Math.PI/2:-Math.PI/2;
+        this.scene.add(stim);
+        this.animals.push({mesh:stim,type:'school',tails,baseY:stim.position.y,baseX:stim.position.x,speed:.35+Math.random()*.3,phase:Math.random()*Math.PI*2});
+      }
+      return;
+    }
+    if(wid==='city'){for(let i=0;i<5;i++)fagel(0x8a8d99,0x6a6d78,.9,3.5,6.5);return}       // duvor
+    if(wid==='snakepit'){for(let i=0;i<4;i++)fagel(0x2a1a12,0x1a100a,2.2,6,8.5);return}    // gamar i ring
+    if(wid==='arctic'){for(let i=0;i<4;i++)fagel(0xf4f8ff,0xd8e4f0,1.3,4.5,7);return}      // snögäss
+    if(wid==='dragon'){                                                                      // fladdermöss
+      for(let i=0;i<6;i++){const b=this._buildBatObstacle();b.scale.setScalar(1.3);b.position.set((Math.random()-.5)*9,4+Math.random()*3,-6-Math.random()*55);this.scene.add(b);
+        const wings=[];b.traverse(c=>{if(c.name==='wing')wings.push(c)});
+        this.animals.push({mesh:b,type:'bat',wings,baseY:b.position.y,baseX:b.position.x,speed:.6+Math.random()*.5,phase:Math.random()*Math.PI*2})}
+      return;
+    }
+    if(this._animalsSjukhus)this._animalsSjukhus();
   }
   _particles(){
     const pColor={jungle:0xccddaa,underwater:0x80c8ff,city:0xddddff,snakepit:0xff6620,arctic:0xffffff,ocean:0x40aaff,dragon:0xff5500}[this.worldId]||0xccddaa;
@@ -4291,26 +4451,50 @@ class JungleEngine{
       if(ctx.state==='suspended')ctx.resume().catch(()=>{});
       // Bus layout: sfx/ambient → master, sequencer → music; both into a compressor
       const comp=ctx.createDynamicsCompressor();comp.threshold.value=-14;comp.knee.value=18;comp.ratio.value=4;comp.attack.value=.004;comp.release.value=.2;comp.connect(ctx.destination);
-      const master=ctx.createGain();master.gain.value=.42;master.connect(comp);this._masterGain=master;
+      this._comp=comp;this._ljudKallor=[];
+      const master=ctx.createGain();master.gain.value=.42*QRLjud.effekter();master.connect(comp);this._masterGain=master;
       const S=this._song(this.worldId);
       let musicOut=comp;
       if(S.lowpass){const lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=S.lowpass;lp.Q.value=.6;lp.connect(comp);musicOut=lp}
-      const music=ctx.createGain();music.gain.value=.3;music.connect(musicOut);this._musicGain=music;
+      const music=ctx.createGain();music.gain.value=.3*QRLjud.musik();music.connect(musicOut);this._musicGain=music;
       const delay=ctx.createDelay(1.5);const dfb=ctx.createGain();const dwet=ctx.createGain();
       delay.delayTime.value=S.delayTime;dfb.gain.value=S.delayFb;dwet.gain.value=S.delayWet;
       delay.connect(dfb);dfb.connect(delay);delay.connect(dwet);dwet.connect(music);
       const leadBus=ctx.createGain();leadBus.connect(music);leadBus.connect(delay);
       this._seq={S,step:0,bar:0,next:ctx.currentTime+.1,stepDur:60/S.bpm/4,music,leadBus};
-      const tick=()=>{
-        if(!this.running){music.gain.linearRampToValueAtTime(0,ctx.currentTime+.8);return}
-        const q=this._seq;
-        while(q.next<ctx.currentTime+.14){this._playStep(q.step,q.next,q.stepDur);q.next+=q.stepDur;q.step++;if(q.step>=64){q.step=0;q.bar++}}
-        this._seqTimer=setTimeout(tick,30);
-      };
-      tick();
+      this._seqTick();
       // ── AMBIENT SOUND LAYER ──
       this._startAmbient(ctx,master);
     }catch(e){console.log('Audio init failed',e)}
+  }
+  // Sekvenserarens klocka. En egen metod (natt 2026-10-16) så att pausen kan
+  // starta om den: förut dog den när running blev false och musiken kom aldrig tillbaka.
+  _seqTick(){
+    const ctx=this.audioCtx,q=this._seq;if(!ctx||!q)return;
+    clearTimeout(this._seqTimer);
+    if(!this.running){try{q.music.gain.cancelScheduledValues(ctx.currentTime);q.music.gain.setValueAtTime(q.music.gain.value,ctx.currentTime);q.music.gain.linearRampToValueAtTime(0,ctx.currentTime+.8)}catch(e){}return}
+    // Hotet höjer tempot lite (max +8 %) — jakten känns i musiken, inte bara i hi-hatten.
+    const hot=Math.max(0,Math.min(1,1-(this.boulderDist-this.minBoulder)/45));
+    q.stepDur=60/(q.S.bpm*(1+(q.S.tempoHot||0)*hot))/4;
+    if(q.next<ctx.currentTime-.5)q.next=ctx.currentTime+.05;   // efter paus: hoppa inte ikapp
+    while(q.next<ctx.currentTime+.14){this._playStep(q.step,q.next,q.stepDur);q.next+=q.stepDur;q.step++;if(q.step>=64){q.step=0;q.bar++}}
+    this._seqTimer=setTimeout(()=>this._seqTick(),30);
+  }
+  // Paus/fortsätt för hela motorn: bild, sekvenserare och ljud.
+  pause(){
+    if(!this.running)return;this.running=false;clearTimeout(this._seqTimer);
+    try{if(this.audioCtx&&this.audioCtx.state==='running')this.audioCtx.suspend()}catch(e){}
+  }
+  resume(){
+    if(this.running)return;this.running=true;
+    try{this.clock.getDelta()}catch(e){}
+    try{if(this.audioCtx){this.audioCtx.resume();const q=this._seq;if(q){q.music.gain.cancelScheduledValues(this.audioCtx.currentTime);q.music.gain.setValueAtTime(.3*QRLjud.musik(),this.audioCtx.currentTime)}}}catch(e){}
+    this._seqTick();this._animate();
+  }
+  _tillampaVolym(){
+    const ctx=this.audioCtx;if(!ctx)return;const nu=ctx.currentTime;
+    try{if(this._masterGain)this._masterGain.gain.setTargetAtTime(.42*QRLjud.effekter(),nu,.05)}catch(e){}
+    try{if(this._musicGain&&this.running)this._musicGain.gain.setTargetAtTime(.3*QRLjud.musik(),nu,.05)}catch(e){}
   }
   // One 16th of the song. `t` is the AudioContext time the step lands on.
   _playStep(i,t,d){
@@ -4382,7 +4566,7 @@ class JungleEngine{
       const src=ctx.createBufferSource();src.buffer=buf;src.loop=true;
       const filt=ctx.createBiquadFilter();filt.type=color;filt.frequency.value=filterFreq;filt.Q.value=filterQ;
       const g=ctx.createGain();g.gain.value=vol;
-      src.connect(filt);filt.connect(g);g.connect(master);src.start();
+      src.connect(filt);filt.connect(g);g.connect(master);src.start();(this._ljudKallor||(this._ljudKallor=[])).push(src);
       return {src,g};
     };
     if(wid==='underwater'||wid==='ocean'){
@@ -4390,7 +4574,7 @@ class JungleEngine{
       makeNoise('lowpass',180,1.2,.06);
       // Bubbles — random pops
       const bubbleTick=()=>{
-        if(!this.running)return;
+        if(this._dead)return;if(!this.running){setTimeout(bubbleTick,800);return}
         try{
           const o=ctx.createOscillator();const g=ctx.createGain();
           const f=600+Math.random()*800;o.type='sine';o.frequency.setValueAtTime(f,ctx.currentTime);
@@ -4406,12 +4590,12 @@ class JungleEngine{
       // LFO for wind gusts
       const lfo=ctx.createOscillator();const lfoG=ctx.createGain();
       lfo.type='sine';lfo.frequency.value=.18;lfoG.gain.value=.035;
-      lfo.connect(lfoG);lfoG.connect(wg.gain);lfo.start();
+      lfo.connect(lfoG);lfoG.connect(wg.gain);lfo.start();this._ljudKallor.push(lfo);
     }else if(wid==='jungle'){
       // Jungle hum + periodic bird chirps
       makeNoise('bandpass',320,1.4,.03);
       const birdTick=()=>{
-        if(!this.running)return;
+        if(this._dead)return;if(!this.running){setTimeout(birdTick,800);return}
         try{
           const o=ctx.createOscillator();const g=ctx.createGain();
           o.type='sine';const bf=1200+Math.random()*600;
@@ -4428,7 +4612,7 @@ class JungleEngine{
       makeNoise('lowpass',120,0.8,.05);
       // Occasional horn beep
       const hornTick=()=>{
-        if(!this.running)return;
+        if(this._dead)return;if(!this.running){setTimeout(hornTick,800);return}
         try{
           const o=ctx.createOscillator();const g=ctx.createGain();o.type='square';
           o.frequency.value=440+Math.round(Math.random()*2)*55;
@@ -4445,7 +4629,7 @@ class JungleEngine{
       const {g:rg}=makeNoise('bandpass',90,2.0,.04);
       const lfo2=ctx.createOscillator();const lg2=ctx.createGain();
       lfo2.type='sine';lfo2.frequency.value=.08;lg2.gain.value=.03;
-      lfo2.connect(lg2);lg2.connect(rg.gain);lfo2.start();
+      lfo2.connect(lg2);lg2.connect(rg.gain);lfo2.start();this._ljudKallor.push(lfo2);
     }else if(wid==='snakepit'){
       // Hissing — filtered noise
       makeNoise('highpass',3000,1.0,.025);
@@ -4629,11 +4813,12 @@ class JungleEngine{
     for(const tc of this.torches){
       tc.light.position.z-=scroll;
       if(tc.light.position.z<this.FAR)tc.light.position.z+=this.NEAR-this.FAR;
-      tc.light.intensity=.5+Math.random()*.5;
+      tc.light.intensity=(tc.light.bas!=null?tc.light.bas*1.4:.75)*(.75+Math.random()*.35);
       tc.mesh.position.y=tc.baseY+Math.sin(t*8+tc.baseY)*.04;
       tc.mesh.scale.setScalar(.7+Math.random()*.5);
     }
     this._skrivFlammor();
+    this._fordelaLjus();
 
     // Player locomotion — swimming / skiing / snowboard / running
     const isWater=this.worldId==='underwater'||this.worldId==='ocean';
@@ -4926,6 +5111,7 @@ class JungleEngine{
         a.mesh.position.x=a.baseX+Math.sin(t*a.speed+a.phase)*3;
         a.mesh.position.y=a.baseY+Math.sin(t*a.speed*.7+a.phase)*.8;
         if(a.wingL){a.wingL.rotation.z=Math.sin(t*8+a.phase)*.6;a.wingR.rotation.z=-Math.sin(t*8+a.phase)*.6}
+        if(a.flap==='x'){a.mesh.rotation.y=Math.cos(t*a.speed+a.phase)>0?-Math.PI/2:Math.PI/2;a.mesh.rotation.z=Math.cos(t*a.speed+a.phase)*.25}
       }else if(a.type==='monkey'){
         a.mesh.position.x=a.baseX+Math.sin(t*a.speed+a.phase)*1.5;
         a.mesh.position.y=a.baseY+Math.sin(t*a.speed*1.5+a.phase)*.8;
@@ -4941,6 +5127,16 @@ class JungleEngine{
         // Flipper waddle — fenorna halls i djurposten (#403) i stallet for att
         // sokas upp med en traverse pa geometrins bredd varje bildruta.
         if(a.wingL){const fl=.4+Math.sin(t*a.speed*3+a.phase)*.3;a.wingL.rotation.z=-fl;a.wingR.rotation.z=fl}
+      }else if(a.type==='school'){
+        // Fiskstim: driver tvärs över banan, viftar med stjärtarna
+        a.mesh.position.x=a.baseX+Math.sin(t*a.speed+a.phase)*3.2;
+        a.mesh.position.y=a.baseY+Math.sin(t*a.speed*1.7+a.phase)*.35;
+        a.mesh.rotation.y=Math.cos(t*a.speed+a.phase)>0?-Math.PI/2:Math.PI/2;
+        if(a.tails)for(let k=0;k<a.tails.length;k++)a.tails[k].rotation.y=Math.sin(t*9+k+a.phase)*.5;
+      }else if(a.type==='bat'){
+        a.mesh.position.x=a.baseX+Math.sin(t*a.speed+a.phase)*2.5;
+        a.mesh.position.y=a.baseY+Math.sin(t*a.speed*2.3+a.phase)*.6;
+        if(a.wings)for(const w of a.wings){const sg=w.position.x>0?1:-1;w.rotation.z=sg*.3+sg*Math.sin(t*14+a.phase)*.6}
       }else if(a.type==='moose'){
         a.mesh.position.x=a.baseX+Math.sin(t*a.speed*.4+a.phase)*.8;
         a.mesh.position.y=a.baseY+Math.abs(Math.sin(t*a.speed*2+a.phase))*.08;
@@ -4970,11 +5166,21 @@ class JungleEngine{
     this.scene.fog.density=wc.fogDensity+(1-this.boulderDist/50)*.008;
     this.renderer.render(this.scene,this.camera);
   }
-  _resize(){if(!this.camera)return;this.camera.aspect=window.innerWidth/window.innerHeight;this.camera.updateProjectionMatrix();this.renderer.setSize(window.innerWidth,window.innerHeight)}
+  _resize(){if(!this.camera)return;this._bgStorlek();this.camera.aspect=window.innerWidth/window.innerHeight;this.camera.updateProjectionMatrix();this.renderer.setSize(window.innerWidth,window.innerHeight)}
   destroy(){
     this.running=false;
     if(this._onResize)window.removeEventListener('resize',this._onResize);
-    if(this.audioCtx)try{this.audioCtx.close()}catch(e){}
+    // Ljudet: den delade kontexten (window._sharedAudioCtx) får INTE stängas — då
+    // blev nästa runda (RUN AGAIN) helt tyst. Stoppa i stället rundans egna
+    // källor och koppla loss bussen; en egen kontext stängs som förut.
+    this._dead=true;clearTimeout(this._seqTimer);
+    for(const k of (this._ljudKallor||[])){try{k.stop()}catch(e){}try{k.disconnect()}catch(e){}}
+    this._ljudKallor=[];
+    try{if(this._masterGain)this._masterGain.disconnect()}catch(e){}
+    try{if(this._musicGain)this._musicGain.disconnect()}catch(e){}
+    try{if(this._comp)this._comp.disconnect()}catch(e){}
+    if(this.audioCtx&&this.audioCtx!==window._sharedAudioCtx)try{this.audioCtx.close()}catch(e){}
+    if(this.audioCtx&&this.audioCtx===window._sharedAudioCtx&&this.audioCtx.state==='suspended')try{this.audioCtx.resume()}catch(e){}
     if(this._bgVideo){try{this._bgVideo.pause();this._bgVideo.removeAttribute('src');this._bgVideo.load()}catch(e){}}
     // Free GPU memory: every restart used to leak hundreds of geometries,
     // materials and textures — dispose the whole scene graph explicitly.
@@ -5181,7 +5387,9 @@ class QuizGame{
   }
   _playFeverSound(){
     try{
-      const ctx=new(window.AudioContext||window.webkitAudioContext)();
+      // Den delade kontexten — förut skapades en NY AudioContext per fever (läcka, Chrome-tak ~6).
+      const ctx=(this.engine&&this.engine.audioCtx&&this.engine.audioCtx.state!=='closed')?this.engine.audioCtx:window._sharedAudioCtx;if(!ctx||ctx.state==='closed')return;
+      const ut=(this.engine&&this.engine._masterGain)||ctx.destination;
       // Guitar Hero ascending jingle: E4 G4 B4 E5
       const notes=[329,392,493,659];
       notes.forEach((freq,i)=>{
@@ -5190,7 +5398,7 @@ class QuizGame{
         g.gain.setValueAtTime(0,ctx.currentTime+i*.12);
         g.gain.linearRampToValueAtTime(.18,ctx.currentTime+i*.12+.04);
         g.gain.linearRampToValueAtTime(0,ctx.currentTime+i*.12+.18);
-        o.connect(g);g.connect(ctx.destination);
+        o.connect(g);g.connect(ut);
         o.start(ctx.currentTime+i*.12);o.stop(ctx.currentTime+i*.12+.2);
       });
       // Bass boom
@@ -5199,25 +5407,28 @@ class QuizGame{
       b.frequency.exponentialRampToValueAtTime(40,ctx.currentTime+.8);
       bg.gain.setValueAtTime(.35,ctx.currentTime+.5);
       bg.gain.linearRampToValueAtTime(0,ctx.currentTime+.9);
-      b.connect(bg);bg.connect(ctx.destination);
+      b.connect(bg);bg.connect(ut);
       b.start(ctx.currentTime+.5);b.stop(ctx.currentTime+.9);
     }catch(e){}
   }
   _playFeverEndSound(){
     try{
-      const ctx=new(window.AudioContext||window.webkitAudioContext)();
+      // Den delade kontexten — förut skapades en NY AudioContext per fever (läcka, Chrome-tak ~6).
+      const ctx=(this.engine&&this.engine.audioCtx&&this.engine.audioCtx.state!=='closed')?this.engine.audioCtx:window._sharedAudioCtx;if(!ctx||ctx.state==='closed')return;
+      const ut=(this.engine&&this.engine._masterGain)||ctx.destination;
       // Descending notes
       [523,440,349,262].forEach((freq,i)=>{
         const o=ctx.createOscillator(),g=ctx.createGain();
         o.type='triangle';o.frequency.value=freq;
         g.gain.setValueAtTime(.12,ctx.currentTime+i*.1);
         g.gain.linearRampToValueAtTime(0,ctx.currentTime+i*.1+.15);
-        o.connect(g);g.connect(ctx.destination);
+        o.connect(g);g.connect(ut);
         o.start(ctx.currentTime+i*.1);o.stop(ctx.currentTime+i*.1+.18);
       });
     }catch(e){}
   }
   _end(won){
+    if(this._slut)return;this._slut=true;   // två vägar kan nå slutet samtidigt (tiden + sista hjärtat)
     clearInterval(this.timer);
     if(this.engine){if(!won)this.engine._playSound('gameover');this.engine.running=false;}
     document.getElementById('q-strip').classList.add('hidden');
@@ -5453,8 +5664,7 @@ function refreshShop(){
   const equipped=CoinBank.getEquipped();
   document.getElementById('shop-coins').textContent=coins.toLocaleString();
   // Clean old previews
-  Object.values(shopPreviews).forEach(p=>{if(p.renderer)p.renderer.dispose()});
-  shopPreviews={};
+  QRStudio.rensa('butik');
   const list=document.getElementById('shop-costume-list');list.innerHTML='';
   // Refresh worlds section
   _refreshShopWorlds(coins);
@@ -5523,37 +5733,99 @@ function _buyWorld(id){
   if(CoinBank.spendWorld(w.price)){CoinBank.ownWorld(id);selectedWorld=id;refreshShop();refreshWorldSelector();showCoinToast(-w.price)}
 }
 
+// ========================================================
+// QRStudio — EN WebGL-renderare för alla förhandsvisningar (natt 2026-10-16)
+// Butiken och hjältesidan skapade förut en egen WebGLRenderer per kostymkort:
+// 12 + 12 levande WebGL-kontexter med rAF-loopar som aldrig stoppades.
+// Chrome tillåter ~16 och tappar de äldsta — spelets egen kontext kunde ryka.
+// Nu ritar en delad renderare varje modell och kopierar bilden till kortets
+// vanliga 2D-duk. Bara synliga kort animeras, med 30 bilder/s.
+// ========================================================
+const QRStudio={
+  r:null,scene:null,cam:null,lista:[],loop:null,obs:null,MAX:512,
+  init(){
+    if(this.r)return true;
+    try{
+      this.r=new THREE.WebGLRenderer({antialias:true,powerPreference:'low-power'});
+      this.r.setPixelRatio(1);this.r.setSize(this.MAX,this.MAX,false);
+    }catch(e){this.r=null;return false}
+    this.scene=new THREE.Scene();
+    this.scene.add(new THREE.AmbientLight(0xffffff,0.6));
+    const dl=new THREE.DirectionalLight(0xfff4cc,0.85);dl.position.set(3,5,3);this.scene.add(dl);
+    const pl=new THREE.PointLight(0xff9933,1,15);pl.position.set(-1,2,3);this.scene.add(pl);
+    const rim=new THREE.PointLight(0x26e6ff,0.5,10);rim.position.set(-3,3,-2);this.scene.add(rim);
+    this.cam=new THREE.PerspectiveCamera(50,1,.1,50);
+    if('IntersectionObserver' in window)this.obs=new IntersectionObserver(en=>{for(const e of en){const x=this.lista.find(p=>p.cv===e.target);if(x)x.synlig=e.isIntersecting}});
+    return true;
+  },
+  // Lägg en modell i en behållare. opt: {grupp, bg, cam:[x,y,z], mal:[x,y,z], gunga, snurr, gra}
+  add(container,model,opt){
+    if(!container)return null;
+    container.innerHTML='';
+    if(!this.init()){container.textContent='';return null}
+    const dpr=Math.min(window.devicePixelRatio||1,2);
+    const cw=container.clientWidth||200,ch=container.clientHeight||180;
+    const sk=Math.min(dpr,this.MAX/cw,this.MAX/ch);
+    const cv=document.createElement('canvas');cv.width=Math.max(1,Math.round(cw*sk));cv.height=Math.max(1,Math.round(ch*sk));
+    cv.style.width='100%';cv.style.height='100%';cv.style.display='block';
+    cv.setAttribute('role','img');if(opt&&opt.etikett)cv.setAttribute('aria-label',opt.etikett);
+    container.appendChild(cv);
+    if(opt&&opt.gra)model.traverse(c=>{if(c.isMesh){c.material=c.material.clone();c.material.color.setHex(0x333333)}});
+    const p={cv,ctx:cv.getContext('2d'),model,opt:opt||{},rot:0,synlig:true};
+    this.lista.push(p);
+    if(this.obs)this.obs.observe(cv);
+    this.rita(p);
+    this.starta();
+    return p;
+  },
+  rita(p){
+    const o=p.opt,w=p.cv.width,h=p.cv.height;
+    this.scene.background=new THREE.Color(o.bg!=null?o.bg:0x0d1117);
+    this.scene.add(p.model);
+    const c=o.cam||[0,1.5,4],m=o.mal||[0,1,0];
+    this.cam.aspect=w/h;this.cam.fov=o.fov||50;this.cam.position.set(c[0],c[1],c[2]);this.cam.lookAt(m[0],m[1],m[2]);this.cam.updateProjectionMatrix();
+    this.r.setViewport(0,this.MAX-h,w,h);
+    this.r.render(this.scene,this.cam);
+    p.ctx.clearRect(0,0,w,h);
+    p.ctx.drawImage(this.r.domElement,0,0,w,h,0,0,w,h);
+    this.scene.remove(p.model);
+  },
+  starta(){
+    if(this.loop)return;
+    let sist=0;
+    const steg=(t)=>{
+      this.lista=this.lista.filter(p=>{if(p.cv.isConnected)return true;this._slapp(p);return false});
+      if(!this.lista.length){this.loop=null;return}
+      this.loop=requestAnimationFrame(steg);
+      if(document.hidden||t-sist<33)return;sist=t;
+      // Spelet går: rita inte förhandsvisningar som ändå ligger dolda.
+      if(document.getElementById('game-screen')&&document.getElementById('game-screen').classList.contains('active'))return;
+      for(const p of this.lista){
+        if(!p.synlig||!p.cv.offsetParent)continue;
+        p.rot+=p.opt.snurr||.015;
+        p.model.rotation.y=Math.PI+(p.opt.gunga===false?p.rot:Math.sin(p.rot)*.6);
+        p.model.position.y=Math.sin(p.rot*2)*.05;
+        this.rita(p);
+      }
+    };
+    this.loop=requestAnimationFrame(steg);
+  },
+  rensa(grupp){
+    this.lista=this.lista.filter(p=>{if(p.opt.grupp===grupp){this._slapp(p);if(p.cv.parentNode)p.cv.remove();return false}return true});
+  },
+  _slapp(p){
+    if(this.obs)try{this.obs.unobserve(p.cv)}catch(e){}
+    p.model.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose())});
+  }
+};
+const _QR_FIGURER={explorer:()=>buildExplorerModel(),gecko:()=>buildGeckoModel(),karate:()=>buildKarateModel(),tarzan:()=>buildTarzanModel(),gorilla:()=>buildGorillaModel(),inca:()=>buildIncaModel(),eskimo:()=>buildEskimoModel(),diver:()=>buildDiverModel(),cityrunner:()=>buildCityrunnerModel(),snakehunter:()=>buildSnakehunterModel(),knight:()=>buildKnightModel(),icewarrior:()=>buildIcewarriorModel()};
+function _qrFigur(id){return (_QR_FIGURER[id]||_QR_FIGURER.explorer)()}
+
 function renderPreview(containerId,costumeId){
   const container=document.getElementById(containerId);if(!container)return;
-  container.innerHTML='';
-  const w=container.clientWidth||200,h=container.clientHeight||180;
-  const scene=new THREE.Scene();
-  scene.background=new THREE.Color(0x0d1117);
-  const cam=new THREE.PerspectiveCamera(50,w/h,.1,50);
-  cam.position.set(0,1.5,4);cam.lookAt(0,1,0);
-  const renderer=new THREE.WebGLRenderer({antialias:true});
-  renderer.setSize(w,h);renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
-  container.appendChild(renderer.domElement);
-  scene.add(new THREE.AmbientLight(0xffffff,0.6));
-  const dl=new THREE.DirectionalLight(0xfff4cc,0.8);dl.position.set(3,5,3);scene.add(dl);
-  const pl=new THREE.PointLight(0xff9933,1,15);pl.position.set(-1,2,3);scene.add(pl);
-
-  const _buildMap={gecko:buildGeckoModel,karate:buildKarateModel,tarzan:buildTarzanModel,gorilla:buildGorillaModel,inca:buildIncaModel,eskimo:buildEskimoModel,diver:buildDiverModel,cityrunner:buildCityrunnerModel,snakehunter:buildSnakehunterModel,knight:buildKnightModel,icewarrior:buildIcewarriorModel};
-  let model=(_buildMap[costumeId]||buildExplorerModel)();
-  scene.add(model);
-
-  shopPreviews[costumeId]={scene,cam,renderer,model};
-  let rot=0;
-  function animPreview(){
-    if(!shopPreviews[costumeId])return;
-    requestAnimationFrame(animPreview);
-    rot+=0.015;model.rotation.y=Math.PI+Math.sin(rot)*.6;
-    model.position.y=Math.sin(rot*2)*.05;
-    renderer.render(scene,cam);
-  }
-  animPreview();
+  const namn=(COSTUMES[costumeId]||{}).name||costumeId;
+  QRStudio.add(container,_qrFigur(costumeId),{grupp:'butik',bg:0x0d1117,cam:[0,1.5,4],mal:[0,1,0],etikett:namn});
 }
-
 // ========================================================
 // GECKO 3D MODEL (based on reference image)
 // ========================================================
@@ -6573,6 +6845,7 @@ document.getElementById('shop-back-btn').addEventListener('click',()=>showScreen
 // Award coins & record stats after each game ends
 const _origEnd=QuizGame.prototype._end;
 QuizGame.prototype._end=function(won){
+  if(this._belonad)return;this._belonad=true;   // mynt och statistik bara en gång per runda
   const coins=this.score;
   if(coins>0){CoinBank.addCoins(coins);setTimeout(()=>showCoinToast(coins),1500)}
   GameStats.record(this.score,this.correct,this.cur,this.best);
@@ -6677,58 +6950,30 @@ function refreshHero(){
   document.getElementById('hero-active-name').textContent=names[equipped]||'EXPLORER';
   document.getElementById('hero-active-desc').textContent=descs[equipped]||'';
 
-  // Big 3D preview of equipped hero
+  // Big 3D preview of equipped hero — och miniatyrerna — ritas av den delade
+  // QRStudio-renderaren (förut: en egen WebGL-kontext per bild, aldrig stoppad).
+  QRStudio.rensa('hjalte');
   const container=document.getElementById('hero-preview-3d');
-  if(heroPreview&&heroPreview.renderer){heroPreview.renderer.dispose();heroPreview=null}
-  container.innerHTML='';
-  const w=container.clientWidth||300,h=container.clientHeight||280;
-  const scene=new THREE.Scene();scene.background=new THREE.Color(0x0a0e14);
-  const cam=new THREE.PerspectiveCamera(45,w/h,.1,50);cam.position.set(0,1.5,5);cam.lookAt(0,1,0);
-  const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setSize(w,h);renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
-  container.appendChild(renderer.domElement);
-  scene.add(new THREE.AmbientLight(0xffffff,0.5));
-  const dl=new THREE.DirectionalLight(0xfff4cc,0.9);dl.position.set(3,5,3);scene.add(dl);
-  scene.add(new THREE.PointLight(0xff9933,1.2,15));
-  const rimLight=new THREE.PointLight(0x26e6ff,0.6,10);rimLight.position.set(-3,3,-2);scene.add(rimLight);
-  // Floor glow
-  const floor=new THREE.Mesh(new THREE.CircleGeometry(1.5,24),new THREE.MeshBasicMaterial({color:0x112211,transparent:true,opacity:.5}));
-  floor.rotation.x=-Math.PI/2;floor.position.y=0.01;scene.add(floor);
+  QRStudio.add(container,_qrFigur(equipped),{grupp:'hjalte',bg:0x0a0e14,cam:[0,1.5,5],mal:[0,1,0],fov:45,gunga:false,snurr:.012,etikett:names[equipped]||'Hero'});
 
-  const _heroBuildMap={gecko:buildGeckoModel,karate:buildKarateModel,tarzan:buildTarzanModel,gorilla:buildGorillaModel,inca:buildIncaModel,eskimo:buildEskimoModel,diver:buildDiverModel,cityrunner:buildCityrunnerModel,snakehunter:buildSnakehunterModel,knight:buildKnightModel,icewarrior:buildIcewarriorModel};
-  const model=(_heroBuildMap[equipped]||buildExplorerModel)();
-  scene.add(model);
-  heroPreview={scene,cam,renderer,model};
-  let rot=0;
-  function animHero(){if(!heroPreview)return;requestAnimationFrame(animHero);rot+=0.012;model.rotation.y=Math.PI+rot;model.position.y=Math.sin(rot*2)*.06;renderer.render(scene,cam)}
-  animHero();
-
-  // Costume thumbnails — all 6 costumes
+  // Costume thumbnails
   const row=document.getElementById('hero-costume-row');row.innerHTML='';
   const allHeroCostumes=Object.entries(COSTUMES).map(([id,c])=>({id,name:c.name}));
   allHeroCostumes.forEach(c=>{
     const isOwned=owned.includes(c.id)||COSTUMES[c.id].price===0;const isActive=equipped===c.id;
     const item=document.createElement('div');
     item.className='hero-costume-item'+(isActive?' active':'')+((!isOwned)?' locked':'');
-    item.innerHTML=`<div class="hero-costume-thumb" id="hero-thumb-${c.id}"></div><div class="hero-costume-label">${c.name}</div>`;
+    item.tabIndex=0;item.setAttribute('role','button');item.setAttribute('aria-label',c.name+(isActive?' (equipped)':isOwned?'':' (locked)'));
+    const th=document.createElement('div');th.className='hero-costume-thumb';th.id='hero-thumb-'+c.id;
+    const lb=document.createElement('div');lb.className='hero-costume-label';lb.textContent=c.name;
+    item.appendChild(th);item.appendChild(lb);
     if(isOwned&&!isActive){item.onclick=()=>{CoinBank.equip(c.id);refreshHero()}}
     else if(!isOwned){item.onclick=()=>showScreen('shop')}
+    item.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();item.click()}});
     row.appendChild(item);
-    // Mini 3D preview in thumb
     setTimeout(()=>{
       const tc=document.getElementById('hero-thumb-'+c.id);if(!tc)return;
-      const tw=tc.clientWidth||100,th2=tc.clientHeight||100;
-      const ts=new THREE.Scene();ts.background=new THREE.Color(0x161b22);
-      const tcam=new THREE.PerspectiveCamera(50,tw/th2,.1,50);tcam.position.set(0,1.4,3.5);tcam.lookAt(0,1,0);
-      const tr=new THREE.WebGLRenderer({antialias:true});tr.setSize(tw,th2);tr.setPixelRatio(Math.min(window.devicePixelRatio,1.5));
-      tc.appendChild(tr.domElement);
-      ts.add(new THREE.AmbientLight(0xffffff,0.6));
-      const tdl=new THREE.DirectionalLight(0xffffff,0.7);tdl.position.set(2,4,2);ts.add(tdl);
-      const tm=(_heroBuildMap[c.id]||buildExplorerModel)();
-      if(!isOwned){tm.traverse(ch=>{if(ch.isMesh){ch.material=ch.material.clone();ch.material.color.setHex(0x333333)}})}
-      ts.add(tm);
-      let trot=0;
-      function animThumb(){requestAnimationFrame(animThumb);trot+=0.02;tm.rotation.y=Math.PI+trot;tr.render(ts,tcam)}
-      animThumb();
+      QRStudio.add(tc,_qrFigur(c.id),{grupp:'hjalte',bg:0x161b22,cam:[0,1.4,3.5],mal:[0,1,0],gunga:false,snurr:.02,gra:!isOwned,etikett:c.name});
     },50);
   });
 }
@@ -6921,23 +7166,22 @@ refreshWorldSelector();
   }
   function pausa(){
     const g=curGame;if(!g||!g.engine||pausad)return;
+    if(g._slut||!document.getElementById('game-screen').classList.contains('active'))return;
     pausad=true;
     try{clearInterval(g.timer);g.timer=null}catch(e){}
-    g.engine.running=false;
-    try{if(g.engine.audio&&g.engine.audio.suspend)g.engine.audio.suspend()}catch(e){}
-    try{if(g.engine._stopSong)g.engine._stopSong()}catch(e){}
+    // Motorn pausar själv bild, sekvenserare och ljudkontext (natt 2026-10-16).
+    // Förut anropades engine.audio/_stopSong som inte fanns: ljudet fortsatte och
+    // musiken kom aldrig tillbaka efter paus.
+    try{g.engine.pause()}catch(e){g.engine.running=false}
     pausRuta(true);
   }
   function fortsatt(){
     const g=curGame;if(!g||!g.engine||!pausad)return;
     pausad=false;pausRuta(false);
-    try{if(g.engine.audio&&g.engine.audio.resume)g.engine.audio.resume()}catch(e){}
-    g.engine.running=true;
-    // Klockan har stått still: nollställ den innan loopen startar, annars kommer
-    // första bildrutan med ett dt på flera sekunder och spelaren teleporteras.
-    try{g.engine.clock.getDelta()}catch(e){}
-    try{g.engine._animate()}catch(e){visaFel('Resume: '+e.message)}
-    if(!g.timer&&g.left>0&&g._startTimer)g._startTimer();
+    // resume() nollställer klockan först, annars kommer första bildrutan med ett
+    // dt på flera sekunder och spelaren teleporteras.
+    try{g.engine.resume()}catch(e){visaFel('Resume: '+e.message)}
+    if(!g.timer&&g.left>0&&g._startTimer&&!g._slut)g._startTimer();
   }
   function vaxlaPaus(){pausad?fortsatt():pausa()}
   document.addEventListener('visibilitychange',()=>{
@@ -6959,7 +7203,16 @@ refreshWorldSelector();
       if(fpsRing.length===120&&g&&g.engine&&g.engine.renderer){
         const snitt=fpsRing.reduce((a,b)=>a+b,0)/fpsRing.length;
         const r=g.engine.renderer,pr=r.getPixelRatio();
+        if(P.get('bench'))return;   // bänken mäter en fast kvalitet
+        // Trappan nedåt (natt 2026-10-16): först upplösning till 1×, sedan bort
+        // med solskuggan, sist under 1× (0,75). Uppåt bara upplösningen.
         if(snitt<38&&pr>1.1){r.setPixelRatio(Math.max(1,pr-0.5));fpsRing=[]}
+        else if(snitt<30&&r.shadowMap.enabled){
+          r.shadowMap.enabled=false;
+          g.engine.scene.traverse(o=>{if(o.material)[].concat(o.material).forEach(m=>{m.needsUpdate=true})});
+          fpsRing=[];
+        }
+        else if(snitt<24&&pr>.8){r.setPixelRatio(.75);fpsRing=[]}
         else if(snitt>58&&pr<Math.min(devicePixelRatio,2)){r.setPixelRatio(Math.min(pr+0.25,devicePixelRatio,2));fpsRing=[]}
       }
     };

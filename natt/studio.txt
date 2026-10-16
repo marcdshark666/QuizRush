@@ -1,0 +1,93 @@
+// ========================================================
+// QRStudio — EN WebGL-renderare för alla förhandsvisningar (natt 2026-10-16)
+// Butiken och hjältesidan skapade förut en egen WebGLRenderer per kostymkort:
+// 12 + 12 levande WebGL-kontexter med rAF-loopar som aldrig stoppades.
+// Chrome tillåter ~16 och tappar de äldsta — spelets egen kontext kunde ryka.
+// Nu ritar en delad renderare varje modell och kopierar bilden till kortets
+// vanliga 2D-duk. Bara synliga kort animeras, med 30 bilder/s.
+// ========================================================
+const QRStudio={
+  r:null,scene:null,cam:null,lista:[],loop:null,obs:null,MAX:512,
+  init(){
+    if(this.r)return true;
+    try{
+      this.r=new THREE.WebGLRenderer({antialias:true,powerPreference:'low-power'});
+      this.r.setPixelRatio(1);this.r.setSize(this.MAX,this.MAX,false);
+    }catch(e){this.r=null;return false}
+    this.scene=new THREE.Scene();
+    this.scene.add(new THREE.AmbientLight(0xffffff,0.6));
+    const dl=new THREE.DirectionalLight(0xfff4cc,0.85);dl.position.set(3,5,3);this.scene.add(dl);
+    const pl=new THREE.PointLight(0xff9933,1,15);pl.position.set(-1,2,3);this.scene.add(pl);
+    const rim=new THREE.PointLight(0x26e6ff,0.5,10);rim.position.set(-3,3,-2);this.scene.add(rim);
+    this.cam=new THREE.PerspectiveCamera(50,1,.1,50);
+    if('IntersectionObserver' in window)this.obs=new IntersectionObserver(en=>{for(const e of en){const x=this.lista.find(p=>p.cv===e.target);if(x)x.synlig=e.isIntersecting}});
+    return true;
+  },
+  // Lägg en modell i en behållare. opt: {grupp, bg, cam:[x,y,z], mal:[x,y,z], gunga, snurr, gra}
+  add(container,model,opt){
+    if(!container)return null;
+    container.innerHTML='';
+    if(!this.init()){container.textContent='';return null}
+    const dpr=Math.min(window.devicePixelRatio||1,2);
+    const cw=container.clientWidth||200,ch=container.clientHeight||180;
+    const sk=Math.min(dpr,this.MAX/cw,this.MAX/ch);
+    const cv=document.createElement('canvas');cv.width=Math.max(1,Math.round(cw*sk));cv.height=Math.max(1,Math.round(ch*sk));
+    cv.style.width='100%';cv.style.height='100%';cv.style.display='block';
+    cv.setAttribute('role','img');if(opt&&opt.etikett)cv.setAttribute('aria-label',opt.etikett);
+    container.appendChild(cv);
+    if(opt&&opt.gra)model.traverse(c=>{if(c.isMesh){c.material=c.material.clone();c.material.color.setHex(0x333333)}});
+    const p={cv,ctx:cv.getContext('2d'),model,opt:opt||{},rot:0,synlig:true};
+    this.lista.push(p);
+    if(this.obs)this.obs.observe(cv);
+    this.rita(p);
+    this.starta();
+    return p;
+  },
+  rita(p){
+    const o=p.opt,w=p.cv.width,h=p.cv.height;
+    this.scene.background=new THREE.Color(o.bg!=null?o.bg:0x0d1117);
+    this.scene.add(p.model);
+    const c=o.cam||[0,1.5,4],m=o.mal||[0,1,0];
+    this.cam.aspect=w/h;this.cam.fov=o.fov||50;this.cam.position.set(c[0],c[1],c[2]);this.cam.lookAt(m[0],m[1],m[2]);this.cam.updateProjectionMatrix();
+    this.r.setViewport(0,this.MAX-h,w,h);
+    this.r.render(this.scene,this.cam);
+    p.ctx.clearRect(0,0,w,h);
+    p.ctx.drawImage(this.r.domElement,0,0,w,h,0,0,w,h);
+    this.scene.remove(p.model);
+  },
+  starta(){
+    if(this.loop)return;
+    let sist=0;
+    const steg=(t)=>{
+      this.lista=this.lista.filter(p=>{if(p.cv.isConnected)return true;this._slapp(p);return false});
+      if(!this.lista.length){this.loop=null;return}
+      this.loop=requestAnimationFrame(steg);
+      if(document.hidden||t-sist<33)return;sist=t;
+      // Spelet går: rita inte förhandsvisningar som ändå ligger dolda.
+      if(document.getElementById('game-screen')&&document.getElementById('game-screen').classList.contains('active'))return;
+      for(const p of this.lista){
+        if(!p.synlig||!p.cv.offsetParent)continue;
+        p.rot+=p.opt.snurr||.015;
+        p.model.rotation.y=Math.PI+(p.opt.gunga===false?p.rot:Math.sin(p.rot)*.6);
+        p.model.position.y=Math.sin(p.rot*2)*.05;
+        this.rita(p);
+      }
+    };
+    this.loop=requestAnimationFrame(steg);
+  },
+  rensa(grupp){
+    this.lista=this.lista.filter(p=>{if(p.opt.grupp===grupp){this._slapp(p);if(p.cv.parentNode)p.cv.remove();return false}return true});
+  },
+  _slapp(p){
+    if(this.obs)try{this.obs.unobserve(p.cv)}catch(e){}
+    p.model.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose())});
+  }
+};
+const _QR_FIGURER={explorer:()=>buildExplorerModel(),gecko:()=>buildGeckoModel(),karate:()=>buildKarateModel(),tarzan:()=>buildTarzanModel(),gorilla:()=>buildGorillaModel(),inca:()=>buildIncaModel(),eskimo:()=>buildEskimoModel(),diver:()=>buildDiverModel(),cityrunner:()=>buildCityrunnerModel(),snakehunter:()=>buildSnakehunterModel(),knight:()=>buildKnightModel(),icewarrior:()=>buildIcewarriorModel()};
+function _qrFigur(id){return (_QR_FIGURER[id]||_QR_FIGURER.explorer)()}
+
+function renderPreview(containerId,costumeId){
+  const container=document.getElementById(containerId);if(!container)return;
+  const namn=(COSTUMES[costumeId]||{}).name||costumeId;
+  QRStudio.add(container,_qrFigur(costumeId),{grupp:'butik',bg:0x0d1117,cam:[0,1.5,4],mal:[0,1,0],etikett:namn});
+}

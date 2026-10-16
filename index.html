@@ -514,6 +514,39 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .qr-paus p{margin-top:8px;color:var(--text-dim);font-size:14px}
 #qr-rekord{font-family:inherit;font-size:11px;letter-spacing:.08em;color:var(--relic-glow);opacity:.9}
 #qr-selftest{display:none}
+/* ── NATT 2026-10-16: UX ──────────────────────────────────────────────── */
+/* Sidokontrollerna: paus och ljud (stora tryckytor, 44 px) + streak-raden
+   flyttad hit från toppen där den låg som ett spöke bakom frågerutan. */
+#qr-sido{position:absolute;right:8px;top:30%;z-index:22;display:flex;flex-direction:column;gap:10px;pointer-events:auto}
+#qr-sido button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.55);
+  backdrop-filter:blur(10px);color:#fff;font-size:19px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#qr-sido button:active{transform:scale(.92)}
+#streak-hud{top:calc(30% + 112px);right:8px;left:auto;transform:none;flex-direction:column;padding:10px 8px;gap:6px}
+#streak-label{writing-mode:vertical-rl;margin:4px 0 0;letter-spacing:2px}
+#boost-qleft{top:calc(30% + 112px);right:64px;left:auto;transform:none}
+#game-screen:has(#q-strip:not(.hidden)) #hud-world-badge{opacity:0;transition:opacity .3s}
+/* Större text (inställning) */
+.qr-stor .q-strip .q-text{font-size:18px;line-height:1.35}
+.qr-stor .q-opt .ot{font-size:16px}
+.qr-stor .q-opt{min-height:52px}
+/* Inställningskortet */
+.qr-inst{display:grid;gap:10px;margin-top:8px}
+.qr-inst label{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--text)}
+.qr-inst label span{min-width:74px}
+.qr-inst input[type=range]{flex:1;accent-color:var(--relic-glow);height:28px}
+.qr-inst .qr-vaxla{display:flex;gap:8px;flex-wrap:wrap}
+.qr-inst .qr-vaxla button{flex:1;min-height:44px;border-radius:12px;border:2px solid rgba(255,255,255,.1);background:var(--bg-card-lo);color:var(--text);font-weight:800;font-size:13px;cursor:pointer}
+.qr-inst .qr-vaxla button[aria-pressed=true]{border-color:var(--relic-glow);color:var(--relic-glow)}
+/* Introduktionen första gången */
+.qr-intro{position:fixed;inset:0;z-index:9997;display:flex;align-items:center;justify-content:center;background:rgba(4,8,12,.86);backdrop-filter:blur(4px);padding:16px}
+.qr-intro .kort{max-width:420px;width:100%;background:var(--bg-card);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:22px 20px;color:var(--text);box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.qr-intro h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;font-weight:800;margin:0 0 12px;letter-spacing:.02em}
+.qr-intro ol{margin:0 0 16px;padding:0;list-style:none;display:grid;gap:10px}
+.qr-intro li{display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.4;color:var(--text-dim)}
+.qr-intro li b{color:var(--text)}
+.qr-intro li i{font-style:normal;font-size:22px;flex-shrink:0;width:30px;text-align:center}
+.qr-intro .tangenter{font-size:12px;color:var(--text-dim);margin:-6px 0 14px}
+.qr-intro button{width:100%;min-height:48px;border-radius:14px;border:0;background:linear-gradient(135deg,#ff9e16,#ff6a00);color:#1a0d00;font-weight:900;font-size:16px;letter-spacing:.06em;cursor:pointer}
   </style>
 </head>
 <body>
@@ -636,6 +669,21 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
       <span style="color:var(--relic-glow)">Generating quiz from your content...</span>
     </div>
 
+    <div class="upload-card" style="background:var(--bg-card)" id="qr-inst-kort">
+      <div class="card-header"><div class="card-icon" style="background:rgba(255,158,22,0.12)">⚙️</div><span class="pill-badge cyan">SETTINGS</span></div>
+      <h3>SOUND &amp; DISPLAY</h3>
+      <div class="qr-inst">
+        <label for="qr-musik"><span>🎵 Music</span><input type="range" id="qr-musik" min="0" max="100" step="5" aria-label="Music volume"></label>
+        <label for="qr-effekt"><span>🔔 Effects</span><input type="range" id="qr-effekt" min="0" max="100" step="5" aria-label="Sound effects volume"></label>
+        <div class="qr-vaxla">
+          <button type="button" id="qr-tyst-knapp" aria-pressed="false">🔇 Mute all</button>
+          <button type="button" id="qr-stor-knapp" aria-pressed="false">🔠 Large text</button>
+          <button type="button" id="qr-lugn-knapp" aria-pressed="false">🧘 Calm motion</button>
+        </div>
+        <button type="button" id="qr-intro-igen" class="big-btn secondary" style="min-height:44px;font-size:13px">❔ HOW TO PLAY</button>
+      </div>
+    </div>
+
     <div class="demo-divider">NO CONTENT? TRY DEMO</div>
     <button class="big-btn secondary" id="demo-btn">🎮 PLAY DEMO — JUNGLE</button>
   </div>
@@ -680,8 +728,8 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
   <div class="bottom-nav">
     <div class="nav-item" onclick="showScreen('upload')"><span class="nav-icon">🧭</span>QUEST</div>
     <div class="nav-item active"><span class="nav-icon">🛍</span>SHOP</div>
-    <div class="nav-item"><span class="nav-icon">📊</span>RANKS</div>
-    <div class="nav-item"><span class="nav-icon">👤</span>HERO</div>
+    <div class="nav-item" onclick="showScreen('ranks')"><span class="nav-icon">📊</span>RANKS</div>
+    <div class="nav-item" onclick="showScreen('hero')"><span class="nav-icon">👤</span>HERO</div>
   </div>
 </div>
 
@@ -770,6 +818,10 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
     <div id="hud-world-badge"></div>
   </div>
 
+  <div id="qr-sido">
+    <button type="button" id="qr-paus-knapp" aria-label="Pause">⏸</button>
+    <button type="button" id="qr-ljud-knapp" data-qr-ljud aria-label="Sound on — tap to mute" aria-pressed="false">🔊</button>
+  </div>
   <!-- Guitar Hero Streak + Fever -->
   <div id="streak-hud">
     <div class="streak-dot" id="sd-1"></div>
@@ -1912,7 +1964,7 @@ class JungleEngine{
     this.renderer.shadowMap.enabled=true;
     this.renderer.shadowMap.type=THREE.PCFSoftShadowMap; // soft filtered shadow edges
     this.renderer.outputEncoding=THREE.sRGBEncoding;     // correct color space
-    this.renderer.toneMapping=THREE.ACESFilmicToneMapping;this.renderer.toneMappingExposure=0.9;
+    this.renderer.toneMapping=THREE.ACESFilmicToneMapping;this.renderer.toneMappingExposure=wc.exposure||0.9;
     c.innerHTML='';c.appendChild(this.renderer.domElement);
     this._envMap(wc); // image-based lighting BEFORE materials are created
     this._lights(wc);this._ground(wc);
@@ -2138,6 +2190,9 @@ class JungleEngine{
     }
     const tx=new THREE.CanvasTexture(cv);
     tx.wrapS=tx.wrapT=THREE.RepeatWrapping;tx.repeat.set(repeat,repeat*8);
+    // Dukens färger är sRGB. Utan den här raden lästes de som linjära och
+    // markerna blev urblekta (djungelstigen laxrosa i stället för jordbrun) — natt 2026-10-16.
+    tx.encoding=THREE.sRGBEncoding;tx.anisotropy=4;
     return tx;
   }
   _lights(wc){
@@ -2153,9 +2208,15 @@ class JungleEngine{
     // Spelarljuset kastar INTE skugga (natt 2026-10-16): ett skuggande punktljus är
     // en kubskuggkarta — sex extra scenpass per bildruta för en skugga som solen
     // redan ritar. Solens karta är 1024 på telefon (ett fjärdedels minne/fyllnad).
-    this.playerLight=new THREE.PointLight(0xff9933,2.5,25);this.playerLight.position.set(0,3,5);this.scene.add(this.playerLight);
+    this.playerLight=new THREE.PointLight(0xffa64a,1.4,11);this.playerLight.position.set(0,3,5);this.scene.add(this.playerLight);
     this.boulderLight=new THREE.PointLight(0xff2200,2,30);this.scene.add(this.boulderLight);
     if(this._mobil()){sun.shadow.mapSize.set(1024,1024);this.renderer.shadowMap.type=THREE.PCFShadowMap}
+    // Ljusens färg per värld (natt 2026-10-16): det orange spelarljuset och det
+    // röda fiendeljuset färgade havsbotten rödbrun. Vatten och sjukhus får kallt ljus.
+    const kall={underwater:1,ocean:1,hospital:1,arctic:1}[this.worldId];
+    if(kall)this.playerLight.color.setHex(this.worldId==='arctic'?0xffe8d0:0xbfe6ff);
+    const fiendeLjus={underwater:0x2a8cff,ocean:0x2a6cff,hospital:0x3a7bff,arctic:0x9fd0ff,city:0xff3040,snakepit:0xff7a1a,dragon:0xff4010}[this.worldId];
+    if(fiendeLjus)this.boulderLight.color.setHex(fiendeLjus);
     this._sun=sun;
     // LJUSPOOLEN. Förut var varje fackla, gatlykta och lampa en egen PointLight:
     // 26–75 dynamiska ljus, och three loopar ALLA punktljus per pixel i varje
@@ -3099,6 +3160,7 @@ class JungleEngine{
           bell.scale.set(1,.65,1);jg.add(bell);
           for(let t2=0;t2<6;t2++){const tent=new THREE.Mesh(new THREE.CylinderGeometry(.008,.004,.5+Math.random()*.3,3),new THREE.MeshBasicMaterial({color:0xaa88ff,transparent:true,opacity:.55}));tent.position.set(Math.cos(t2/6*Math.PI*2)*.12,-.35,Math.sin(t2/6*Math.PI*2)*.12);jg.add(tent)}
           jg.position.set((Math.random()-.5)*5,1.5+Math.random()*2.5,z+Math.random()*5);
+          this._mergeFigure(jg);   // klocka + sex tentakler: från sju anrop till två (natt 2026-10-16)
           this.scene.add(jg);this.scrollObjects.push({mesh:jg,baseZ:jg.position.z,isBubble:true});
         }
         // Bubbles rising
@@ -5288,11 +5350,12 @@ class JungleEngine{
 
     this._spelarFxSteg(t,dt);
     // Player light
-    if(this.playerLight){this.playerLight.intensity=2+Math.sin(t*6)*.3+Math.random()*.2;this.playerLight.position.set(Math.sin(t*3)*.1,3+Math.sin(t*5)*.1+this.jumpHeight*.3,5)}
+    if(this.playerLight){this.playerLight.intensity=1.25+Math.sin(t*6)*.12+Math.random()*.08;this.playerLight.position.set(Math.sin(t*3)*.1,3+Math.sin(t*5)*.1+this.jumpHeight*.3,5)}
 
     // Camera bob up during jump
     const jumpCamBob=this.jumping?(this.jumpHeight*.15):0;
     const camY=3.8+Math.sin(this.bob*.5)*.08+jumpCamBob;
+    if(this.shake>0&&document.body.classList.contains('qr-lugn'))this.shake=0;
     if(this.shake>0){
       this.camera.position.x=(Math.random()-.5)*this.shake;this.camera.position.y=camY+(Math.random()-.5)*this.shake*.5;
       this.shake*=.9;if(this.shake<.01)this.shake=0;
@@ -6130,7 +6193,7 @@ class QuizGame{
 // ========================================================
 const WORLDS={
   jungle:{name:'Jungle',emoji:'🌿',price:0,desc:'Classic jungle escape. Boulder chases you!',
-    bgColor:0x9fd8f0,fogColor:0xb9dcc4,fogDensity:.009,
+    bgColor:0x8fd0f0,fogColor:0xa6d2b2,fogDensity:.010,exposure:.82,
     groundColor:0x2e6b1f,pathColor:0x7a6845,
     ambientColor:0xa8cfa0,ambientIntensity:1.0,
     sunColor:0xfff8e0,enemy:'boulder'},
@@ -6168,7 +6231,7 @@ const WORLDS={
     bgColor:0x0a1426,fogColor:0x6f929b,fogDensity:.021,
     groundColor:0xb9cfca,pathColor:0xcadcd8,
     ambientColor:0xbfdcd8,ambientIntensity:.5,
-    sunColor:0xffffff,sunIntensity:.42,enemy:'bed',speed:6.4}
+    sunColor:0xffffff,sunIntensity:.42,exposure:.74,enemy:'bed',speed:6.4}
 };
 
 // ========================================================
@@ -7803,7 +7866,8 @@ refreshWorldSelector();
     if(pa){
       if(!r){
         r=document.createElement('div');r.id='qr-paus';r.className='qr-paus';
-        r.innerHTML='<div><b>Paused</b><p>Tab in the background. Press Esc or come back to continue.</p></div>';
+        r.innerHTML='<div><b>⏸ Paused</b><p>Tap anywhere, press Esc or P to continue.</p></div>';
+        r.setAttribute('role','dialog');r.setAttribute('aria-label','Paused');
         document.body.appendChild(r);
         r.addEventListener('click',()=>vaxlaPaus());
       }
@@ -7828,10 +7892,11 @@ refreshWorldSelector();
     try{g.engine.resume()}catch(e){visaFel('Resume: '+e.message)}
     if(!g.timer&&g.left>0&&g._startTimer&&!g._slut)g._startTimer();
   }
-  function vaxlaPaus(){pausad?fortsatt():pausa()}
+  let manuell=false;
+  function vaxlaPaus(){if(pausad){manuell=false;fortsatt()}else{pausa();manuell=pausad}}
   document.addEventListener('visibilitychange',()=>{
-    if(document.hidden)pausa();
-    else if(pausad&&!document.getElementById('qr-paus-manuell'))fortsatt();
+    if(document.hidden){if(!pausad){pausa();manuell=false}}
+    else if(pausad&&!manuell)fortsatt();
   });
 
   // ---------------------------------------------------------------- 5. bilder/sek
@@ -7992,7 +8057,7 @@ refreshWorldSelector();
   // Spelet är en fil och sju modeller. Med en servicearbetare ligger allt kvar
   // i telefonen — bara AI-frågorna behöver nätet, och de faller redan tillbaka
   // på meningsklipparen när nätet är borta.
-  if('serviceWorker' in navigator&&location.protocol!=='file:'&&!P.get('selftest')){
+  if('serviceWorker' in navigator&&location.protocol!=='file:'&&!P.get('selftest')&&!P.get('bench')){
     window.addEventListener('load',()=>{
       navigator.serviceWorker.register('sw.js').catch((e)=>console.warn('sw',e.message));
     });
@@ -8063,6 +8128,73 @@ refreshWorldSelector();
     // då syns åtminstone felen i stället för ingenting.
     setTimeout(()=>{if(!document.getElementById('qr-selftest'))skriv()},Math.min(2500,fonster-500));
   }
+
+  // ---------------------------------------------------------------- 12. natt 2026-10-16: UX
+  // Paus- och ljudknapp i spelet (förut gick paus bara med Esc — inte på mobilen),
+  // inställningar för musik/effekter/tyst/stor text/lugn rörelse, svep uppåt för
+  // att hoppa, och en introduktion första gången.
+  const VY='quizrush_vy';
+  function vyLas(){const v=LS.get(VY,{});return (v&&typeof v==='object')?v:{}}
+  function vyTillampa(){
+    const v=vyLas();
+    document.body.classList.toggle('qr-stor',!!v.stor);
+    document.body.classList.toggle('qr-lugn',!!v.lugn||lugnLage);
+    const sb=document.getElementById('qr-stor-knapp');if(sb)sb.setAttribute('aria-pressed',String(!!v.stor));
+    const lb=document.getElementById('qr-lugn-knapp');if(lb)lb.setAttribute('aria-pressed',String(!!v.lugn));
+  }
+  try{
+    const pk=document.getElementById('qr-paus-knapp');
+    if(pk)pk.addEventListener('click',(e)=>{e.stopPropagation();vaxlaPaus()});
+    const lk=document.getElementById('qr-ljud-knapp');
+    if(lk)lk.addEventListener('click',(e)=>{e.stopPropagation();QRLjud.satt('tyst',!QRLjud.tyst())});
+    const v=QRLjud._las();
+    const mu=document.getElementById('qr-musik'),ef=document.getElementById('qr-effekt');
+    if(mu){mu.value=Math.round((+v.musik)*100);mu.addEventListener('input',()=>QRLjud.satt('musik',mu.value/100))}
+    if(ef){ef.value=Math.round((+v.effekter)*100);ef.addEventListener('input',()=>QRLjud.satt('effekter',ef.value/100))}
+    const tk=document.getElementById('qr-tyst-knapp');
+    if(tk){const upd=()=>{tk.setAttribute('aria-pressed',String(QRLjud.tyst()));tk.textContent=QRLjud.tyst()?'🔊 Sound on':'🔇 Mute all'};upd();
+      tk.addEventListener('click',()=>{QRLjud.satt('tyst',!QRLjud.tyst());upd()})}
+    QRLjud.satt('tyst',QRLjud.tyst());   // ritar knapparnas ikon
+    const sb=document.getElementById('qr-stor-knapp');
+    if(sb)sb.addEventListener('click',()=>{const x=vyLas();x.stor=!x.stor;LS.set(VY,x);vyTillampa()});
+    const lb=document.getElementById('qr-lugn-knapp');
+    if(lb)lb.addEventListener('click',()=>{const x=vyLas();x.lugn=!x.lugn;LS.set(VY,x);vyTillampa()});
+    vyTillampa();
+    // Svep uppåt på spelplanen = hopp (hoppen sker annars automatiskt vid hinder).
+    const yta=document.getElementById('game-canvas-container');
+    let sy=null,st=0;
+    if(yta){
+      yta.addEventListener('touchstart',(e)=>{const t=e.changedTouches[0];sy=t.clientY;st=performance.now()},{passive:true});
+      yta.addEventListener('touchend',(e)=>{const t=e.changedTouches[0];if(sy!=null&&sy-t.clientY>40&&performance.now()-st<600){const g=curGame;if(g&&g.engine&&g.engine._triggerJump)g.engine._triggerJump()}sy=null},{passive:true});
+    }
+  }catch(e){visaFel('Inställningar: '+e.message)}
+
+  const INTRO='quizrush_intro';
+  function visaIntro(klar){
+    if(document.getElementById('qr-intro'))return;
+    const r=document.createElement('div');r.id='qr-intro';r.className='qr-intro';r.setAttribute('role','dialog');r.setAttribute('aria-modal','true');r.setAttribute('aria-labelledby','qr-intro-rubrik');
+    r.innerHTML='<div class="kort"><h2 id="qr-intro-rubrik">🏃 How to play</h2><ol>'
+      +'<li><i>❓</i><span><b>Answer the questions</b> at the bottom while you run — tap an answer or press 1–4.</span></li>'
+      +'<li><i>✅</i><span><b>Right answer</b> pushes the chaser back and earns coins. <b>Wrong</b> costs a heart and lets it close in.</span></li>'
+      +'<li><i>⚡</i><span><b>5 in a row = FEVER</b>: five points per answer and a big push.</span></li>'
+      +'<li><i>🦘</i><span>Jumps happen by themselves — swipe up (or Space) to jump yourself.</span></li>'
+      +'<li><i>⏸</i><span>Pause and sound are on the right edge. Missed questions come back later in <b>Practice missed</b>.</span></li>'
+      +'</ol><p class="tangenter">Keyboard: 1–4 or A–D answer · Space jump · Esc/P pause</p><button type="button" id="qr-intro-ok">LET\'S RUN ▶</button></div>';
+    document.body.appendChild(r);
+    const ok=r.querySelector('#qr-intro-ok');
+    const stang=()=>{LS.set(INTRO,1);r.remove();if(klar)klar()};
+    ok.addEventListener('click',stang);
+    r.addEventListener('keydown',(e)=>{if(e.key==='Escape'||e.key==='Enter'){e.preventDefault();stang()}});
+    setTimeout(()=>{try{ok.focus()}catch(e){}},30);
+  }
+  try{
+    const ig=document.getElementById('qr-intro-igen');if(ig)ig.addEventListener('click',()=>visaIntro(null));
+    const _launch=launchGame;
+    launchGame=function(q){
+      if(!LS.get(INTRO,0)&&!P.get('demo')&&!P.get('selftest')&&!P.get('bench')){visaIntro(()=>_launch(q));return}
+      return _launch(q);
+    };
+  }catch(e){visaFel('Intro: '+e.message)}
 
   // Rekordraden i HUD:en ritas bara om elementet finns (det läggs till i markupen).
   try{malaRepetitionsknapp()}catch(e){}

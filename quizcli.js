@@ -15,6 +15,9 @@
  *   node quizcli.js perf [--world jungle] scenens tyngd och starttid
  *   node quizcli.js ai [--fil x.txt]      provkör AI-frågorna mot api/generate.js
  *   node quizcli.js size                  viktbudget: vad tittaren måste ladda ner
+ *   node quizcli.js bench [--all] [--sek 6] riktig tid (CDP): fps, p95, anrop, ljus, minne
+ *   node quizcli.js shots [--all]         skärmbilder 412×915 → skarmbilder/<värld>.png
+ *   node quizcli.js soak [--min 10]       robotspelare i N minuter, mäter minnesläckor
  *   node quizcli.js serve [--port 5217]   lokal server (tar nästa lediga port; --minuter 0 = evig)
  *   node quizcli.js report [--worklist]   allt ovan → RAPPORT.md (+ steg på The Work List)
  *   node quizcli.js las [--slapp|--puls]  projektlåset mellan noderna (delegerar till worklist.js)
@@ -314,6 +317,238 @@ function dumpDom(url, { budget = 15000 } = {}) {
     barn.on('error', (e) => { if (klart) return; klart = true; clearTimeout(dodsur); stadaUpp(); fel(e); });
     barn.on('close', () => { if (klart) return; klart = true; clearTimeout(dodsur); stadaUpp(); klar(ut); });
   });
+}
+
+// ------------------------------------------------------------------ cdp
+/** Headless Chrome styrd över DevTools-protokollet (2026-10-16, nattkörningen).
+ *
+ *  `--dump-dom` kör med VIRTUELL tid: bra för "startar det?", värdelöst för
+ *  "hur fort går det?" — fps-talet blev 1–1001 beroende på världen. Här körs
+ *  sidan i riktig tid och mäts inifrån: bildrutetider, draw calls, ljus,
+ *  minne. SwiftShader renderar på processorn, så skillnaden i pixel- och
+ *  ljuskostnad syns tydligt — den är ett hyggligt ombud för en mobil-GPU.
+ *  Ingen puppeteer: Node 22+ har WebSocket inbyggt. */
+async function cdpOppna({ w = 412, h = 915, dpr = 1, mobil = true, gpu = false } = {}) {
+  const chrome = chromeVag();
+  if (!chrome) throw new Error('Hittar ingen Chrome. Sätt CHROME_PATH.');
+  if (typeof WebSocket !== 'function') throw new Error('Node saknar WebSocket (kräver Node 22+).');
+  const profil = fs.mkdtempSync(path.join(os.tmpdir(), 'quizcli-cdp-'));
+  const args = [
+    '--headless=new', '--disable-extensions', '--no-first-run', '--no-default-browser-check',
+    `--user-data-dir=${profil}`, '--remote-debugging-port=0',
+    '--autoplay-policy=no-user-gesture-required', `--window-size=${w},${h}`,
+    '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows',
+    ...(gpu ? [] : ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader']),
+    'about:blank',
+  ];
+  const barn = spawn(chrome, args, { windowsHide: true });
+  const wsUrl = await new Promise((klar, fel) => {
+    let buf = '';
+    const t = setTimeout(() => fel(new Error('Chrome gav ingen DevTools-adress inom 20 s')), 20000);
+    barn.stderr.on('data', (d) => {
+      buf += d;
+      const m = buf.match(/DevTools listening on (ws:\/\/\S+)/);
+      if (m) { clearTimeout(t); klar(m[1]); }
+    });
+    barn.on('error', (e) => { clearTimeout(t); fel(e); });
+  });
+  const ws = new WebSocket(wsUrl);
+  await new Promise((klar, fel) => { ws.onopen = klar; ws.onerror = () => fel(new Error('WebSocket mot Chrome misslyckades')); });
+  let id = 0; const vantar = new Map(); const lyssnare = [];
+  ws.onmessage = (m) => {
+    const d = JSON.parse(typeof m.data === 'string' ? m.data : m.data.toString());
+    if (d.id && vantar.has(d.id)) {
+      const v = vantar.get(d.id); vantar.delete(d.id);
+      if (d.error) v.fel(new Error(`${v.metod}: ${d.error.message}`)); else v.klar(d.result);
+    } else for (const f of lyssnare) f(d);
+  };
+  const skicka = (metod, params = {}, sessionId) => new Promise((klar, fel) => {
+    const i = ++id; vantar.set(i, { klar, fel, metod });
+    ws.send(JSON.stringify({ id: i, method: metod, params, ...(sessionId ? { sessionId } : {}) }));
+  });
+  // Den flik Chrome redan öppnat är förgrundsfliken — en ny flik från
+  // Target.createTarget räknas som bakgrund och rAF stryps till ~1 fps.
+  const { targetInfos } = await skicka('Target.getTargets');
+  const forsta = targetInfos.find((t) => t.type === 'page');
+  const targetId = forsta ? forsta.targetId : (await skicka('Target.createTarget', { url: 'about:blank' })).targetId;
+  const { sessionId } = await skicka('Target.attachToTarget', { targetId, flatten: true });
+  const s = (metod, params) => skicka(metod, params, sessionId);
+  const fel = [];
+  lyssnare.push((d) => {
+    if (d.sessionId !== sessionId) return;
+    if (d.method === 'Runtime.exceptionThrown') {
+      const e = d.params.exceptionDetails;
+      fel.push(`${(e.exception && e.exception.description) || e.text}`.split('\n')[0].slice(0, 240));
+    } else if (d.method === 'Runtime.consoleAPICalled' && d.params.type === 'error') {
+      fel.push(d.params.args.map((a) => a.value ?? a.description ?? '').join(' ').slice(0, 240));
+    } else if (d.method === 'Log.entryAdded' && d.params.entry.level === 'error' && !/favicon|ERR_FILE_NOT_FOUND|videos\/\w+\.mp4/.test(d.params.entry.url || d.params.entry.text)) {
+      fel.push(`${d.params.entry.text} ${d.params.entry.url || ''}`.slice(0, 240));
+    }
+  });
+  await s('Runtime.enable'); await s('Page.enable'); await s('Log.enable');
+  try { await s('Page.bringToFront'); await s('Emulation.setFocusEmulationEnabled', { enabled: true }); } catch { /* äldre Chrome */ }
+  await s('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: dpr, mobile: mobil });
+  if (mobil) await s('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 });
+  const utvardera = async (uttryck, { vanta = true } = {}) => {
+    const r = await s('Runtime.evaluate', { expression: uttryck, awaitPromise: vanta, returnByValue: true });
+    if (r.exceptionDetails) throw new Error((r.exceptionDetails.exception && r.exceptionDetails.exception.description) || r.exceptionDetails.text);
+    return r.result.value;
+  };
+  const ga = async (url, timeoutMs = 30000) => {
+    const laddad = new Promise((klar) => {
+      const f = (d) => { if (d.sessionId === sessionId && d.method === 'Page.loadEventFired') { lyssnare.splice(lyssnare.indexOf(f), 1); klar(); } };
+      lyssnare.push(f); setTimeout(klar, timeoutMs);
+    });
+    await s('Page.navigate', { url }); await laddad;
+  };
+  const foto = async (fil) => {
+    const r = await s('Page.captureScreenshot', { format: 'png' });
+    fs.mkdirSync(path.dirname(fil), { recursive: true });
+    fs.writeFileSync(fil, Buffer.from(r.data, 'base64'));
+    return fil;
+  };
+  const stang = async () => {
+    try { ws.close(); } catch { /* redan stängd */ }
+    try { barn.kill(); } catch { /* redan död */ }
+    await new Promise((r) => setTimeout(r, 600));
+    try { fs.rmSync(profil, { recursive: true, force: true }); } catch { /* OS städar */ }
+  };
+  return { s, utvardera, ga, foto, stang, fel };
+}
+
+const sov = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/** Mätningen som körs INNE i sidan: bildrutetider under `ms` millisekunder och
+ *  scenens tyngd just då. Allt som returneras är rena tal (returnByValue). */
+const MATUTTRYCK = (ms) => `(async()=>{
+  const ts=[];await new Promise(res=>{const f=t=>{ts.push(t);if(t-ts[0]<${ms})requestAnimationFrame(f);else res()};requestAnimationFrame(f)});
+  const d=[];for(let i=1;i<ts.length;i++)d.push(ts[i]-ts[i-1]);d.sort((a,b)=>a-b);
+  const q=p=>d.length?+d[Math.min(d.length-1,Math.floor(d.length*p))].toFixed(1):null;
+  const e=(typeof curGame!=='undefined'&&curGame)&&curGame.engine;let ljus=0,skuggljus=0,obj=0;
+  if(e&&e.scene)e.scene.traverse(o=>{obj++;if(o.isLight&&o.visible&&o.intensity>0){ljus++;if(o.castShadow)skuggljus++}});
+  const i=e&&e.renderer?e.renderer.info:null;
+  return {fps:+(d.length/(${ms}/1000)).toFixed(1),p50:q(.5),p95:q(.95),
+    calls:i?i.render.calls:null,tris:i?i.render.triangles:null,geos:i?i.memory.geometries:null,tex:i?i.memory.textures:null,
+    program:i&&i.programs?i.programs.length:null,ljus,skuggljus,obj,
+    heap:performance.memory?Math.round(performance.memory.usedJSHeapSize/1048576):null,
+    pr:e&&e.renderer?e.renderer.getPixelRatio():null,varld:(typeof curGame!=='undefined'&&curGame)?curGame.worldId:null,
+    fiende:!!(e&&(e.enemy||e.boulder)),glb:!!(e&&(e.enemyGLB||e.boulder))};
+})()`;
+
+/** Spelet i riktig tid, en värld i taget: bildrutor, anrop, ljus, minne. */
+async function bench() {
+  const p = new Protokoll('Bänk — riktig tid i headless Chrome (412×915, mobilprofil)');
+  const valda = harFlagga('--all') ? WORLDS : [flag('--world') || 'jungle'];
+  const sek = Number(flag('--sek')) || 6;
+  const gpu = harFlagga('--gpu');
+  let server;
+  try { server = await serva(PORT); } catch (e) { p.fel('Server', e.message); return p; }
+  const ut = [];
+  try {
+    for (const varld of valda) {
+      let c;
+      try {
+        c = await cdpOppna({ gpu });
+        await c.ga(`${bas(server)}/index.html?demo=${varld}&dist=22&bench=1`);
+        await sov(6500);   // nedräkning + GLB-modellen hinner laddas
+        const r = await c.utvardera(MATUTTRYCK(sek * 1000));
+        r.konsolfel = c.fel.length;
+        ut.push(r);
+        const txt = `${r.fps} fps · p50 ${r.p50} ms · p95 ${r.p95} ms · ${r.calls} anrop · ${(r.tris || 0).toLocaleString('sv-SE')} tri · ${r.ljus} ljus (${r.skuggljus} skugg) · ${r.program} shaders · ${r.heap} MB`;
+        if (c.fel.length) p.fel(varld, `${txt} · ${c.fel.length} konsolfel: ${c.fel.slice(0, 2).join(' | ')}`);
+        else if (!r.fiende) p.varning(varld, `${txt} · ingen fiende`);
+        else p.ok(varld, txt);
+      } catch (e) { p.fel(varld, e.message); }
+      finally { if (c) await c.stang(); }
+    }
+  } finally { stoppa(server); }
+  if (harFlagga('--json')) fs.writeFileSync(flag('--json') || path.join(DIR, 'bench.json'), JSON.stringify(ut, null, 2));
+  p.data = ut;
+  return p;
+}
+
+/** Skärmbilder per värld i mobilformat → skarmbilder/<värld>.png, plus menyn. */
+async function shots() {
+  const p = new Protokoll('Skärmbilder — 412×915 @2x (mobil)');
+  const valda = harFlagga('--all') ? WORLDS : [flag('--world') || 'jungle'];
+  const mapp = path.join(DIR, 'skarmbilder');
+  const dist = flag('--dist') || '16';
+  let server;
+  try { server = await serva(PORT); } catch (e) { p.fel('Server', e.message); return p; }
+  try {
+    if (harFlagga('--meny') || harFlagga('--all')) {
+      let c;
+      try {
+        c = await cdpOppna({ dpr: 2 });
+        await c.ga(`${bas(server)}/index.html`); await sov(2500);
+        p.ok('meny', await c.foto(path.join(mapp, 'meny.png')));
+      } catch (e) { p.fel('meny', e.message); } finally { if (c) await c.stang(); }
+    }
+    for (const varld of valda) {
+      let c;
+      try {
+        c = await cdpOppna({ dpr: 2 });
+        await c.ga(`${bas(server)}/index.html?demo=${varld}&dist=${dist}&bench=1`);
+        await sov(Number(flag('--vanta')) || 9000);
+        // Frågan döljs inte: bilden ska visa spelet som spelaren ser det.
+        const fil = await c.foto(path.join(mapp, `${varld}.png`));
+        if (c.fel.length) p.fel(varld, `${fil} · ${c.fel.length} konsolfel: ${c.fel.slice(0, 2).join(' | ')}`);
+        else p.ok(varld, fil);
+      } catch (e) { p.fel(varld, e.message); } finally { if (c) await c.stang(); }
+    }
+  } finally { stoppa(server); }
+  return p;
+}
+
+/** Långkörning: spelet spelas av en robot i N minuter (svarar rätt/fel, startar
+ *  om när rundan tar slut) medan minne, geometrier och texturer mäts. En läcka
+ *  syns som en trappa uppåt mellan omstarterna. */
+async function soak() {
+  const p = new Protokoll('Långkörning — minnesläckor');
+  const varld = flag('--world') || 'jungle';
+  const min = Number(flag('--min')) || 10;
+  let server, c;
+  try { server = await serva(PORT); } catch (e) { p.fel('Server', e.message); return p; }
+  try {
+    c = await cdpOppna({});
+    await c.ga(`${bas(server)}/index.html?demo=${varld}&bench=1`);
+    await sov(5000);
+    const prov = [];
+    const slut = Date.now() + min * 60000;
+    let omstarter = 0, i = 0;
+    while (Date.now() < slut) {
+      // Robotspelaren: svara (oftast rätt), starta om när rundan är över.
+      const st = await c.utvardera(`(()=>{
+        const g=(typeof curGame!=='undefined')?curGame:null;if(!g)return 'ingen';
+        if(document.getElementById('results-screen').classList.contains('active')){
+          const varlden=['${WORLDS.join("','")}'];const nasta=varlden[(varlden.indexOf(g.worldId)+1)%varlden.length];
+          setWorld(nasta);launchGame(DEMO_QUESTIONS);return 'omstart';}
+        if(g.answering){const q=g.qs[g.cur];g._answer(Math.random()<.8?q.correct:(q.correct+1)%4);return 'svar'}
+        return 'spelar';})()`);
+      if (st === 'omstart') omstarter++;
+      if (i++ % 6 === 0) {
+        try { await c.s('HeapProfiler.collectGarbage'); } catch { /* inte kritiskt */ }
+        const m = await c.utvardera(`(()=>{const e=(typeof curGame!=='undefined'&&curGame)&&curGame.engine,i=e&&e.renderer?e.renderer.info.memory:{};
+          return {t:Math.round(performance.now()/1000),heap:performance.memory?+(performance.memory.usedJSHeapSize/1048576).toFixed(1):null,geos:i.geometries,tex:i.textures,varld:(typeof curGame!=='undefined'&&curGame)?curGame.worldId:null,
+          canvas:document.querySelectorAll('canvas').length,ljud:(window.__qrLjudKontext||0)}})()`, { vanta: false });
+        prov.push(m);
+        console.log(dov(`  ${m.t}s ${m.varld} heap ${m.heap} MB · geo ${m.geos} · tex ${m.tex} · canvas ${m.canvas} · omstarter ${omstarter}`));
+      }
+      await sov(2500);
+    }
+    if (prov.length >= 4) {
+      const a = prov.slice(1, Math.ceil(prov.length / 3)), b = prov.slice(-Math.ceil(prov.length / 3));
+      const snitt = (x) => x.reduce((s, v) => s + (v.heap || 0), 0) / x.length;
+      const vaxt = snitt(b) - snitt(a);
+      (vaxt < 25 ? p.ok : p.fel).call(p, 'JS-heap', `${snitt(a).toFixed(1)} → ${snitt(b).toFixed(1)} MB (${vaxt >= 0 ? '+' : ''}${vaxt.toFixed(1)}) över ${min} min, ${omstarter} omstarter`);
+      const maxCanvas = Math.max(...prov.map((x) => x.canvas || 0));
+      (maxCanvas <= 3 ? p.ok : p.fel).call(p, 'Canvas-element', `högst ${maxCanvas} samtidigt`);
+    } else p.varning('För få mätpunkter', String(prov.length));
+    (c.fel.length ? p.fel : p.ok).call(p, 'Konsolfel', c.fel.length ? c.fel.slice(0, 3).join(' | ') : 'inga');
+    if (harFlagga('--json')) fs.writeFileSync(flag('--json') || path.join(DIR, 'soak.json'), JSON.stringify(prov, null, 2));
+  } catch (e) { p.fel('Långkörningen', e.message); }
+  finally { if (c) await c.stang(); stoppa(server); }
+  return p;
 }
 
 /** Spelets egen självtest-rapport (#qr-selftest) ur en DOM-dump. */
@@ -617,6 +852,9 @@ async function main() {
     case 'prov': case 'verify': return (await prov()).skriv().fel_ ? 1 : 0;
     case 'perf': return (await perf()).skriv().fel_ ? 1 : 0;
     case 'size': case 'storlek': return storlek().skriv().fel_ ? 1 : 0;
+    case 'bench': case 'bank': return (await bench()).skriv().fel_ ? 1 : 0;
+    case 'shots': case 'foto': return (await shots()).skriv().fel_ ? 1 : 0;
+    case 'soak': return (await soak()).skriv().fel_ ? 1 : 0;
     case 'ai': return (await ai()).skriv().fel_ ? 1 : 0;
     case 'report': case 'rapport': return rapport();
     case 'las': case 'lås': case 'claim': return las_(process.argv.slice(3));

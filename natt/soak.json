@@ -1,0 +1,362 @@
+[
+  {
+    "t": 5,
+    "heap": 9.6,
+    "geos": 259,
+    "tex": 10,
+    "varld": "jungle",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 20,
+    "heap": 9.7,
+    "geos": 259,
+    "tex": 10,
+    "varld": "jungle",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 36,
+    "heap": 10,
+    "geos": 259,
+    "tex": 10,
+    "varld": "jungle",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 51,
+    "heap": 12.4,
+    "geos": 296,
+    "tex": 8,
+    "varld": "underwater",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 66,
+    "heap": 12.6,
+    "geos": 296,
+    "tex": 8,
+    "varld": "underwater",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 82,
+    "heap": 11.8,
+    "geos": 244,
+    "tex": 18,
+    "varld": "city",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 97,
+    "heap": 12,
+    "geos": 244,
+    "tex": 18,
+    "varld": "city",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 112,
+    "heap": 12,
+    "geos": 244,
+    "tex": 18,
+    "varld": "city",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 127,
+    "heap": 11.6,
+    "geos": 142,
+    "tex": 8,
+    "varld": "snakepit",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 143,
+    "heap": 11.6,
+    "geos": 142,
+    "tex": 8,
+    "varld": "snakepit",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 158,
+    "heap": 10.9,
+    "geos": 259,
+    "tex": 7,
+    "varld": "arctic",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 174,
+    "heap": 11.3,
+    "geos": 259,
+    "tex": 7,
+    "varld": "arctic",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 189,
+    "heap": 11.2,
+    "geos": 259,
+    "tex": 7,
+    "varld": "arctic",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 204,
+    "heap": 13.1,
+    "geos": 397,
+    "tex": 6,
+    "varld": "ocean",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 219,
+    "heap": 13.2,
+    "geos": 397,
+    "tex": 6,
+    "varld": "ocean",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 237,
+    "heap": 13.2,
+    "geos": 297,
+    "tex": 6,
+    "varld": "dragon",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 252,
+    "heap": 13.6,
+    "geos": 299,
+    "tex": 6,
+    "varld": "dragon",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 267,
+    "heap": 13.5,
+    "geos": 299,
+    "tex": 6,
+    "varld": "dragon",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 282,
+    "heap": 11.5,
+    "geos": 178,
+    "tex": 14,
+    "varld": "hospital",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 297,
+    "heap": 11.3,
+    "geos": 178,
+    "tex": 15,
+    "varld": "hospital",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 313,
+    "heap": 12.7,
+    "geos": 254,
+    "tex": 10,
+    "varld": "jungle",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 328,
+    "heap": 12.9,
+    "geos": 254,
+    "tex": 10,
+    "varld": "jungle",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 343,
+    "heap": 13,
+    "geos": 254,
+    "tex": 10,
+    "varld": "jungle",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 358,
+    "heap": 13.8,
+    "geos": 297,
+    "tex": 8,
+    "varld": "underwater",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 373,
+    "heap": 13.9,
+    "geos": 297,
+    "tex": 8,
+    "varld": "underwater",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 389,
+    "heap": 13,
+    "geos": 245,
+    "tex": 18,
+    "varld": "city",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 404,
+    "heap": 13.4,
+    "geos": 245,
+    "tex": 18,
+    "varld": "city",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 419,
+    "heap": 13.2,
+    "geos": 245,
+    "tex": 18,
+    "varld": "city",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 435,
+    "heap": 12.7,
+    "geos": 142,
+    "tex": 8,
+    "varld": "snakepit",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 450,
+    "heap": 12.7,
+    "geos": 142,
+    "tex": 8,
+    "varld": "snakepit",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 466,
+    "heap": 11.9,
+    "geos": 257,
+    "tex": 7,
+    "varld": "arctic",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 481,
+    "heap": 12.2,
+    "geos": 257,
+    "tex": 7,
+    "varld": "arctic",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 496,
+    "heap": 12.3,
+    "geos": 257,
+    "tex": 7,
+    "varld": "arctic",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 511,
+    "heap": 14,
+    "geos": 393,
+    "tex": 6,
+    "varld": "ocean",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 526,
+    "heap": 13.9,
+    "geos": 393,
+    "tex": 6,
+    "varld": "ocean",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 542,
+    "heap": 14.3,
+    "geos": 317,
+    "tex": 6,
+    "varld": "dragon",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 557,
+    "heap": 14.5,
+    "geos": 317,
+    "tex": 6,
+    "varld": "dragon",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 573,
+    "heap": 12.3,
+    "geos": 188,
+    "tex": 12,
+    "varld": "hospital",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 588,
+    "heap": 12.2,
+    "geos": 190,
+    "tex": 14,
+    "varld": "hospital",
+    "canvas": 1,
+    "ljud": 0
+  },
+  {
+    "t": 603,
+    "heap": 12.3,
+    "geos": 190,
+    "tex": 16,
+    "varld": "hospital",
+    "canvas": 1,
+    "ljud": 0
+  }
+]

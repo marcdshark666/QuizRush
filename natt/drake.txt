@@ -1,0 +1,121 @@
+// ========================================================
+// DRAKEN (natt 2026-10-16). Förut var "draken" en gam-GLB (1,1 MB) som i
+// mobilbilderna läste som en brun höna. Nu en egen procedurell drake i spelets
+// lågpolystil: lång hals, hornat huvud med käke som öppnas, läderartade
+// vingar, taggig svans, glödande ögon och en eldstråle mot löparen. Vänd mot +z.
+// ========================================================
+JungleEngine.prototype._buildDragonEnemy=function(){
+  const g=new THREE.Group();
+  const P={drake2:true};
+  const M=(c,r=.6,e,ei=0,extra)=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:r,metalness:.08,emissive:e||0,emissiveIntensity:ei,flatShading:true},extra||{}));
+  const fjall=M(0x9a2214,.55,0x2a0400,.35),morkt=M(0x5a120a,.6,0x1a0200,.3),buk=M(0xe0a24a,.5,0x3a1600,.25);
+  const horn=M(0xf2e2c0,.4),tand=M(0xfff8ea,.3),hinna=new THREE.MeshStandardMaterial({color:0x7a1408,roughness:.7,side:THREE.DoubleSide,emissive:0x3a0600,emissiveIntensity:.45,flatShading:true});
+  const oga=new THREE.MeshStandardMaterial({color:0xffd23a,emissive:0xffaa00,emissiveIntensity:2.6});
+  const ball=(r,m,x,y,z,sx=1,sy=1,sz=1,p=g)=>{const o=new THREE.Mesh(new THREE.SphereGeometry(r,10,8),m);o.position.set(x,y,z);o.scale.set(sx,sy,sz);p.add(o);return o};
+  const kon=(r,h,m,x,y,z,rx=0,ry=0,rz=0,p=g,seg=5)=>{const o=new THREE.Mesh(new THREE.ConeGeometry(r,h,seg),m);o.position.set(x,y,z);o.rotation.set(rx,ry,rz);p.add(o);return o};
+  // Kropp + bukplåtar + ryggtaggar
+  ball(1,fjall,0,0,0,1.0,.82,1.55);
+  for(let i=0;i<6;i++){const b=new THREE.Mesh(new THREE.BoxGeometry(.9-i*.06,.12,.32),buk);b.position.set(0,-.66+i*.02,.9-i*.36);b.rotation.x=-.08;g.add(b)}
+  for(let i=0;i<5;i++)kon(.12,.42,horn,0,.86-i*.04,.7-i*.42,-.5);
+  // Ben (stilla — draken flyger, benen hänger)
+  for(const s of[-1,1])for(const z of[.7,-.6]){const l=new THREE.Mesh(new THREE.CylinderGeometry(.16,.11,.7,6),morkt);l.position.set(s*.62,-.75,z);l.rotation.x=.4;g.add(l);
+    for(let k=-1;k<=1;k++)kon(.04,.16,horn,s*.62+k*.07,-1.08,z+.18,1.2)}
+  // Hals: tre leder i en kedja, så huvudet kan söka efter löparen
+  const neckG=new THREE.Group();neckG.position.set(0,.45,1.25);g.add(neckG);
+  const n1=new THREE.Mesh(new THREE.CylinderGeometry(.34,.5,1.1,8),fjall);n1.rotation.x=.9;n1.position.set(0,.35,.4);neckG.add(n1);
+  const n2=new THREE.Mesh(new THREE.CylinderGeometry(.28,.36,.9,8),fjall);n2.rotation.x=.55;n2.position.set(0,.95,.95);neckG.add(n2);
+  for(let i=0;i<3;i++)kon(.09,.3,horn,0,.62+i*.36,.2+i*.36,-.6,0,0,neckG);
+  for(let i=0;i<4;i++){const b=new THREE.Mesh(new THREE.BoxGeometry(.4,.08,.24),buk);b.position.set(0,.2+i*.3,.62+i*.28);b.rotation.x=.75;neckG.add(b)}
+  // Huvud
+  const headG=new THREE.Group();headG.position.set(0,1.32,1.32);neckG.add(headG);
+  const skalle=new THREE.Mesh(new THREE.BoxGeometry(.62,.46,.7),fjall);skalle.position.set(0,.08,0);headG.add(skalle);
+  const nos=new THREE.Mesh(new THREE.BoxGeometry(.46,.26,.62),fjall);nos.position.set(0,.02,.6);headG.add(nos);
+  const nosTopp=new THREE.Mesh(new THREE.BoxGeometry(.36,.1,.5),morkt);nosTopp.position.set(0,.18,.58);headG.add(nosTopp);
+  for(const s of[-1,1]){
+    kon(.09,.62,horn,s*.22,.42,-.32,-1.15,0,s*.25,headG,6);                 // horn bakåt
+    kon(.05,.3,horn,s*.3,.18,-.1,-1.3,0,s*.6,headG);                          // småhorn
+    ball(.085,oga,s*.25,.2,.26,1,.75,1,headG);                                // ögon
+    const bryn=new THREE.Mesh(new THREE.BoxGeometry(.2,.06,.12),morkt);bryn.position.set(s*.22,.3,.28);bryn.rotation.z=s*.35;headG.add(bryn);
+    ball(.04,new THREE.MeshBasicMaterial({color:0x1a0400}),s*.12,.12,.9,1,1,1,headG);   // näsborrar
+    for(let k=0;k<4;k++)kon(.035,.12,tand,s*.17,-.14,.4+k*.13,Math.PI,0,0,headG,4);       // övre tänder
+  }
+  // Underkäke — öppnas (rotation.x > 0 sänker den, samma som den gamla gamens näbb)
+  const kake=new THREE.Group();kake.position.set(0,-.12,.2);headG.add(kake);
+  const kb=new THREE.Mesh(new THREE.BoxGeometry(.42,.12,.78),morkt);kb.position.set(0,-.06,.36);kake.add(kb);
+  for(const s of[-1,1])for(let k=0;k<3;k++)kon(.03,.1,tand,s*.15,.04,.3+k*.16,0,0,0,kake,4);
+  // Eldklot i gapet + eldstrålen (partiklar som flyger mot löparen, +z)
+  const fireOrb=new THREE.Mesh(new THREE.SphereGeometry(.2,8,6),new THREE.MeshBasicMaterial({color:0xffb030,transparent:true,opacity:.8,blending:THREE.AdditiveBlending,depthWrite:false}));
+  fireOrb.position.set(0,-.06,.95);headG.add(fireOrb);
+  const fireStreams=[];
+  for(let i=0;i<14;i++){
+    const f=new THREE.Mesh(new THREE.SphereGeometry(.16,6,5),new THREE.MeshBasicMaterial({color:[0xfff0a0,0xffb030,0xff6010,0xff3a00][i%4],transparent:true,opacity:.7,blending:THREE.AdditiveBlending,depthWrite:false}));
+    f.position.set(0,-.06,1+Math.random()*3.5);f.userData.v=2.6+Math.random()*1.6;headG.add(f);fireStreams.push(f);
+  }
+  // Vingar: armben + läderhinna (en solfjäder av trianglar mellan fingrarna)
+  const vinge=(s)=>{
+    const wg=new THREE.Group();wg.position.set(s*.75,.55,.35);g.add(wg);
+    const arm=new THREE.Mesh(new THREE.CylinderGeometry(.08,.11,1.6,6),morkt);arm.rotation.z=Math.PI/2;arm.position.set(s*.8,.15,0);wg.add(arm);
+    const tips=[[s*3.3,.9,-.3],[s*3.0,.1,-1.0],[s*2.3,-.5,-1.5],[s*1.3,-.6,-1.6]];
+    const rot=[s*1.6,.15,0];
+    const pos=[];
+    for(let i=0;i<tips.length;i++){
+      const a=i?tips[i-1]:[s*1.6,.4,.1],b=tips[i];
+      pos.push(rot[0],rot[1],rot[2],a[0],a[1],a[2],b[0],b[1],b[2]);
+      const fing=new THREE.Mesh(new THREE.CylinderGeometry(.03,.05,1,4),morkt);
+      const d=new THREE.Vector3(b[0]-rot[0],b[1]-rot[1],b[2]-rot[2]);const len=d.length();
+      fing.scale.y=len;fing.position.set((b[0]+rot[0])/2,(b[1]+rot[1])/2,(b[2]+rot[2])/2);
+      fing.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize());wg.add(fing);
+    }
+    pos.push(rot[0],rot[1],rot[2],tips[3][0],tips[3][1],tips[3][2],0,.05,-.4);   // sista biten in mot kroppen
+    const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.computeVertexNormals();
+    wg.add(new THREE.Mesh(geo,hinna));
+    kon(.06,.3,horn,s*3.3,.95,-.3,0,0,-s*.6,wg);                              // klo i vingspetsen
+    return wg;
+  };
+  const lWing=vinge(-1),rWing=vinge(1);
+  // Svans: segment i en kedja, med spadformad spets
+  const tailG=new THREE.Group();tailG.position.set(0,.05,-1.35);g.add(tailG);
+  for(let i=0;i<5;i++){const r=.42-i*.07;const seg=new THREE.Mesh(new THREE.CylinderGeometry(r*.8,r,.6,7),fjall);seg.rotation.x=Math.PI/2+.12;seg.position.set(0,-.06*i,-.3-i*.52);tailG.add(seg);kon(.07,.22,horn,0,r*.75-.06*i,-.3-i*.52,-.4,0,0,tailG)}
+  const spade=new THREE.Mesh(new THREE.ConeGeometry(.3,.6,4),morkt);spade.rotation.x=-Math.PI/2;spade.scale.set(1,1,.3);spade.position.set(0,-.32,-3.0);tailG.add(spade);
+  // Ljus: eldsken under huvudet + ett varmt nyckelljus mot kameran så draken syns i mörkret
+  const fireLight=new THREE.PointLight(0xff5a10,3,14);fireLight.position.set(0,1.6,3);g.add(fireLight);
+  const key=new THREE.PointLight(0xffc89a,1.6,16,2);key.position.set(2,3.5,5);g.add(key);
+  g.traverse(o=>{if(o.isMesh&&!(o.material&&o.material.blending===THREE.AdditiveBlending))o.castShadow=true});
+  Object.assign(P,{lWing,rWing,neckG,headG,tailG,drakeJaw:kake,fireOrb,fireStreams,fireLight});
+  this.enemyParts=P;
+  // Det som aldrig rör sig inbördes bakas ihop (#403-mönstret); lederna lämnas.
+  this._mergeFigure(g,this._enemyLeder());
+  g.scale.setScalar(1.05);
+  return g;
+};
+JungleEngine.prototype._animDrake=function(t,dt,df){
+  const P=this.enemyParts,e=this.enemy;
+  e.position.y=2.4+Math.sin(t*1.9)*.55+Math.sin(t*3.5)*.12;
+  e.position.x=Math.sin(t*.6)*1.1;
+  e.rotation.y=-.35+Math.sin(t*.55)*.25;           // trekvartsprofil: vingar och kropp syns
+  e.rotation.z=Math.sin(t*1.1)*.08;
+  e.rotation.x=-.08+Math.sin(t*1.9+1)*.05;
+  const wf=Math.sin(t*4.4)*.6+Math.sin(t*8.8)*.07;
+  P.lWing.rotation.z=-wf-.1;P.rWing.rotation.z=wf+.1;
+  P.lWing.rotation.y=Math.sin(t*2.2)*.1;P.rWing.rotation.y=-Math.sin(t*2.2)*.1;
+  P.neckG.rotation.y=.3+Math.sin(t*.7)*.15;          // halsen vrider sig mot löparen
+  P.neckG.rotation.x=Math.sin(t*1.3)*.08;
+  P.headG.rotation.x=-.15+Math.sin(t*2.2)*.06;
+  P.tailG.rotation.y=Math.sin(t*1.4)*.35;P.tailG.rotation.x=Math.sin(t*1.1)*.12;
+  // Eld i stötar: andas in (käken stängd), sprut (käken öppen) — oftare när den är nära
+  const takt=Math.max(0,Math.sin(t*(1.3+df*1.2)));
+  const sprut=takt>.55;
+  P.drakeJaw.rotation.x=sprut?.55:.06+takt*.1;
+  P.fireOrb.scale.setScalar(.6+takt*.9+Math.sin(t*20)*.08);
+  P.fireOrb.material.opacity=.4+takt*.5;
+  for(const f of P.fireStreams){
+    f.position.z+=dt*f.userData.v*(sprut?1.6:.6);
+    const liv=(f.position.z-1)/4;
+    f.visible=sprut||liv<.25;
+    f.scale.setScalar(Math.max(.2,.5+liv*1.6)*(.85+Math.random()*.3));
+    f.material.opacity=Math.max(0,.85-liv*.8);
+    f.position.x=(Math.random()-.5)*.25*(1+liv*2);f.position.y=-.06+liv*.35+Math.sin(t*12+f.position.z)*.05;
+    if(liv>1)f.position.z=1+Math.random()*.3;
+  }
+  P.fireLight.intensity=1.5+takt*4+Math.random()*.6;
+};

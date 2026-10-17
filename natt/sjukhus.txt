@@ -1,0 +1,373 @@
+// ========================================================
+// SJUKHUSET (natt 2026-10-16, Marc: "lägg till en sjukhusmiljö")
+// En nattlig sjukhuskorridor: lysrör i taket (ett par flimrar), golvlinjer,
+// avdelningsskyltar, svängdörrar som slår upp när löparen kommer, väggskåp,
+// EKG-skärmar, röntgenljuslådor och glasväggar mot natthimlen. Jagaren är en
+// skenande sjukhussäng med blåljus — tom, ingen patient — och Code Blue-
+// teamet (två bärare i blå arbetskläder) som springer efter och skjuter på.
+// Allt är procedurellt: inga nya filer, inga licenser.
+// ========================================================
+const SJUKHUS_AVD=[
+  {sv:'AKUTEN',en:'Emergency',farg:'#e0443a',ikon:'✚'},
+  {sv:'RÖNTGEN',en:'Radiology',farg:'#2f7fdf',ikon:'◐'},
+  {sv:'OPERATION',en:'Surgery',farg:'#1fa37a',ikon:'✂'},
+  {sv:'IVA',en:'Intensive care',farg:'#7a5ad8',ikon:'♥'},
+  {sv:'APOTEK',en:'Pharmacy',farg:'#2fa84f',ikon:'℞'},
+  {sv:'BARN',en:'Children',farg:'#f0a020',ikon:'★'},
+  {sv:'LABB',en:'Laboratory',farg:'#2aa6b8',ikon:'⚗'}
+];
+// Golvkakel: ljus mintvinyl med fogar och lite liv i ytan.
+JungleEngine.prototype._kakelTextur=function(bas,fog,repX,repY){
+  const cv=document.createElement('canvas');cv.width=cv.height=128;const c=cv.getContext('2d');
+  c.fillStyle=bas;c.fillRect(0,0,128,128);
+  const img=c.getImageData(0,0,128,128),d=img.data;
+  for(let i=0;i<d.length;i+=4){const n=(Math.random()-.5)*10;d[i]+=n;d[i+1]+=n;d[i+2]+=n}
+  c.putImageData(img,0,0);
+  c.strokeStyle=fog;c.lineWidth=2;c.strokeRect(1,1,126,126);
+  c.fillStyle='rgba(255,255,255,.18)';c.fillRect(8,8,40,14);   // glans
+  const t=new THREE.CanvasTexture(cv);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(repX,repY);t.encoding=THREE.sRGBEncoding;
+  return t;
+};
+// Kulissen som aldrig rör sig i förhållande till golvet: väggar, tak, lysrör,
+// ledstänger, golvlinjer. Läggs i marktilen och bakas ihop av _mergeGroup.
+JungleEngine.prototype._sjukhusTile=function(grp,L){
+  const M=(c,r=.8,extra)=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:r},extra||{}));
+  const box=(w,h,d,mat,x,y,z)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);m.position.set(x,y,z);grp.add(m);return m};
+  const vagg=M(0xeef4f2,.85),sockel=M(0x5fb8a8,.7),list=M(0x9fb4b8,.5,{metalness:.3}),tak=M(0xf4f7f6,.9);
+  // Vänster vägg: vit överdel, mintgrön nederdel (panel), sockel och ledstång.
+  box(.3,4.6,L,vagg,-5.4,2.3,0);
+  box(.06,1.1,L,sockel,-5.22,.55,0);
+  box(.08,.08,L,list,-5.12,1.0,0);
+  // Höger sida: bröstning + glas mot natten, med mittposter var fjärde meter.
+  box(.3,1.1,L,vagg,5.4,.55,0);
+  box(.06,.08,L,list,5.22,1.12,0);
+  box(.3,.5,L,vagg,5.4,4.35,0);
+  const glas=new THREE.Mesh(new THREE.PlaneGeometry(L,3.0),new THREE.MeshStandardMaterial({color:0x9fd4e8,transparent:true,opacity:.18,roughness:.05,metalness:.2,side:THREE.DoubleSide,depthWrite:false}));
+  glas.rotation.y=-Math.PI/2;glas.position.set(5.36,2.6,0);grp.add(glas);
+  const post=M(0xcfd9dc,.4,{metalness:.4});
+  for(let z=-L/2;z<L/2;z+=4)box(.12,3.1,.12,post,5.36,2.6,z);
+  // Tak och lysrörsarmaturer (ljusa paneler) var femte meter.
+  const takP=new THREE.Mesh(new THREE.PlaneGeometry(11,L),tak);takP.rotation.x=Math.PI/2;takP.position.set(0,4.6,0);grp.add(takP);
+  const ror=new THREE.MeshBasicMaterial({color:0xf2fbff});
+  for(let z=-L/2+2.5;z<L/2;z+=5){box(.5,.05,1.6,ror,-1.2,4.56,z);box(.5,.05,1.6,ror,1.2,4.56,z)}
+  // Golvlinjerna (vägvisning): grön, blå och röd längs mitten av korridoren.
+  const linje=(c,x)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(.11,L),new THREE.MeshBasicMaterial({color:c}));m.rotation.x=-Math.PI/2;m.position.set(x,.016,0);grp.add(m)};
+  linje(0x22b573,-.42);linje(0x2b7fe0,-.25);linje(0xe2453c,-.08);
+  // Utsidan: parkeringen två våningar ner, mörk asfalt med gula linjer.
+  const ute=new THREE.Mesh(new THREE.PlaneGeometry(40,L),new THREE.MeshStandardMaterial({color:0x0f1826,roughness:.95}));
+  ute.rotation.x=-Math.PI/2;ute.position.set(26,-6,0);grp.add(ute);
+  for(let z=-L/2;z<L/2;z+=6){const p=new THREE.Mesh(new THREE.PlaneGeometry(.12,3),new THREE.MeshBasicMaterial({color:0xc9a640}));p.rotation.x=-Math.PI/2;p.position.set(12,-5.98,z);grp.add(p)}
+};
+// Delad, levande EKG-skärm: EN duk som alla väggmonitorer visar.
+JungleEngine.prototype._ekgTextur=function(){
+  if(this._ekg)return this._ekg.tex;
+  const cv=document.createElement('canvas');cv.width=128;cv.height=64;
+  const tex=new THREE.CanvasTexture(cv);tex.encoding=THREE.sRGBEncoding;
+  this._ekg={cv,ctx:cv.getContext('2d'),tex,x:0,spar:[]};
+  return tex;
+};
+JungleEngine.prototype._ekgRita=function(t){
+  const e=this._ekg;if(!e)return;
+  const c=e.ctx,W=128,H=64;
+  // Ett slag per 0,85 s (cirka 70/min), lugnt — det är en skärm, inte en diagnos.
+  const fas=(t%0.85)/0.85;
+  let y=H*.62;
+  if(fas>.10&&fas<.14)y-=4;else if(fas>.20&&fas<.22)y+=5;else if(fas>.22&&fas<.26)y-=26;else if(fas>.26&&fas<.29)y+=9;else if(fas>.45&&fas<.55)y-=6*Math.sin((fas-.45)/.1*Math.PI);
+  e.spar.push(y);if(e.spar.length>W/2)e.spar.shift();
+  c.fillStyle='#04140f';c.fillRect(0,0,W,H);
+  c.strokeStyle='rgba(60,255,160,.15)';c.lineWidth=1;for(let gx=0;gx<W;gx+=16){c.beginPath();c.moveTo(gx,0);c.lineTo(gx,H);c.stroke()}
+  c.strokeStyle='#3cff9a';c.lineWidth=2;c.beginPath();
+  e.spar.forEach((v,i)=>{const x=i*2;i?c.lineTo(x,v):c.moveTo(x,v)});c.stroke();
+  c.fillStyle='#3cff9a';c.font='bold 12px sans-serif';c.fillText('♥ 72',86,14);
+  c.fillStyle='#5ad1ff';c.fillText('SpO₂ 98',4,14);
+  e.tex.needsUpdate=true;
+};
+JungleEngine.prototype._skyltMat=function(i){
+  const cache=this._skyltar||(this._skyltar=[]);
+  if(cache[i])return cache[i];
+  const a=SJUKHUS_AVD[i%SJUKHUS_AVD.length];
+  const cv=document.createElement('canvas');cv.width=512;cv.height=96;const c=cv.getContext('2d');
+  c.fillStyle='#f7fbfb';c.fillRect(0,0,512,96);
+  c.fillStyle=a.farg;c.fillRect(0,0,96,96);
+  c.fillStyle='#fff';c.font='bold 64px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(a.ikon,48,52);
+  c.fillStyle='#1d2b33';c.textAlign='left';c.font='800 46px sans-serif';c.fillText(a.sv,116,40);
+  c.fillStyle='#5a6b73';c.font='600 24px sans-serif';c.fillText(a.en+'  →',118,78);
+  c.fillStyle=a.farg;c.fillRect(96,88,416,8);
+  const tex=new THREE.CanvasTexture(cv);tex.encoding=THREE.sRGBEncoding;tex.anisotropy=4;
+  cache[i]=new THREE.MeshBasicMaterial({map:tex});
+  return cache[i];
+};
+JungleEngine.prototype._rontgenMat=function(){
+  if(this._rontgen)return this._rontgen;
+  const cv=document.createElement('canvas');cv.width=128;cv.height=160;const c=cv.getContext('2d');
+  const g=c.createRadialGradient(64,80,10,64,80,90);g.addColorStop(0,'#cfe9ff');g.addColorStop(1,'#6fa0c8');
+  c.fillStyle=g;c.fillRect(0,0,128,160);
+  c.fillStyle='#0c1a26';c.fillRect(14,14,100,132);
+  // Ett stiliserat bröstkorgsfoto: ryggrad och revben, ingen riktig bild.
+  c.strokeStyle='rgba(225,240,255,.85)';c.lineWidth=5;c.beginPath();c.moveTo(64,24);c.lineTo(64,136);c.stroke();
+  c.lineWidth=3;for(let i=0;i<6;i++){const y=38+i*15;c.beginPath();c.moveTo(64,y);c.quadraticCurveTo(30,y-4,24,y+12);c.stroke();c.beginPath();c.moveTo(64,y);c.quadraticCurveTo(98,y-4,104,y+12);c.stroke()}
+  const tex=new THREE.CanvasTexture(cv);tex.encoding=THREE.sRGBEncoding;
+  this._rontgen=new THREE.MeshBasicMaterial({map:tex});
+  return this._rontgen;
+};
+// Hinder i korridoren: rullstol, "halkrisk"-skylt, medicinvagn som rullar.
+JungleEngine.prototype._sjukhusHinder=function(typ){
+  const g=new THREE.Group();
+  const M=(c,r=.6,m=0)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});
+  const metall=M(0xb8c4c8,.35,.6),svart=M(0x22262a,.8),bla=M(0x2b6fb8,.6);
+  if(typ==='rullstol'){
+    for(const s of[-1,1]){
+      const hjul=new THREE.Mesh(new THREE.TorusGeometry(.32,.04,6,16),svart);hjul.rotation.y=Math.PI/2;hjul.position.set(s*.3,.34,0);g.add(hjul);
+      const nav=new THREE.Mesh(new THREE.CylinderGeometry(.04,.04,.06,6),metall);nav.rotation.z=Math.PI/2;nav.position.set(s*.3,.34,0);g.add(nav);
+      const fram=new THREE.Mesh(new THREE.CylinderGeometry(.07,.07,.04,8),svart);fram.rotation.z=Math.PI/2;fram.position.set(s*.22,.07,.36);g.add(fram);
+      const arm=new THREE.Mesh(new THREE.BoxGeometry(.04,.04,.42),metall);arm.position.set(s*.27,.62,.05);g.add(arm);
+    }
+    const sits=new THREE.Mesh(new THREE.BoxGeometry(.5,.06,.42),bla);sits.position.set(0,.45,.05);g.add(sits);
+    const rygg=new THREE.Mesh(new THREE.BoxGeometry(.5,.5,.05),bla);rygg.position.set(0,.72,-.17);rygg.rotation.x=-.12;g.add(rygg);
+    g.rotation.y=(Math.random()-.5)*.6;
+  }else if(typ==='skylt'){
+    const gul=M(0xffd21f,.5);
+    for(const s of[-1,1]){const p=new THREE.Mesh(new THREE.BoxGeometry(.42,.62,.03),gul);p.position.set(0,.3,s*.11);p.rotation.x=s*.2;g.add(p)}
+    const cv=document.createElement('canvas');cv.width=64;cv.height=64;const c=cv.getContext('2d');
+    c.fillStyle='#ffd21f';c.fillRect(0,0,64,64);c.fillStyle='#111';c.beginPath();c.moveTo(32,6);c.lineTo(58,54);c.lineTo(6,54);c.closePath();c.fill();
+    c.fillStyle='#ffd21f';c.beginPath();c.moveTo(32,16);c.lineTo(50,49);c.lineTo(14,49);c.closePath();c.fill();c.fillStyle='#111';c.font='bold 26px sans-serif';c.textAlign='center';c.fillText('!',32,46);
+    const t=new THREE.CanvasTexture(cv);t.encoding=THREE.sRGBEncoding;
+    const f=new THREE.Mesh(new THREE.PlaneGeometry(.3,.3),new THREE.MeshBasicMaterial({map:t}));f.position.set(0,.36,.14);f.rotation.x=-.2;g.add(f);
+  }else{ // medicinvagn
+    const vit=M(0xf2f5f5,.5),gron=M(0x3fb39a,.5);
+    const kropp=new THREE.Mesh(new THREE.BoxGeometry(.7,.62,.48),vit);kropp.position.y=.48;g.add(kropp);
+    for(let i=0;i<3;i++){const l=new THREE.Mesh(new THREE.BoxGeometry(.66,.14,.02),i%2?gron:M(0x6fc6e8,.5));l.position.set(0,.3+i*.17,.25);g.add(l)}
+    const topp=new THREE.Mesh(new THREE.BoxGeometry(.78,.04,.54),metall);topp.position.y=.81;g.add(topp);
+    for(const x of[-.3,.3])for(const z of[-.2,.2]){const h=new THREE.Mesh(new THREE.SphereGeometry(.06,6,5),svart);h.position.set(x,.07,z);g.add(h)}
+    const handtag=new THREE.Mesh(new THREE.CylinderGeometry(.015,.015,.6,5),metall);handtag.rotation.z=Math.PI/2;handtag.position.set(0,.74,-.3);g.add(handtag);
+  }
+  g.traverse(o=>{if(o.isMesh)o.castShadow=true});
+  return g;
+};
+JungleEngine.prototype._spawnSjukhus=function(startZ){
+  const M=(c,r=.7,m=0)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});
+  const add=(mesh,extra)=>{this.scene.add(mesh);this.scrollObjects.push(Object.assign({mesh,baseZ:mesh.position.z},extra||{}))};
+  const mesh=(geo,mat,x,y,z)=>{const m=new THREE.Mesh(geo,mat);m.position.set(x,y,z);m.castShadow=true;return m};
+  const GC=this._hGC||(this._hGC={
+    box:new THREE.BoxGeometry(1,1,1),cyl:new THREE.CylinderGeometry(1,1,1,10),sph:new THREE.SphereGeometry(1,8,6),
+    skap:M(0xdfe8ea,.5),skapD:M(0x9fb7bd,.4,.3),stol:M(0x3a9fd6,.6),stolB:M(0x8a96a0,.4,.5),kruka:M(0xe8e2d6,.8),lov:M(0x2f9a52,.7),
+    ram:M(0xc9d3d6,.4,.4),dorr:M(0xcfe3ea,.5),fonster:new THREE.MeshStandardMaterial({color:0x9fd4e8,transparent:true,opacity:.35,roughness:.05}),
+    aed:M(0x1aa05a,.5),hiss:M(0xa9b6bb,.3,.7),sprit:M(0xf5f7f8,.5),
+    ekg:new THREE.MeshBasicMaterial({map:this._ekgTextur()}),dropp:new THREE.MeshStandardMaterial({color:0xdff3ff,transparent:true,opacity:.7,roughness:.1})
+  });
+  const L=-1;  // vänster vägg (x≈-5.2) — där står skåp, monitorer och stolar
+  for(let z=startZ-3;z>startZ-this.CHUNK;z-=6){
+    const r=Math.random(),zz=z-Math.random()*2;
+    if(r<.22){ // väggskåp med två dörrar
+      add(mesh(GC.box,GC.skap,-4.95,1.7,zz),{});this.scrollObjects[this.scrollObjects.length-1].mesh.scale.set(.5,1.6,1.6);
+      const h=mesh(GC.box,GC.skapD,-4.68,1.7,zz);h.scale.set(.04,.3,.04);add(h);
+    }else if(r<.40){ // EKG-monitor på arm
+      const m=mesh(GC.box,GC.ekg,-5.18,2.6,zz);m.scale.set(.06,.6,.95);m.rotation.y=Math.PI/2;
+      // Bara framsidan (+x) ska visa kurvan: en tunn låda med skärmen som en plan yta framför.
+      m.material=GC.skapD;add(m);
+      const s=new THREE.Mesh(new THREE.PlaneGeometry(.88,.52),GC.ekg);s.position.set(-5.14,2.6,zz);s.rotation.y=Math.PI/2;add(s);
+    }else if(r<.56){ // väntrumsstolar
+      for(let i=0;i<3;i++){
+        const zs=zz+i*.75;
+        const sits=mesh(GC.box,GC.stol,-4.7,.48,zs);sits.scale.set(.55,.08,.6);add(sits);
+        const rygg=mesh(GC.box,GC.stol,-4.98,.82,zs);rygg.scale.set(.08,.6,.6);add(rygg);
+        const ben=mesh(GC.box,GC.stolB,-4.7,.22,zs);ben.scale.set(.06,.44,.06);add(ben);
+      }
+    }else if(r<.68){ // krukväxt
+      const k=mesh(GC.cyl,GC.kruka,-4.8,.3,zz);k.scale.set(.28,.6,.28);add(k);
+      for(let i=0;i<4;i++){const b=mesh(GC.sph,GC.lov,-4.8+(Math.random()-.5)*.3,.85+Math.random()*.5,zz+(Math.random()-.5)*.3);b.scale.setScalar(.22+Math.random()*.12);add(b)}
+    }else if(r<.80){ // röntgenljuslåda
+      const ram=mesh(GC.box,GC.ram,-5.2,2.3,zz);ram.scale.set(.06,1.1,.9);add(ram);
+      const bild=new THREE.Mesh(new THREE.PlaneGeometry(.8,1.0),this._rontgenMat());bild.position.set(-5.16,2.3,zz);bild.rotation.y=Math.PI/2;add(bild);
+    }else if(r<.88){ // hjärtstartare + handsprit
+      const a=mesh(GC.box,GC.aed,-5.16,1.5,zz);a.scale.set(.12,.45,.4);add(a);
+      const sp=mesh(GC.box,GC.sprit,-5.18,1.4,zz+1.1);sp.scale.set(.08,.3,.14);add(sp);
+    }else{ // droppställning parkerad vid väggen
+      const st=mesh(GC.cyl,GC.ram,-4.6,1.0,zz);st.scale.set(.025,2.0,.025);add(st);
+      const fot=mesh(GC.cyl,GC.ram,-4.6,.05,zz);fot.scale.set(.3,.04,.3);add(fot);
+      const pase=mesh(GC.box,GC.dropp,-4.52,1.85,zz);pase.scale.set(.16,.26,.06);add(pase);
+    }
+    // Glassidan: ibland en hiss vid bröstningen — nej, hissen står på vänster vägg längre fram.
+  }
+  // Hissdörrar (en per chunk) med våningsvisare.
+  {
+    const zz=startZ-20-Math.random()*25;
+    const d1=mesh(GC.box,GC.hiss,-5.2,1.6,zz-.45);d1.scale.set(.06,3.0,.9);add(d1);
+    const d2=mesh(GC.box,GC.hiss,-5.2,1.6,zz+.45);d2.scale.set(.06,3.0,.9);add(d2);
+    const ram=mesh(GC.box,GC.ram,-5.24,1.65,zz);ram.scale.set(.04,3.2,2.0);add(ram);
+    const vis=new THREE.Mesh(new THREE.PlaneGeometry(.5,.2),new THREE.MeshBasicMaterial({color:0xff7a2a}));vis.position.set(-5.14,3.45,zz);vis.rotation.y=Math.PI/2;add(vis);
+  }
+  // Hinder på banan: rullstol, halkskylt eller medicinvagn (rullar i sidled).
+  if(Math.random()<.7){
+    const typ=['rullstol','skylt','vagn'][Math.floor(Math.random()*3)];
+    const h=this._sjukhusHinder(typ);
+    const hz=startZ-12-Math.random()*(this.CHUNK-20);
+    const x0=(Math.random()-.5)*1.2;h.position.set(x0,0,hz);
+    this.scene.add(h);
+    const o={mesh:h,baseZ:hz,isSnake:true};
+    if(typ==='vagn'){o.upd=(ob,pz,t)=>{ob.mesh.position.x=x0+Math.sin(t*1.3+hz)*1.1}}
+    this.scrollObjects.push(o);
+  }
+  // Takljusen: positioner för ljuspoolen (inga glödkulor — lysrören syns i taket).
+  for(let z2=startZ-4;z2>startZ-this.CHUNK;z2-=10){
+    const fl=this._fackla(0xeaf6ff,.9,11,0,4.2,z2);
+    const fm=new THREE.Object3D();fm.position.copy(fl.position);
+    this.torches.push({mesh:fm,light:fl,baseY:4.2,baseZ:z2});
+    this.scrollObjects.push({mesh:fm,baseZ:z2});
+  }
+  if(startZ!==0)return;
+  // ---- Händelserna i slingan (läggs en gång, jämnt fördelade över 95 enheter) ----
+  // Svängdörrar: två par. Bladen slår upp när löparen närmar sig.
+  for(const zd of[-22,-70]){
+    const g=new THREE.Group();g.position.set(0,0,zd);
+    const ram=GC.ram;
+    for(const s of[-1,1]){const p=new THREE.Mesh(GC.box,ram);p.scale.set(.18,3.4,.25);p.position.set(s*2.35,1.7,0);g.add(p)}
+    const over=new THREE.Mesh(GC.box,ram);over.scale.set(4.9,.3,.25);over.position.set(0,3.5,0);g.add(over);
+    const skylt=new THREE.Mesh(new THREE.PlaneGeometry(1.4,.26),this._skyltMat(zd===-22?0:3));skylt.position.set(0,3.5,.14);g.add(skylt);
+    const blad=[];
+    for(const s of[-1,1]){
+      const piv=new THREE.Group();piv.position.set(s*2.25,0,0);
+      const b=new THREE.Mesh(GC.box,GC.dorr);b.scale.set(2.2,2.9,.07);b.position.set(-s*1.1,1.5,0);piv.add(b);
+      const f=new THREE.Mesh(new THREE.CircleGeometry(.28,16),GC.fonster);f.position.set(-s*1.1,2.15,.045);piv.add(f);
+      const sk=new THREE.Mesh(GC.box,GC.skapD);sk.scale.set(2.2,.25,.08);sk.position.set(-s*1.1,.3,0);piv.add(sk);
+      g.add(piv);blad.push({piv,s});
+    }
+    g.traverse(o=>{if(o.isMesh)o.castShadow=true});
+    this.scene.add(g);
+    let oppnat=false;
+    this.scrollObjects.push({mesh:g,baseZ:zd,dynamic:true,upd:(ob,pz)=>{
+      // Öppna mellan 14 och 6 enheter framför löparen; stäng igen bakom kameran.
+      const k=Math.max(0,Math.min(1,(pz+14)/8));const v=k*k*(3-2*k)*1.45;
+      for(const b of blad)b.piv.rotation.y=b.s*v;
+      if(k>.05&&!oppnat){oppnat=true;this._playSound('dorr')}
+      if(pz<-30)oppnat=false;
+    }});
+  }
+  // Avdelningsskyltar i taket — byter avdelning varje varv.
+  let nr=1;
+  for(const zs of[-6,-46]){
+    const s=new THREE.Mesh(GC.box,this._skyltMat(nr));s.scale.set(3.2,.6,.06);s.position.set(0,3.85,zs);
+    const hang=new THREE.Mesh(GC.box,GC.ram);hang.scale.set(.03,.5,.03);hang.position.set(0,.65/.6,0);
+    this.scene.add(s);
+    let sist=zs,i=nr;nr+=2;
+    this.scrollObjects.push({mesh:s,baseZ:zs,dynamic:true,upd:(ob,pz)=>{if(pz>sist+40){i=(i+3)%SJUKHUS_AVD.length;ob.mesh.material=this._skyltMat(i)}sist=pz}});
+  }
+  // Ett flimrande lysrör (alltid ett, så flimret syns men inte stör).
+  {
+    const f=new THREE.Mesh(GC.box,new THREE.MeshBasicMaterial({color:0xf2fbff}));f.scale.set(.52,.06,1.62);f.position.set(1.2,4.55,-37.5);
+    this.scene.add(f);
+    this.scrollObjects.push({mesh:f,baseZ:-37.5,dynamic:true,upd:(ob,pz,t)=>{
+      const p=Math.sin(t*23)+Math.sin(t*7.3)+Math.sin(t*1.1);
+      ob.mesh.material.color.setHex(p>1.2||(p<-.6&&p>-1.1)?0x3a4448:0xf2fbff);
+    }});
+  }
+};
+// Inget djurliv i korridoren — men två små pappersflygplan? Nej: lugnt. Dammet i luften räcker.
+JungleEngine.prototype._animalsSjukhus=function(){};
+// Natthimlen genom glasväggen: stadens siluett, en EKG-linje som löper som en
+// neonskylt över himlen, ambulansens blåljus nere vid infarten.
+JungleEngine.prototype._bgSjukhus=function(ctx,w,h,hz,u,t,els){
+  const TAU=Math.PI*2;
+  // Stjärnor
+  for(let i=0;i<30;i++){const e=els[i%els.length];const x=((i*97)%w),y=((i*53)%Math.floor(hz*.7));ctx.fillStyle='rgba(255,255,255,'+(.25+.25*Math.sin(t*1.3+i)).toFixed(2)+')';ctx.fillRect(x,y,1.5*u,1.5*u)}
+  // Måne
+  ctx.fillStyle='rgba(240,244,255,.9)';ctx.beginPath();ctx.arc(w*.22,hz*.22,13*u,0,TAU);ctx.fill();
+  // Stad
+  for(let i=0;i<10;i++){const e=els[i%els.length];const bw=w/10*.9,bh=hz*(.18+e.s*.18),x=i*w/10;
+    ctx.fillStyle='rgba(18,28,48,1)';ctx.fillRect(x,hz-bh,bw,bh+2);
+    ctx.fillStyle='rgba(255,220,140,.7)';for(let k=0;k<6;k++)if(Math.sin(i*3.1+k*1.7+t*.4)>.3)ctx.fillRect(x+bw*(.15+(k%2)*.45),hz-bh+bh*(.15+Math.floor(k/2)*.25),bw*.18,2*u)}
+  // EKG-linjen över himlen
+  ctx.save();ctx.strokeStyle='rgba(70,255,170,.75)';ctx.lineWidth=2.2*u;ctx.shadowColor='#3cff9a';ctx.shadowBlur=8*u;ctx.beginPath();
+  const yb=hz*.45,per=w*.5,off=(t*w*.18)%per;
+  for(let x=0;x<=w;x+=2){const f=((x+off)%per)/per;let y=yb;
+    if(f>.40&&f<.43)y-=6*u;else if(f>.46&&f<.48)y+=6*u;else if(f>.48&&f<.52)y-=34*u*(1-Math.abs(f-.5)/.02);else if(f>.52&&f<.55)y+=10*u;else if(f>.62&&f<.70)y-=7*u*Math.sin((f-.62)/.08*Math.PI);
+    x?ctx.lineTo(x,y):ctx.moveTo(x,y)}
+  ctx.stroke();ctx.restore();
+  // Ambulansens blåljus vid horisonten
+  const b=(Math.sin(t*9)>0);
+  ctx.fillStyle=b?'rgba(60,140,255,.9)':'rgba(60,140,255,.15)';ctx.beginPath();ctx.arc(w*.7,hz-6*u,3*u,0,TAU);ctx.fill();
+  ctx.fillStyle=!b?'rgba(60,140,255,.9)':'rgba(60,140,255,.15)';ctx.beginPath();ctx.arc(w*.7+7*u,hz-6*u,3*u,0,TAU);ctx.fill();
+  if(b){const gl=ctx.createRadialGradient(w*.7,hz-6*u,0,w*.7,hz-6*u,30*u);gl.addColorStop(0,'rgba(60,140,255,.35)');gl.addColorStop(1,'rgba(60,140,255,0)');ctx.fillStyle=gl;ctx.fillRect(w*.7-30*u,hz-36*u,60*u,60*u)}
+};
+// JAGAREN: den skenande sängen och Code Blue-teamet.
+JungleEngine.prototype._buildBedEnemy=function(){
+  const g=new THREE.Group();
+  const M=(c,r=.55,m=0,e)=>new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:r,metalness:m},e||{}));
+  const metall=M(0xc4ced2,.3,.7),vit=M(0xf6f8f8,.6),filt=M(0x5fb8d8,.75),kudde=M(0xffffff,.8),svart=M(0x1d2226,.7),gron=M(0x3fb39a,.6);
+  const box=(w,h,d,m,x,y,z,p=g)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.position.set(x,y,z);p.add(o);return o};
+  const kropp=new THREE.Group();g.add(kropp);
+  // Säng: ram, madrass, filt, gavlar, grindar.
+  box(1.5,.14,2.6,metall,0,.62,0,kropp);
+  box(1.4,.22,2.5,vit,0,.8,0,kropp);
+  box(1.42,.12,1.7,filt,0,.95,.35,kropp);
+  const kud=box(1.0,.2,.5,kudde,0,1.0,-.9,kropp);
+  const gavel=box(1.5,.9,.08,metall,0,1.1,-1.32,kropp);
+  box(1.5,.6,.08,metall,0,.95,1.32,kropp);
+  for(const s of[-1,1]){box(.05,.3,1.6,metall,s*.75,1.05,0,kropp);box(.05,.05,1.6,metall,s*.75,1.22,0,kropp)}
+  // Blåljusen "Code Blue" på gaveln.
+  const lampa=(x,c)=>{const l=new THREE.Mesh(new THREE.SphereGeometry(.13,10,8),new THREE.MeshBasicMaterial({color:c}));l.position.set(x,1.66,-1.32);kropp.add(l);return l};
+  const lamA=lampa(-.45,0x3a7bff),lamB=lampa(.45,0x3a7bff);
+  // En liten skylt: CODE BLUE
+  const cv=document.createElement('canvas');cv.width=256;cv.height=64;const c=cv.getContext('2d');
+  c.fillStyle='#1d4fd8';c.fillRect(0,0,256,64);c.fillStyle='#fff';c.font='900 40px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText('CODE BLUE',128,34);
+  const tx=new THREE.CanvasTexture(cv);tx.encoding=THREE.sRGBEncoding;
+  const sk=new THREE.Mesh(new THREE.PlaneGeometry(.9,.22),new THREE.MeshBasicMaterial({map:tx}));sk.position.set(0,1.3,-1.27);kropp.add(sk);
+  // Monitor på stång och droppåse som gungar.
+  box(.05,1.1,.05,metall,.65,1.6,-1.1,kropp);
+  const mon=box(.5,.36,.08,svart,.65,2.15,-1.05,kropp);
+  const skarm=new THREE.Mesh(new THREE.PlaneGeometry(.42,.28),new THREE.MeshBasicMaterial({map:this._ekgTextur()}));skarm.position.set(.65,2.15,-1.0);kropp.add(skarm);
+  box(.04,1.4,.04,metall,-.7,1.8,-1.15,kropp);
+  const dropp=new THREE.Group();dropp.position.set(-.7,2.45,-1.1);kropp.add(dropp);
+  box(.18,.26,.06,new THREE.MeshStandardMaterial({color:0xdff3ff,transparent:true,opacity:.75,roughness:.1}),0,-.18,0,dropp);
+  // Hjul som snurrar.
+  const hjul=[];
+  for(const x of[-.62,.62])for(const z of[-1.1,1.1]){const hw=new THREE.Mesh(new THREE.CylinderGeometry(.13,.13,.08,10),svart);hw.rotation.z=Math.PI/2;hw.position.set(x,.14,z);g.add(hw);hjul.push(hw);box(.04,.36,.04,metall,x,.4,z)}
+  // Code Blue-teamet: två bärare i blå arbetskläder, munskydd och mössa.
+  const barare=[];
+  for(const s of[-1,1]){
+    const p=new THREE.Group();p.position.set(s*.55,0,-1.75);g.add(p);
+    const scrubs=M(s<0?0x2f6fd0:0x2aa6b8,.8),hud=M(s<0?0xf1c9a5:0x8d5a3b,.7),mossa=M(s<0?0x2f6fd0:0x1d8c9a,.8);
+    box(.42,.5,.26,scrubs,0,1.12,0,p);
+    const hv=new THREE.Mesh(new THREE.SphereGeometry(.17,10,8),hud);hv.position.set(0,1.55,0);p.add(hv);
+    const mo=new THREE.Mesh(new THREE.SphereGeometry(.175,10,8,0,Math.PI*2,0,Math.PI*.45),mossa);mo.position.set(0,1.58,0);p.add(mo);
+    box(.22,.1,.04,M(0xdfe9ef,.9),0,1.5,.16,p);   // munskydd
+    for(const e of[-1,1]){const o=new THREE.Mesh(new THREE.SphereGeometry(.025,6,5),svart);o.position.set(e*.06,1.6,.155);p.add(o)}
+    const ben=[],arm=[];
+    for(const e of[-1,1]){
+      const b=new THREE.Group();b.position.set(e*.11,.88,0);p.add(b);box(.15,.82,.17,scrubs,0,-.41,0,b);box(.17,.08,.24,M(0xf2f2f2,.6),0,-.82,.03,b);ben.push(b);
+      const a=new THREE.Group();a.position.set(e*.27,1.32,0);p.add(a);box(.11,.48,.12,scrubs,0,-.2,.12,a);a.rotation.x=-1.0;arm.push(a);
+    }
+    barare.push({p,ben,arm});
+  }
+  g.traverse(o=>{if(o.isMesh)o.castShadow=true});
+  // Egna ljus: blåljuset och ett varmt nyckelljus framifrån så teamet syns.
+  const bl=new THREE.PointLight(0x3a7bff,2.2,9);bl.position.set(0,2,-1);g.add(bl);
+  const key=new THREE.PointLight(0xfff1dd,1.6,14,2);key.position.set(1.4,3.4,3.5);g.add(key);
+  g.scale.setScalar(1.25);
+  // Sängens fotände (gaveln med skylten) ska peka mot löparen: vänd hela gruppen.
+  const ytter=new THREE.Group();g.rotation.y=Math.PI;ytter.add(g);
+  this.enemyParts={bed:{kropp,hjul,lamA,lamB,bl,dropp,barare,kud}};
+  return ytter;
+};
+JungleEngine.prototype._animSjukhusFiende=function(t,dt,df){
+  const p=this.enemyParts&&this.enemyParts.bed;if(!p)return;
+  const e=this.enemy;
+  e.position.y=Math.abs(Math.sin(t*9))*.04;
+  e.rotation.y=Math.sin(t*1.1)*.12+Math.sin(t*2.7)*.04;      // sängen vinglar
+  e.position.x=Math.sin(t*.8)*.5;
+  p.kropp.rotation.z=Math.sin(t*5.5)*.025;
+  for(const h of p.hjul)h.rotation.x-=dt*(8+df*10);
+  const blink=Math.sin(t*(10+df*8))>0;
+  p.lamA.material.color.setHex(blink?0x7fb0ff:0x10204a);p.lamB.material.color.setHex(!blink?0x7fb0ff:0x10204a);
+  p.bl.intensity=1.2+(blink?1.8:.4)+df*1.5;
+  p.dropp.rotation.z=Math.sin(t*3.2)*.35;p.dropp.rotation.x=Math.sin(t*2.1)*.2;
+  p.kud.position.y=1.0+Math.abs(Math.sin(t*9))*.05;
+  const fas=t*(10+df*4);
+  p.barare.forEach((b,i)=>{
+    const ph=fas+i*Math.PI;
+    b.ben[0].rotation.x=Math.sin(ph)*.8;b.ben[1].rotation.x=-Math.sin(ph)*.8;
+    b.p.position.y=Math.abs(Math.sin(ph))*.06;
+    b.arm[0].rotation.x=-1.05+Math.sin(ph*2)*.05;b.arm[1].rotation.x=-1.05-Math.sin(ph*2)*.05;
+  });
+  this._ekgRita(t);
+};

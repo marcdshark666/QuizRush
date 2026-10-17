@@ -13,3 +13,14 @@ RAPPORT.md
 *.bak-plus
 qr-prov.html
 .deploy-backoff.json
+
+# Nattkörningen 2026-10-16: logg, mätdata, skärmbilder och provskript publiceras inte.
+NATTLOGG.md
+natt
+skarmbilder
+bench.json
+soak.json
+.tmp-*
+README.md
+FABLE-GRANSKNING.md
+.gitattributes

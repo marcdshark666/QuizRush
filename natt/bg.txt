@@ -1,0 +1,137 @@
+  _initCanvasBG(wc){
+    // Duken får skärmens proportioner (natt 2026-10-16). Förut var den alltid
+    // 512×256 och sträcktes till ett stående mobilformat: solen blev en lodrät
+    // ellips och ljusstrålarna mörka pelare. Allt i _bgDraw ritas nu relativt
+    // dukens bredd/höjd och horisonten.
+    const cv=document.createElement('canvas');
+    this._bgCv=cv;this._bgCtx=cv.getContext('2d');
+    this._bgStorlek();
+    // Persistent drifting elements (fish/clouds/birds/embers/snow) — i andelar 0..1
+    const els=[];
+    for(let i=0;i<14;i++)els.push({x:Math.random(),y:.08+Math.random()*.7,s:.5+Math.random(),v:.016+Math.random()*.04,ph:Math.random()*6.28});
+    this._bgEls=els;
+    const tex=new THREE.CanvasTexture(cv);
+    tex.encoding=THREE.sRGBEncoding;
+    this._bgTex=tex;this.scene.background=tex;
+    this._bgDraw(0);tex.needsUpdate=true;
+  }
+  _bgStorlek(){
+    const cv=this._bgCv;if(!cv)return;
+    const a=Math.max(.3,Math.min(3,(window.innerWidth||1)/(window.innerHeight||1)));
+    // Liten duk räcker: himlen är mjuk och dimman ligger framför. Stående: 360 bred.
+    const W=a>=1?512:360,H=Math.round(Math.min(900,W/a));
+    if(cv.width!==W||cv.height!==H){
+      cv.width=W;cv.height=H;
+      if(this._bgTex){this._bgTex.dispose();const t=new THREE.CanvasTexture(cv);t.encoding=THREE.sRGBEncoding;this._bgTex=t;if(!this._bgVideo)this.scene.background=t;this._bgDraw(this.clock?this.clock.getElapsedTime():0)}
+    }
+  }
+  _bgDraw(t){
+    const ctx=this._bgCtx,cv=this._bgCv,id=this.worldId,els=this._bgEls,wc=this._bgWc;
+    if(!ctx||!wc||!cv)return;
+    const w=cv.width,h=cv.height,portrait=h>w;
+    const hz=h*(portrait?.5:.6);        // horisonten: där banan försvinner i dimman
+    const u=Math.min(w,h)/256;          // skalenhet: storlekar ritade för 256 px
+    // Sky gradient from world palette
+    const top='#'+new THREE.Color(wc.bgColor).getHexString();
+    const bot='#'+new THREE.Color(wc.fogColor).getHexString();
+    const gr=ctx.createLinearGradient(0,0,0,h);gr.addColorStop(0,top);gr.addColorStop(Math.min(1,hz/h+.08),bot);gr.addColorStop(1,bot);
+    ctx.fillStyle=gr;ctx.fillRect(0,0,w,h);
+    const TAU=Math.PI*2;
+    if(id==='hospital'){this._bgSjukhus(ctx,w,h,hz,u,t,els);return}
+    if(id==='underwater'||id==='ocean'){
+      // God rays from the surface — ljusare än vattnet, smala upptill
+      ctx.save();ctx.globalCompositeOperation='lighter';
+      for(let i=0;i<4;i++){const x=w*(.12+i*.25)+Math.sin(t*.3+i)*w*.035;
+        const g2=ctx.createLinearGradient(0,0,0,hz);g2.addColorStop(0,id==='ocean'?'rgba(60,110,220,.16)':'rgba(150,215,255,.16)');g2.addColorStop(1,'rgba(0,0,0,0)');
+        ctx.fillStyle=g2;ctx.beginPath();ctx.moveTo(x-w*.025,0);ctx.lineTo(x+w*.025,0);ctx.lineTo(x+w*.1,hz);ctx.lineTo(x-w*.1,hz);ctx.fill()}
+      ctx.restore();
+      // Schools of fish swimming across (silhuetter, små)
+      els.forEach((e,i)=>{
+        const dir=i%2?1:-1;
+        const x=(((e.x+dir*t*e.v)%1.15+1.15)%1.15-.07)*w;
+        const y=e.y*hz*.95+Math.sin(t*1.4+e.ph)*4*u;
+        ctx.save();ctx.translate(x,y);ctx.scale(dir*e.s*u*.6,e.s*u*.6);
+        ctx.fillStyle=id==='ocean'?(i%3?'rgba(10,30,60,.7)':'rgba(90,140,200,.45)'):(i%3?'rgba(20,60,90,.7)':'rgba(190,225,240,.55)');
+        ctx.beginPath();ctx.ellipse(0,0,11,4.5,0,0,TAU);ctx.fill();
+        ctx.beginPath();ctx.moveTo(-9,0);ctx.lineTo(-16,-5);ctx.lineTo(-16,5);ctx.fill();
+        ctx.restore();
+      });
+      // Rising bubbles
+      for(let i=0;i<12;i++){
+        const bx=((i*53)%97)/97*w+Math.sin(t+i)*6*u,by=h-((t*22*u+i*37*u)%(h+20));
+        ctx.fillStyle='rgba(220,240,255,.3)';ctx.beginPath();ctx.arc(bx,by,(1.2+(i%3))*u,0,TAU);ctx.fill();
+      }
+    }else if(id==='city'){
+      // Måne + skyline i två lager med blinkande fönster
+      ctx.fillStyle='rgba(235,235,255,.85)';ctx.beginPath();ctx.arc(w*.78,hz*.28,14*u,0,TAU);ctx.fill();
+      ctx.fillStyle=top;ctx.beginPath();ctx.arc(w*.78+6*u,hz*.28-4*u,12*u,0,TAU);ctx.fill();
+      for(let lag=0;lag<2;lag++){
+        const n=lag?11:8;
+        for(let i=0;i<n;i++){
+          const e=els[(i+lag*5)%els.length];
+          const bw=w/n*(.7+(i%3)*.15),bh=hz*(lag?.28:.42)*(.5+e.s*.5),x=(i/n)*w+(lag?w/n*.4:0);
+          ctx.fillStyle=lag?'rgba(16,18,36,1)':'rgba(30,30,58,.9)';ctx.fillRect(x,hz-bh,bw,bh+2);
+          if(lag){ctx.fillStyle='rgba(255,214,120,.85)';
+            for(let wn=0;wn<8;wn++){if(Math.sin(t*.6+e.ph+wn*2.1+i)>.15)ctx.fillRect(x+bw*(.18+(wn%2)*.42),hz-bh+bh*(.1+Math.floor(wn/2)*.2),bw*.16,2.5*u)}}
+        }
+      }
+    }else if(id==='arctic'){
+      // Aurora borealis bands
+      for(let b=0;b<3;b++){
+        ctx.save();ctx.globalAlpha=.2;ctx.strokeStyle=b?'#7dffb0':'#c58cff';ctx.lineWidth=(16-b*4)*u;
+        ctx.beginPath();for(let x=0;x<=w;x+=8*u)ctx.lineTo(x,hz*(.2+b*.09)+Math.sin(x/u*.02+t*(.5+b*.2))*14*u);
+        ctx.stroke();ctx.restore();
+      }
+      // Fjäll vid horisonten
+      ctx.fillStyle='rgba(150,180,215,.6)';ctx.beginPath();ctx.moveTo(0,hz);
+      for(let i=0;i<=8;i++)ctx.lineTo(i/8*w,hz-(i%2?hz*.16:hz*.05)*(1+Math.sin(i*1.7)*.3));ctx.lineTo(w,hz);ctx.fill();
+      // Falling snow
+      els.forEach(e=>{
+        const y=((e.y+t*e.v)%1)*h,x=((e.x*w+Math.sin(t+e.ph)*10*u)%w+w)%w;
+        ctx.fillStyle='rgba(255,255,255,.85)';ctx.beginPath();ctx.arc(x,y,e.s*1.6*u,0,TAU);ctx.fill();
+      });
+    }else if(id==='dragon'){
+      // Volcano silhouette + pulsing crater + rising embers
+      const glo=ctx.createRadialGradient(w*.63,hz*.42,0,w*.63,hz*.42,w*.3);glo.addColorStop(0,'rgba(255,90,20,'+(.45+Math.sin(t*2)*.15).toFixed(2)+')');glo.addColorStop(1,'rgba(255,40,0,0)');
+      ctx.fillStyle=glo;ctx.fillRect(0,0,w,hz);
+      ctx.fillStyle='rgba(20,6,4,.97)';ctx.beginPath();ctx.moveTo(0,hz);
+      ctx.lineTo(w*.27,hz*.62);ctx.lineTo(w*.39,hz*.74);ctx.lineTo(w*.56,hz*.42);ctx.lineTo(w*.7,hz*.42);ctx.lineTo(w*.82,hz*.72);ctx.lineTo(w,hz*.8);ctx.lineTo(w,hz);ctx.fill();
+      ctx.fillStyle='rgba(255,90,20,'+(.6+Math.sin(t*2)*.2).toFixed(2)+')';ctx.beginPath();ctx.ellipse(w*.63,hz*.43,w*.07,3*u,0,0,TAU);ctx.fill();
+      els.forEach((e,i)=>{
+        const y=h-((t*e.v*1.2+e.ph*.15)%1.05)*h,x=((e.x*w+Math.sin(t*2+e.ph)*8*u)%w+w)%w;
+        ctx.fillStyle='rgba(255,'+(100+(i%3)*40)+',30,.8)';ctx.beginPath();ctx.arc(x,y,e.s*1.4*u,0,TAU);ctx.fill();
+      });
+    }else if(id==='snakepit'){
+      // Desert dunes + shimmering sun + circling vultures
+      ctx.fillStyle='rgba(255,200,90,'+(.55+Math.sin(t*3)*.08).toFixed(2)+')';
+      ctx.beginPath();ctx.arc(w*.75,hz*.3,22*u,0,TAU);ctx.fill();
+      ctx.fillStyle='rgba(120,70,30,.6)';ctx.beginPath();ctx.moveTo(0,hz+4);
+      for(let x=0;x<=w;x+=16*u)ctx.lineTo(x,hz-10*u+Math.sin(x/u*.02)*9*u);
+      ctx.lineTo(w,hz+4);ctx.fill();
+      els.forEach((e,i)=>{
+        if(i<4){const x=((e.x+t*e.v*.5)%1)*w;
+          ctx.strokeStyle='rgba(60,30,15,.6)';ctx.lineWidth=1.4*u;
+          ctx.beginPath();ctx.arc(x,hz*(.25+i*.06),7*u,3.4,6.0);ctx.stroke()}
+      });
+    }else{
+      // Jungle/default: sun, drifting clouds, flapping birds, tree line
+      ctx.fillStyle='rgba(255,250,220,.9)';ctx.beginPath();ctx.arc(w*.82,hz*.24,22*u,0,TAU);ctx.fill();
+      els.forEach((e,i)=>{
+        if(i<8){
+          const x=((e.x+t*e.v*.4)%1.3-.15)*w,y=hz*(.12+e.ph*.05);
+          ctx.fillStyle='rgba(255,255,255,.75)';
+          ctx.beginPath();ctx.ellipse(x,y,26*e.s*u,9*e.s*u,0,0,TAU);
+          ctx.ellipse(x+18*e.s*u,y+3*u,18*e.s*u,7*e.s*u,0,0,TAU);ctx.fill();
+        }else{
+          const x=((e.x+t*e.v)%1.1-.05)*w,y=hz*.3+Math.sin(t*2+e.ph)*8*u+(i-8)*10*u;
+          const f=Math.sin(t*6+e.ph)*3*u;
+          ctx.strokeStyle='rgba(30,40,30,.7)';ctx.lineWidth=1.6*u;
+          ctx.beginPath();ctx.moveTo(x-6*u,y-f);ctx.quadraticCurveTo(x,y+2*u,x,y);
+          ctx.quadraticCurveTo(x,y+2*u,x+6*u,y-f);ctx.stroke();
+        }
+      });
+      ctx.fillStyle='rgba(30,80,35,.6)';ctx.beginPath();ctx.moveTo(0,hz+6);
+      for(let x=0;x<=w;x+=12*u)ctx.lineTo(x,hz-14*u+Math.sin(x/u*.05+1)*10*u);
+      ctx.lineTo(w,hz+6);ctx.fill();
+    }
+  }

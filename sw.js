@@ -12,7 +12,7 @@
  * Höj CACHE när något av det som ligger i SKAL byts ut — gamla cachar städas
  * bort vid activate.
  */
-const CACHE = 'quizrush-v2';
+const CACHE = 'quizrush-v3';
 const SKAL = [
   './',
   './index.html',

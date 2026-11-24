@@ -3189,9 +3189,18 @@ class JungleEngine{
           coral.position.set(s*(3+Math.random()*2.5),coral.scale.y*.5+.5,z+Math.random()*4);
           this.scene.add(coral);this.scrollObjects.push({mesh:coral,baseZ:coral.position.z});
           // bubble
-          const bub=new THREE.Mesh(new THREE.SphereGeometry(.05+Math.random()*.06,5,4),new THREE.MeshBasicMaterial({color:0x80e0ff,transparent:true,opacity:.5}));
-          bub.position.set(s*(2+Math.random()*3),1+Math.random()*3,z+Math.random()*4);
-          this.scene.add(bub);self.scrollObjects.push({mesh:bub,baseZ:bub.position.z,isBubble:true,bubPhase:Math.random()*Math.PI*2});
+          // Bubblorna på var sida om gången delar material och bakas ihop parvis (2026-11-24): 60 ritanrop
+          // blev 30. De steg redan i samma takt. Paret hålls kort i djupled (4 enheter) så att inget
+          // försvinner framför spelaren när gruppen flyttas till bortre änden av banan.
+          if(!this._ubMat)this._ubMat=new THREE.MeshBasicMaterial({color:0x80e0ff,transparent:true,opacity:.5});
+          if(!this._ubGrp||this._ubGrpZ!==z){
+            const grp=new THREE.Group();grp.position.set(0,1,z);this._ubGrp=grp;this._ubGrpZ=z;
+            this.scene.add(grp);self.scrollObjects.push({mesh:grp,baseZ:grp.position.z,isBubble:true});
+            Promise.resolve().then(()=>{try{if(grp.parent)self._mergeFigure(grp)}catch(e){}});
+          }
+          const bub=new THREE.Mesh(new THREE.SphereGeometry(.05+Math.random()*.06,5,4),this._ubMat);
+          bub.position.set(s*(2+Math.random()*3),Math.random()*3,Math.random()*4);
+          this._ubGrp.add(bub);
         }
         // Seaweed
         for(let j=0;j<2;j++){
@@ -3394,16 +3403,28 @@ class JungleEngine{
           const jg=new THREE.Group();
           const bell=new THREE.Mesh(new THREE.SphereGeometry(.22,8,6),new THREE.MeshStandardMaterial({color:0x8844ff,emissive:0x4422aa,emissiveIntensity:.8,transparent:true,opacity:.75}));
           bell.scale.set(1,.65,1);jg.add(bell);
-          for(let t2=0;t2<6;t2++){const tent=new THREE.Mesh(new THREE.CylinderGeometry(.008,.004,.5+Math.random()*.3,3),new THREE.MeshBasicMaterial({color:0xaa88ff,transparent:true,opacity:.55}));tent.position.set(Math.cos(t2/6*Math.PI*2)*.12,-.35,Math.sin(t2/6*Math.PI*2)*.12);jg.add(tent)}
+          // Ett delat material för alla tentakler (2026-11-24): med ett eget material per tentakel
+          // kunde _mergeFigure aldrig slå ihop dem — 84 ritanrop i djuphavet för hårtunna streck.
+          if(!this._tentMat)this._tentMat=new THREE.MeshBasicMaterial({color:0xaa88ff,transparent:true,opacity:.55});
+          for(let t2=0;t2<6;t2++){const tent=new THREE.Mesh(new THREE.CylinderGeometry(.008,.004,.5+Math.random()*.3,3),this._tentMat);tent.position.set(Math.cos(t2/6*Math.PI*2)*.12,-.35,Math.sin(t2/6*Math.PI*2)*.12);jg.add(tent)}
           jg.position.set((Math.random()-.5)*5,1.5+Math.random()*2.5,z+Math.random()*5);
           this._mergeFigure(jg);   // klocka + sex tentakler: från sju anrop till två (natt 2026-10-16)
           this.scene.add(jg);this.scrollObjects.push({mesh:jg,baseZ:jg.position.z,isBubble:true});
         }
         // Bubbles rising
-        for(let b=0;b<2;b++){
-          const bub=new THREE.Mesh(new THREE.SphereGeometry(.04+Math.random()*.05,5,4),new THREE.MeshBasicMaterial({color:0x4488ff,transparent:true,opacity:.4}));
-          bub.position.set((Math.random()-.5)*8,Math.random()*.5,z+Math.random()*5);
-          this.scene.add(bub);this.scrollObjects.push({mesh:bub,baseZ:bub.position.z,isBubble:true});
+        // De två bubblorna i ett segment delar material och bakas ihop (2026-11-24): ett ritanrop
+        // i stället för två. De stiger ändå i samma takt, så ingenting syns av sammanslagningen.
+        if(!this._bubMat)this._bubMat=new THREE.MeshBasicMaterial({color:0x4488ff,transparent:true,opacity:.4});
+        {
+          const bg=new THREE.Group();
+          for(let b=0;b<2;b++){
+            const bub=new THREE.Mesh(new THREE.SphereGeometry(.04+Math.random()*.05,5,4),this._bubMat);
+            bub.position.set((Math.random()-.5)*8,Math.random()*.5,Math.random()*5);
+            bg.add(bub);
+          }
+          bg.position.set(0,0,z);
+          this._mergeFigure(bg);
+          this.scene.add(bg);this.scrollObjects.push({mesh:bg,baseZ:bg.position.z,isBubble:true});
         }
       }
       // Deep ocean light shafts

@@ -98,6 +98,27 @@ const q = require('../quizcli.js');
     await c.ga(`${q.bas(server)}/index.html?lang=en&url=${encodeURIComponent('https://sv.wikipedia.org/wiki/Hjärta')}`);
     await q.sov(2000);
     ok('Delad länk hamnar i länkfältet', await ev("/wikipedia/.test(document.getElementById('url-input').value)"));
+    // --- Word och PowerPoint
+    const las = (fil) => ev(`(async()=>{try{const b=await (await fetch('natt/${fil}')).blob();return await extractOffice(new File([b],'${fil}'))}catch(e){return 'FEL '+e.message}})()`);
+    const dx = await las('prov.docx');
+    ok('Word-filen läses stycke för stycke', dx === 'Quiz Rush Word-prov fungerar.\nHjärtat har fyra hålrum & två kammare.\nDelad rad.', JSON.stringify(dx).slice(0, 120));
+    const px = await las('prov.pptx');
+    ok('PowerPoint: bilderna i nummerordning med anteckningar', /^Bild ett: Quiz Rush PowerPoint-prov\.\nTalarens anteckning till bild ett\.\n\nBild två: lungorna\.\n\nBild tio: sist\./.test(px || ''), JSON.stringify(px).slice(0, 160));
+    ok('En PDF nekas som Office-fil med begripligt fel', /^FEL /.test(await las('prov.pdf')), String(await las('prov.pdf')).slice(0, 80));
+    // --- delningslänk och blanda alla
+    const lank = await ev("(async()=>{const p=QRPro.bibLas().find(x=>x.titel==='Importerat');return await QRPro.lankFor(p)})()");
+    ok('Delningslänken byggs', /#q=[A-Za-z0-9_-]{20,}$/.test(lank || ''), String(lank).length + ' tecken');
+    await ev("(()=>{const b=QRPro.bibLas().filter(x=>x.titel!=='Importerat');localStorage.setItem('quizrush_bibliotek',JSON.stringify(b))})()");
+    await ev(`location.hash=${JSON.stringify(String(lank).slice(String(lank).indexOf('#')))}`); await q.sov(900);
+    ok('Länken lägger quizet i biblioteket', await ev("(()=>{const p=QRPro.bibLas().find(x=>x.titel==='Importerat');return !!p&&p.fragor[0].question==='Ny fråga?'&&p.fragor[0].options[1]==='nej'&&p.fragor[0].correct===1})()"));
+    ok('Adressen städas efter länken', await ev("location.hash===''"));
+    await ev("location.hash='#q='+'A'.repeat(40)"); await q.sov(700);
+    ok('En trasig länk ger ett besked, inget fel', await ev("!!document.querySelector('.qr-toast')"));
+    ok('Val av frågor per runda i biblioteket', await ev("(()=>{const k=[...document.querySelectorAll('.qr-bib-val button')].find(b=>b.textContent==='25');k.click();return selectedQCount===25&&[...document.querySelectorAll('.qr-bib-val button')].find(b=>b.textContent==='25').getAttribute('aria-pressed')==='true'})()"));
+    await ev("document.querySelector('.qr-bib-val .mix').click()"); await q.sov(800);
+    ok('«Blanda alla» tar frågor ur flera quiz', await ev("(()=>{const n=curGame.qs.length;const alla=new Set();for(const p of QRPro.bibLas())for(const x of p.fragor)alla.add(x.question);return n===Math.min(25,alla.size)&&n>3})()"), await ev("curGame.qs.length"));
+    await ev("curGame.cleanup();showScreen('upload');setQCount(10)");
+    ok('Språkknappen överst byter språk', await ev("(()=>{const k=document.getElementById('qr-sprak-topp');const f=QRSprak.nu();k.click();const e=QRSprak.nu();k.click();return f!==e&&QRSprak.nu()===f})()"));
     ok('Inga konsolfel', c.fel.length === 0, c.fel.slice(0, 3).join(' | '));
   } catch (e) { ok('Provet kraschade', false, e.message); }
   finally { await c.stang(); q.stoppa(server); }

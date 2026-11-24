@@ -43,7 +43,8 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 
 /* ===== SHARED ===== */
 .app-header{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;z-index:10}
-#upload-screen .app-header{justify-content:flex-start}
+#upload-screen .app-header{justify-content:space-between}
+.qr-sprak-topp{min-width:64px;min-height:40px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:var(--bg-card);color:var(--text);font-weight:800;font-size:12px;letter-spacing:1px;cursor:pointer}
 .app-logo{display:flex;align-items:center;gap:10px}
 .logo-icon{width:36px;height:36px;background:linear-gradient(135deg,var(--relic-glow),var(--relic));border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 4px 20px rgba(253,144,0,0.3)}
 .logo-text{font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;font-weight:800;letter-spacing:1px;background:linear-gradient(135deg,var(--relic-glow),#ffcc00);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
@@ -585,6 +586,11 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .qr-ovaknapp{width:100%;min-height:52px;margin:0 0 14px;border:0;border-radius:999px;background:linear-gradient(135deg,#12b8d6,#26e6ff);color:#04313a;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:15px;letter-spacing:1px;cursor:pointer;box-shadow:0 8px 26px rgba(38,230,255,.25)}
 .qr-bib h3{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .qr-bib h3 small{font-size:11px;font-weight:700;color:var(--text-dim);letter-spacing:1px}
+.qr-bib-val{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px}
+.qr-bib-val span{font-size:12px;font-weight:700;color:var(--text-dim);margin-right:2px}
+.qr-bib-val button{min-width:44px;min-height:36px;padding:0 10px;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:transparent;color:var(--text-dim);font-size:13px;font-weight:800;cursor:pointer}
+.qr-bib-val button[aria-pressed=true]{border-color:var(--relic-glow);color:var(--relic-glow);background:rgba(253,144,0,.08)}
+.qr-bib-val button.mix{margin-left:auto;color:var(--oasis-glow);border-color:rgba(38,230,255,.3)}
 .qr-bib-lista{display:grid;gap:8px;margin-top:10px}
 .qr-bib-rad{background:var(--bg-card-lo);border-radius:16px;padding:12px 12px 10px;display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center}
 .qr-bib-titel{font-weight:800;font-size:14px;line-height:1.3;word-break:break-word}
@@ -649,6 +655,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 <div id="upload-screen" class="screen active">
   <div class="app-header">
     <div class="app-logo"><div class="logo-icon">🌴</div><div class="logo-text">QUIZ RUSH</div></div>
+    <button type="button" id="qr-sprak-topp" class="qr-sprak-topp" aria-label="Language / Språk">🌐 SV</button>
   </div>
   <div class="upload-scroll">
     <div class="upload-hero">
@@ -664,9 +671,9 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
     <div class="upload-card relic">
       <div class="card-header"><div class="card-icon relic">📤</div><span class="pill-badge orange">Archive Drop</span></div>
       <h3>UPLOAD FILES</h3>
-      <p class="card-desc">PDF, TXT or Markdown — big files are fine, the whole document is read and the questions are spread across it.</p>
+      <p class="card-desc">PDF, Word, PowerPoint, TXT or Markdown — big files are fine, the whole document is read and the questions are spread across it.</p>
       <div class="drop-zone" id="drop-zone"><div class="dz-icon">📁</div><p>DROP 'EM HERE!</p></div>
-      <input type="file" id="file-input" accept=".pdf,.txt,.md" hidden>
+      <input type="file" id="file-input" accept=".pdf,.docx,.pptx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain" hidden>
       <div class="file-selected" id="file-selected"></div>
     </div>
 
@@ -1057,6 +1064,55 @@ async function extractPDF(file,onProgress){
     if(onProgress)onProgress(Math.min(end,total),total);
   }
   return t;
+}
+
+// Word (.docx) och PowerPoint (.pptx) — 2026-11-24. Filerna är zip-arkiv med XML. Arkivet
+// läses för hand (centralkatalogen sist i filen) och varje del packas upp med webbläsarens
+// egen DecompressionStream, så inget bibliotek behövs. Bildtexten och talarens anteckningar
+// i en presentation kommer med; bilder gör det inte.
+async function extractOffice(file){
+  if(typeof DecompressionStream==='undefined')throw new Error('This browser cannot read Word or PowerPoint files — save the file as PDF instead.');
+  if(file.size>120*1024*1024)throw new Error('The file is too large (over 120 MB) — save it as PDF or paste the text.');
+  const buf=new Uint8Array(await file.arrayBuffer());const dv=new DataView(buf.buffer,buf.byteOffset,buf.byteLength);
+  let e=-1;
+  for(let i=buf.length-22;i>=Math.max(0,buf.length-66000);i--){if(dv.getUint32(i,true)===0x06054b50){e=i;break}}
+  if(e<0)throw new Error('This does not look like a Word or PowerPoint file.');
+  const antal=dv.getUint16(e+10,true);let p=dv.getUint32(e+16,true);
+  const poster=[];const avkoda=new TextDecoder();
+  for(let i=0;i<antal&&p+46<=buf.length;i++){
+    if(dv.getUint32(p,true)!==0x02014b50)break;
+    const metod=dv.getUint16(p+10,true),komp=dv.getUint32(p+20,true),nl=dv.getUint16(p+28,true),xl=dv.getUint16(p+30,true),cl=dv.getUint16(p+32,true),lok=dv.getUint32(p+42,true);
+    poster.push({namn:avkoda.decode(buf.subarray(p+46,p+46+nl)),metod,komp,lok});
+    p+=46+nl+xl+cl;
+  }
+  const lasPost=async(x)=>{
+    if(x.lok+30>buf.length||x.komp>200*1024*1024)return '';
+    const nl=dv.getUint16(x.lok+26,true),xl=dv.getUint16(x.lok+28,true);const start=x.lok+30+nl+xl;
+    const bit=buf.subarray(start,start+x.komp);
+    if(x.metod===0)return avkoda.decode(bit);
+    if(x.metod!==8)return '';
+    return await new Response(new Blob([bit]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text();
+  };
+  const xmlText=(xml,ns)=>{
+    const stycke=new RegExp('<'+ns+':p[ >][\\s\\S]*?</'+ns+':p>','g'),ord=new RegExp('<'+ns+':t(?: [^>]*)?>([\\s\\S]*?)</'+ns+':t>','g');
+    const rader=[];
+    for(const m of xml.match(stycke)||[]){let rad='',k;ord.lastIndex=0;while((k=ord.exec(m)))rad+=k[1];if(rad.trim())rader.push(rad)}
+    return rader.join('\n').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&apos;/g,"'").replace(/&#(\d+);/g,(m,n)=>String.fromCharCode(+n)).replace(/&amp;/g,'&');
+  };
+  const nr=(n)=>parseInt((/(\d+)\.xml$/.exec(n)||[0,0])[1],10);
+  const dok=poster.find(x=>x.namn==='word/document.xml');
+  if(dok)return xmlText(await lasPost(dok),'w');
+  const bilder=poster.filter(x=>/^ppt\/slides\/slide\d+\.xml$/.test(x.namn)).sort((a,b)=>nr(a.namn)-nr(b.namn));
+  if(!bilder.length)throw new Error('No text found — only Word (.docx) and PowerPoint (.pptx) files are supported.');
+  const anteckn=new Map(poster.filter(x=>/^ppt\/notesSlides\/notesSlide\d+\.xml$/.test(x.namn)).map(x=>[nr(x.namn),x]));
+  let ut='';
+  for(const b of bilder){
+    ut+=xmlText(await lasPost(b),'a')+'\n';
+    const a=anteckn.get(nr(b.namn));
+    if(a){const t=xmlText(await lasPost(a),'a').split('\n').filter(r=>!/^\d+$/.test(r.trim())).join('\n');if(t.trim())ut+=t+'\n'}
+    ut+='\n';
+  }
+  return ut;
 }
 
 // Extract text from a URL via CORS proxy
@@ -1979,7 +2035,7 @@ async function buildQuiz(text,onProgress){
 const dropZone=document.getElementById('drop-zone'),fileInput=document.getElementById('file-input'),fileSelected=document.getElementById('file-selected'),startBtn=document.getElementById('start-btn'),loadingMsg=document.getElementById('loading-msg'),errorBanner=document.getElementById('error-banner');
 let selectedFile=null;
 
-function showError(msg){errorBanner.textContent='⚠️ '+msg;errorBanner.style.display='block';setTimeout(()=>errorBanner.style.display='none',6000)}
+function showError(msg){errorBanner.textContent='⚠️ '+msg;errorBanner.style.display='block';clearTimeout(showError._t);showError._t=setTimeout(()=>errorBanner.style.display='none',Math.max(6000,String(msg).length*90))}
 function setLoading(msg){loadingMsg.querySelector('span').textContent=msg;loadingMsg.style.display='block'}
 
 dropZone.addEventListener('click',()=>fileInput.click());
@@ -2003,11 +2059,17 @@ startBtn.addEventListener('click',async()=>{
         text=await extractPDF(selectedFile,(done,total)=>{
           setLoading(`Reading PDF... page ${done}/${total}`);
         });
+      }else if(ext==='docx'||ext==='pptx'){
+        setLoading('Reading document...');
+        text=await extractOffice(selectedFile);
       }else{
         setLoading('Reading file...');
         text=await selectedFile.text();
       }
     }
+    // En vald fil utan läsbar text (inskannad PDF, tom fil) ska få ett eget besked.
+    const filTom=!!selectedFile&&(!text||text.trim().length<30);
+    const filTyp=selectedFile?selectedFile.name.split('.').pop().toLowerCase():'';
     // 2. Try URL
     if(!text||text.trim().length<30){
       const url=document.getElementById('url-input').value.trim();
@@ -2029,6 +2091,7 @@ startBtn.addEventListener('click',async()=>{
     if(!text||text.trim().length<30){
       text=document.getElementById('text-input').value.trim();
     }
+    if((!text||text.length<50)&&filTom){showError(filTyp==='pdf'?'This PDF has no selectable text — it is probably scanned images. Use a text PDF or paste the text instead.':'No text could be read from the file. Try another format or paste the text instead.');startBtn.disabled=false;loadingMsg.style.display='none';return}
     if(!text||text.length<50){showError('Please provide at least 50 characters of content! Upload a PDF, paste a URL, or type/paste text.');startBtn.disabled=false;loadingMsg.style.display='none';return}
     // AI first: the model reads the material and writes real questions at the chosen
     // difficulty. The old sentence-chopper stays as an offline fallback only.
@@ -8574,6 +8637,24 @@ refreshWorldSelector();
     const huvud=el('div','card-header');const ikon=el('div','card-icon','📚');ikon.style.background='rgba(253,144,0,0.15)';
     huvud.appendChild(ikon);huvud.appendChild(el('span','pill-badge orange',T('Saved on this device')));kort.appendChild(huvud);
     const h=el('h3');h.appendChild(document.createTextNode(T('MY QUIZZES')));if(bib.length)h.appendChild(el('small',null,String(bib.length)));kort.appendChild(h);
+    if(bib.length){
+      // Hur många frågor en runda ur biblioteket har — valet låg långt ner på sidan.
+      const nu=(typeof selectedQCount==='number'&&selectedQCount)||10;
+      const val=el('div','qr-bib-val');
+      val.appendChild(el('span',null,T('Questions per run')));
+      for(const n of [10,25,50]){
+        const b=el('button',null,String(n));b.type='button';b.setAttribute('aria-pressed',String(n===nu));
+        b.addEventListener('click',()=>{setQCount(n);try{const v=LS.get('quizrush_val',{})||{};v.antal=n;LS.set('quizrush_val',v)}catch(e){}malaHem()});
+        val.appendChild(b);
+      }
+      if(bib.length>1){
+        const mix=el('button','mix','🔀 '+T('Mix all'));mix.type='button';mix.title=T('Weakest and new questions from every quiz');
+        mix.addEventListener('click',()=>{const alla=[];const sedd=new Set();for(const p of bibLas())for(const q of p.fragor){const k=nyckelFor(q);if(!sedd.has(k)){sedd.add(k);alla.push(q)}}
+          if(!alla.length)return;lasUppLjud();launchGame(valjFragor({fragor:alla},nu),{kalla:'ovning'})});
+        val.appendChild(mix);
+      }
+      kort.appendChild(val);
+    }
     if(!bib.length){
       kort.appendChild(el('p','qr-bib-tom',T('Every quiz you generate is saved here, so you can replay it offline without waiting for the AI.')));
     }else{
@@ -8600,7 +8681,7 @@ refreshWorldSelector();
         const knapp=(ikon,namn,fn)=>{const x=el('button',null,ikon);x.type='button';x.title=namn;x.setAttribute('aria-label',namn+': '+post.titel);x.addEventListener('click',fn);kn.appendChild(x)};
         knapp('📖',T('Read as cards'),()=>visaKort(post.id));
         knapp('✏️',T('Rename'),()=>{const ny=prompt(T('Name of the quiz'),post.titel);if(ny&&ny.trim()){bibAndra(post.id,(p)=>{p.titel=ny.replace(/\s+/g,' ').trim().slice(0,80)});malaHem()}});
-        knapp('📤',T('Export'),()=>exportera(post));
+        knapp('📤',T('Share'),()=>delaQuiz(post));
         knapp('🗑',T('Delete'),()=>{if(confirm(T('Delete this quiz from the device?')+'\n\n'+post.titel)){bibAndra(post.id,()=>false);malaHem()}});
         rad.appendChild(kn);lista.appendChild(rad);
       }
@@ -8834,7 +8915,8 @@ refreshWorldSelector();
     alla.addEventListener('click',()=>{const oppna=!lista.classList.contains('alla');lista.classList.toggle('alla',oppna);lista.querySelectorAll('.qr-lk').forEach((x)=>x.classList.toggle('oppen',oppna));alla.textContent=T(oppna?'Hide all answers':'Show all answers')});
     const anki=el('button',null,'⬇ Anki (TSV)');anki.type='button';
     anki.addEventListener('click',()=>{const namn=(post.titel.replace(/[^\p{L}\p{N} _-]+/gu,'').trim().slice(0,50)||'quiz')+'.anki.tsv';toast(laddaNer(namn,ankiText(post),'text/tab-separated-values')?T('Anki file saved — import it with tab as separator'):T('Could not export the quiz'),3600)});
-    fot.appendChild(alla);fot.appendChild(anki);kort.appendChild(fot);
+    const filk=el('button',null,'⬇ '+T('File'));filk.type='button';filk.addEventListener('click',()=>exportera(post));
+    fot.appendChild(alla);fot.appendChild(anki);fot.appendChild(filk);kort.appendChild(fot);
     r.appendChild(kort);document.body.appendChild(r);
     const ut=()=>{r.remove();document.removeEventListener('keydown',esc,true)};
     const esc=(e)=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();ut()}};
@@ -8842,6 +8924,52 @@ refreshWorldSelector();
     document.addEventListener('keydown',esc,true);
     setTimeout(()=>{try{stang.focus()}catch(e){}},40);
   }
+
+  // ---------------------------------------------------------------- dela quiz som länk
+  // Quizet packas (deflate) och läggs efter # i adressen. Det som står efter # skickas
+  // aldrig till någon server — mottagaren öppnar länken och quizet hamnar i biblioteket.
+  const kanPacka=typeof CompressionStream!=='undefined'&&typeof DecompressionStream!=='undefined';
+  async function packa(obj){
+    const b=new Uint8Array(await new Response(new Blob([JSON.stringify(obj)]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer());
+    let t='';for(let i=0;i<b.length;i+=0x8000)t+=String.fromCharCode.apply(null,b.subarray(i,i+0x8000));
+    return btoa(t).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+  }
+  async function packaUpp(str){
+    const t=atob(String(str).replace(/-/g,'+').replace(/_/g,'/'));
+    const b=new Uint8Array(t.length);for(let i=0;i<t.length;i++)b[i]=t.charCodeAt(i);
+    // Läs i bitar och sluta vid 3 MB: en elak länk ska inte kunna packa upp sig till gigabyte.
+    const las=new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();
+    const bitar=[];let n=0;
+    for(;;){const {done,value}=await las.read();if(done)break;n+=value.length;if(n>3e6){try{las.cancel()}catch(e){}throw new Error('big')}bitar.push(value)}
+    return JSON.parse(await new Blob(bitar).text());
+  }
+  async function lankFor(post){
+    const kod=await packa({t:post.titel,s:post.svarighet,q:post.fragor.map((q)=>[q.question,q.options,q.correct,q.explanation||'',q.topic||''])});
+    return location.origin+location.pathname+'#q='+kod;
+  }
+  async function delaQuiz(post){
+    if(!kanPacka){exportera(post);return}
+    let lank='';
+    try{lank=await lankFor(post)}catch(e){exportera(post);return}
+    if(lank.length>14000){exportera(post);toast(T('Too big for a link — saved as a file instead'),3600);return}
+    try{
+      if(navigator.share){await navigator.share({title:'Quiz Rush: '+post.titel,url:lank});return}
+      await navigator.clipboard.writeText(lank);toast(T('Link copied — send it to a friend'),3200);
+    }catch(e){if(e&&e.name==='AbortError')return;exportera(post)}
+  }
+  async function taEmotLank(){
+    const m=/^#q=([A-Za-z0-9_-]{20,60000})$/.exec(location.hash||'');if(!m||!kanPacka)return false;
+    try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
+    try{
+      const d=await packaUpp(m[1]);
+      const fragor=(Array.isArray(d.q)?d.q:[]).slice(0,300).map((x)=>Array.isArray(x)?{question:x[0],options:x[1],correct:x[2],explanation:x[3],topic:x[4]}:null);
+      const id=bibLaggTill({titel:d.t,fragor,svarighet:d.s});
+      if(!id)throw new Error('empty');
+      malaHem();toast(T('Quiz added from link'),3600);return true;
+    }catch(e){toast(T('That link is not a valid quiz'),3600);return false}
+  }
+  try{taEmotLank()}catch(e){varna('länk',e)}
+  window.addEventListener('hashchange',()=>{try{taEmotLank()}catch(e){}});
 
   // ---------------------------------------------------------------- veckan
   function malaVecka(rot,d){
@@ -9025,7 +9153,7 @@ refreshWorldSelector();
     document.querySelectorAll('#diff-selector .diff-btn,#qcount-selector .diff-btn,#world-selector .diff-btn').forEach((b)=>b.addEventListener('click',()=>setTimeout(spara,0)));
   }catch(e){varna('valen',e)}
 
-  window.QRPro={visaKort,taBortFraga,FARDIGA,malaHem,bibLas,bibLaggTill,valjFragor,blandadKopia,svitNu,dagLas,toast};
+  window.QRPro={lankFor,packaUpp,taEmotLank,visaKort,taBortFraga,FARDIGA,malaHem,bibLas,bibLaggTill,valjFragor,blandadKopia,svitNu,dagLas,toast};
   try{malaHem()}catch(e){varna('hemskärmen',e)}
 })();
 
@@ -9050,7 +9178,10 @@ refreshWorldSelector();
     'Drop a PDF, paste text, or enter notes.':'Släpp en PDF, klistra in text eller skriv anteckningar.',
     "I'll turn them into a jungle escape quiz!":'Jag gör om dem till ett quiz där du springer för livet!',
     'Archive Drop':'Filer','UPLOAD FILES':'LADDA UPP FILER',
-    'PDF, TXT or Markdown — big files are fine, the whole document is read and the questions are spread across it.':'PDF, TXT eller Markdown. Stora filer går bra: hela dokumentet läses och frågorna sprids över det.',
+    'PDF, Word, PowerPoint, TXT or Markdown — big files are fine, the whole document is read and the questions are spread across it.':'PDF, Word, PowerPoint, TXT eller Markdown. Stora filer går bra: hela dokumentet läses och frågorna sprids över det.',
+    'Reading document...':'Läser dokumentet...',
+    '⚠️ This PDF has no selectable text — it is probably scanned images. Use a text PDF or paste the text instead.':'⚠️ PDF:en har ingen markerbar text. Den består troligen av inskannade bilder. Använd en text-PDF eller klistra in texten.',
+    '⚠️ No text could be read from the file. Try another format or paste the text instead.':'⚠️ Ingen text gick att läsa ur filen. Prova ett annat format eller klistra in texten.',
     "DROP 'EM HERE!":'SLÄPP DEM HÄR!','Web Link':'Webblänk','PASTE A LINK':'KLISTRA IN EN LÄNK',
     "Enter a URL and we'll extract the text content.":'Ange en adress så hämtas texten från sidan.',
     'Quick Scribe':'Anteckningar','PASTE YOUR NOTES':'KLISTRA IN DINA ANTECKNINGAR',
@@ -9081,6 +9212,9 @@ refreshWorldSelector();
     'Show fewer':'Visa färre','Show all':'Visa alla','Import quiz file':'Importera quizfil','Untitled quiz':'Namnlöst quiz',
     'Quiz file saved':'Quizfilen är sparad','Could not export the quiz':'Det gick inte att exportera quizet',
     'Quiz imported':'Quizet är importerat','That file is not a Quiz Rush quiz':'Filen är inget Quiz Rush-quiz',
+    'Questions per run':'Frågor per runda','Mix all':'Blanda alla','Weakest and new questions from every quiz':'Svagaste och nya frågor ur alla quiz',
+    'Share':'Dela','File':'Fil','Too big for a link — saved as a file instead':'För stort för en länk. Sparades som fil i stället',
+    'Link copied — send it to a friend':'Länken är kopierad. Skicka den till en vän','Quiz added from link':'Quizet lades till från länken','That link is not a valid quiz':'Länken innehåller inget giltigt quiz',
     'Read as cards':'Läs som kort','Close':'Stäng','tap a card to see the answer':'tryck på ett kort för att se svaret','Remove this question':'Ta bort den här frågan',
     'Show all answers':'Visa alla svar','Hide all answers':'Dölj alla svar','Anki file saved — import it with tab as separator':'Anki-filen är sparad. Importera den med tabb som avgränsare',
     'Answers per day, last 7 days':'Svar per dag, senaste 7 dagarna','No upload needed':'Ingen uppladdning behövs','QUICK PLAY':'SNABBSPEL',
@@ -9227,6 +9361,7 @@ refreshWorldSelector();
     tradet(document.body);
     const k=document.getElementById('qr-sprak-knapp');
     if(k){k.textContent=sprak==='sv'?'🌐 English':'🌐 Svenska';k.setAttribute('aria-pressed',String(sprak==='sv'))}
+    const kt=document.getElementById('qr-sprak-topp');if(kt)kt.textContent=sprak==='sv'?'🌐 EN':'🌐 SV';   // knappen visar språket man byter TILL
     try{if(window.QRPro)window.QRPro.malaHem()}catch(e){}
   }
   try{
@@ -9239,7 +9374,9 @@ refreshWorldSelector();
       }
     }).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:ATTR});
     const k=document.getElementById('qr-sprak-knapp');
-    if(k)k.addEventListener('click',()=>{sprak=sprak==='sv'?'en':'sv';LS.set(SPRAK,sprak);tillampa()});
+    const byt=()=>{sprak=sprak==='sv'?'en':'sv';LS.set(SPRAK,sprak);tillampa()};
+    if(k)k.addEventListener('click',byt);
+    const kt=document.getElementById('qr-sprak-topp');if(kt)kt.addEventListener('click',byt);
     tillampa();
   }catch(e){try{console.warn('Språk:',e.message)}catch(x){}}
   window.QRSprak={nu:()=>sprak,satt:(s)=>{if(s==='sv'||s==='en'){sprak=s;LS.set(SPRAK,s);tillampa()}}};

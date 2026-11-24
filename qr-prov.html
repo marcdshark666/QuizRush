@@ -105,11 +105,57 @@
     lagg('Rekordnyckeln finns',typeof w.localStorage.getItem('quizrush_rekord')!=='undefined');
 
     // 8. Nästa fråga kommer efter svaret — spelet hänger sig inte på hakarna.
+    //    Var svaret fel står förklaringsrutan uppe tills man går vidare (2026-11-24).
     const gickVidare=await tills(()=>{
+      const ok=d.getElementById('qr-forklar-ok');if(ok)ok.click();
       const nu=d.getElementById('q-text');
-      return nu&&nu.textContent&&nu.textContent!==fragaFore;
-    },9000);
+      return nu&&nu.textContent&&nu.textContent!==fragaFore&&w.curGameAnswering();
+    },12000);
     lagg('Spelet går vidare till nästa fråga',gickVidare,gickVidare?'':'frågan byttes aldrig');
+
+    // 9. QUIZ RUSH PRO: ett fel svar ger förklaringsrutan, och klockan står still under den.
+    const g=w.curGameRef();
+    const felIdx=(g.qs[g.cur].correct+1)%g.qs[g.cur].options.length;
+    const rattText=g.qs[g.cur].options[g.qs[g.cur].correct];
+    g._answer(felIdx);
+    const rutan=await tills(()=>!!d.getElementById('qr-forklar-ok'),4000);
+    lagg('Förklaringsruta efter fel svar',rutan,rutan?'':'ingen ruta');
+    const visarRatt=rutan&&d.getElementById('qr-forklar').textContent.includes(String(rattText).replace(/^[A-D]\)\s*/,''));
+    lagg('Rutan visar rätt svar',visarRatt);
+    const tidFore=g.left;await vanta(2300);
+    lagg('Klockan står still under förklaringen',g.left===tidFore&&g.timer===null,`före ${tidFore}, efter ${g.left}`);
+    d.getElementById('qr-forklar-ok').click();
+    const igang=await tills(()=>!d.getElementById('qr-forklar')&&g.timer!==null,3000);
+    lagg('Klockan går igen efter «Got it»',igang);
+
+    // 10. Blandningen: rätt svar följer med när alternativen kastas om.
+    const bas=[{question:'Q',options:['A) ett','B) två','C) tre','D) fyra'],correct:2}];
+    let blandOk=true;
+    for(let i=0;i<40;i++){const k=w.QRPro.blandadKopia(bas)[0];if(k.options[k.correct]!=='tre'||k.options.length!==4)blandOk=false}
+    lagg('Blandade alternativ behåller rätt svar',blandOk);
+
+    // 11. Tidsbudgeten växer med antalet frågor (förut 60 s oavsett).
+    lagg('Klockan räcker till alla frågor',g.total>=g.qs.length*9,`${g.total} s för ${g.qs.length} frågor`);
+
+    // 12. Livlinorna: 50:50 tar bort två felaktiga alternativ men aldrig det rätta.
+    await tills(()=>w.curGameAnswering(),8000);
+    const hb=d.getElementById('qr-hj-halv');
+    if(hb&&!hb.disabled){
+      hb.click();
+      const alt=[...d.querySelectorAll('#q-opts .q-opt')];
+      const borta=alt.filter(a=>a.classList.contains('qr-borta'));
+      lagg('50:50 tar bort två fel svar',borta.length===2&&!alt[g.qs[g.cur].correct].classList.contains('qr-borta'),`${borta.length} borta`);
+    }else lagg('50:50 tar bort två fel svar',false,'knappen saknas eller är låst');
+    const fb=d.getElementById('qr-hj-frys');
+    if(fb&&!fb.disabled){
+      fb.click();const t0=g.left;await vanta(2200);
+      lagg('Frysningen stoppar klockan',g.left===t0&&g._fryst===true,`före ${t0}, efter ${g.left}`);
+    }else lagg('Frysningen stoppar klockan',false,'knappen saknas eller är låst');
+
+    // 13. Hemskärmen har biblioteket och dagens läge.
+    lagg('Biblioteket ritas på hemskärmen',!!d.querySelector('#qr-hem .qr-bib'));
+    const dag=JSON.parse(w.localStorage.getItem('quizrush_dag')||'{}');
+    lagg('Dagens svar räknas',dag&&dag.d&&Object.values(dag.d).some(r=>r[0]>=2),JSON.stringify(dag.d||{}));
 
     skriv();
   });

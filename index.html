@@ -551,6 +551,61 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .qr-intro li i{font-style:normal;font-size:22px;flex-shrink:0;width:30px;text-align:center}
 .qr-intro .tangenter{font-size:12px;color:var(--text-dim);margin:-6px 0 14px}
 .qr-intro button{width:100%;min-height:48px;border-radius:14px;border:0;background:linear-gradient(135deg,#ff9e16,#ff6a00);color:#1a0d00;font-weight:900;font-size:16px;letter-spacing:.06em;cursor:pointer}
+/* ===== QUIZ RUSH PRO (2026-11-24) ===== */
+/* Förklaringsrutan efter ett fel svar: klockan står still tills man går vidare. */
+.qr-forklar{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(520px,90vw);max-height:62vh;overflow-y:auto;z-index:30;pointer-events:auto;
+  background:rgba(10,14,20,.94);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);border-left:4px solid var(--danger);border-radius:18px;
+  padding:16px 16px 14px;box-shadow:0 24px 70px rgba(0,0,0,.6);color:var(--text);animation:qfIn .22s ease-out}
+@keyframes qfIn{from{opacity:0;transform:translate(-50%,-46%)}to{opacity:1;transform:translate(-50%,-50%)}}
+.qf-rad{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:baseline;font-size:14px;line-height:1.35;margin-bottom:8px}
+.qf-rad b{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;font-weight:800;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.qf-rad.fel b{background:var(--danger-bg);color:var(--danger)}
+.qf-rad.ratt b{background:var(--success-bg);color:var(--success)}
+.qf-rad.ratt span{font-weight:800}
+.qf-rad.fel span{color:var(--text-dim);text-decoration:line-through;text-decoration-color:rgba(255,45,85,.6)}
+.qf-text{margin:10px 0 12px;padding:10px 12px;background:rgba(255,255,255,.05);border-radius:12px;font-size:14px;line-height:1.5;color:#dfe6ee}
+.qr-forklar button{width:100%;min-height:48px;border:0;border-radius:14px;background:linear-gradient(135deg,#ff9e16,#ff6a00);color:#1a0d00;font-weight:900;font-size:15px;letter-spacing:.08em;cursor:pointer}
+.qr-stor .qf-rad,.qr-stor .qf-text{font-size:17px}
+/* Livlinor på vänsterkanten (speglar paus/ljud till höger). */
+#qr-hjalp{position:absolute;left:8px;top:30%;z-index:22;display:flex;flex-direction:column;gap:10px;pointer-events:auto}
+#qr-hjalp button{position:relative;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.55);backdrop-filter:blur(10px);
+  color:#fff;font-size:13px;font-weight:900;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;font-family:'Plus Jakarta Sans',sans-serif}
+#qr-hjalp button:active{transform:scale(.92)}
+#qr-hjalp button:disabled{opacity:.3;cursor:default}
+#qr-hjalp button i{position:absolute;right:-4px;top:-4px;min-width:18px;height:18px;border-radius:9px;background:var(--relic-glow);color:#1a0d00;font-style:normal;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;padding:0 4px}
+#qr-hjalp button.aktiv{border-color:var(--oasis-glow);box-shadow:0 0 18px rgba(38,230,255,.5);color:var(--oasis-glow)}
+.q-opt.qr-borta{opacity:.12!important;pointer-events:none!important;filter:grayscale(1)}
+.hud-stat.time.fryst{background:linear-gradient(180deg,rgba(40,120,200,.9),rgba(20,70,150,.8));color:#d8f3ff}
+/* Hemskärmen: dagens läge, repetition och biblioteket. */
+.qr-status{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}
+.qr-status div{background:var(--bg-card);border-radius:16px;padding:12px 8px;text-align:center}
+.qr-status b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;font-weight:800;line-height:1.1}
+.qr-status span{display:block;margin-top:4px;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--text-dim)}
+.qr-status .eld b{color:var(--relic-glow)}.qr-status .idag b{color:var(--jungle-glow)}.qr-status .mogna b{color:var(--oasis-glow)}
+.qr-ovaknapp{width:100%;min-height:52px;margin:0 0 14px;border:0;border-radius:999px;background:linear-gradient(135deg,#12b8d6,#26e6ff);color:#04313a;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:15px;letter-spacing:1px;cursor:pointer;box-shadow:0 8px 26px rgba(38,230,255,.25)}
+.qr-bib h3{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.qr-bib h3 small{font-size:11px;font-weight:700;color:var(--text-dim);letter-spacing:1px}
+.qr-bib-lista{display:grid;gap:8px;margin-top:10px}
+.qr-bib-rad{background:var(--bg-card-lo);border-radius:16px;padding:12px 12px 10px;display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center}
+.qr-bib-titel{font-weight:800;font-size:14px;line-height:1.3;word-break:break-word}
+.qr-bib-meta{font-size:11px;color:var(--text-dim);font-weight:600;margin-top:2px}
+.qr-bib-spela{width:52px;height:52px;border-radius:50%;border:0;background:linear-gradient(180deg,var(--relic-glow),#e07800);color:var(--relic-text);font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 6px 18px rgba(253,144,0,.3)}
+.qr-bib-stapel{grid-column:1/-1;height:6px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+.qr-bib-stapel i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#39ef87,#75fd00)}
+.qr-bib-knappar{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
+.qr-bib-knappar button,.qr-bib-fot button{min-height:36px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.1);background:transparent;color:var(--text-dim);font-size:12px;font-weight:700;cursor:pointer}
+.qr-bib-knappar button:hover,.qr-bib-fot button:hover{color:var(--text);border-color:rgba(255,255,255,.25)}
+.qr-bib-fot{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.qr-bib-tom{font-size:13px;color:var(--text-dim);line-height:1.5}
+/* Resultatskärmen: svaga områden. */
+.qr-svaga{max-width:540px;margin:0 auto 22px;background:var(--bg-card);border-radius:22px;padding:16px}
+.qr-svaga h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:18px;font-weight:800;letter-spacing:1px;margin-bottom:10px}
+.qr-svaga-rad{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;margin-bottom:8px;font-size:13px;font-weight:700}
+.qr-svaga-rad em{font-style:normal;color:var(--text-dim);font-weight:700;font-size:12px}
+.qr-svaga-rad .stapel{grid-column:1/-1;height:6px;border-radius:999px;background:rgba(255,45,85,.25);overflow:hidden}
+.qr-svaga-rad .stapel i{display:block;height:100%;background:var(--success)}
+.qr-toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:9996;background:var(--bg-card);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:10px 18px;font-size:13px;font-weight:700;color:var(--text);box-shadow:0 12px 36px rgba(0,0,0,.5);max-width:90vw;text-align:center}
+@media (max-width:640px){#qr-hjalp{top:28%}}
   </style>
 </head>
 <body>
@@ -568,6 +623,8 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
       <h1>FEED ME YOUR<br><span>KNOWLEDGE!</span></h1>
       <p>Drop a PDF, paste text, or enter notes.<br>I'll turn them into a jungle escape quiz!</p>
     </div>
+
+    <div id="qr-hem"></div>
 
     <div class="upload-card relic">
       <div class="card-header"><div class="card-icon relic">📤</div><span class="pill-badge orange">Archive Drop</span></div>
@@ -686,6 +743,8 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
           <button type="button" id="qr-tyst-knapp" aria-pressed="false">🔇 Mute all</button>
           <button type="button" id="qr-stor-knapp" aria-pressed="false">🔠 Large text</button>
           <button type="button" id="qr-lugn-knapp" aria-pressed="false">🧘 Calm motion</button>
+          <button type="button" id="qr-forklara-knapp" aria-pressed="true">💡 Explain mistakes</button>
+          <button type="button" id="qr-sprak-knapp" aria-pressed="false">🌐 Svenska</button>
         </div>
         <button type="button" id="qr-intro-igen" class="big-btn secondary" style="min-height:44px;font-size:13px">❔ HOW TO PLAY</button>
         <details class="qr-kred">
@@ -832,6 +891,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
     <div id="hud-world-badge"></div>
   </div>
 
+  <div id="qr-hjalp" aria-label="Lifelines"></div>
   <div id="qr-sido">
     <button type="button" id="qr-paus-knapp" aria-label="Pause">⏸</button>
     <button type="button" id="qr-ljud-knapp" data-qr-ljud aria-label="Sound on — tap to mute" aria-pressed="false">🔊</button>
@@ -895,6 +955,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
       <div class="stat-card teal"><div class="sc-value" id="sc-accuracy">0%</div><div class="sc-label">Accuracy Rate</div></div>
       <div class="stat-card blue"><div class="sc-value" id="sc-time">00:00</div><div class="sc-label">Time Taken</div></div>
     </div>
+    <div id="qr-svaga"></div>
     <div class="journal-section">
       <h2>📜 QUEST JOURNAL</h2>
       <div id="journal-list"></div>
@@ -918,6 +979,9 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 // LJUDINSTÄLLNINGAR (natt 2026-10-16): musik och effekter var för sig, plus tyst.
 // Läses av motorn när en runda startar och när reglagen ändras.
 // ========================================================
+// Översättning av gränssnittet (2026-11-24): QRT('English text') ger svensk text när
+// språket är svenska. Ordlistan och språkvalet ligger i QUIZ RUSH PRO-blocket sist.
+function QRT(s){try{const o=window.QR_ORD;return (o&&Object.prototype.hasOwnProperty.call(o,s))?o[s]:s}catch(e){return s}}
 const QRLjud={
   _k:'quizrush_ljud',
   _las(){const d={musik:.8,effekter:1,tyst:false};try{return Object.assign(d,JSON.parse(localStorage.getItem(this._k)||'{}'))}catch(e){return d}},
@@ -1004,6 +1068,18 @@ const DIFFICULTY={
   hard:    {hearts:3, label:'Hard',    timer:50, scoreMulti:2.0, timePenalty:7, boulderHit:10,boulderReward:6},
   insane:  {hearts:1, label:'Insane',  timer:45, scoreMulti:3.0, timePenalty:10,boulderHit:14,boulderReward:5}
 };
+// Tidsbudget (2026-11-24): klockan var 45–90 s för HELA rundan oavsett om man valt 10, 25
+// eller 50 frågor — långa rundor gick inte att hinna och svåra frågor hann inte läsas.
+// Nu får varje fråga en grundtid efter svårighet plus lästid efter textens längd.
+const QR_PER_FRAGA={beginner:14,easy:11,medium:10,hard:9,insane:7};
+function QRTid(qs,diff){
+  const per=QR_PER_FRAGA[selectedDifficulty]||10;let t=0;
+  for(const q of (qs||[])){
+    const tecken=String(q&&q.question||'').length+((q&&q.options)||[]).reduce((a,o)=>a+String(o).length,0);
+    t+=per+Math.max(2,Math.min(16,Math.round(tecken/24)));
+  }
+  return Math.max(diff.timer,Math.round(t));
+}
 function setDifficulty(d){
   selectedDifficulty=d;
   document.querySelectorAll('.diff-btn').forEach(b=>{b.classList.toggle('active',b.dataset.diff===d)});
@@ -1932,13 +2008,21 @@ startBtn.addEventListener('click',async()=>{
       showError(aiNote+' — questions were built by the simple generator.');
     }
     loadingMsg.style.display='none';
-    launchGame(q);
+    // Titeln till biblioteket: filnamnet, länken eller de första orden i texten.
+    let titel='';
+    try{
+      const u=document.getElementById('url-input').value.trim();
+      if(selectedFile)titel=selectedFile.name.replace(/.[a-z0-9]+$/i,'');
+      else if(u&&/^https?:/.test(u)&&document.getElementById('url-status').textContent.startsWith('✅')){const U=new URL(u);titel=decodeURIComponent((U.pathname.split('/').filter(Boolean).pop()||U.hostname)).replace(/[_-]+/g,' ')}
+      else titel=text.replace(/s+/g,' ').trim().split(' ').slice(0,7).join(' ');
+    }catch(e){}
+    launchGame(q,{kalla:'ny',titel,enkel:!q[0]||!q[0].ai});
   }catch(e){
     showError(e.message||'Something went wrong. Try different content.');
     loadingMsg.style.display='none';
   }finally{startBtn.disabled=false}
 });
-document.getElementById('demo-btn').addEventListener('click',()=>{try{const AC=window.AudioContext||window.webkitAudioContext;if(AC&&!window._sharedAudioCtx){window._sharedAudioCtx=new AC();window._sharedAudioCtx.resume().catch(()=>{})}}catch(e){}launchGame(demoFragor(selectedWorld))});
+document.getElementById('demo-btn').addEventListener('click',()=>{try{const AC=window.AudioContext||window.webkitAudioContext;if(AC&&!window._sharedAudioCtx){window._sharedAudioCtx=new AC();window._sharedAudioCtx.resume().catch(()=>{})}}catch(e){}launchGame(demoFragor(selectedWorld),{kalla:'demo'})});
 
 // ========================================================
 // 3D JUNGLE ENGINE - SCROLLING WORLD
@@ -5933,7 +6017,7 @@ class QuizGame{
   constructor(qs){
     const diff=DIFFICULTY[selectedDifficulty]||DIFFICULTY.easy;
     this.qs=qs;this.cur=0;this.score=0;this.streak=0;this.best=0;
-    this.correct=0;this.total=diff.timer;this.left=diff.timer;this.hearts=diff.hearts;
+    this.correct=0;this.total=QRTid(qs,diff);this.left=this.total;this.hearts=diff.hearts;
     this.maxHearts=diff.hearts;
     this.timer=null;this.engine=null;this.answering=false;this.results=[];this.target=qs.length;
     this.difficulty=selectedDifficulty;
@@ -6020,7 +6104,7 @@ class QuizGame{
     if(!this.answering)return;this.answering=false;
     const q=this.qs[this.cur];const ok=idx===q.correct;
     document.querySelectorAll('.q-opt').forEach((el,i)=>{el.classList.add('disabled');if(i===q.correct)el.classList.add('correct');if(i===idx&&!ok)el.classList.add('wrong')});
-    this.results.push({question:q.question,selected:q.options[idx],correct:q.options[q.correct],isCorrect:ok,explanation:q.explanation});
+    this.results.push({question:q.question,selected:q.options[idx],correct:q.options[q.correct],isCorrect:ok,explanation:q.explanation,topic:q.topic||''});
 
     const diff=DIFFICULTY[this.difficulty]||DIFFICULTY.easy;
     if(ok){
@@ -6064,11 +6148,47 @@ class QuizGame{
       if(this.hearts<=0){if(this.engine)this.engine.triggerDevour();setTimeout(()=>this._end(false),2200);return}
     }
     this._hud();
-    setTimeout(()=>{
+    const vidare=()=>{
+      if(this._slut)return;
       document.getElementById('q-strip').classList.add('hidden');
       if(this.engine&&this.engine.boulderDist<=this.engine.minBoulder){this._end(false);return}
       this.cur++;setTimeout(()=>this._showQ(),500);
-    },1200);
+    };
+    // 2026-11-24: efter ett fel svar stannar klockan och en ruta visar rätt svar och
+    // förklaringen tills spelaren går vidare — förut försvann frågan efter 1,2 s och
+    // man hann aldrig läsa varför man hade fel.
+    if(!ok&&this._visaForklaring&&this._visaForklaring())setTimeout(()=>this._forklara(q,idx,vidare),650);
+    else setTimeout(vidare,1200);
+  }
+  _visaForklaring(){try{return JSON.parse(localStorage.getItem('quizrush_vy')||'{}').forklara!==false}catch(e){return true}}
+  _forklara(q,idx,vidare){
+    if(this._slut)return;
+    clearInterval(this.timer);this.timer=null;this._forklarar=true;   // klockan står still medan man läser
+    const strip=document.getElementById('q-strip');
+    const gammal=document.getElementById('qr-forklar');if(gammal)gammal.remove();
+    const ren=s=>String(s==null?'':s).replace(/^[A-D]\)\s*/,'');
+    const kort=document.createElement('div');kort.id='qr-forklar';kort.className='qr-forklar';
+    kort.setAttribute('role','dialog');kort.setAttribute('aria-label','Explanation');
+    const rad=(klass,etikett,text)=>{const d=document.createElement('div');d.className='qf-rad '+klass;const b=document.createElement('b');b.textContent=etikett;const s=document.createElement('span');s.textContent=text;d.appendChild(b);d.appendChild(s);return d};
+    kort.appendChild(rad('fel',QRT('Your answer'),ren(q.options[idx])));
+    kort.appendChild(rad('ratt',QRT('Correct answer'),ren(q.options[q.correct])));
+    if(q.explanation){const p=document.createElement('p');p.className='qf-text';p.textContent=q.explanation;kort.appendChild(p)}
+    const k=document.createElement('button');k.type='button';k.id='qr-forklar-ok';k.textContent=QRT('GOT IT')+' ▶';
+    kort.appendChild(k);
+    let klar=false;
+    const stang=()=>{
+      if(klar)return;klar=true;this._forklarar=false;kort.remove();
+      document.removeEventListener('keydown',tangent,true);
+      if(this._slut)return;
+      if(this._timerKord&&this.left>0&&this.engine&&this.engine.running)this._startTimer();
+      vidare();
+    };
+    const tangent=(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();stang()}};
+    k.addEventListener('click',(e)=>{e.stopPropagation();stang()});
+    document.addEventListener('keydown',tangent,true);
+    this._stangForklaring=stang;
+    strip.appendChild(kort);
+    setTimeout(()=>{try{k.focus({preventScroll:true})}catch(e){}},60);
   }
   _fb(ok,text){
     const el=document.getElementById('fb-flash'),inner=document.getElementById('fb-inner');
@@ -6202,6 +6322,9 @@ class QuizGame{
   }
   cleanup(){
     clearInterval(this.timer);
+    this._slut=true;   // inga sena återanrop (nedräkning, förklaringsruta) får röra en nedlagd runda
+    try{if(this._stangForklaring)this._stangForklaring()}catch(e){}
+    {const f=document.getElementById('qr-forklar');if(f)f.remove()}this._forklarar=false;
     if(this.engine)this.engine.destroy();
     // Clear fever state
     if(this.boostActive)this._deactivateFever();
@@ -7572,7 +7695,7 @@ let curGame=null,curQs=null;
 
 function launchGame(q){curQs=q;if(curGame)curGame.cleanup();curGame=new QuizGame(q);curGame.start()}
 
-document.getElementById('retry-btn').addEventListener('click',()=>{if(curQs){document.getElementById('results-screen').classList.remove('active');if(curGame)curGame.cleanup();curGame=new QuizGame(curQs);curGame.start()}});
+document.getElementById('retry-btn').addEventListener('click',()=>{if(curQs){document.getElementById('results-screen').classList.remove('active');launchGame(window._qrBas||curQs,{kalla:'igen'})}});   // genom launchGame: alternativen blandas om varje runda
 document.getElementById('new-btn').addEventListener('click',()=>{if(curGame)curGame.cleanup();showScreen('upload')});
 document.getElementById('shop-back-btn').addEventListener('click',()=>showScreen('upload'));
 
@@ -7918,7 +8041,7 @@ refreshWorldSelector();
     // resume() nollställer klockan först, annars kommer första bildrutan med ett
     // dt på flera sekunder och spelaren teleporteras.
     try{g.engine.resume()}catch(e){visaFel('Resume: '+e.message)}
-    if(g._timerKord&&!g.timer&&g.left>0&&g._startTimer&&!g._slut)g._startTimer();
+    if(g._timerKord&&!g.timer&&g.left>0&&g._startTimer&&!g._slut&&!g._forklarar&&!g._fryst)g._startTimer();   // under förklaringsrutan står klockan still
   }
   let manuell=false;
   function vaxlaPaus(){if(pausad){manuell=false;fortsatt()}else{pausa();manuell=pausad}}
@@ -7972,9 +8095,9 @@ refreshWorldSelector();
   function bankSkriv(b){
     // Banken får inte växa i all oändlighet: äldst ut när den blir stor.
     const n=Object.keys(b);
-    if(n.length>400){
+    if(n.length>1500){
       n.sort((a,c)=>String(b[a].senast||'').localeCompare(String(b[c].senast||'')));
-      for(const k of n.slice(0,n.length-400))delete b[k];
+      for(const k of n.slice(0,n.length-1500))delete b[k];
     }
     LS.set(BANK,b);
   }
@@ -8230,6 +8353,382 @@ refreshWorldSelector();
 
   // Rekordraden i HUD:en ritas bara om elementet finns (det läggs till i markupen).
   try{malaRepetitionsknapp()}catch(e){}
+})();
+
+// ========================================================
+// QUIZ RUSH PRO (2026-11-24)
+// ========================================================
+// Det som gör spelet till ett studieverktyg och inte bara ett lopp:
+//   1. alternativen och frågorna blandas om varje runda (man lär sig svaret, inte platsen)
+//   2. biblioteket — varje quiz sparas i telefonen och kan spelas igen utan nät och utan AI
+//   3. dagens läge på hemskärmen: svit i dagar, svar i dag, frågor som är mogna att repetera
+//   4. livlinor: 50/50 och frys klockan
+//   5. resultatskärmen: svaga områden och «öva på felen direkt»
+//   6. svenska eller engelska i gränssnittet
+// Blocket hakar på spelet på samma sätt som QUIZ RUSH PLUS: varje del står i sin egen try,
+// så ett fel här stoppar aldrig själva spelet.
+(function(){
+  'use strict';
+  const P=new URLSearchParams(location.search);
+  const PROV=!!(P.get('selftest')||P.get('bench'));
+  const LS={
+    get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+    set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}
+  };
+  const T=(s)=>QRT(s);
+  const el=(tag,klass,text)=>{const e=document.createElement(tag);if(klass)e.className=klass;if(text!=null)e.textContent=text;return e};
+  const ren=(s)=>String(s==null?'':s).replace(/^[A-D]\)\s*/,'');
+  const varna=(var_,e)=>{try{console.warn('Quiz Rush Pro — '+var_+':',e&&e.message||e)}catch(x){}};
+  function toast(txt,ms){
+    try{
+      const gammal=document.querySelector('.qr-toast');if(gammal)gammal.remove();
+      const t=el('div','qr-toast',txt);t.setAttribute('role','status');document.body.appendChild(t);
+      setTimeout(()=>t.remove(),ms||2600);
+    }catch(e){}
+  }
+  function lasUppLjud(){
+    // Måste ske synkront i tryckets egen händelse, annars vägrar mobilen spela ljud.
+    try{const AC=window.AudioContext||window.webkitAudioContext;if(AC&&!window._sharedAudioCtx){window._sharedAudioCtx=new AC();window._sharedAudioCtx.resume().catch(()=>{})}}catch(e){}
+  }
+
+  // ---------------------------------------------------------------- 1. blandning
+  function blanda(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t}return a}
+  const giltig=(q)=>!!(q&&typeof q.question==='string'&&Array.isArray(q.options)&&q.options.length>=2&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<q.options.length);
+  function blandadKopia(qs){
+    return blanda(qs.map((q)=>{
+      const ordning=blanda(q.options.map((_,i)=>i));
+      return Object.assign({},q,{options:ordning.map((i)=>ren(q.options[i])),correct:ordning.indexOf(q.correct)});
+    }));
+  }
+
+  // ---------------------------------------------------------------- repetitionsbanken (läses, skrivs av PLUS)
+  const BANK='quizrush_bank';
+  const nyckelFor=(q)=>{
+    const s=String(q.question||'').toLowerCase().replace(/\s+/g,' ').trim();
+    let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))>>>0;
+    return 'q'+h.toString(36);
+  };
+  const bankLas=()=>{const b=LS.get(BANK,{});return (b&&typeof b==='object')?b:{}};
+  function bankMogna(){
+    const nu=Date.now(),b=bankLas();
+    return Object.values(b).filter((p)=>p&&p.q&&giltig(p.q)&&(!p.nasta||Date.parse(p.nasta)<=nu)&&p.fel>0)
+      .sort((a,c)=>(c.fel-c.ratt)-(a.fel-a.ratt)).map((p)=>p.q);
+  }
+
+  // ---------------------------------------------------------------- 2. biblioteket
+  const BIB='quizrush_bibliotek';
+  const SVAR_NAMN={beginner:'Beginner',easy:'Easy',medium:'Medium',hard:'Hard',insane:'Insane'};
+  function stadaFraga(q){
+    if(!q||typeof q.question!=='string'||!Array.isArray(q.options))return null;
+    const options=q.options.map((o)=>ren(o).trim().slice(0,400));
+    const correct=Number(q.correct);
+    if(options.length<2||options.length>4||options.some((o)=>!o))return null;
+    if(!Number.isInteger(correct)||correct<0||correct>=options.length)return null;
+    const question=q.question.trim().slice(0,1200);if(!question)return null;
+    return {question,options,correct,explanation:String(q.explanation||'').trim().slice(0,800),topic:String(q.topic||'').trim().slice(0,80)};
+  }
+  function bibLas(){const b=LS.get(BIB,[]);return Array.isArray(b)?b.filter((x)=>x&&x.id&&Array.isArray(x.fragor)&&x.fragor.length):[]}
+  function bibSkriv(b){
+    b=b.slice(0,60);
+    // Fullt lagringsutrymme: släpp det quiz som spelats längst sedan tills det går in.
+    while(b.length){if(LS.set(BIB,b))return true;b.pop()}
+    return LS.set(BIB,[]);
+  }
+  function bibLaggTill(inn){
+    const fr=(inn.fragor||[]).map(stadaFraga).filter(Boolean);if(!fr.length)return null;
+    const b=bibLas(),nu=new Date().toISOString();
+    const sig=fr.slice(0,3).map(nyckelFor).join('')+':'+fr.length;
+    const post={id:'b'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),
+      titel:String(inn.titel||'').replace(/\s+/g,' ').trim().slice(0,80)||T('Untitled quiz'),
+      skapad:nu,senast:nu,spelad:0,svarighet:SVAR_NAMN[inn.svarighet]?inn.svarighet:'',enkel:!!inn.enkel,fragor:fr,sig,basta:null};
+    const i=b.findIndex((x)=>x.sig===sig);
+    if(i>=0){post.id=b[i].id;post.spelad=b[i].spelad||0;post.basta=b[i].basta||null;post.skapad=b[i].skapad||nu;b.splice(i,1)}
+    b.unshift(post);
+    return bibSkriv(b)?post.id:null;
+  }
+  function bibAndra(id,fn){const b=bibLas(),i=b.findIndex((x)=>x.id===id);if(i<0)return false;const kvar=fn(b[i],b,i);if(kvar===false)b.splice(i,1);return bibSkriv(b)}
+  function beharskning(post){
+    const bank=bankLas();let kan=0;
+    for(const q of post.fragor){const p=bank[nyckelFor(q)];if(p&&p.ratt>0&&(p.steg||0)>=1)kan++}
+    return post.fragor.length?kan/post.fragor.length:0;
+  }
+  /** Vilka frågor ska spelas? Senast fel först, sedan osedda, sist det man redan kan. */
+  function valjFragor(post,antal){
+    const bank=bankLas();
+    const vikt=(q)=>{const p=bank[nyckelFor(q)];if(!p)return 1;if((p.steg||0)===0&&p.fel>0)return 0;return 2+(p.steg||0)};
+    const lista=blanda(post.fragor.slice()).sort((a,c)=>vikt(a)-vikt(c));
+    return lista.slice(0,Math.max(1,Math.min(antal||10,lista.length)));
+  }
+  function spelaBib(id){
+    const post=bibLas().find((x)=>x.id===id);if(!post)return;
+    lasUppLjud();
+    launchGame(valjFragor(post,(typeof selectedQCount==='number'&&selectedQCount)||10),{kalla:'bib',id});
+  }
+  function exportera(post){
+    const data=JSON.stringify({format:'quizrush-quiz',version:1,titel:post.titel,svarighet:post.svarighet,fragor:post.fragor},null,1);
+    const namn=(post.titel.replace(/[^\p{L}\p{N} _-]+/gu,'').trim().slice(0,50)||'quiz')+'.quizrush.json';
+    try{
+      const fil=new File([data],namn,{type:'application/json'});
+      if(navigator.canShare&&navigator.canShare({files:[fil]})){navigator.share({files:[fil],title:post.titel}).catch(()=>{});return}
+    }catch(e){}
+    try{
+      const url=URL.createObjectURL(new Blob([data],{type:'application/json'}));
+      const a=el('a');a.href=url;a.download=namn;document.body.appendChild(a);a.click();a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),4000);toast(T('Quiz file saved'));
+    }catch(e){toast(T('Could not export the quiz'))}
+  }
+  async function importera(fil){
+    try{
+      if(fil.size>3e6)throw new Error('big');
+      const d=JSON.parse(await fil.text());
+      const lista=Array.isArray(d)?d:(d.fragor||d.questions||[]);
+      const id=bibLaggTill({titel:d.titel||d.title||fil.name.replace(/(\.quizrush)?\.json$/i,''),fragor:lista.slice(0,300),svarighet:d.svarighet||d.difficulty});
+      if(!id)throw new Error('empty');
+      malaHem();toast(T('Quiz imported'));
+    }catch(e){toast(T('That file is not a Quiz Rush quiz'))}
+  }
+
+  // ---------------------------------------------------------------- 3. dagens läge
+  const DAGK='quizrush_dag';
+  const dagNyckel=(t)=>{const d=t||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+  function dagLas(){const d=LS.get(DAGK,{});return (d&&typeof d==='object'&&d.d&&typeof d.d==='object')?d:{d:{}}}
+  function dagRegistrera(ratt){
+    const d=dagLas(),k=dagNyckel();const r=Array.isArray(d.d[k])?d.d[k]:[0,0];
+    r[0]++;if(ratt)r[1]++;d.d[k]=r;
+    const nycklar=Object.keys(d.d).sort();while(nycklar.length>120)delete d.d[nycklar.shift()];
+    LS.set(DAGK,d);
+  }
+  function svitNu(d){
+    // En dag utan spel bryter sviten — men dagens egen runda får vänta till kvällen.
+    const t=new Date();let n=0;
+    const spelad=(x)=>{const r=d.d[dagNyckel(x)];return Array.isArray(r)&&r[0]>0};
+    if(!spelad(t))t.setDate(t.getDate()-1);
+    while(spelad(t)){n++;t.setDate(t.getDate()-1)}
+    return n;
+  }
+
+  // ---------------------------------------------------------------- hemskärmen
+  function malaHem(){
+    const rot=document.getElementById('qr-hem');if(!rot)return;
+    rot.textContent='';
+    const d=dagLas(),idag=Array.isArray(d.d[dagNyckel()])?d.d[dagNyckel()]:[0,0];
+    const mogna=bankMogna(),bib=bibLas();
+    const ruta=(klass,varde,text)=>{const r=el('div',klass);r.appendChild(el('b',null,varde));r.appendChild(el('span',null,text));return r};
+    if(idag[0]||mogna.length||bib.length||svitNu(d)){
+      const st=el('div','qr-status');
+      st.appendChild(ruta('eld','🔥 '+svitNu(d),T('day streak')));
+      st.appendChild(ruta('idag',idag[0]?idag[0]+' · '+Math.round(idag[1]/idag[0]*100)+'%':'0',T('answered today')));
+      st.appendChild(ruta('mogna',String(mogna.length),T('due for review')));
+      rot.appendChild(st);
+    }
+    if(mogna.length){
+      const k=el('button','qr-ovaknapp','🎯 '+T('PRACTICE MISSED')+' ('+Math.min(12,mogna.length)+')');k.type='button';
+      k.addEventListener('click',()=>{const q=bankMogna().slice(0,12);if(!q.length)return;lasUppLjud();launchGame(q,{kalla:'ovning'})});
+      rot.appendChild(k);
+    }
+    const kort=el('div','upload-card qr-bib');kort.style.background='var(--bg-card)';
+    const huvud=el('div','card-header');const ikon=el('div','card-icon','📚');ikon.style.background='rgba(253,144,0,0.15)';
+    huvud.appendChild(ikon);huvud.appendChild(el('span','pill-badge orange',T('Saved on this device')));kort.appendChild(huvud);
+    const h=el('h3');h.appendChild(document.createTextNode(T('MY QUIZZES')));if(bib.length)h.appendChild(el('small',null,String(bib.length)));kort.appendChild(h);
+    if(!bib.length){
+      kort.appendChild(el('p','qr-bib-tom',T('Every quiz you generate is saved here, so you can replay it offline without waiting for the AI.')));
+    }else{
+      const antal=(typeof selectedQCount==='number'&&selectedQCount)||10;
+      const lista=el('div','qr-bib-lista');
+      for(const post of bib.slice(0,visaAlla?60:5)){
+        const rad=el('div','qr-bib-rad');
+        const txt=el('div');txt.appendChild(el('div','qr-bib-titel',post.titel));
+        const n=post.fragor.length,m=Math.round(beharskning(post)*100);
+        const delar=[n+' '+T(n===1?'question':'questions')];
+        if(post.svarighet)delar.push(T(SVAR_NAMN[post.svarighet]));
+        if(post.basta)delar.push(T('best')+' '+post.basta.traff+'%');
+        if(post.spelad)delar.push(post.spelad+'× '+T('played'));
+        txt.appendChild(el('div','qr-bib-meta',delar.join(' · ')));
+        rad.appendChild(txt);
+        const spela=el('button','qr-bib-spela','▶');spela.type='button';
+        spela.setAttribute('aria-label',T('Play')+': '+post.titel);
+        spela.title=n>antal?(T('Plays')+' '+antal+' — '+T('weakest and new questions first')):T('Play');
+        spela.addEventListener('click',()=>spelaBib(post.id));rad.appendChild(spela);
+        const st=el('div','qr-bib-stapel');const fyll=el('i');fyll.style.width=m+'%';st.appendChild(fyll);
+        st.title=T('Mastered')+' '+m+'%';st.setAttribute('role','img');st.setAttribute('aria-label',T('Mastered')+' '+m+'%');rad.appendChild(st);
+        const kn=el('div','qr-bib-knappar');
+        kn.appendChild(el('span','qr-bib-meta',T('Mastered')+' '+m+'%'));
+        const knapp=(text,fn)=>{const x=el('button',null,text);x.type='button';x.addEventListener('click',fn);kn.appendChild(x)};
+        knapp('✏️ '+T('Rename'),()=>{const ny=prompt(T('Name of the quiz'),post.titel);if(ny&&ny.trim()){bibAndra(post.id,(p)=>{p.titel=ny.replace(/\s+/g,' ').trim().slice(0,80)});malaHem()}});
+        knapp('📤 '+T('Export'),()=>exportera(post));
+        knapp('🗑 '+T('Delete'),()=>{if(confirm(T('Delete this quiz from the device?')+'\n\n'+post.titel)){bibAndra(post.id,()=>false);malaHem()}});
+        rad.appendChild(kn);lista.appendChild(rad);
+      }
+      kort.appendChild(lista);
+    }
+    const fot=el('div','qr-bib-fot');
+    if(bib.length>5){const fler=el('button',null,visaAlla?T('Show fewer'):T('Show all')+' ('+bib.length+')');fler.type='button';fler.addEventListener('click',()=>{visaAlla=!visaAlla;malaHem()});fot.appendChild(fler)}
+    const imp=el('button',null,'⬇ '+T('Import quiz file'));imp.type='button';
+    const inp=el('input');inp.type='file';inp.accept='.json,application/json';inp.hidden=true;
+    inp.addEventListener('change',()=>{if(inp.files&&inp.files[0])importera(inp.files[0]);inp.value=''});
+    imp.addEventListener('click',()=>inp.click());fot.appendChild(imp);fot.appendChild(inp);kort.appendChild(fot);
+    rot.appendChild(kort);
+  }
+  let visaAlla=false;
+
+  // ---------------------------------------------------------------- 4. livlinor
+  const HJ={beginner:[3,2],easy:[2,1],medium:[2,1],hard:[1,1],insane:[0,0]};
+  function frysVisa(pa){const t=document.querySelector('.hud-stat.time');if(t)t.classList.toggle('fryst',!!pa)}
+  function malaHjalp(g){
+    const rot=document.getElementById('qr-hjalp');if(!rot)return;
+    if(!g||!g._hj||(g._hj.halvMax+g._hj.frysMax)===0){rot.textContent='';return}
+    let h=document.getElementById('qr-hj-halv'),f=document.getElementById('qr-hj-frys');
+    if(!h){
+      h=el('button');h.id='qr-hj-halv';h.type='button';h.appendChild(document.createTextNode('50:50'));h.appendChild(el('i'));
+      h.addEventListener('click',(e)=>{e.stopPropagation();halvera(curGame)});rot.appendChild(h);
+      f=el('button');f.id='qr-hj-frys';f.type='button';f.style.fontSize='20px';f.appendChild(document.createTextNode('❄'));f.appendChild(el('i'));
+      f.addEventListener('click',(e)=>{e.stopPropagation();frys(curGame)});rot.appendChild(f);
+    }
+    h.style.display=g._hj.halvMax?'':'none';f.style.display=g._hj.frysMax?'':'none';
+    h.lastChild.textContent=String(g._hj.halv);f.lastChild.textContent=String(g._hj.frys);
+    h.disabled=!(g.answering&&g._hj.halv>0&&g._halvFraga!==g.cur);
+    f.disabled=!(g.answering&&g._hj.frys>0&&!g._fryst);
+    f.classList.toggle('aktiv',!!g._fryst);
+    h.setAttribute('aria-label',T('50:50 — remove two wrong answers')+' ('+g._hj.halv+')');h.title=h.getAttribute('aria-label');
+    f.setAttribute('aria-label',T('Freeze the clock for this question')+' ('+g._hj.frys+')');f.title=f.getAttribute('aria-label');
+  }
+  function halvera(g){
+    if(!g||!g.answering||!g._hj||g._hj.halv<=0||g._halvFraga===g.cur)return;
+    const q=g.qs[g.cur];if(!q||q.options.length<3)return;
+    const fel=blanda(q.options.map((_,i)=>i).filter((i)=>i!==q.correct)).slice(0,q.options.length-2);
+    const alt=document.querySelectorAll('#q-opts .q-opt');
+    fel.forEach((i)=>{if(alt[i]){alt[i].classList.add('qr-borta');alt[i].tabIndex=-1;alt[i].setAttribute('aria-hidden','true')}});
+    g._hj.halv--;g._halvFraga=g.cur;
+    try{if(g.engine)g.engine._playSound('blip')}catch(e){}
+    malaHjalp(g);
+  }
+  function frys(g){
+    if(!g||!g.answering||!g._hj||g._hj.frys<=0||g._fryst)return;
+    g._hj.frys--;g._fryst=true;
+    clearInterval(g.timer);g.timer=null;frysVisa(true);
+    try{if(g.engine)g.engine._playSound('blip')}catch(e){}
+    malaHjalp(g);
+  }
+  document.addEventListener('keydown',(e)=>{
+    if(e.target&&/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName))return;
+    const g=curGame;if(!g||!g.answering||!document.getElementById('game-screen').classList.contains('active'))return;
+    if(e.key==='5'){e.preventDefault();halvera(g)}else if(e.key==='6'){e.preventDefault();frys(g)}
+  });
+
+  // ---------------------------------------------------------------- 5. efter rundan
+  function efterRunda(g){
+    const res=g.results||[];
+    const traff=res.length?Math.round(res.filter((r)=>r.isCorrect).length/res.length*100):0;
+    // biblioteket: antal spelningar och bästa träff
+    if(aktiv&&aktiv.kalla==='bib'){
+      bibAndra(aktiv.id,(p,b,i)=>{
+        p.spelad=(p.spelad||0)+1;p.senast=new Date().toISOString();
+        if(!p.basta||traff>p.basta.traff||(traff===p.basta.traff&&g.score>p.basta.poang))p.basta={traff,poang:g.score};
+        b.splice(i,1);b.unshift(p);           // senast spelad överst
+      });
+    }
+    // svaga områden
+    const rot=document.getElementById('qr-svaga');
+    if(rot){
+      rot.textContent='';
+      const per=new Map();
+      res.forEach((r)=>{const t=String(r.topic||'').trim();if(!t)return;const p=per.get(t)||[0,0];p[0]++;if(r.isCorrect)p[1]++;per.set(t,p)});
+      const svaga=[...per.entries()].filter(([,p])=>p[1]<p[0]).sort((a,c)=>(c[1][0]-c[1][1])-(a[1][0]-a[1][1])).slice(0,6);
+      if(svaga.length){
+        const kort=el('div','qr-svaga');kort.appendChild(el('h2',null,'🧭 '+T('WEAK SPOTS')));
+        for(const [amne,p] of svaga){
+          const rad=el('div','qr-svaga-rad');rad.appendChild(el('span',null,amne));rad.appendChild(el('em',null,p[1]+'/'+p[0]+' '+T('correct')));
+          const st=el('div','stapel');const fyll=el('i');fyll.style.width=Math.round(p[1]/p[0]*100)+'%';st.appendChild(fyll);rad.appendChild(st);kort.appendChild(rad);
+        }
+        rot.appendChild(kort);
+      }
+    }
+    // öva på felen direkt
+    const host=document.querySelector('#results-screen .results-actions');
+    if(host){
+      let k=document.getElementById('qr-fel-igen');
+      const fel=res.map((r,i)=>(!r.isCorrect&&giltig(g.qs[i]))?g.qs[i]:null).filter(Boolean);
+      if(!fel.length){if(k)k.remove()}
+      else{
+        if(!k){k=el('button','big-btn secondary');k.id='qr-fel-igen';k.type='button';const efter=document.getElementById('retry-btn');host.insertBefore(k,efter?efter.nextSibling:host.firstChild);k.style.marginTop='12px'}
+        k.textContent='🩹 '+T('RETRY MY MISTAKES')+' ('+fel.length+')';
+        k.onclick=()=>{document.getElementById('results-screen').classList.remove('active');launchGame(fel,{kalla:'ovning'})};
+      }
+    }
+    malaHem();
+  }
+
+  // ---------------------------------------------------------------- hakar
+  let aktiv=null;   // {kalla:'bib',id} när rundan kommer ur biblioteket
+  try{
+    const _launch=launchGame;
+    launchGame=function(q,info){
+      info=info||{};
+      let bas=Array.isArray(q)?q.filter(giltig):[];
+      if(!bas.length)return _launch(q);                       // låt spelet hantera det udda som förut
+      if(info.kalla==='ny'&&!PROV){const id=bibLaggTill({titel:info.titel,fragor:bas,svarighet:selectedDifficulty,enkel:info.enkel});aktiv=id?{kalla:'bib',id}:null}
+      else if(info.kalla==='bib')aktiv={kalla:'bib',id:info.id};
+      else if(info.kalla!=='igen')aktiv=null;
+      window._qrBas=bas;
+      return _launch(P.get('noshuffle')?bas:blandadKopia(bas));
+    };
+  }catch(e){varna('start',e)}
+  try{
+    const _start=QuizGame.prototype.start;
+    QuizGame.prototype.start=function(){
+      const m=HJ[this.difficulty]||HJ.easy;
+      this._hj={halv:m[0],frys:m[1],halvMax:m[0],frysMax:m[1]};this._halvFraga=-1;this._fryst=false;frysVisa(false);
+      const ut=_start.apply(this,arguments);
+      try{malaHjalp(this)}catch(e){}
+      return ut;
+    };
+    const _visa=QuizGame.prototype._showQ;
+    QuizGame.prototype._showQ=function(){
+      if(this._fryst){
+        this._fryst=false;frysVisa(false);
+        if(this._timerKord&&!this.timer&&this.left>0&&!this._slut&&this.engine&&this.engine.running)this._startTimer();
+      }
+      const ut=_visa.apply(this,arguments);
+      try{malaHjalp(this)}catch(e){}
+      return ut;
+    };
+    const _svar=QuizGame.prototype._answer;
+    QuizGame.prototype._answer=function(idx){
+      const svarade=this.answering,q=this.qs[this.cur];
+      // Ett alternativ som 50:50 tagit bort går inte att välja, inte heller med tangentbordet.
+      if(svarade){const a=document.querySelectorAll('#q-opts .q-opt')[idx];if(a&&a.classList.contains('qr-borta'))return}
+      const ut=_svar.call(this,idx);
+      if(svarade&&q){try{dagRegistrera(idx===q.correct)}catch(e){}try{malaHjalp(this)}catch(e){}}
+      return ut;
+    };
+    const _slut=QuizGame.prototype._end;
+    QuizGame.prototype._end=function(won){
+      const forsta=!this._proSlut;this._proSlut=true;
+      const ut=_slut.apply(this,arguments);
+      if(forsta){const g=this;frysVisa(false);setTimeout(()=>{try{efterRunda(g)}catch(e){varna('efter rundan',e)}},1000)}
+      return ut;
+    };
+    const _visaSkarm=showScreen;
+    showScreen=function(namn){const ut=_visaSkarm.apply(this,arguments);if(namn==='upload'){try{malaHem()}catch(e){}}return ut};
+  }catch(e){varna('hakar',e)}
+
+  // ---------------------------------------------------------------- inställningar
+  const VY='quizrush_vy';
+  const vyLas=()=>{const v=LS.get(VY,{});return (v&&typeof v==='object')?v:{}};
+  try{
+    const fk=document.getElementById('qr-forklara-knapp');
+    if(fk){
+      const upd=()=>fk.setAttribute('aria-pressed',String(vyLas().forklara!==false));upd();
+      fk.addEventListener('click',()=>{const v=vyLas();v.forklara=v.forklara===false;LS.set(VY,v);upd()});
+    }
+    // Antalet frågor styr också hur många som spelas ur biblioteket — rita om tipsen.
+    document.querySelectorAll('#qcount-selector .diff-btn').forEach((b)=>b.addEventListener('click',()=>{try{malaHem()}catch(e){}}));
+  }catch(e){varna('inställningar',e)}
+
+  // För funktionsprovet (qr-prov.html): curGame är en let och syns inte på window.
+  window.curGameRef=()=>curGame;window.curGameAnswering=()=>!!(curGame&&curGame.answering);
+  window.QRPro={malaHem,bibLas,bibLaggTill,valjFragor,blandadKopia,svitNu,dagLas,toast};
+  try{malaHem()}catch(e){varna('hemskärmen',e)}
 })();
 </script>
 <pre id="qr-selftest" hidden></pre>

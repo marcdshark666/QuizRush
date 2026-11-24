@@ -136,6 +136,17 @@ const q = require('../quizcli.js');
     ok('Bonus 100 mynt första gången målet nås, inte igen', mynt1 - mynt0 === 100 && mynt2 === mynt1, `${mynt0} → ${mynt1} → ${mynt2}`);
     await q.sov(3000); await ev("curGame.cleanup();showScreen('upload')");
     ok('Säkerhetskopian tar bara spelets egna nycklar', await ev("(()=>{localStorage.setItem('annat','x');let fangad=null;const o=URL.createObjectURL;URL.createObjectURL=(b)=>{fangad=b;return o.call(URL,b)};QRPro.kopiera();URL.createObjectURL=o;localStorage.removeItem('annat');return fangad?fangad.text().then(t=>{const d=JSON.parse(t);return d.format==='quizrush-backup'&&!('annat' in d.data)&&('quizrush_bibliotek' in d.data)}):false})()"));
+    // --- uppläsning: av som standard, läser frågan när den slås på, tystnar vid svar
+    await ev("(()=>{window._sagt=[];window._tyst=0;const s=window.speechSynthesis;if(!s)return;try{Object.defineProperty(s,'speak',{value:(u)=>{window._sagt.push(u.lang+'|'+u.text)},configurable:true});Object.defineProperty(s,'cancel',{value:()=>{window._tyst++},configurable:true})}catch(e){window._sagt.push('MOCKFEL '+e.message)}})()");
+    await ev("launchGame([{question:'Vad heter Sveriges huvudstad och var ligger den?',options:['Stockholm','Oslo','Bergen','Malmö'],correct:0,explanation:'Stockholm ligger vid Mälaren.'},{question:'Andra frågan som är på svenska och har flera ord?',options:['ja','nej','kanske','aldrig'],correct:0}],{kalla:'ovning'})"); await q.sov(6800);
+    ok('Uppläsning är av som standard', await ev("window._sagt.length===0"), await ev("JSON.stringify(window._sagt).slice(0,120)"));
+    await ev("document.getElementById('qr-las-knapp').click();curGame._answer(curGame.qs[curGame.cur].correct)"); await q.sov(2600);
+    ok('Påslagen: nästa fråga läses upp på frågans språk', await ev("window._sagt.length===1&&/^sv-SE\\|/.test(window._sagt[0])&&/A: /.test(window._sagt[0])"), await ev("JSON.stringify(window._sagt).slice(0,160)"));
+    const t0 = await ev("window._tyst");
+    await ev("(()=>{const g=curGame,qq=g.qs[g.cur];g._answer((qq.correct+1)%4)})()"); await q.sov(1300);
+    ok('Svaret tystar uppläsningen', (await ev("window._tyst")) > t0);
+    await ev("(()=>{const fo=document.getElementById('qr-forklar-ok');if(fo)fo.click();document.getElementById('qr-las-knapp').click()})()"); await q.sov(3000);
+    await ev("curGame.cleanup();showScreen('upload')");
     ok('Språkknappen överst byter språk', await ev("(()=>{const k=document.getElementById('qr-sprak-topp');const f=QRSprak.nu();k.click();const e=QRSprak.nu();k.click();return f!==e&&QRSprak.nu()===f})()"));
     ok('Inga konsolfel', c.fel.length === 0, c.fel.slice(0, 3).join(' | '));
   } catch (e) { ok('Provet kraschade', false, e.message); }

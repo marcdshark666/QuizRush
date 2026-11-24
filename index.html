@@ -535,7 +535,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .qr-inst label{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--text)}
 .qr-inst label span{min-width:74px}
 .qr-inst input[type=range]{flex:1;accent-color:var(--relic-glow);height:28px}
-.qr-inst .qr-vaxla{display:flex;gap:8px;flex-wrap:wrap}
+.qr-inst .qr-vaxla{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:8px}
 .qr-inst .qr-vaxla button{flex:1;min-height:44px;border-radius:12px;border:2px solid rgba(255,255,255,.1);background:var(--bg-card-lo);color:var(--text);font-weight:800;font-size:13px;cursor:pointer}
 .qr-kred{font-size:12px;color:var(--text-dim)}
 .qr-kred summary{cursor:pointer;font-weight:800;font-size:13px;color:var(--text);min-height:32px;display:flex;align-items:center}
@@ -809,6 +809,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
           <button type="button" id="qr-stor-knapp" aria-pressed="false">🔠 Large text</button>
           <button type="button" id="qr-lugn-knapp" aria-pressed="false">🧘 Calm motion</button>
           <button type="button" id="qr-forklara-knapp" aria-pressed="true">💡 Explain mistakes</button>
+          <button type="button" id="qr-las-knapp" aria-pressed="false">🔈 Read questions aloud</button>
           <button type="button" id="qr-sprak-knapp" aria-pressed="false">🌐 Svenska</button>
         </div>
         <div class="qr-vaxla">
@@ -9298,6 +9299,54 @@ refreshWorldSelector();
     showScreen=function(namn){const ut=_skarm4.apply(this,arguments);if(namn==='ranks'){try{malaMarken()}catch(e){}}return ut};
   }catch(e){varna('hakar 4',e)}
 
+  // ---------------------------------------------------------------- uppläsning (2026-11-24)
+  // Frågan och alternativen läses upp med webbläsarens egen röst, på frågans språk.
+  // Av som standard; slås på i inställningarna. Tystnar när man svarar, pausar eller stänger av ljudet.
+  const kanTala=('speechSynthesis' in window)&&typeof SpeechSynthesisUtterance!=='undefined';
+  const LANGKOD={sv:'sv-SE',en:'en-US',fr:'fr-FR',es:'es-ES',de:'de-DE',no:'nb-NO',da:'da-DK',fi:'fi-FI'};
+  const tysta=()=>{try{if(kanTala)speechSynthesis.cancel()}catch(e){}};
+  function tala(text,lang){
+    if(!kanTala)return;
+    let pa=false;try{pa=!!(LS.get('quizrush_vy',{})||{}).las}catch(e){}
+    if(!pa)return;
+    try{if(QRLjud.tyst())return}catch(e){}
+    try{
+      speechSynthesis.cancel();
+      const u=new SpeechSynthesisUtterance(String(text||'').replace(/\s+/g,' ').slice(0,900));
+      const kod=LANGKOD[lang]||'en-US';u.lang=kod;u.rate=1.05;
+      const rost=speechSynthesis.getVoices().find((v)=>v.lang&&v.lang.toLowerCase().indexOf(kod.slice(0,2))===0);
+      if(rost)u.voice=rost;
+      speechSynthesis.speak(u);
+    }catch(e){}
+  }
+  const sprakFor=(q)=>{try{return detectLanguage(q.question+' '+q.options.join(' '))}catch(e){return 'en'}};
+  try{
+    const _visaL=QuizGame.prototype._showQ;
+    QuizGame.prototype._showQ=function(){
+      const ut=_visaL.apply(this,arguments);
+      try{const q=this.qs[this.cur];if(q&&this.answering)tala(q.question+'. '+q.options.map((o,i)=>'ABCD'[i]+': '+ren(o)).join('. '),sprakFor(q))}catch(e){}
+      return ut;
+    };
+    const _svarL=QuizGame.prototype._answer;
+    QuizGame.prototype._answer=function(idx){const svarade=this.answering;const ut=_svarL.call(this,idx);if(svarade&&!this.answering)tysta();return ut};
+    const _slutL=QuizGame.prototype._end;
+    QuizGame.prototype._end=function(){tysta();return _slutL.apply(this,arguments)};
+    const _stadaL=QuizGame.prototype.cleanup;
+    QuizGame.prototype.cleanup=function(){tysta();return _stadaL.apply(this,arguments)};
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)tysta()});
+    const forklarFore=window.QRForklarExtra;
+    window.QRForklarExtra=function(kort,q,g){
+      try{if(forklarFore)forklarFore(kort,q,g)}catch(e){}
+      try{tala(ren(q.options[q.correct])+'. '+(q.explanation||''),sprakFor(q))}catch(e){}
+    };
+    const lk=document.getElementById('qr-las-knapp');
+    if(lk){
+      if(!kanTala)lk.hidden=true;
+      const upd=()=>lk.setAttribute('aria-pressed',String(!!(LS.get('quizrush_vy',{})||{}).las));upd();
+      lk.addEventListener('click',()=>{const v=LS.get('quizrush_vy',{})||{};v.las=!v.las;LS.set('quizrush_vy',v);upd();if(!v.las)tysta();else{try{speechSynthesis.getVoices()}catch(e){}}});
+    }
+  }catch(e){varna('uppläsning',e)}
+
   // ---------------------------------------------------------------- valen minns
   // Svårighet, antal frågor och värld fick väljas om varje gång sidan öppnades.
   try{
@@ -9363,7 +9412,7 @@ refreshWorldSelector();
     'NO CONTENT? TRY DEMO':'INGET MATERIAL? PROVA DEMOT',
     'SETTINGS':'INSTÄLLNINGAR','SOUND & DISPLAY':'LJUD OCH BILD','🎵 Music':'🎵 Musik','🔔 Effects':'🔔 Effekter',
     '🔇 Mute all':'🔇 Stäng av ljudet','🔊 Sound on':'🔊 Slå på ljudet','🔠 Large text':'🔠 Stor text','🧘 Calm motion':'🧘 Lugn rörelse',
-    '💡 Explain mistakes':'💡 Förklara fel svar','📖 Study mode: no clock, no lives':'📖 Studieläge: ingen klocka, inga liv','WRONG!':'FEL!','❔ HOW TO PLAY':'❔ SÅ SPELAR DU','📜 Credits & licences':'📜 Upphov och licenser',
+    '💡 Explain mistakes':'💡 Förklara fel svar','🔈 Read questions aloud':'🔈 Läs upp frågorna','📖 Study mode: no clock, no lives':'📖 Studieläge: ingen klocka, inga liv','WRONG!':'FEL!','❔ HOW TO PLAY':'❔ SÅ SPELAR DU','📜 Credits & licences':'📜 Upphov och licenser',
     'QUEST':'SPELA','SHOP':'BUTIK','RANKS':'RANKING','HERO':'HJÄLTE',
     // biblioteket och dagens läge
     'day streak':'dagar i rad','answered today':'svar i dag','due for review':'att repetera',

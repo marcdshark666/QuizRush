@@ -19,10 +19,14 @@
 const MODEL = process.env.GEMINI_MODEL || 'gemini-flash-latest';
 // Aliaset "flash-latest" svarade 503 "high demand" vid bygget (2026-09-05) — därför en
 // kedja: samma nyckel, nästa modell. Alla är gratisnivå-modeller för text.
-const MODEL_CHAIN = [...new Set([MODEL, 'gemini-3.5-flash', 'gemini-2.5-flash', 'gemini-flash-lite-latest'])];
+// Mätt 2026-11-24: gemini-flash-latest tog 8,7 s för ett enda ord och hann inte skriva ett quiz inom tidsgränsen (då byggdes frågorna tyst av
+// meningsklipparen); gemini-3.5-flash svarade på 1,2 s och skrev bra frågor. gemini-2.5-flash finns inte längre (404). Därför: 3.5-flash först,
+// om inte GEMINI_MODEL uttryckligen satts till något annat än standardaliaset.
+const MODEL_CHAIN = [...new Set([...(process.env.GEMINI_MODEL ? [MODEL] : []), 'gemini-3.5-flash', 'gemini-3.8-flash', 'gemini-flash-latest', 'gemini-flash-lite-latest'])];
 const MAX_TEXT = 32000;      // tecken per anrop — klienten delar upp större material
 const MAX_COUNT = 30;        // frågor per anrop
 const TIMEOUT_MS = 50000;    // under Vercels 60 s
+const MODEL_TIMEOUT_MS = 24000; // per modell: en som hänger får inte äta hela tiden, då hinner nästa i kedjan (Marc 2026-11-24)
 
 const LEVELS = {
   beginner: `BEGINNER: pure recall of the most important facts and definitions. Every question must be answerable from a single sentence in the material. Make the wrong options clearly wrong. Keep questions short and friendly.`,
@@ -50,6 +54,13 @@ Rules that always apply:
 - Randomize which position (0-3) holds the correct answer; roughly equal counts of each.
 - Every question must stand on its own: a reader who no longer has the material in front of them must understand what is asked. Never write "according to the text / the material / the author / the passage", "as mentioned above" or "in this section" — name the thing itself.
 - All four options must be different from each other, and the three wrong ones must be wrong according to the material (not merely absent from it).
+- CONTEXT IS MANDATORY (most important rule). The material may begin with a line "ÄMNE: ..." naming its subject, and uses "## headings", "- list items" and table rows written as "row label ; column heading: value". Use that structure to know what every fact belongs to. Each question must itself name the condition or clinical situation it concerns (for example "Vid diabetesketoacidos (DKA) hos vuxna ..."), unless the point of the question is to identify the condition from a description.
+- NUMBERS AND DOSES: a question about a dose, rate, volume, concentration, threshold, target value or time must state WHAT it is a dose/value of (drug, fluid or lab test, with route if given), FOR WHICH condition, and IN WHICH situation or phase (for example the hour of treatment, the lab value interval, the patient group). Never write a bare question such as "Vilken dos rekommenderas?" or "Vilken infusionstakt gäller?". A value read from a table must mention both its row and its column condition. All four options must then be the same kind of thing with the same unit.
+- If you cannot tell from the material what a number, dose or fragment refers to, do NOT build a question on it — choose another fact.
+- Options must be complete and meaningful on their own: no cut-off phrases, no lone numbers without units, no options that only make sense next to the source text.
+- Never ask about the "ÄMNE:" or "KÄLLA:" lines themselves, about update dates, or about which document or region the text comes from. Never ask about the document as such: its purpose, preface, authors, target readers, where it refers the reader for more information, or sections like "Om innehållet". Never write "enligt behandlingshandboken / vårdprogrammet / översikten / riktlinjen" in a question — ask about the medicine, not about the document.
+- Write correct, natural language in the output language only. Never mix in words or characters from another language or script.
+- Final self-check before you answer: read each question as a clinician who does NOT have the material. Is it unambiguous what is being asked, about which condition and which situation? Is exactly one option correct according to the material? If not, rewrite it or replace it.
 - "explanation": 1–2 sentences that state the correct answer and why, based on the material. When one wrong option is especially tempting, add in a few words why it is wrong — the explanation is shown to someone who just answered incorrectly.
 - "topic": 2–4 words naming the concept the question tests.
 - Write questions, options and explanations in ${langName ? langName : 'the same language as the material'}${langName ? ' (the language of the material)' : ''}.
@@ -77,7 +88,7 @@ async function callGemini(key, prompt, { withThinking = true, model = MODEL } = 
   const generationConfig = { maxOutputTokens: 8192, temperature: 0.7, responseMimeType: 'application/json' };
   if (withThinking) generationConfig.thinkingConfig = { thinkingLevel: 'low' };
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
+  const timer = setTimeout(() => controller.abort(), MODEL_TIMEOUT_MS);
   let r;
   try {
     r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
@@ -112,6 +123,8 @@ function sanitize(list, count) {
     const correct = Number(q.correct);
     if (!Number.isInteger(correct) || correct < 0 || correct > 3) continue;
     const question = q.question.trim();
+    // Skräptecken från modellen (t.ex. koreanska eller kinesiska tecken mitt i ett svenskt ord, sett 2026-11-24) gör frågan oanvändbar.
+    if (/[぀-ヿ㐀-鿿가-힯Ѐ-ӿ؀-ۿ]/.test(question + " " + options.join(" ")) && !/[぀-ヿ㐀-鿿가-힯Ѐ-ӿ؀-ۿ]{4,}/.test(question)) continue;
     const key = question.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
     if (!key || seen.has(key)) continue;
     seen.add(key);
@@ -179,7 +192,7 @@ module.exports = async (req, res) => {
   if (typeof body === 'string') { try { body = JSON.parse(body); } catch { body = null; } }
   if (!body || typeof body.text !== 'string') return res.status(400).json({ error: 'bad_request', message: 'text saknas' });
 
-  const text = body.text.replace(/\s+/g, ' ').trim().slice(0, MAX_TEXT);
+  const text = body.text.replace(/\r/g, '').replace(/[ \t\f\v]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim().slice(0, MAX_TEXT);
   if (text.length < 80) return res.status(400).json({ error: 'too_short', message: 'För lite text för att skriva frågor.' });
   const count = Math.max(1, Math.min(MAX_COUNT, parseInt(body.count, 10) || 10));
   const difficulty = LEVELS[body.difficulty] ? body.difficulty : 'easy';
@@ -201,7 +214,9 @@ module.exports = async (req, res) => {
           try { raw = await callGemini(key, prompt, { withThinking: false, model }); used = model; break; } catch (e2) { lastErr = e2; }
         }
         // 503 "high demand" / 429 / 404 (modellen finns inte för nyckeln) → nästa modell i kedjan.
-        if (![503, 429, 404, 400, 500].includes(e.status)) throw e;
+        // Tidsgräns (AbortError) eller nätfel mot en modell: prova nästa i stället för att ge upp.
+        const hangde = e.name === 'AbortError' || e.name === 'TimeoutError' || /fetch failed|network|ECONNRESET|ETIMEDOUT/i.test(String(e.message || ''));
+        if (!hangde && ![503, 429, 404, 400, 500].includes(e.status)) throw e;
       }
     }
     if (raw == null) throw lastErr || new Error('Ingen modell svarade.');

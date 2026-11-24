@@ -1169,15 +1169,71 @@ async function extractURL(url){
   // Parse HTML and extract text content
   const parser=new DOMParser();
   const doc=parser.parseFromString(html,'text/html');
-  // Remove script, style, nav, footer, header elements
-  doc.querySelectorAll('script,style,nav,footer,header,aside,iframe,noscript').forEach(el=>el.remove());
-  // Get text from article, main, or body
-  const article=doc.querySelector('article')||doc.querySelector('main')||doc.querySelector('.content')||doc.body;
-  let text=article?article.textContent:'';
-  // Clean up whitespace
-  text=text.replace(/\s+/g,' ').replace(/\n\s*\n/g,'\n').trim();
+  const text=htmlTillStudietext(doc,url);
   if(text.length<50)throw new Error('Could not extract enough text from this URL. Try pasting the content instead.');
   return text;
+}
+// Webbsida -> studietext med STRUKTUREN kvar (Marc 2026-11-24). Förut klistrades hela sidan ihop till en enda rad
+// ("DefinitionMetabolisk acidos", tabeller som "K <4 mmol/lK=4-5 mmol/l1:a tim.1 liter"), så AI:n kunde inte veta
+// vilken dos som hörde till vilket läge och skrev frågor utan sammanhang. Nu: rubriker som "## Rubrik", listpunkter
+// som "- punkt", tabellrader som "Kolumnrubrik: värde ; Kolumnrubrik: värde", och sidans ämne överst.
+function htmlTillStudietext(doc,url){
+  doc.querySelectorAll('script,style,nav,footer,header,aside,iframe,noscript,form,button,svg,select,[aria-hidden="true"],[role="navigation"],[role="banner"],[role="contentinfo"]').forEach(el=>el.remove());
+  const rot=doc.querySelector('article')||doc.querySelector('main')||doc.querySelector('[role="main"]')||doc.querySelector('.content')||doc.body;
+  if(!rot)return '';
+  const ren=s=>String(s||'').replace(/[\u00ad\u200b]/g,'').replace(/\s+/g,' ').trim();
+  const h1=doc.querySelector('h1');
+  const titel=ren(h1?h1.textContent:'')||ren((doc.title||'').split(/\s[|\u2013\u2014-]\s/)[0]);
+  const BLOCK=new Set(['P','DIV','SECTION','ARTICLE','MAIN','UL','OL','DL','DT','DD','BLOCKQUOTE','FIGURE','FIGCAPTION','DETAILS','SUMMARY','PRE','HR','ADDRESS','TBODY','THEAD','TFOOT']);
+  const cellText=c=>ren(c.textContent);
+  function tabell(t){
+    // Rutnät där sammanslagna celler (colspan) upprepas, så att varje kolumn har ett värde i varje rad.
+    const rader=[...t.querySelectorAll('tr')].map(tr=>{
+      const celler=[...tr.children].filter(c=>/^T[HD]$/.test(c.tagName));
+      const rad=[];let baraTh=celler.length>0;
+      for(const c of celler){const txt=cellText(c),n=Math.min(12,Math.max(1,parseInt(c.getAttribute('colspan'),10)||1));if(c.tagName!=='TH')baraTh=false;for(let i=0;i<n;i++)rad.push({txt,bred:n,forst:i===0})}
+      return {rad,baraTh:baraTh||!!tr.closest('thead')};
+    }).filter(r=>r.rad.some(c=>c.txt));
+    if(!rader.length)return '';
+    const kap=ren((t.querySelector('caption')||{}).textContent);
+    let nH=0;while(nH<rader.length-1&&rader[nH].baraTh)nH++;
+    // En rad direkt under en rubrikrad med sammanslagna celler, vars första cell är tom, är en underrubrik (t.ex. "K <4 mmol/l").
+    while(nH>0&&nH<rader.length-1&&rader[nH-1].rad.some(c=>c.bred>1)&&!rader[nH].rad[0].txt)nH++;
+    const ut=[];
+    if(kap)ut.push('Tabell: '+kap);
+    if(!nH){for(const r of rader)ut.push('- '+r.rad.filter(c=>c.forst&&c.txt).map(c=>c.txt).join(' ; '));return '\n'+ut.join('\n')+'\n'}
+    const bredd=Math.max(...rader.map(r=>r.rad.length));
+    // Kolumnrubrik = rubrikradernas texter uppifrån och ned, utan upprepningar ("Kaliumtillsats – K <4 mmol/l").
+    const rubrik=(i,djup)=>{const d=[];for(let h=0;h<Math.min(nH,djup);h++){const c=rader[h].rad[i];if(c&&c.txt&&!d.includes(c.txt))d.push(c.txt)}return d.join(' – ')};
+    const kol=[];for(let i=1;i<bredd;i++){const r=rubrik(i,nH);if(r&&!kol.includes(r))kol.push(r)}
+    if(kol.length)ut.push('Tabellens kolumner: '+kol.join(' | '));
+    for(const r of rader.slice(nH)){
+      const delar=[];
+      r.rad.forEach((c,i)=>{
+        if(!c.forst||!c.txt)return;
+        if(i===0){delar.push(c.txt);return} // radens rubrik (t.ex. tidpunkt eller labbvärde)
+        const ru=rubrik(i,c.bred>1?1:nH);    // en cell över flera kolumner hör till den övergripande rubriken
+        delar.push(ru&&ru!==c.txt?ru+': '+c.txt:c.txt);
+      });
+      if(delar.length)ut.push('- '+delar.join(' ; '));
+    }
+    return '\n'+ut.join('\n')+'\n';
+  }
+  function ga(n){
+    if(n.nodeType===3)return n.nodeValue.replace(/\s+/g,' ');
+    if(n.nodeType!==1)return '';
+    const tag=n.tagName;
+    if(tag==='TABLE')return tabell(n);
+    if(tag==='BR')return '\n';
+    let inre='';for(const b of n.childNodes)inre+=ga(b);
+    if(/^H[1-6]$/.test(tag)){const r=ren(inre);return r?'\n\n'+(tag==='H1'?'# ':tag==='H2'?'## ':'### ')+r+'\n':''}
+    if(tag==='LI'){const r=inre.replace(/[ \t]+/g,' ').trim();return r?'\n- '+r:''}
+    if(BLOCK.has(tag))return '\n'+inre+'\n';
+    return inre;
+  }
+  let text=ga(rot).replace(/[\u00ad\u200b]/g,'').replace(/[ \t]+/g,' ').replace(/ *\n */g,'\n').replace(/\n{3,}/g,'\n\n').trim();
+  const huvudrad=(titel?'ÄMNE: '+titel+'\n':'')+(url?'KÄLLA: '+url+'\n':'');
+  return (huvudrad?huvudrad+'\n':'')+text;
 }
 
 // ========================================================
@@ -2046,7 +2102,7 @@ async function buildQuiz(text,onProgress){
   let done=0;
   if(onProgress)onProgress(`AI is reading your material — writing ${count} ${label} questions (${segs.length} part${segs.length>1?'s':''})...`);
   // Ett övergående fel (503, timeout, nät) på en del ska inte kosta en sjättedel av frågorna: ett nytt försök.
-  const medOmforsok=async(seg,i)=>{try{return await aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}catch(e){if(['no_key','no_server','quota','rate','too_short','bad_request'].includes(String(e.code)))throw e;await new Promise(r=>setTimeout(r,1500));return aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}};
+  const medOmforsok=async(seg,i)=>{try{return await aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}catch(e){if(['no_key','no_server','quota','rate','too_short','bad_request'].includes(String(e.code)))throw e;await new Promise(r=>setTimeout(r,1500));try{return await aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}catch(e2){if(['no_key','no_server','quota','rate','too_short','bad_request'].includes(String(e2.code)))throw e2;if(onProgress)onProgress('AI is slow right now — trying once more...');await new Promise(r=>setTimeout(r,4000));return aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}}};
   const results=await Promise.allSettled(segs.map((seg,i)=>medOmforsok(seg,i).then(qs=>{done++;if(onProgress)onProgress(`AI writing questions — part ${done}/${segs.length} done...`);return qs})));
   const lists=results.filter(r=>r.status==='fulfilled').map(r=>r.value).filter(l=>l.length);
   if(!lists.length){const first=results.find(r=>r.status==='rejected');const e=first?first.reason:new Error('AI returned nothing');throw e}
@@ -2138,6 +2194,11 @@ startBtn.addEventListener('click',async()=>{
       aiNote=e.code==='no_server'?'The study copy could not reach the AI server':e.code==='network'?'No connection to the AI server':e.code==='no_key'?'AI is not configured on the server':e.code==='quota'?'AI quota reached for now':e.code==='rate'?'Too many AI requests — wait a few minutes':e.code==='too_short'?'Too little text for the AI':'AI unavailable right now';
     }
     if(!q||q.length<1){
+      // Marc 2026-11-24: den enkla generatorn klipper meningar och ger frågor utan sammanhang ("Vilket av följande stämmer om 0,5 ml?").
+      // Den får därför aldrig ta över tyst: användaren väljer själv, och standard är att försöka med AI:n igen senare.
+      const sv=(document.documentElement.lang||navigator.language||'').toLowerCase().startsWith('sv');
+      const vill=window.confirm(sv?('AI:n kunde inte skriva frågorna just nu ('+aiNote+').\n\nTryck Avbryt och försök igen om en stund för riktiga frågor.\n\nTryck OK bara om du vill ha enkla reservfrågor. De klipps mekaniskt ur texten och blir ofta obegripliga, särskilt för medicinska texter med doser och tabeller.'):('The AI could not write the questions right now ('+aiNote+').\n\nPress Cancel and try again in a moment for real questions.\n\nPress OK only if you want simple fallback questions. They are cut mechanically from the text and are often meaningless, especially for medical texts with doses and tables.'));
+      if(!vill){loadingMsg.style.display='none';startBtn.disabled=false;showError(sv?'AI:n svarade inte. Inga frågor skapades. Försök igen om en stund.':'The AI did not answer. No questions were created. Try again in a moment.');return}
       setLoading(aiNote+' — building a basic quiz instead...');
       await new Promise(r=>setTimeout(r,100)); // let the UI paint before heavy processing
       q=generateMCQs(text);

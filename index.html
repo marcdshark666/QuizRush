@@ -608,6 +608,37 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .qr-svaga-rad .stapel i{display:block;height:100%;background:var(--success)}
 .qr-studie{width:100%;min-height:46px;margin-top:10px;border-radius:14px;border:2px solid rgba(255,255,255,.1);background:var(--bg-card-lo);color:var(--text-dim);font-weight:800;font-size:13px;cursor:pointer}
 .qr-studie[aria-pressed=true]{border-color:var(--oasis-glow);color:var(--oasis-glow);background:rgba(38,230,255,.08)}
+.qr-forklar button.qf-dalig{min-height:36px;margin-top:8px;background:transparent;color:var(--text-dim);font-size:12px;font-weight:700;letter-spacing:0;border:1px solid rgba(255,255,255,.12)}
+.qr-forklar button.qf-dalig:disabled{color:var(--success);border-color:transparent}
+.q-opt .ot,.q-strip .q-text{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;word-break:normal}
+.hud-stat.time.bratt{background:linear-gradient(180deg,rgba(200,30,60,.92),rgba(140,16,40,.85));color:#fff;animation:qrBratt .9s ease-in-out infinite}
+@keyframes qrBratt{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.qr-vecka{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;background:var(--bg-card);border-radius:16px;padding:12px 12px 8px;margin:0 0 14px}
+.qr-vecka .kol{display:flex;flex-direction:column;align-items:center;gap:4px}
+.qr-vecka .stapel{width:100%;height:44px;display:flex;align-items:flex-end;justify-content:center}
+.qr-vecka .stapel i{display:block;width:62%;max-width:26px;border-radius:6px 6px 2px 2px;background:rgba(255,255,255,.12)}
+.qr-vecka span{font-size:10px;font-weight:800;color:var(--text-dim)}
+.qr-vecka .idag span{color:var(--oasis-glow)}
+.qr-fardiga-rad{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:10px}
+.qr-fardiga-rad button{min-height:64px;border-radius:16px;border:2px solid rgba(255,255,255,.08);background:var(--bg-card-lo);color:var(--text);font-weight:800;font-size:13px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:10px 8px}
+.qr-fardiga-rad button i{font-style:normal;font-size:24px}
+.qr-fardiga-rad button:hover{border-color:rgba(117,253,0,.4)}
+.qr-klistra{margin-top:8px;min-height:40px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:transparent;color:var(--text-dim);font-size:13px;font-weight:700;cursor:pointer}
+.qr-lasa .kort{max-width:560px;max-height:88vh;display:flex;flex-direction:column;padding:18px 16px}
+.qr-lasa-topp{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.qr-lasa-topp h2{font-size:18px;margin:0;word-break:break-word}
+.qr-lasa .kort button.qr-lasa-x{width:40px;min-height:40px;flex-shrink:0;border-radius:50%;background:var(--bg-card-lo);color:var(--text);font-size:16px}
+.qr-lasa-info{font-size:12px;color:var(--text-dim);margin:6px 0 10px}
+.qr-lasa-lista{overflow-y:auto;display:grid;gap:8px;padding-right:2px}
+.qr-lk{background:var(--bg-card-lo);border-radius:14px;padding:12px;cursor:pointer;font-size:14px;line-height:1.4}
+.qr-lk b{display:block;font-weight:700}
+.qr-lk-svar{display:none;margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.08);position:relative;padding-right:44px}
+.qr-lk.oppen .qr-lk-svar{display:block}
+.qr-lk-svar .ratt{color:var(--success);font-weight:800}
+.qr-lk-svar p{margin:6px 0 0;color:var(--text-dim);font-size:13px}
+.qr-lasa .kort .qr-lk-svar button{position:absolute;right:0;top:6px;width:36px;min-height:36px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,.12);color:var(--text-dim);font-size:14px}
+.qr-lasa-fot{display:flex;gap:8px;margin-top:12px}
+.qr-lasa .kort .qr-lasa-fot button{flex:1;min-height:44px;background:var(--bg-card-lo);color:var(--text);font-size:13px;letter-spacing:0;border:1px solid rgba(255,255,255,.12)}
 .qr-toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:9996;background:var(--bg-card);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:10px 18px;font-size:13px;font-weight:700;color:var(--text);box-shadow:0 12px 36px rgba(0,0,0,.5);max-width:90vw;text-align:center}
 @media (max-width:640px){#qr-hjalp{top:28%}}
   </style>
@@ -1922,7 +1953,9 @@ async function buildQuiz(text,onProgress){
   const label={beginner:'beginner',easy:'easy',medium:'medium',hard:'hard',insane:'insane'}[difficulty]||difficulty;
   let done=0;
   if(onProgress)onProgress(`AI is reading your material — writing ${count} ${label} questions (${segs.length} part${segs.length>1?'s':''})...`);
-  const results=await Promise.allSettled(segs.map((seg,i)=>aiGenerate(seg,per,difficulty,lang,i+1,segs.length).then(qs=>{done++;if(onProgress)onProgress(`AI writing questions — part ${done}/${segs.length} done...`);return qs})));
+  // Ett övergående fel (503, timeout, nät) på en del ska inte kosta en sjättedel av frågorna: ett nytt försök.
+  const medOmforsok=async(seg,i)=>{try{return await aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}catch(e){if(['no_key','no_server','quota','rate','too_short','bad_request'].includes(String(e.code)))throw e;await new Promise(r=>setTimeout(r,1500));return aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}};
+  const results=await Promise.allSettled(segs.map((seg,i)=>medOmforsok(seg,i).then(qs=>{done++;if(onProgress)onProgress(`AI writing questions — part ${done}/${segs.length} done...`);return qs})));
   const lists=results.filter(r=>r.status==='fulfilled').map(r=>r.value).filter(l=>l.length);
   if(!lists.length){const first=results.find(r=>r.status==='rejected');const e=first?first.reason:new Error('AI returned nothing');throw e}
   // Walk through the document: round-robin over the parts, drop near-duplicates, cap at count
@@ -6183,6 +6216,7 @@ class QuizGame{
     if(q.explanation){const p=document.createElement('p');p.className='qf-text';p.textContent=q.explanation;kort.appendChild(p)}
     const k=document.createElement('button');k.type='button';k.id='qr-forklar-ok';k.textContent=QRT('GOT IT')+' ▶';
     kort.appendChild(k);
+    try{if(window.QRForklarExtra)window.QRForklarExtra(kort,q,this)}catch(e){}
     let klar=false;
     const stang=()=>{
       if(klar)return;klar=true;this._forklarar=false;kort.remove();
@@ -8529,6 +8563,7 @@ refreshWorldSelector();
       st.appendChild(ruta('idag',idag[0]?idag[0]+' · '+Math.round(idag[1]/idag[0]*100)+'%':'0',T('answered today')));
       st.appendChild(ruta('mogna',String(mogna.length),T('due for review')));
       rot.appendChild(st);
+      try{malaVecka(rot,d)}catch(e){}
     }
     if(mogna.length){
       const k=el('button','qr-ovaknapp','🎯 '+T('PRACTICE MISSED')+' ('+Math.min(12,mogna.length)+')');k.type='button';
@@ -8563,6 +8598,7 @@ refreshWorldSelector();
         const kn=el('div','qr-bib-knappar');
         kn.appendChild(el('span','qr-bib-meta',T('Mastered')+' '+m+'%'));
         const knapp=(ikon,namn,fn)=>{const x=el('button',null,ikon);x.type='button';x.title=namn;x.setAttribute('aria-label',namn+': '+post.titel);x.addEventListener('click',fn);kn.appendChild(x)};
+        knapp('📖',T('Read as cards'),()=>visaKort(post.id));
         knapp('✏️',T('Rename'),()=>{const ny=prompt(T('Name of the quiz'),post.titel);if(ny&&ny.trim()){bibAndra(post.id,(p)=>{p.titel=ny.replace(/\s+/g,' ').trim().slice(0,80)});malaHem()}});
         knapp('📤',T('Export'),()=>exportera(post));
         knapp('🗑',T('Delete'),()=>{if(confirm(T('Delete this quiz from the device?')+'\n\n'+post.titel)){bibAndra(post.id,()=>false);malaHem()}});
@@ -8577,6 +8613,7 @@ refreshWorldSelector();
     inp.addEventListener('change',()=>{if(inp.files&&inp.files[0])importera(inp.files[0]);inp.value=''});
     imp.addEventListener('click',()=>inp.click());fot.appendChild(imp);fot.appendChild(inp);kort.appendChild(fot);
     rot.appendChild(kort);
+    try{malaFardiga(rot)}catch(e){}
   }
   let visaAlla=false;
 
@@ -8737,6 +8774,239 @@ refreshWorldSelector();
 
   // För funktionsprovet (qr-prov.html): curGame är en let och syns inte på window.
   window.curGameRef=()=>curGame;window.curGameAnswering=()=>!!(curGame&&curGame.answering);
+  // ================================================================ OMGÅNG 2 (2026-11-24)
+  // ---------------------------------------------------------------- dålig fråga bort
+  // AI:n skriver ibland en fråga som är fel eller tvetydig. Den ska gå att ta bort
+  // på stället — ur quizet, ur repetitionsbanken och ur «spring igen».
+  function taBortFraga(q){
+    const k=nyckelFor(q);
+    const b=bibLas();let andrad=false;
+    for(const p of b){const fore=p.fragor.length;p.fragor=p.fragor.filter((x)=>nyckelFor(x)!==k);if(p.fragor.length!==fore)andrad=true}
+    if(andrad)bibSkriv(b.filter((p)=>p.fragor.length));
+    const bank=bankLas();if(bank[k]){delete bank[k];LS.set(BANK,bank)}
+    if(Array.isArray(window._qrBas))window._qrBas=window._qrBas.filter((x)=>nyckelFor(x)!==k);
+  }
+  window.QRForklarExtra=function(kort,q){
+    const k=el('button','qf-dalig','🚫 '+T('Bad question? Remove it'));k.type='button';
+    k.addEventListener('click',(e)=>{e.stopPropagation();try{taBortFraga(q)}catch(x){}k.disabled=true;k.textContent='✓ '+T('Removed — it will not come back')});
+    kort.appendChild(k);
+  };
+
+  // ---------------------------------------------------------------- läs quizet som kort
+  function ankiText(post){
+    const ren2=(s)=>String(s||'').replace(/[\t\r\n]+/g,' ').trim();
+    return post.fragor.map((q)=>[ren2(q.question),ren2(q.options[q.correct]),ren2(q.explanation)].join('\t')).join('\n');
+  }
+  function laddaNer(namn,text,typ){
+    try{
+      const url=URL.createObjectURL(new Blob([text],{type:typ}));
+      const a=el('a');a.href=url;a.download=namn;document.body.appendChild(a);a.click();a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),4000);return true;
+    }catch(e){return false}
+  }
+  function visaKort(id){
+    const post=bibLas().find((x)=>x.id===id);if(!post)return;
+    const gammal=document.getElementById('qr-lasa');if(gammal)gammal.remove();
+    const r=el('div','qr-intro qr-lasa');r.id='qr-lasa';r.setAttribute('role','dialog');r.setAttribute('aria-modal','true');
+    const kort=el('div','kort');
+    const topp=el('div','qr-lasa-topp');
+    topp.appendChild(el('h2','qr-egen',post.titel));
+    const stang=el('button','qr-lasa-x','✕');stang.type='button';stang.setAttribute('aria-label',T('Close'));topp.appendChild(stang);
+    kort.appendChild(topp);
+    kort.appendChild(el('p','qr-lasa-info',post.fragor.length+' '+T(post.fragor.length===1?'question':'questions')+' · '+T('tap a card to see the answer')));
+    const lista=el('div','qr-lasa-lista');
+    post.fragor.forEach((q,i)=>{
+      const k=el('div','qr-lk qr-egen');k.tabIndex=0;k.setAttribute('role','button');
+      k.appendChild(el('b',null,(i+1)+'. '+q.question));
+      const svar=el('div','qr-lk-svar');
+      svar.appendChild(el('span','ratt','✓ '+q.options[q.correct]));
+      if(q.explanation)svar.appendChild(el('p',null,q.explanation));
+      const bort=el('button',null,'🗑');bort.type='button';bort.title=T('Remove this question');bort.setAttribute('aria-label',T('Remove this question'));
+      bort.addEventListener('click',(e)=>{e.stopPropagation();taBortFraga(q);k.remove();malaHem()});
+      svar.appendChild(bort);k.appendChild(svar);
+      const vand=()=>k.classList.toggle('oppen');
+      k.addEventListener('click',vand);k.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();vand()}});
+      lista.appendChild(k);
+    });
+    kort.appendChild(lista);
+    const fot=el('div','qr-lasa-fot');
+    const alla=el('button',null,T('Show all answers'));alla.type='button';
+    alla.addEventListener('click',()=>{const oppna=!lista.classList.contains('alla');lista.classList.toggle('alla',oppna);lista.querySelectorAll('.qr-lk').forEach((x)=>x.classList.toggle('oppen',oppna));alla.textContent=T(oppna?'Hide all answers':'Show all answers')});
+    const anki=el('button',null,'⬇ Anki (TSV)');anki.type='button';
+    anki.addEventListener('click',()=>{const namn=(post.titel.replace(/[^\p{L}\p{N} _-]+/gu,'').trim().slice(0,50)||'quiz')+'.anki.tsv';toast(laddaNer(namn,ankiText(post),'text/tab-separated-values')?T('Anki file saved — import it with tab as separator'):T('Could not export the quiz'),3600)});
+    fot.appendChild(alla);fot.appendChild(anki);kort.appendChild(fot);
+    r.appendChild(kort);document.body.appendChild(r);
+    const ut=()=>{r.remove();document.removeEventListener('keydown',esc,true)};
+    const esc=(e)=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();ut()}};
+    stang.addEventListener('click',ut);r.addEventListener('click',(e)=>{if(e.target===r)ut()});
+    document.addEventListener('keydown',esc,true);
+    setTimeout(()=>{try{stang.focus()}catch(e){}},40);
+  }
+
+  // ---------------------------------------------------------------- veckan
+  function malaVecka(rot,d){
+    const dagar=[];const t=new Date();t.setDate(t.getDate()-6);
+    for(let i=0;i<7;i++){const r=d.d[dagNyckel(t)];dagar.push({n:Array.isArray(r)?r[0]:0,r:Array.isArray(r)?r[1]:0,dag:t.getDay()});t.setDate(t.getDate()+1)}
+    const max=Math.max(...dagar.map((x)=>x.n));if(!max)return;
+    const namn=(window.QRSprak&&window.QRSprak.nu()==='sv')?['S','M','T','O','T','F','L']:['S','M','T','W','T','F','S'];
+    const v=el('div','qr-vecka');v.setAttribute('role','img');
+    v.setAttribute('aria-label',T('Answers per day, last 7 days')+': '+dagar.map((x)=>x.n).join(', '));
+    dagar.forEach((x,i)=>{
+      const kol=el('div','kol'+(i===6?' idag':''));
+      const st=el('i');st.style.height=Math.max(x.n?10:3,Math.round(x.n/max*100))+'%';
+      if(x.n){const andel=x.r/x.n;st.style.background=andel>=.8?'var(--jungle-glow)':andel>=.5?'var(--relic-glow)':'var(--danger)'}
+      const hall=el('div','stapel');hall.appendChild(st);kol.appendChild(hall);
+      kol.appendChild(el('span',null,namn[x.dag]));kol.title=x.n?(x.n+' · '+Math.round(x.r/x.n*100)+'%'):'0';
+      v.appendChild(kol);
+    });
+    rot.appendChild(v);
+  }
+
+  // ---------------------------------------------------------------- färdiga quiz
+  // Spelet krävde eget material (eller det enda demot) för att gå att spela. Tre
+  // färdiga quiz på svenska och engelska — allmänbildning, inga ämnen som kräver källgranskning.
+  const F=(question,ratt,fel,explanation,topic)=>({question,options:[ratt].concat(fel),correct:0,explanation,topic});
+  const FARDIGA=[
+    {id:'geo',ikon:'🌍',titel:{sv:'Världens geografi',en:'World geography'},fragor:{
+      sv:[
+        F('Vilken flod brukar anges som världens längsta?','Nilen',['Amazonfloden','Yangtze','Mississippi'],'Nilen brukar anges till omkring 6 650 km. Amazonfloden är nästan lika lång och har störst vattenflöde.','Floder'),
+        F('Vilket land har flest invånare i Europa om Ryssland räknas med?','Ryssland',['Tyskland','Frankrike','Storbritannien'],'Ryssland har över 140 miljoner invånare. Tyskland är störst bland länderna som ligger helt i Europa.','Befolkning'),
+        F('Vad heter världens högsta berg över havet?','Mount Everest',['K2','Kangchenjunga','Mont Blanc'],'Mount Everest i Himalaya når omkring 8 849 meter över havet.','Berg'),
+        F('Vilken är Australiens huvudstad?','Canberra',['Sydney','Melbourne','Perth'],'Canberra byggdes som huvudstad som en kompromiss mellan Sydney och Melbourne.','Huvudstäder'),
+        F('Vilket hav ligger mellan Europa och Afrika?','Medelhavet',['Östersjön','Svarta havet','Röda havet'],'Medelhavet skiljer Sydeuropa från Nordafrika och förbinds med Atlanten vid Gibraltar sund.','Hav'),
+        F('Vilken är världens största öken om man bara räknar varma öknar?','Sahara',['Gobi','Kalahari','Atacama'],'Sahara i Nordafrika är den största varma öknen. Antarktis är störst om kalla öknar räknas med.','Öknar'),
+        F('Vilket land har Tokyo som huvudstad?','Japan',['Kina','Sydkorea','Thailand'],'Tokyo är Japans huvudstad och ett av världens största storstadsområden.','Huvudstäder'),
+        F('Vilken världsdel har flest länder?','Afrika',['Asien','Europa','Sydamerika'],'Afrika har 54 länder som är medlemmar i FN, fler än någon annan världsdel.','Världsdelar'),
+        F('Vad heter Sveriges största sjö?','Vänern',['Vättern','Mälaren','Hjälmaren'],'Vänern är Sveriges största sjö och den största i EU.','Sverige'),
+        F('Genom vilken stad rinner floden Seine?','Paris',['London','Rom','Wien'],'Seine rinner genom Paris och mynnar i Engelska kanalen.','Floder')
+      ],
+      en:[
+        F('Which river is usually given as the longest in the world?','The Nile',['The Amazon','The Yangtze','The Mississippi'],'The Nile is usually listed at about 6,650 km. The Amazon is almost as long and carries the most water.','Rivers'),
+        F('Which country has the largest population in Europe if Russia is included?','Russia',['Germany','France','United Kingdom'],'Russia has over 140 million people. Germany is the largest of the countries lying entirely in Europe.','Population'),
+        F('What is the highest mountain above sea level?','Mount Everest',['K2','Kangchenjunga','Mont Blanc'],'Mount Everest in the Himalayas reaches about 8,849 metres above sea level.','Mountains'),
+        F('What is the capital of Australia?','Canberra',['Sydney','Melbourne','Perth'],'Canberra was built as the capital as a compromise between Sydney and Melbourne.','Capitals'),
+        F('Which sea lies between Europe and Africa?','The Mediterranean Sea',['The Baltic Sea','The Black Sea','The Red Sea'],'The Mediterranean separates southern Europe from North Africa and meets the Atlantic at the Strait of Gibraltar.','Seas'),
+        F('Which is the largest hot desert in the world?','The Sahara',['The Gobi','The Kalahari','The Atacama'],'The Sahara in North Africa is the largest hot desert. Antarctica is larger if cold deserts are counted.','Deserts'),
+        F('Which country has Tokyo as its capital?','Japan',['China','South Korea','Thailand'],'Tokyo is the capital of Japan and one of the largest metropolitan areas in the world.','Capitals'),
+        F('Which continent has the most countries?','Africa',['Asia','Europe','South America'],'Africa has 54 countries that are members of the UN, more than any other continent.','Continents'),
+        F('What is the largest lake in Sweden?','Vänern',['Vättern','Mälaren','Hjälmaren'],'Vänern is the largest lake in Sweden and the largest in the EU.','Sweden'),
+        F('Through which city does the river Seine flow?','Paris',['London','Rome','Vienna'],'The Seine flows through Paris and empties into the English Channel.','Rivers')
+      ]}},
+    {id:'rymd',ikon:'🚀',titel:{sv:'Rymden',en:'Space'},fragor:{
+      sv:[
+        F('Vilken planet ligger närmast solen?','Merkurius',['Venus','Mars','Jorden'],'Merkurius är den innersta planeten och går ett varv runt solen på 88 dygn.','Planeter'),
+        F('Vilken är den största planeten i solsystemet?','Jupiter',['Saturnus','Neptunus','Uranus'],'Jupiter är en gasjätte med större massa än alla andra planeter tillsammans.','Planeter'),
+        F('Vad kallas galaxen som solsystemet ligger i?','Vintergatan',['Andromedagalaxen','Triangelgalaxen','Stora magellanska molnet'],'Solsystemet ligger i Vintergatan. Andromeda är den närmaste stora grannen.','Galaxer'),
+        F('Vilket år landade människor på månen första gången?','1969',['1959','1965','1972'],'Apollo 11 landade i juli 1969 med Neil Armstrong och Buzz Aldrin.','Rymdfart'),
+        F('Vilken planet kallas den röda planeten?','Mars',['Venus','Jupiter','Merkurius'],'Mars yta är rik på järnoxid, alltså rost, som ger den röda färgen.','Planeter'),
+        F('Ungefär hur lång tid tar ljuset från solen till jorden?','Omkring 8 minuter',['Omkring 8 sekunder','Omkring 8 timmar','Omkring 8 dygn'],'Ljuset färdas cirka 150 miljoner km på ungefär 8 minuter och 20 sekunder.','Ljus'),
+        F('Vilken planet har de tydligaste ringarna?','Saturnus',['Jupiter','Uranus','Mars'],'Saturnus ringar består mest av is och syns redan i ett litet teleskop.','Planeter'),
+        F('Vad är solen för slags himlakropp?','En stjärna',['En planet','En måne','En komet'],'Solen är en stjärna som lyser genom fusion av väte till helium.','Solen'),
+        F('Vem var den första människan i rymden?','Jurij Gagarin',['Neil Armstrong','Valentina Teresjkova','John Glenn'],'Jurij Gagarin gick ett varv runt jorden den 12 april 1961.','Rymdfart'),
+        F('Hur många planeter har solsystemet enligt dagens definition?','Åtta',['Sju','Nio','Tio'],'Sedan 2006 räknas Pluto som dvärgplanet, och planeterna är åtta.','Planeter')
+      ],
+      en:[
+        F('Which planet is closest to the Sun?','Mercury',['Venus','Mars','Earth'],'Mercury is the innermost planet and orbits the Sun in 88 days.','Planets'),
+        F('Which is the largest planet in the Solar System?','Jupiter',['Saturn','Neptune','Uranus'],'Jupiter is a gas giant with more mass than all the other planets together.','Planets'),
+        F('What is the galaxy that contains the Solar System called?','The Milky Way',['The Andromeda Galaxy','The Triangulum Galaxy','The Large Magellanic Cloud'],'The Solar System lies in the Milky Way. Andromeda is the nearest large neighbour.','Galaxies'),
+        F('In which year did humans first land on the Moon?','1969',['1959','1965','1972'],'Apollo 11 landed in July 1969 with Neil Armstrong and Buzz Aldrin.','Spaceflight'),
+        F('Which planet is called the Red Planet?','Mars',['Venus','Jupiter','Mercury'],'The surface of Mars is rich in iron oxide, that is rust, which gives the red colour.','Planets'),
+        F('About how long does light from the Sun take to reach Earth?','About 8 minutes',['About 8 seconds','About 8 hours','About 8 days'],'Light travels roughly 150 million km in about 8 minutes and 20 seconds.','Light'),
+        F('Which planet has the most prominent rings?','Saturn',['Jupiter','Uranus','Mars'],'The rings of Saturn are mostly ice and can be seen in a small telescope.','Planets'),
+        F('What kind of object is the Sun?','A star',['A planet','A moon','A comet'],'The Sun is a star that shines by fusing hydrogen into helium.','The Sun'),
+        F('Who was the first human in space?','Yuri Gagarin',['Neil Armstrong','Valentina Tereshkova','John Glenn'],'Yuri Gagarin orbited the Earth once on 12 April 1961.','Spaceflight'),
+        F('How many planets does the Solar System have by the current definition?','Eight',['Seven','Nine','Ten'],'Since 2006 Pluto is classed as a dwarf planet, leaving eight planets.','Planets')
+      ]}},
+    {id:'vet',ikon:'🔬',titel:{sv:'Vetenskap och upptäckter',en:'Science and discoveries'},fragor:{
+      sv:[
+        F('Vilket grundämne har den kemiska beteckningen O?','Syre',['Guld','Osmium','Kväve'],'O står för syre, på latin oxygenium.','Kemi'),
+        F('Vad är vattnets kemiska formel?','H2O',['CO2','NaCl','O2'],'En vattenmolekyl består av två väteatomer och en syreatom.','Kemi'),
+        F('Vem formulerade den allmänna relativitetsteorin?','Albert Einstein',['Isaac Newton','Niels Bohr','Galileo Galilei'],'Einstein lade fram den allmänna relativitetsteorin 1915.','Fysik'),
+        F('Vilken gas tar växter upp ur luften vid fotosyntesen?','Koldioxid',['Syre','Kväve','Väte'],'Växter tar upp koldioxid och avger syre när de bygger socker med hjälp av ljus.','Biologi'),
+        F('Vad mäts i enheten ampere?','Elektrisk ström',['Elektrisk spänning','Resistans','Effekt'],'Ampere är enheten för ström. Spänning mäts i volt och resistans i ohm.','Fysik'),
+        F('Vem upptäckte penicillinet 1928?','Alexander Fleming',['Louis Pasteur','Marie Curie','Robert Koch'],'Fleming såg att en mögelsvamp hämmade bakterier i en odlingsskål.','Upptäckter'),
+        F('Vilken partikel har negativ laddning?','Elektronen',['Protonen','Neutronen','Atomkärnan'],'Elektroner är negativa, protoner positiva och neutroner oladdade.','Fysik'),
+        F('Vad heter molekylen som bär arvsanlagen i cellerna?','DNA',['ATP','Hemoglobin','Insulin'],'DNA bär den genetiska informationen i nästan alla levande organismer.','Biologi'),
+        F('Vid vilken temperatur fryser rent vatten vid normalt lufttryck?','0 grader Celsius',['4 grader Celsius','32 grader Celsius','100 grader Celsius'],'Vatten fryser vid 0 grader Celsius och kokar vid 100 grader vid normalt lufttryck.','Fysik'),
+        F('Vem fick Nobelpris i både fysik och kemi?','Marie Curie',['Albert Einstein','Linus Pauling','Niels Bohr'],'Marie Curie fick fysikpriset 1903 och kemipriset 1911. Pauling fick kemi och fred.','Upptäckter')
+      ],
+      en:[
+        F('Which element has the chemical symbol O?','Oxygen',['Gold','Osmium','Nitrogen'],'O stands for oxygen.','Chemistry'),
+        F('What is the chemical formula of water?','H2O',['CO2','NaCl','O2'],'A water molecule consists of two hydrogen atoms and one oxygen atom.','Chemistry'),
+        F('Who formulated the general theory of relativity?','Albert Einstein',['Isaac Newton','Niels Bohr','Galileo Galilei'],'Einstein presented the general theory of relativity in 1915.','Physics'),
+        F('Which gas do plants take up from the air in photosynthesis?','Carbon dioxide',['Oxygen','Nitrogen','Hydrogen'],'Plants take up carbon dioxide and release oxygen when they build sugar with the help of light.','Biology'),
+        F('What is measured in amperes?','Electric current',['Voltage','Resistance','Power'],'The ampere is the unit of current. Voltage is measured in volts and resistance in ohms.','Physics'),
+        F('Who discovered penicillin in 1928?','Alexander Fleming',['Louis Pasteur','Marie Curie','Robert Koch'],'Fleming noticed that a mould inhibited bacteria in a culture dish.','Discoveries'),
+        F('Which particle carries a negative charge?','The electron',['The proton','The neutron','The atomic nucleus'],'Electrons are negative, protons positive and neutrons carry no charge.','Physics'),
+        F('What is the molecule that carries the genes in cells called?','DNA',['ATP','Haemoglobin','Insulin'],'DNA carries the genetic information in almost all living organisms.','Biology'),
+        F('At what temperature does pure water freeze at normal air pressure?','0 degrees Celsius',['4 degrees Celsius','32 degrees Celsius','100 degrees Celsius'],'Water freezes at 0 degrees Celsius and boils at 100 degrees at normal air pressure.','Physics'),
+        F('Who received Nobel Prizes in both physics and chemistry?','Marie Curie',['Albert Einstein','Linus Pauling','Niels Bohr'],'Marie Curie received the physics prize in 1903 and the chemistry prize in 1911. Pauling received chemistry and peace.','Discoveries')
+      ]}}
+  ];
+  function malaFardiga(rot){
+    const sv=!!(window.QRSprak&&window.QRSprak.nu()==='sv');
+    const kort=el('div','upload-card qr-fardiga');kort.style.background='var(--bg-card)';
+    const huvud=el('div','card-header');const ikon=el('div','card-icon','⚡');ikon.style.background='rgba(117,253,0,0.15)';
+    huvud.appendChild(ikon);huvud.appendChild(el('span','pill-badge green',T('No upload needed')));kort.appendChild(huvud);
+    kort.appendChild(el('h3',null,T('QUICK PLAY')));
+    const rad=el('div','qr-fardiga-rad');
+    for(const d of FARDIGA){
+      const b=el('button',null);b.type='button';
+      b.appendChild(el('i',null,d.ikon));b.appendChild(el('span','qr-egen',sv?d.titel.sv:d.titel.en));
+      b.addEventListener('click',()=>{lasUppLjud();launchGame(sv?d.fragor.sv:d.fragor.en,{kalla:'fardig'})});
+      rad.appendChild(b);
+    }
+    kort.appendChild(rad);rot.appendChild(kort);
+  }
+
+  // ---------------------------------------------------------------- dela in i appen + klistra in
+  // Installerad som app tar Quiz Rush emot text och länkar som delas från andra appar
+  // (manifestets share_target). Texten hamnar i anteckningsrutan, länken i länkfältet.
+  try{
+    const delat=[P.get('title'),P.get('text')].filter(Boolean).join('\n\n').trim();
+    let lank=(P.get('url')||'').trim();
+    const iText=/https?:\/\/\S+/.exec(delat);
+    if(!lank&&iText&&delat.length<400)lank=iText[0];           // Android lägger ofta länken i text
+    if(lank&&/^https?:\/\//.test(lank)){const u=document.getElementById('url-input');if(u)u.value=lank.slice(0,2000)}
+    else if(delat.length>=20){const t=document.getElementById('text-input');if(t)t.value=delat.slice(0,200000)}
+    if((lank||delat.length>=20)&&(P.get('text')||P.get('url')||P.get('title'))){
+      setTimeout(()=>{try{document.getElementById('start-btn').scrollIntoView({block:'center'});toast(T('Shared content received — press start'),3600)}catch(e){}},600);
+      try{history.replaceState(null,'',location.pathname)}catch(e){}
+    }
+    const ta=document.getElementById('text-input');
+    if(ta&&navigator.clipboard&&navigator.clipboard.readText&&!document.getElementById('qr-klistra')){
+      const k=el('button','qr-klistra','📋 '+T('Paste from clipboard'));k.id='qr-klistra';k.type='button';
+      k.addEventListener('click',async()=>{try{const s=await navigator.clipboard.readText();if(s&&s.trim()){ta.value=(ta.value?ta.value+'\n\n':'')+s.slice(0,200000);toast(T('Pasted'))}else toast(T('The clipboard is empty'))}catch(e){toast(T('The browser did not allow reading the clipboard'))}});
+      ta.insertAdjacentElement('afterend',k);
+    }
+  }catch(e){varna('delning',e)}
+
+  // ---------------------------------------------------------------- känsla: vibration, bråttom, avstavning
+  try{
+    const _svar2=QuizGame.prototype._answer;
+    QuizGame.prototype._answer=function(idx){
+      const svarade=this.answering,q=this.qs[this.cur];
+      const ut=_svar2.call(this,idx);
+      if(svarade&&q&&!this.answering){
+        try{if(navigator.vibrate&&!document.body.classList.contains('qr-lugn'))navigator.vibrate(idx===q.correct?25:[70,50,70])}catch(e){}
+      }
+      return ut;
+    };
+    const _hud2=QuizGame.prototype._hud;
+    QuizGame.prototype._hud=function(){
+      const ut=_hud2.apply(this,arguments);
+      try{const t=document.querySelector('.hud-stat.time');if(t)t.classList.toggle('bratt',!this.studie&&!this._slut&&this.left>0&&this.left<=10)}catch(e){}
+      return ut;
+    };
+    const _visa2=QuizGame.prototype._showQ;
+    QuizGame.prototype._showQ=function(){
+      const ut=_visa2.apply(this,arguments);
+      // Avstavning efter frågans eget språk: långa ord bröts mitt i ("vänsterkammarfu-nktion").
+      try{const q=this.qs[this.cur];if(q){const l=detectLanguage(q.question+' '+q.options.join(' '));const s=document.getElementById('q-strip');if(s&&l)s.lang=l}}catch(e){}
+      return ut;
+    };
+  }catch(e){varna('känsla',e)}
+
   // ---------------------------------------------------------------- valen minns
   // Svårighet, antal frågor och värld fick väljas om varje gång sidan öppnades.
   try{
@@ -8755,7 +9025,7 @@ refreshWorldSelector();
     document.querySelectorAll('#diff-selector .diff-btn,#qcount-selector .diff-btn,#world-selector .diff-btn').forEach((b)=>b.addEventListener('click',()=>setTimeout(spara,0)));
   }catch(e){varna('valen',e)}
 
-  window.QRPro={malaHem,bibLas,bibLaggTill,valjFragor,blandadKopia,svitNu,dagLas,toast};
+  window.QRPro={visaKort,taBortFraga,FARDIGA,malaHem,bibLas,bibLaggTill,valjFragor,blandadKopia,svitNu,dagLas,toast};
   try{malaHem()}catch(e){varna('hemskärmen',e)}
 })();
 
@@ -8811,6 +9081,12 @@ refreshWorldSelector();
     'Show fewer':'Visa färre','Show all':'Visa alla','Import quiz file':'Importera quizfil','Untitled quiz':'Namnlöst quiz',
     'Quiz file saved':'Quizfilen är sparad','Could not export the quiz':'Det gick inte att exportera quizet',
     'Quiz imported':'Quizet är importerat','That file is not a Quiz Rush quiz':'Filen är inget Quiz Rush-quiz',
+    'Read as cards':'Läs som kort','Close':'Stäng','tap a card to see the answer':'tryck på ett kort för att se svaret','Remove this question':'Ta bort den här frågan',
+    'Show all answers':'Visa alla svar','Hide all answers':'Dölj alla svar','Anki file saved — import it with tab as separator':'Anki-filen är sparad. Importera den med tabb som avgränsare',
+    'Answers per day, last 7 days':'Svar per dag, senaste 7 dagarna','No upload needed':'Ingen uppladdning behövs','QUICK PLAY':'SNABBSPEL',
+    'Shared content received — press start':'Det delade materialet är mottaget. Tryck på starta','Paste from clipboard':'Klistra in från urklipp','Pasted':'Inklistrat',
+    'The clipboard is empty':'Urklippet är tomt','The browser did not allow reading the clipboard':'Webbläsaren tillät inte att urklippet lästes',
+    'Bad question? Remove it':'Dålig fråga? Ta bort den','Removed — it will not come back':'Borttagen. Den kommer inte tillbaka',
     // spelet
     'Your answer':'Ditt svar','Correct answer':'Rätt svar','GOT IT':'JAG FÖRSTÅR',
     '50:50 — remove two wrong answers':'50:50 — ta bort två fel svar','Freeze the clock for this question':'Frys klockan för den här frågan',
@@ -8903,7 +9179,7 @@ refreshWorldSelector();
   }
   let sprak=sprakNu();
   // Zoner med spelarens eget material — översätts aldrig.
-  const UNDANTAG='#q-text,#q-opts,#journal-list,.qf-rad span,.qf-text,.qr-bib-titel,.qr-svaga-rad span,#file-selected,textarea,input,script,style,#qr-selftest,.qr-kred p,#qr-fel-text';
+  const UNDANTAG='.qr-egen,#q-text,#q-opts,#journal-list,.qf-rad span,.qf-text,.qr-bib-titel,.qr-svaga-rad span,#file-selected,textarea,input,script,style,#qr-selftest,.qr-kred p,#qr-fel-text';
   const original=new WeakMap();
   function oversatt(t){
     if(Object.prototype.hasOwnProperty.call(SV,t))return SV[t];

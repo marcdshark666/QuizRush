@@ -73,6 +73,31 @@ const q = require('../quizcli.js');
     ok('Dagens svar räknas', await ev("(()=>{const d=QRPro.dagLas().d;const v=Object.values(d)[0];return !!v&&v[0]>=4})()"));
     ok('Sviten är 1 dag', (await ev("QRPro.svitNu(QRPro.dagLas())")) === 1);
     ok('Sviten bryts av en överhoppad dag', await ev("(()=>{const t=new Date();t.setDate(t.getDate()-2);const k=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');const d={d:{}};d.d[k]=[5,5];return QRPro.svitNu(d)===0})()"));
+    // --- omgång 2: färdiga quiz, kort, dålig fråga, veckan, delning
+    ok('Färdiga quiz: alla frågor giltiga på båda språken', (await ev("(()=>{let fel=[];for(const d of QRPro.FARDIGA)for(const s of ['sv','en']){const l=d.fragor[s];if(!l||l.length<8)fel.push(d.id+s+' få');for(const q of l){if(q.options.length!==4||new Set(q.options).size!==4||q.correct!==0||!q.explanation||!q.topic)fel.push(d.id+s+': '+q.question)}if(d.fragor.sv.length!==d.fragor.en.length)fel.push(d.id+' olika antal')}return fel.join(' | ')||true})()")) === true);
+    ok('Snabbspel ritas på hemskärmen', await ev("document.querySelectorAll('.qr-fardiga-rad button').length===QRPro.FARDIGA.length"));
+    ok('Veckodiagrammet ritas', await ev("document.querySelectorAll('.qr-vecka .kol').length===7"));
+    await ev("QRPro.visaKort(QRPro.bibLas().find(x=>x.fragor.length===3).id)"); await q.sov(200);
+    ok('Kortvyn öppnas med tre kort', await ev("document.querySelectorAll('#qr-lasa .qr-lk').length===3"));
+    await ev("document.querySelector('#qr-lasa .qr-lk').click()");
+    ok('Ett tryck visar svaret', await ev("getComputedStyle(document.querySelector('#qr-lasa .qr-lk .qr-lk-svar')).display==='block'"));
+    await ev("document.querySelector('#qr-lasa .qr-lk .qr-lk-svar button').click()"); await q.sov(200);
+    ok('Frågan togs bort ur quizet', await ev("QRPro.bibLas().some(x=>x.fragor.length===2)&&document.querySelectorAll('#qr-lasa .qr-lk').length===2"));
+    await ev("document.querySelector('#qr-lasa .qr-lasa-x').click()");
+    ok('Kortvyn stängs', await ev("!document.getElementById('qr-lasa')"));
+    await ev("document.querySelector('.qr-fardiga-rad button').click()"); await q.sov(7000);
+    ok('Snabbspel startar en runda med tio frågor', await ev("curGame&&curGame.qs.length===10&&curGame.answering"));
+    ok('Frågeremsan får frågans språk för avstavning', await ev("document.getElementById('q-strip').lang"), await ev("document.getElementById('q-strip').lang"));
+    await ev("(()=>{const g=curGame,qq=g.qs[g.cur];g._answer((qq.correct+1)%4)})()"); await q.sov(1200);
+    ok('«Dålig fråga» finns i förklaringsrutan', await ev("!!document.querySelector('#qr-forklar .qf-dalig')"));
+    await ev("curGame.cleanup();showScreen('upload')");
+    await c.ga(`${q.bas(server)}/index.html?lang=en&text=${encodeURIComponent('Delad text som är tillräckligt lång för att räknas som material.')}`);
+    await q.sov(2000);
+    ok('Delad text hamnar i anteckningsrutan', await ev("/Delad text/.test(document.getElementById('text-input').value)"));
+    ok('Adressen städas efter delning', await ev("location.search===''"));
+    await c.ga(`${q.bas(server)}/index.html?lang=en&url=${encodeURIComponent('https://sv.wikipedia.org/wiki/Hjärta')}`);
+    await q.sov(2000);
+    ok('Delad länk hamnar i länkfältet', await ev("/wikipedia/.test(document.getElementById('url-input').value)"));
     ok('Inga konsolfel', c.fel.length === 0, c.fel.slice(0, 3).join(' | '));
   } catch (e) { ok('Provet kraschade', false, e.message); }
   finally { await c.stang(); q.stoppa(server); }

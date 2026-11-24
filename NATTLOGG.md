@@ -140,3 +140,27 @@ curl -s https://quiz-rush-game.vercel.app/api/generate      (ska visa "hasKey":t
 slås ihop i `main`: är det kopplat publicerar en push till main produktion direkt (och GitHub
 Pages-kopian likaså). Projektinställningen säger "Framework Preset: Express" men `vercel.json`
 har `framework: null`, som vinner.
+
+
+## QUIZ RUSH PRO 2026-11-24 (The All Knower, på Marcs begäran «gör den till den bästa»)
+
+Backup: git-taggen `fore-allvetaren-20261124`. Allt committat lokalt på `main`, inget pushat, inget publicerat.
+
+Det som ändrades i spelets kärna (resten ligger i blocken QUIZ RUSH PRO och SPRÅK sist i `index.html`):
+- `QuizGame._answer`: efter fel svar anropas `_forklara` (klockan stannar, `_forklarar`), annars som förut.
+- `QRTid(qs,diff)`: tid per fråga i stället för en fast klocka. `_kryp` skalar jagarens kryp så att en hel runda ger samma sträcka som förut.
+- `cleanup()` är idempotent (två städningar stängde ljudkontexten två gånger: InvalidStateError) och sätter `_slut`.
+- `extractOffice`: .docx/.pptx läses som zip med `DecompressionStream`, inget bibliotek.
+- `launchGame(q,{kalla,titel})`: `kalla` är `ny` (sparas i biblioteket), `bib`, `igen`, `ovning`, `demo`, `fardig`.
+- `api/generate.js`: frågorna ska stå på egna ben (aldrig «enligt texten»), fyra olika alternativ krävs, enkel spärr per IP (40 anrop per 10 min). **Inte provat mot Gemini**: `quizcli ai` hittade ingen nyckel lokalt.
+
+Fällor:
+- Språkmodulen jämför textnoder med blanksteg hopslagna. Ett mönster med två mellanslag träffar aldrig.
+- Zoner med spelarens eget material har klassen `qr-egen` (eller står i `UNDANTAG`) och översätts aldrig.
+- Proven kör på engelska: `?demo`, `?selftest` och `?bench` ger engelska om inget språk är sparat.
+- `sw.js`: CACHE höjd till `quizrush-v4`.
+
+Grindar 2026-11-24: audit 20/0 · smoke --all 8/8 · prov 20/20 · ux-prov 18/18 · pro-prov 58/58 · soak 4 min utan läcka eller konsolfel.
+Bänken (SwiftShader, datorn hårt belastad): gamla versionen 4,8 fps, nya 7,7 fps i djungeln under samma förhållanden, alltså ingen försämring.
+
+Inte gjort: riktig telefon (allt är provat i headless Chrome), AI-anropet med den nya mallen, deploy.

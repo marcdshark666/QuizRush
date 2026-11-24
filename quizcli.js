@@ -523,7 +523,8 @@ async function soak() {
         if(document.getElementById('results-screen').classList.contains('active')){
           const varlden=['${WORLDS.join("','")}'];const nasta=varlden[(varlden.indexOf(g.worldId)+1)%varlden.length];
           setWorld(nasta);launchGame(DEMO_QUESTIONS);return 'omstart';}
-        if(g.answering){const q=g.qs[g.cur];g._answer(Math.random()<.8?q.correct:(q.correct+1)%4);return 'svar'}
+        const fo=document.getElementById('qr-forklar-ok');if(fo){fo.click();return 'forklaring'}   // förklaringsrutan efter fel svar (2026-11-24)
+        if(g.answering){const q=g.qs[g.cur];g._answer(Math.random()<.8?q.correct:(q.correct+1)%q.options.length);return 'svar'}
         return 'spelar';})()`);
       if (st === 'omstart') omstarter++;
       if (i++ % 6 === 0) {

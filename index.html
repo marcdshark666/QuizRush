@@ -544,7 +544,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .qr-inst .qr-vaxla button[aria-pressed=true]{border-color:var(--relic-glow);color:var(--relic-glow)}
 /* Introduktionen första gången */
 .qr-intro{position:fixed;inset:0;z-index:9997;display:flex;align-items:center;justify-content:center;background:rgba(4,8,12,.86);backdrop-filter:blur(4px);padding:16px}
-.qr-intro .kort{max-width:420px;width:100%;background:var(--bg-card);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:22px 20px;color:var(--text);box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.qr-intro .kort{max-width:420px;width:100%;max-height:92vh;overflow-y:auto;background:var(--bg-card);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:22px 20px;color:var(--text);box-shadow:0 20px 60px rgba(0,0,0,.6)}
 .qr-intro h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;font-weight:800;margin:0 0 12px;letter-spacing:.02em}
 .qr-intro ol{margin:0 0 16px;padding:0;list-style:none;display:grid;gap:10px}
 .qr-intro li{display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.4;color:var(--text-dim)}
@@ -1136,9 +1136,15 @@ async function extractOffice(file){
   if(!bilder.length)throw new Error('No text found — only Word (.docx) and PowerPoint (.pptx) files are supported.');
   const anteckn=new Map(poster.filter(x=>/^ppt\/notesSlides\/notesSlide\d+\.xml$/.test(x.namn)).map(x=>[nr(x.namn),x]));
   let ut='';
+  const perNamn=new Map(poster.map(x=>[x.namn,x]));
   for(const b of bilder){
     ut+=xmlText(await lasPost(b),'a')+'\n';
-    const a=anteckn.get(nr(b.namn));
+    // Vilken anteckning som hör till bilden står i bildens _rels-fil. Siffran i filnamnet
+    // stämmer bara tills någon flyttat om bilderna — den är reserven när _rels saknas.
+    let a=null;
+    const rel=perNamn.get('ppt/slides/_rels/slide'+nr(b.namn)+'.xml.rels');
+    if(rel){const m=/Target="(?:\.\.\/)?notesSlides\/(notesSlide\d+\.xml)"/.exec(await lasPost(rel));if(m)a=perNamn.get('ppt/notesSlides/'+m[1])||null}
+    else a=anteckn.get(nr(b.namn));
     if(a){const t=xmlText(await lasPost(a),'a').split('\n').filter(r=>!/^\d+$/.test(r.trim())).join('\n');if(t.trim())ut+=t+'\n'}
     ut+='\n';
   }
@@ -2143,9 +2149,9 @@ startBtn.addEventListener('click',async()=>{
     let titel='';
     try{
       const u=document.getElementById('url-input').value.trim();
-      if(selectedFile)titel=selectedFile.name.replace(/.[a-z0-9]+$/i,'');
+      if(selectedFile)titel=selectedFile.name.replace(/\.[a-z0-9]+$/i,'');
       else if(u&&/^https?:/.test(u)&&document.getElementById('url-status').textContent.startsWith('✅')){const U=new URL(u);titel=decodeURIComponent((U.pathname.split('/').filter(Boolean).pop()||U.hostname)).replace(/[_-]+/g,' ')}
-      else titel=text.replace(/s+/g,' ').trim().split(' ').slice(0,7).join(' ');
+      else titel=text.replace(/\s+/g,' ').trim().split(' ').slice(0,7).join(' ');
     }catch(e){}
     launchGame(q,{kalla:'ny',titel,enkel:!q[0]||!q[0].ai});
   }catch(e){
@@ -6322,7 +6328,11 @@ class QuizGame{
       if(this._timerKord&&this.left>0&&this.engine&&this.engine.running)this._startTimer();
       vidare();
     };
-    const tangent=(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();stang()}};
+    const tangent=(e)=>{
+      if(e.key!=='Enter'&&e.key!==' ')return;
+      const t=e.target;if(t&&t.tagName==='BUTTON'&&t!==k&&kort.contains(t))return;   // t.ex. «Dålig fråga? Ta bort den»
+      e.preventDefault();e.stopPropagation();stang();
+    };
     k.addEventListener('click',(e)=>{e.stopPropagation();stang()});
     document.addEventListener('keydown',tangent,true);
     this._stangForklaring=stang;
@@ -8239,7 +8249,12 @@ refreshWorldSelector();
       n.sort((a,c)=>String(b[a].senast||'').localeCompare(String(b[c].senast||'')));
       for(const k of n.slice(0,n.length-1500))delete b[k];
     }
-    LS.set(BANK,b);
+    // Full lagring: släpp de äldsta posterna i steg tills det går in. Förut försvann varje nytt svar tyst.
+    for(let forsok=0;forsok<6&&!LS.set(BANK,b);forsok++){
+      const kvar=Object.keys(b).sort((a,c)=>String(b[a].senast||'').localeCompare(String(b[c].senast||'')));
+      if(kvar.length<20)break;
+      for(const k of kvar.slice(0,Math.ceil(kvar.length*.15)))delete b[k];
+    }
   }
   function bankUppdatera(q,ratt){
     if(!q||!q.question||!Array.isArray(q.options))return;
@@ -8471,6 +8486,8 @@ refreshWorldSelector();
     r.innerHTML='<div class="kort"><h2 id="qr-intro-rubrik">🏃 How to play</h2><ol>'
       +'<li><i>❓</i><span><b>Answer the questions</b> at the bottom while you run — tap an answer or press 1–4.</span></li>'
       +'<li><i>✅</i><span><b>Right answer</b> pushes the chaser back and earns coins. <b>Wrong</b> costs a heart and lets it close in.</span></li>'
+      +'<li><i>💡</i><span><b>Wrong answer?</b> The clock stops while you read the right answer and why.</span></li>'
+      +'<li><i>🛟</i><span><b>Lifelines</b> on the left edge: 50:50 removes two wrong answers, ❄ freezes the clock.</span></li>'
       +'<li><i>⚡</i><span><b>5 in a row = FEVER</b>: five points per answer and a big push.</span></li>'
       +'<li><i>🦘</i><span>Jumps happen by themselves — swipe up (or Space) to jump yourself.</span></li>'
       +'<li><i>⏸</i><span>Pause and sound are on the right edge. Missed questions come back later in <b>Practice missed</b>.</span></li>'
@@ -8568,11 +8585,13 @@ refreshWorldSelector();
     return {question,options,correct,explanation:String(q.explanation||'').trim().slice(0,800),topic:String(q.topic||'').trim().slice(0,80)};
   }
   function bibLas(){const b=LS.get(BIB,[]);return Array.isArray(b)?b.filter((x)=>x&&x.id&&Array.isArray(x.fragor)&&x.fragor.length):[]}
+  let lagringFull=false;
   function bibSkriv(b){
-    b=b.slice(0,60);
-    // Fullt lagringsutrymme: släpp det quiz som spelats längst sedan tills det går in.
-    while(b.length){if(LS.set(BIB,b))return true;b.pop()}
-    return LS.set(BIB,[]);
+    // Lagringen full: skriv ingenting och behåll det som redan ligger där (granskningen 2026-11-24).
+    // Förut släpptes äldre quiz tyst tills det nya fick plats, och i värsta fall tömdes hela biblioteket.
+    lagringFull=!LS.set(BIB,b.slice(0,200));
+    if(lagringFull)toast(T('Storage is full — nothing was saved. Delete a quiz or make a backup first.'),5200);
+    return !lagringFull;
   }
   function bibLaggTill(inn){
     const fr=(inn.fragor||[]).map(stadaFraga).filter(Boolean);if(!fr.length)return null;
@@ -8618,6 +8637,7 @@ refreshWorldSelector();
     }catch(e){toast(T('Could not export the quiz'))}
   }
   async function importera(fil){
+    lagringFull=false;
     try{
       if(fil.size>3e6)throw new Error('big');
       const d=JSON.parse(await fil.text());
@@ -8625,7 +8645,7 @@ refreshWorldSelector();
       const id=bibLaggTill({titel:d.titel||d.title||fil.name.replace(/(\.quizrush)?\.json$/i,''),fragor:lista.slice(0,300),svarighet:d.svarighet||d.difficulty});
       if(!id)throw new Error('empty');
       malaHem();toast(T('Quiz imported'));
-    }catch(e){toast(T('That file is not a Quiz Rush quiz'))}
+    }catch(e){if(!lagringFull)toast(T('That file is not a Quiz Rush quiz'))}
   }
 
   // ---------------------------------------------------------------- 3. dagens läge
@@ -8781,13 +8801,16 @@ refreshWorldSelector();
     const res=g.results||[];
     const traff=res.length?Math.round(res.filter((r)=>r.isCorrect).length/res.length*100):0;
     // biblioteket: antal spelningar och bästa träff
-    if(aktiv&&aktiv.kalla==='bib'){
-      bibAndra(aktiv.id,(p,b,i)=>{
+    const kalla=g._bib;
+    if(kalla&&kalla.kalla==='bib'){
+      bibAndra(kalla.id,(p,b,i)=>{
         p.spelad=(p.spelad||0)+1;p.senast=new Date().toISOString();
         if(!p.basta||traff>p.basta.traff||(traff===p.basta.traff&&g.score>p.basta.poang))p.basta={traff,poang:g.score};
         b.splice(i,1);b.unshift(p);           // senast spelad överst
       });
     }
+    // En ny runda hann starta innan det här kördes: rita inte den gamla rundans knappar över den nya.
+    if(typeof curGame!=='undefined'&&g!==curGame){malaHem();return}
     // svaga områden
     const rot=document.getElementById('qr-svaga');
     if(rot){
@@ -8839,7 +8862,8 @@ refreshWorldSelector();
     QuizGame.prototype.start=function(){
       const m=HJ[this.difficulty]||HJ.easy;
       const fr=this.studie?0:m[1];                       // utan klocka finns inget att frysa
-      this._hj={halv:m[0],frys:fr,halvMax:m[0],frysMax:fr};this._halvFraga=-1;this._fryst=false;frysVisa(false);
+      this._hj={halv:m[0],frys:fr,halvMax:m[0],frysMax:fr};
+      this._bib=aktiv;                                   // rundans källa följer med rundan (nästa start kan byta «aktiv»)this._halvFraga=-1;this._fryst=false;frysVisa(false);
       const ut=_start.apply(this,arguments);
       try{malaHjalp(this)}catch(e){}
       return ut;
@@ -8997,10 +9021,15 @@ refreshWorldSelector();
     try{
       const d=await packaUpp(m[1]);
       const fragor=(Array.isArray(d.q)?d.q:[]).slice(0,300).map((x)=>Array.isArray(x)?{question:x[0],options:x[1],correct:x[2],explanation:x[3],topic:x[4]}:null);
+      const giltiga=fragor.filter((x)=>x&&stadaFraga(x)).length;if(!giltiga)throw new Error('empty');
+      // En länk ska aldrig lägga in något i biblioteket utan att spelaren sagt ja.
+      const namn=String(d.t||'').replace(/\s+/g,' ').trim().slice(0,80)||T('Untitled quiz');
+      if(!confirm(T('Add this shared quiz to your library?')+'\n\n'+namn+' ('+giltiga+')'))return false;
+      lagringFull=false;
       const id=bibLaggTill({titel:d.t,fragor,svarighet:d.s});
       if(!id)throw new Error('empty');
       malaHem();toast(T('Quiz added from link'),3600);return true;
-    }catch(e){toast(T('That link is not a valid quiz'),3600);return false}
+    }catch(e){if(!lagringFull)toast(T('That link is not a valid quiz'),3600);return false}
   }
   try{taEmotLank()}catch(e){varna('länk',e)}
   window.addEventListener('hashchange',()=>{try{taEmotLank()}catch(e){}});
@@ -9243,7 +9272,16 @@ refreshWorldSelector();
       const par=Object.entries(d.data).filter(([k,v])=>/^quizrush_[a-z_]{1,40}$/.test(k)&&typeof v==='string'&&v.length<6e6);
       if(!par.length)throw new Error('empty');
       if(!confirm(T('Replace everything saved on this device with the backup?')))return;
-      for(const [k,v] of par)localStorage.setItem(k,v);
+      const egna=()=>{const l=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.indexOf('quizrush_')===0)l.push(k)}return l};
+      const fore={};for(const k of egna())fore[k]=localStorage.getItem(k);
+      try{
+        for(const k of Object.keys(fore))localStorage.removeItem(k);   // «ersätt allt»: det som saknas i kopian ska bort
+        for(const [k,v] of par)localStorage.setItem(k,v);
+      }catch(x){
+        // Lagringen tog slut mitt i: lägg tillbaka allt som det var.
+        try{for(const k of egna())localStorage.removeItem(k);for(const [k,v] of Object.entries(fore))localStorage.setItem(k,v)}catch(y){}
+        toast(T('The backup did not fit in the storage — nothing was changed'),5200);return;
+      }
       location.reload();
     }catch(e){toast(T('That file is not a Quiz Rush backup'),3600)}
   }
@@ -9334,6 +9372,8 @@ refreshWorldSelector();
     const _stadaL=QuizGame.prototype.cleanup;
     QuizGame.prototype.cleanup=function(){tysta();return _stadaL.apply(this,arguments)};
     document.addEventListener('visibilitychange',()=>{if(document.hidden)tysta()});
+    const _pausL=JungleEngine.prototype.pause;
+    if(_pausL)JungleEngine.prototype.pause=function(){tysta();return _pausL.apply(this,arguments)};   // paus med knappen, P eller Esc
     const forklarFore=window.QRForklarExtra;
     window.QRForklarExtra=function(kort,q,g){
       try{if(forklarFore)forklarFore(kort,q,g)}catch(e){}
@@ -9438,6 +9478,9 @@ refreshWorldSelector();
     '7 days in a row':'7 dagar i rad','Play seven days in a row':'Spela sju dagar i rad','30 days in a row':'30 dagar i rad','Play thirty days in a row':'Spela trettio dagar i rad',
     'Librarian':'Bibliotekarie','Save five quizzes in your library':'Spara fem quiz i biblioteket','Know every question in one of your quizzes':'Kunna varje fråga i ett av dina quiz',
     'It sticks':'Det sitter','Clear every question that was due for review':'Klara av alla frågor som var mogna att repetera',
+    'Storage is full — nothing was saved. Delete a quiz or make a backup first.':'Lagringen är full och inget sparades. Ta bort ett quiz eller gör en säkerhetskopia först.',
+    'Add this shared quiz to your library?':'Lägga till det delade quizet i ditt bibliotek?',
+    'The backup did not fit in the storage — nothing was changed':'Säkerhetskopian fick inte plats i lagringen. Inget ändrades',
     'Read as cards':'Läs som kort','Close':'Stäng','tap a card to see the answer':'tryck på ett kort för att se svaret','Remove this question':'Ta bort den här frågan',
     'Show all answers':'Visa alla svar','Hide all answers':'Dölj alla svar','Anki file saved — import it with tab as separator':'Anki-filen är sparad. Importera den med tabb som avgränsare',
     'Answers per day, last 7 days':'Svar per dag, senaste 7 dagarna','No upload needed':'Ingen uppladdning behövs','QUICK PLAY':'SNABBSPEL',
@@ -9515,6 +9558,8 @@ refreshWorldSelector();
     'at the bottom while you run — tap an answer or press 1–4.':'längst ner medan du springer. Tryck på ett svar eller på 1–4.',
     'Right answer':'Rätt svar','pushes the chaser back and earns coins.':'trycker tillbaka jagaren och ger mynt.',
     'Wrong':'Fel svar','costs a heart and lets it close in.':'kostar ett hjärta och släpper jagaren närmare.',
+    'Wrong answer?':'Fel svar?','The clock stops while you read the right answer and why.':'Klockan stannar medan du läser rätt svar och varför.',
+    'Lifelines':'Livlinor','on the left edge: 50:50 removes two wrong answers, ❄ freezes the clock.':'på vänsterkanten: 50:50 tar bort två fel svar och ❄ fryser klockan.',
     '5 in a row = FEVER':'5 rätt i rad = FEBER',': five points per answer and a big push.':': fem gånger poängen och en rejäl knuff.',
     'Jumps happen by themselves — swipe up (or Space) to jump yourself.':'Hoppen sker av sig själva. Svep uppåt (eller mellanslag) för att hoppa själv.',
     'Pause and sound are on the right edge. Missed questions come back later in':'Paus och ljud sitter på högerkanten. Missade frågor kommer tillbaka senare i',
@@ -9592,7 +9637,10 @@ refreshWorldSelector();
     for(const a of ATTR){
       const v=e.getAttribute(a);if(v==null)continue;
       let m=attrOrig.get(e);
-      if(sprak==='sv'){if(Object.prototype.hasOwnProperty.call(ATTR_SV,v)){if(!m){m={};attrOrig.set(e,m)}m[a]=v;e.setAttribute(a,ATTR_SV[v])}}
+      if(sprak==='sv'){
+        if(Object.prototype.hasOwnProperty.call(ATTR_SV,v)){if(!m){m={};attrOrig.set(e,m)}m[a]=v;e.setAttribute(a,ATTR_SV[v])}
+        else if(m&&m[a]!=null&&ATTR_SV[m[a]]!==v)delete m[a];   // koden satte ett nytt värde: det gamla originalet gäller inte längre
+      }
       else if(m&&m[a]!=null){e.setAttribute(a,m[a]);delete m[a]}
     }
   }

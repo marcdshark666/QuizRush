@@ -48,8 +48,11 @@ self.addEventListener('fetch', (e) => {
     return;
   }
   // Network-first för sidan och koden: en ny version ska slå igenom direkt.
+  // En adress med delat material (?text=, ?url=, ?title=) sparas aldrig: annars låg varje
+  // delad text kvar i cachen i klartext, en post per delning (granskningen 2026-11-24).
+  const delad = /[?&](text|url|title)=/.test(url.search);
   e.respondWith(fetch(req).then((r) => {
-    if (r && r.ok) { const kopia = r.clone(); caches.open(CACHE).then((c) => c.put(req, kopia)); }
+    if (r && r.ok && !delad) { const kopia = r.clone(); caches.open(CACHE).then((c) => c.put(req, kopia)); }
     return r;
   }).catch(() => caches.match(req).then((träff) => träff || caches.match('./index.html'))));
 });

@@ -28,7 +28,9 @@ const pptx = zip([
   ['ppt/slides/slide2.xml', bild(a('Bild två: lungorna.'))],
   ['ppt/slides/slide10.xml', bild(a('Bild tio: sist.'))],
   ['ppt/slides/slide1.xml', bild(a('Bild ett: Quiz Rush PowerPoint-prov.'))],
-  ['ppt/notesSlides/notesSlide1.xml', bild(a('Talarens anteckning till bild ett.') + a('1'))],
+  // Anteckningen heter 7 men hör till bild 1 enligt _rels — siffran i filnamnet får inte styra.
+  ['ppt/notesSlides/notesSlide7.xml', bild(a('Talarens anteckning till bild ett.') + a('1'))],
+  ['ppt/slides/_rels/slide1.xml.rels', '<Relationships><Relationship Id="rId2" Type="notesSlide" Target="../notesSlides/notesSlide7.xml"/></Relationships>'],
 ]);
 fs.writeFileSync(path.join(__dirname, 'prov.docx'), docx); fs.writeFileSync(path.join(__dirname, 'prov.pptx'), pptx);
 console.log('skrev prov.docx', docx.length, 'och prov.pptx', pptx.length);

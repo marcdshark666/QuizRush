@@ -164,3 +164,11 @@ Grindar 2026-11-24: audit 20/0 · smoke --all 8/8 · prov 20/20 · ux-prov 18/18
 Bänken (SwiftShader, datorn hårt belastad): gamla versionen 4,8 fps, nya 7,7 fps i djungeln under samma förhållanden, alltså ingen försämring.
 
 Inte gjort: riktig telefon (allt är provat i headless Chrome), AI-anropet med den nya mallen, deploy.
+
+### Oberoende granskning 2026-11-24 (Opus, läste hela diffen) och rättning
+Inget som kör kod hittades: allt material ritas med textContent. Tolv fynd rättade:
+biblioteket kunde tömmas vid full lagring (nu skrivs inget och det gamla ligger kvar), en delningslänk lade in quiz utan att fråga (nu `confirm`),
+tre reguljära uttryck utan bakstreck (`/s+/g` i titeln och i `api/generate.js`), återställningen är allt-eller-inget, repetitionsbanken släpper de äldsta posterna vid full lagring,
+Enter på «Dålig fråga» i förklaringsrutan, uppläsningen tystnar vid paus, rundans bibliotekskälla följer spelobjektet (`g._bib`), attribut i språkmodulen,
+PowerPoint-anteckningar kopplas via `_rels`, delad text cachas aldrig av `sw.js`, spärren i API:t litar på Vercels egna huvuden.
+Grindar efter rättningen: audit 20/0 · prov 20/20 · ux-prov 18/18 · smoke --all 8/8 · pro-prov 64/64.

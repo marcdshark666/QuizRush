@@ -108,7 +108,7 @@ function sanitize(list, count) {
     const options = q.options.map((o) => String(o == null ? '' : o).replace(/^\s*[A-Da-d][).:]\s*/, '').trim()).filter(Boolean);
     if (options.length !== 4) continue;
     // Två likadana alternativ gör frågan omöjlig att rätta — släpp den.
-    if (new Set(options.map((o) => o.toLowerCase().replace(/s+/g, ' '))).size !== 4) continue;
+    if (new Set(options.map((o) => o.toLowerCase().replace(/\s+/g, ' ').trim())).size !== 4) continue;
     const correct = Number(q.correct);
     if (!Number.isInteger(correct) || correct < 0 || correct > 3) continue;
     const question = q.question.trim();
@@ -148,10 +148,12 @@ function cors(req, res) {
 const RATE_WINDOW_MS = 10 * 60 * 1000, RATE_MAX = 40;
 const rateBuckets = new Map();
 function rateLimited(req) {
-  const fwd = req.headers && req.headers['x-forwarded-for'];
+  // Vercels egna huvuden först: x-forwarded-for kan en klient själv fylla i bakom en annan proxy.
+  const h = req.headers || {};
+  const fwd = h['x-real-ip'] || h['x-vercel-forwarded-for'] || h['x-forwarded-for'];
   const ip = String((Array.isArray(fwd) ? fwd[0] : fwd) || (req.socket && req.socket.remoteAddress) || 'okand').split(',')[0].trim();
   const now = Date.now();
-  if (rateBuckets.size > 5000) rateBuckets.clear();
+  if (rateBuckets.size > 5000) { let n = 0; for (const k of rateBuckets.keys()) { rateBuckets.delete(k); if (++n >= 1000) break; } }   // äldst ut, aldrig allt på en gång
   const list = (rateBuckets.get(ip) || []).filter((t) => now - t < RATE_WINDOW_MS);
   if (list.length >= RATE_MAX) { rateBuckets.set(ip, list); return true; }
   list.push(now); rateBuckets.set(ip, list);

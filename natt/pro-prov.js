@@ -109,6 +109,10 @@ const q = require('../quizcli.js');
     const lank = await ev("(async()=>{const p=QRPro.bibLas().find(x=>x.titel==='Importerat');return await QRPro.lankFor(p)})()");
     ok('Delningslänken byggs', /#q=[A-Za-z0-9_-]{20,}$/.test(lank || ''), String(lank).length + ' tecken');
     await ev("(()=>{const b=QRPro.bibLas().filter(x=>x.titel!=='Importerat');localStorage.setItem('quizrush_bibliotek',JSON.stringify(b))})()");
+    await ev("window._fragad=0;window.confirm=()=>{window._fragad++;return false}");
+    await ev(`location.hash=${JSON.stringify(String(lank).slice(String(lank).indexOf('#')))}`); await q.sov(900);
+    ok('Länken frågar först, och nej lägger inte in något', await ev("window._fragad===1&&!QRPro.bibLas().some(x=>x.titel==='Importerat')"));
+    await ev("window.confirm=()=>true");
     await ev(`location.hash=${JSON.stringify(String(lank).slice(String(lank).indexOf('#')))}`); await q.sov(900);
     ok('Länken lägger quizet i biblioteket', await ev("(()=>{const p=QRPro.bibLas().find(x=>x.titel==='Importerat');return !!p&&p.fragor[0].question==='Ny fråga?'&&p.fragor[0].options[1]==='nej'&&p.fragor[0].correct===1})()"));
     ok('Adressen städas efter länken', await ev("location.hash===''"));
@@ -118,6 +122,9 @@ const q = require('../quizcli.js');
     await ev("document.querySelector('.qr-bib-val .mix').click()"); await q.sov(800);
     ok('«Blanda alla» tar frågor ur flera quiz', await ev("(()=>{const n=curGame.qs.length;const alla=new Set();for(const p of QRPro.bibLas())for(const x of p.fragor)alla.add(x.question);return n===Math.min(25,alla.size)&&n>3})()"), await ev("curGame.qs.length"));
     await ev("curGame.cleanup();showScreen('upload');setQCount(10)");
+    // --- granskningens rättningar: full lagring tömmer aldrig biblioteket
+    ok('Full lagring: biblioteket ligger kvar orört', await ev("(()=>{const fore=localStorage.getItem('quizrush_bibliotek');const o=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(k==='quizrush_bibliotek')throw new DOMException('full','QuotaExceededError');return o.call(this,k,v)};let id;try{id=QRPro.bibLaggTill({titel:'Får inte plats',fragor:[{question:'Full?',options:['a','b','c','d'],correct:0}]})}finally{Storage.prototype.setItem=o}return id===null&&localStorage.getItem('quizrush_bibliotek')===fore&&fore.length>10})()"));
+    ok('Full lagring ger ett besked', await ev("/full|Lagringen/i.test((document.querySelector('.qr-toast')||{}).textContent||'')"), await ev("(document.querySelector('.qr-toast')||{}).textContent||''"));
     // --- omgång 4: dagsmål, märken, säkerhetskopia
     ok('Märket «Första rundan» delades ut', await ev("!!(JSON.parse(localStorage.getItem('quizrush_marken')||'{}').forsta)"));
     ok('«Det sitter» delas inte ut av en vanlig runda med fel', await ev("!(JSON.parse(localStorage.getItem('quizrush_marken')||'{}').repetition)"));

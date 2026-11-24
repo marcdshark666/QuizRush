@@ -567,6 +567,15 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .qf-text{margin:10px 0 12px;padding:10px 12px;background:rgba(255,255,255,.05);border-radius:12px;font-size:14px;line-height:1.5;color:#dfe6ee}
 .qr-forklar button{width:100%;min-height:48px;border:0;border-radius:14px;background:linear-gradient(135deg,#ff9e16,#ff6a00);color:#1a0d00;font-weight:900;font-size:15px;letter-spacing:.08em;cursor:pointer}
 .qr-stor .qf-rad,.qr-stor .qf-text{font-size:17px}
+/* Knappen ska alltid synas, även när förklaringen är längre än rutan. */
+.qr-forklar #qr-forklar-ok{position:sticky;bottom:0;box-shadow:0 -10px 14px rgba(10,14,20,.94)}
+/* Liggande telefon: rutan får nästan hela höjden och tätare rader. */
+@media (max-height:480px){
+  .qr-forklar{max-height:90vh;padding:10px 12px 10px}
+  .qf-rad{margin-bottom:5px;font-size:13px}
+  .qf-text{margin:6px 0 8px;padding:7px 10px;font-size:13px;line-height:1.4}
+  .qr-forklar button{min-height:40px}
+}
 /* Livlinor på vänsterkanten (speglar paus/ljud till höger). */
 #qr-hjalp{position:absolute;left:8px;top:30%;z-index:22;display:flex;flex-direction:column;gap:10px;pointer-events:auto}
 #qr-hjalp button{position:relative;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.55);backdrop-filter:blur(10px);

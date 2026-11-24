@@ -6119,6 +6119,10 @@ class QuizGame{
     const diff=DIFFICULTY[selectedDifficulty]||DIFFICULTY.easy;
     this.qs=qs;this.cur=0;this.score=0;this.streak=0;this.best=0;
     this.correct=0;this.total=QRTid(qs,diff);this.left=this.total;this.hearts=diff.hearts;
+    // Jagaren kryper närmare varje sekund. Med den längre klockan (tid per fråga) skulle den
+    // hinna ikapp även den som svarar rätt men läser noga — krypet skalas så att det över en
+    // hel runda blir lika långt som med den gamla korta klockan.
+    this._kryp=Math.min(1,diff.timer/this.total);
     this.maxHearts=diff.hearts;
     this.timer=null;this.engine=null;this.answering=false;this.results=[];this.target=qs.length;
     this.difficulty=selectedDifficulty;
@@ -6154,7 +6158,7 @@ class QuizGame{
     if(this.studie){this.timer=null;return}
     this.timer=setInterval(()=>{
       this.left--;this._hud();
-      if(this.engine){this.engine.moveBoulderCloser(.25);if(this.engine.boulderDist<15)this.engine.shake=.03+(15-this.engine.boulderDist)*.008}
+      if(this.engine){this.engine.moveBoulderCloser(.25*(this._kryp||1));if(this.engine.boulderDist<15)this.engine.shake=.03+(15-this.engine.boulderDist)*.008}
       if(this.left<=0)this._end(false);
     },1000);
   }
@@ -9256,6 +9260,33 @@ refreshWorldSelector();
     'YOUR COSTUMES':'DINA DRÄKTER','CAREER STATS':'STATISTIK','Starting rank':'Startnivå',
     '◀ ACTIVE':'◀ AKTIV','✓ ACTIVE':'✓ AKTIV','✓ EQUIPPED':'✓ VALD','FREE':'GRATIS','OWNED':'ÄGER','SELECT':'VÄLJ',
     'Enter a code first!':'Skriv en kod först!','Invalid code. Try again!':'Ogiltig kod. Försök igen!','You already own everything from this code!':'Du äger redan allt som koden ger!',
+    '📋 Paste from clipboard':'📋 Klistra in från urklipp','🔒 LOCKED':'🔒 LÅST','City Chase':'Staden','⛷️ WINTER GEAR':'⛷️ VINTERUTRUSTNING',
+    'Choose your Arctic gear. Equipped when playing in Arctic world!':'Välj utrustning för Arktis. Den används när du spelar i den världen!',
+    'SKIS':'SKIDOR','Classic alpine style':'Klassisk alpin stil','SNOWBOARD':'SNOWBOARD','Radical freestyle':'Vild freestyle',
+    'The classic jungle adventurer. Fedora, whip, and courage.':'Den klassiska djungeläventyraren. Hatt, piska och mod.',
+    'The legendary jungle adventurer. Fedora, whip, nerves of steel.':'Den legendariska djungeläventyraren. Hatt, piska och nerver av stål.',
+    'The classic jungle adventurer':'Den klassiska djungeläventyraren',
+    'Cute green gecko with googly eyes. Fastest critter in the jungle!':'Söt grön gecko med stora ögon. Djungelns snabbaste kryp!',
+    'Disciplined martial artist. Fast reflexes and focused mind.':'Disciplinerad kampsportare. Snabba reflexer och skarpt fokus.',
+    'King of the jungle. Swings through vines with raw power.':'Djungelns kung. Svingar sig i lianerna med rå kraft.',
+    'Mighty silverback. Unstoppable force of nature.':'Mäktig silverrygg. En naturkraft som inte går att stoppa.',
+    "Ancient Inca warrior. Bearer of the Sun God's wisdom.":'Forntida inkakrigare. Bärare av solgudens visdom.',
+    'Arctic scout in puffy parka. Master of the frozen tundra!':'Arktisk spanare i dunjacka. Mästare på den frusna tundran!',
+    'Elite wetsuit diver. Built for the deep — gets full scuba gear in water worlds!':'Elitdykare i våtdräkt. Byggd för djupet och får full dykutrustning i vattenvärldarna!',
+    'Urban street sprinter. Hoodie, kicks, headphones — city is home turf.':'Gatans sprinter. Luvtröja, sneakers och hörlurar. Staden är hemmaplan.',
+    'Fearless pit explorer. Pith helmet, machete, nerves of steel.':'Orädd gropforskare. Tropikhjälm, machete och nerver av stål.',
+    'Armoured Fire Knight. Plate steel and dragon-slayer instincts.':'Bepansrad eldriddare. Plåtrustning och drakdödarens instinkt.',
+    'Glacial warrior with glowing ice-blue eyes. Shreds slopes with style!':'Glaciärkrigare med lysande isblå ögon. Tar backarna med stil!',
+    'Classic jungle escape. Boulder chases you!':'Klassisk djungelflykt. Stenblocket jagar dig!',
+    'Swim from a hungry shark in the deep blue!':'Simma från en hungrig haj i det djupa blå!',
+    'Police hot on your heels through urban streets!':'Polisen är dig i hälarna genom stadens gator!',
+    'Escape the giant snake in this pit of terror!':'Fly från jätteormen i skräckens grop!',
+    'A massive Polar Bear hunts you across frozen tundra!':'En väldig isbjörn jagar dig över den frusna tundran!',
+    'A massive Orca hunts you in the pitch-black abyss!':'En väldig späckhuggare jagar dig i det kolsvarta djupet!',
+    'A fire-breathing dragon chases you through volcanic ruins!':'En eldsprutande drake jagar dig genom vulkaniska ruiner!',
+    'Night shift! A runaway hospital bed and the night-shift porters are rolling right behind you.':'Nattpass! En skenande sjukhussäng och nattens bärare rullar tätt bakom dig.',
+    'Novice Scout':'Nybörjarspanare','Trail Runner':'Stiglöpare','Jungle Trekker':'Djungelvandrare','Relic Hunter':'Relikjägare','Temple Raider':'Tempelplundrare',
+    'Expedition Leader':'Expeditionsledare','Master Explorer':'Mästarutforskare','Jungle Legend':'Djungellegend',
     // laddning och fel
     'Reading PDF...':'Läser PDF...','Reading file...':'Läser filen...','Fetching webpage...':'Hämtar webbsidan...',
     '✅ Text extracted from URL':'✅ Texten är hämtad från länken',
@@ -9280,6 +9311,7 @@ refreshWorldSelector();
     [/^🪙 \+([\d\s,.]+) COINS!$/,'🪙 +$1 MYNT!'],
     [/^🪙 (-[\d\s,.]+) COINS!$/,'🪙 $1 MYNT!'],
     [/^BEST ([\d\s,.]+)$/,'BÄST $1'],
+    [/^([\d\s,.]+) \/ ([\d\s,.]+) coins$/,'$1 / $2 mynt'],
     [/^🎯 PRACTICE MISSED \((\d+)\)$/,'🎯 ÖVA PÅ MISSADE ($1)'],
     [/^🎮 PLAY DEMO — (.+)$/,'🎮 SPELA DEMOT — $1'],
     [/^Reading PDF\.\.\. page (\d+)\/(\d+)$/,'Läser PDF... sida $1/$2'],

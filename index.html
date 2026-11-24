@@ -645,6 +645,18 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .qr-lasa .kort .qr-lk-svar button{position:absolute;right:0;top:6px;width:36px;min-height:36px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,.12);color:var(--text-dim);font-size:14px}
 .qr-lasa-fot{display:flex;gap:8px;margin-top:12px}
 .qr-lasa .kort .qr-lasa-fot button{flex:1;min-height:44px;background:var(--bg-card-lo);color:var(--text);font-size:13px;letter-spacing:0;border:1px solid rgba(255,255,255,.12)}
+#qr-install{display:flex;gap:8px;margin:0 0 12px}
+#qr-install:empty{display:none}
+.qr-installera{flex:1;min-height:46px;border-radius:14px;border:1px solid rgba(38,230,255,.35);background:rgba(38,230,255,.08);color:var(--oasis-glow);font-weight:800;font-size:13px;cursor:pointer}
+.qr-installera-x{width:46px;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:transparent;color:var(--text-dim);font-size:14px;cursor:pointer}
+.qr-marken-rubrik{font-family:'Plus Jakarta Sans',sans-serif;font-size:18px;font-weight:800;letter-spacing:1px;margin:22px 0 12px}
+.qr-marken-rubrik small{font-size:12px;color:var(--text-dim);font-weight:700}
+.qr-marken-nat{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin-bottom:20px}
+.qr-marke{background:var(--bg-card);border-radius:16px;padding:12px 10px;text-align:center;opacity:.45}
+.qr-marke.har{opacity:1;box-shadow:inset 0 0 0 1px rgba(253,144,0,.35)}
+.qr-marke i{display:block;font-style:normal;font-size:26px;margin-bottom:4px}
+.qr-marke b{display:block;font-size:13px;font-weight:800}
+.qr-marke span{display:block;margin-top:3px;font-size:11px;color:var(--text-dim);line-height:1.35}
 .qr-toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:9996;background:var(--bg-card);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:10px 18px;font-size:13px;font-weight:700;color:var(--text);box-shadow:0 12px 36px rgba(0,0,0,.5);max-width:90vw;text-align:center}
 @media (max-width:640px){#qr-hjalp{top:28%}}
   </style>
@@ -666,6 +678,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
       <p>Drop a PDF, paste text, or enter notes.<br>I'll turn them into a jungle escape quiz!</p>
     </div>
 
+    <div id="qr-install"></div>
     <div id="qr-hem"></div>
 
     <div class="upload-card relic">
@@ -789,6 +802,12 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
           <button type="button" id="qr-forklara-knapp" aria-pressed="true">💡 Explain mistakes</button>
           <button type="button" id="qr-sprak-knapp" aria-pressed="false">🌐 Svenska</button>
         </div>
+        <div class="qr-vaxla">
+          <button type="button" id="qr-mal-knapp">🎯 Daily goal: 20</button>
+          <button type="button" id="qr-kopia-knapp">💾 Backup</button>
+          <button type="button" id="qr-aterstall-knapp">📥 Restore</button>
+          <input type="file" id="qr-aterstall-fil" accept=".json,application/json" hidden>
+        </div>
         <button type="button" id="qr-intro-igen" class="big-btn secondary" style="min-height:44px;font-size:13px">❔ HOW TO PLAY</button>
         <details class="qr-kred">
           <summary>📜 Credits &amp; licences</summary>
@@ -867,6 +886,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
       <div class="mini-stat red"><div class="ms-val" id="rs-streak">0</div><div class="ms-label">Best Streak</div></div>
     </div>
     <div id="ranks-list"></div>
+    <div id="qr-marken"></div>
   </div>
   <div class="bottom-nav">
     <div class="nav-item" onclick="showScreen('upload')"><span class="nav-icon">🧭</span>QUEST</div>
@@ -967,7 +987,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 
   <div class="countdown-ov hidden" id="countdown-ov"><div class="cn" id="cn">3</div></div>
 
-  <div class="fb-flash" id="fb-flash"><div class="fb-inner" id="fb-inner"></div></div>
+  <div class="fb-flash" id="fb-flash"><div class="fb-inner" id="fb-inner" role="status" aria-live="assertive"></div></div>
 
   <div class="q-strip hidden" id="q-strip">
     <div class="q-progress"><div class="q-dots" id="q-dots"></div><span class="q-count" id="q-count">0/10</span></div>
@@ -8627,7 +8647,7 @@ refreshWorldSelector();
     if(idag[0]||mogna.length||bib.length||svitNu(d)){
       const st=el('div','qr-status');
       st.appendChild(ruta('eld','🔥 '+svitNu(d),T('day streak')));
-      st.appendChild(ruta('idag',idag[0]?idag[0]+' · '+Math.round(idag[1]/idag[0]*100)+'%':'0',T('answered today')));
+      st.appendChild(ruta('idag',idag[0]+'/'+malAntal()+(idag[0]>=malAntal()?' ✓':''),T('answered today')+(idag[0]?' · '+Math.round(idag[1]/idag[0]*100)+'%':'')));
       st.appendChild(ruta('mogna',String(mogna.length),T('due for review')));
       rot.appendChild(st);
       try{malaVecka(rot,d)}catch(e){}
@@ -9139,6 +9159,136 @@ refreshWorldSelector();
     };
   }catch(e){varna('känsla',e)}
 
+  // ================================================================ OMGÅNG 4 (2026-11-24)
+  // ---------------------------------------------------------------- dagsmål
+  const MAL='quizrush_mal';
+  const malLas=()=>{const m=LS.get(MAL,{});return (m&&typeof m==='object')?m:{}};
+  const malAntal=()=>{const n=malLas().antal;return [10,20,40].includes(n)?n:20};
+  function malKoll(){
+    // Körs efter varje svar: första gången dagens mål nås kommer en hälsning och en liten myntbonus.
+    const d=dagLas(),k=dagNyckel(),r=Array.isArray(d.d[k])?d.d[k]:[0,0],m=malLas();
+    if(r[0]>=malAntal()&&m.nadd!==k){
+      m.nadd=k;LS.set(MAL,m);
+      try{CoinBank.addCoins(100)}catch(e){}
+      toast('🎯 '+T('Daily goal reached!')+' +100 🪙',3800);
+    }
+  }
+
+  // ---------------------------------------------------------------- märken
+  const MARKEN='quizrush_marken';
+  const MARKE_LISTA=[
+    {id:'forsta',ikon:'🌱',namn:'First run',text:'Finish your first run',test:(x)=>x.rundor>=1},
+    {id:'feber',ikon:'⚡',namn:'Fever',text:'Five right answers in a row',test:(x)=>x.svit>=5},
+    {id:'perfekt',ikon:'💎',namn:'Flawless',text:'A run of at least 10 questions without a single mistake',test:(x)=>x.perfekt},
+    {id:'hundra',ikon:'💯',namn:'100 answers',text:'Answer 100 questions',test:(x)=>x.svar>=100},
+    {id:'femhundra',ikon:'🏅',namn:'500 answers',text:'Answer 500 questions',test:(x)=>x.svar>=500},
+    {id:'tusen',ikon:'🏆',namn:'1000 answers',text:'Answer 1000 questions',test:(x)=>x.svar>=1000},
+    {id:'tre',ikon:'🔥',namn:'3 days in a row',text:'Play three days in a row',test:(x)=>x.dagar>=3},
+    {id:'sju',ikon:'🌋',namn:'7 days in a row',text:'Play seven days in a row',test:(x)=>x.dagar>=7},
+    {id:'trettio',ikon:'☄️',namn:'30 days in a row',text:'Play thirty days in a row',test:(x)=>x.dagar>=30},
+    {id:'bibliotek',ikon:'📚',namn:'Librarian',text:'Save five quizzes in your library',test:(x)=>x.quiz>=5},
+    {id:'mastare',ikon:'🎓',namn:'Mastered',text:'Know every question in one of your quizzes',test:(x)=>x.mastrat},
+    {id:'repetition',ikon:'🧠',namn:'It sticks',text:'Clear every question that was due for review',test:(x)=>x.rensat}
+  ];
+  function markeLage(extra){
+    let st={};try{st=GameStats.get()||{}}catch(e){}
+    const bib=bibLas();
+    return Object.assign({rundor:st.gamesPlayed||0,svit:st.bestStreak||0,svar:st.totalQuestions||0,dagar:svitNu(dagLas()),quiz:bib.length,
+      mastrat:bib.some((p)=>p.fragor.length>=5&&beharskning(p)>=1),perfekt:false,rensat:false},extra||{});
+  }
+  function markeKoll(extra){
+    const har=LS.get(MARKEN,{})||{},lage=markeLage(extra),nya=[];
+    for(const m of MARKE_LISTA){if(!har[m.id]){let ok=false;try{ok=!!m.test(lage)}catch(e){}if(ok){har[m.id]=new Date().toISOString();nya.push(m)}}}
+    if(nya.length){LS.set(MARKEN,har);setTimeout(()=>toast('🏅 '+T('New badge')+': '+nya.map((m)=>m.ikon+' '+T(m.namn)).join(', '),4200),1600)}
+    return nya;
+  }
+  function malaMarken(){
+    const rot=document.getElementById('qr-marken');if(!rot)return;
+    rot.textContent='';
+    const har=LS.get(MARKEN,{})||{};
+    const antal=MARKE_LISTA.filter((m)=>har[m.id]).length;
+    const h=el('h2','qr-marken-rubrik','🏅 '+T('BADGES')+' ');h.appendChild(el('small',null,antal+'/'+MARKE_LISTA.length));rot.appendChild(h);
+    const nat=el('div','qr-marken-nat');
+    for(const m of MARKE_LISTA){
+      const k=el('div','qr-marke'+(har[m.id]?' har':''));
+      k.appendChild(el('i',null,har[m.id]?m.ikon:'🔒'));k.appendChild(el('b',null,T(m.namn)));k.appendChild(el('span',null,T(m.text)));
+      nat.appendChild(k);
+    }
+    rot.appendChild(nat);
+  }
+
+  // ---------------------------------------------------------------- säkerhetskopia
+  function kopiera(){
+    const data={};
+    try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.indexOf('quizrush_')===0)data[k]=localStorage.getItem(k)}}catch(e){}
+    const t=new Date();
+    const ok=laddaNer('quizrush-backup-'+dagNyckel(t)+'.json',JSON.stringify({format:'quizrush-backup',version:1,skapad:t.toISOString(),data}),'application/json');
+    toast(ok?T('Backup saved — keep the file somewhere safe'):T('Could not save the backup'),3600);
+  }
+  async function aterstall(fil){
+    try{
+      if(fil.size>12e6)throw new Error('big');
+      const d=JSON.parse(await fil.text());
+      if(!d||d.format!=='quizrush-backup'||!d.data||typeof d.data!=='object')throw new Error('format');
+      const par=Object.entries(d.data).filter(([k,v])=>/^quizrush_[a-z_]{1,40}$/.test(k)&&typeof v==='string'&&v.length<6e6);
+      if(!par.length)throw new Error('empty');
+      if(!confirm(T('Replace everything saved on this device with the backup?')))return;
+      for(const [k,v] of par)localStorage.setItem(k,v);
+      location.reload();
+    }catch(e){toast(T('That file is not a Quiz Rush backup'),3600)}
+  }
+  try{
+    const kk=document.getElementById('qr-kopia-knapp'),ak=document.getElementById('qr-aterstall-knapp'),ai=document.getElementById('qr-aterstall-fil');
+    if(kk)kk.addEventListener('click',kopiera);
+    if(ak&&ai){ak.addEventListener('click',()=>ai.click());ai.addEventListener('change',()=>{if(ai.files&&ai.files[0])aterstall(ai.files[0]);ai.value=''})}
+    const mk=document.getElementById('qr-mal-knapp');
+    if(mk){const rita=()=>{mk.textContent='🎯 '+T('Daily goal')+': '+malAntal()};rita();
+      mk.addEventListener('click',()=>{const m=malLas();const l=[10,20,40];m.antal=l[(l.indexOf(malAntal())+1)%3];LS.set(MAL,m);rita();malaHem()});
+      window.addEventListener('qr-sprak',rita)}
+  }catch(e){varna('säkerhetskopia',e)}
+
+  // ---------------------------------------------------------------- installera som app
+  try{
+    let erbjudande=null;
+    window.addEventListener('beforeinstallprompt',(e)=>{
+      e.preventDefault();erbjudande=e;
+      if(LS.get('quizrush_installtyst',0))return;
+      const rot=document.getElementById('qr-install');if(!rot||rot.firstChild)return;
+      const b=el('button','qr-installera','📲 '+T('Install Quiz Rush as an app'));b.type='button';
+      b.addEventListener('click',async()=>{try{erbjudande.prompt();await erbjudande.userChoice}catch(x){}rot.textContent=''});
+      const x=el('button','qr-installera-x','✕');x.type='button';x.setAttribute('aria-label',T('Close'));
+      x.addEventListener('click',()=>{LS.set('quizrush_installtyst',1);rot.textContent=''});
+      rot.appendChild(b);rot.appendChild(x);
+    });
+  }catch(e){varna('installera',e)}
+
+  // ---------------------------------------------------------------- hakar för omgång 4
+  try{
+    const _svar4=QuizGame.prototype._answer;
+    QuizGame.prototype._answer=function(idx){
+      const svarade=this.answering;
+      const ut=_svar4.call(this,idx);
+      if(svarade&&!this.answering){try{malKoll()}catch(e){}}
+      return ut;
+    };
+    const _start4=QuizGame.prototype.start;
+    QuizGame.prototype.start=function(){try{this._mognaFore=bankMogna().length}catch(e){this._mognaFore=0}return _start4.apply(this,arguments)};
+    const _slut4=QuizGame.prototype._end;
+    QuizGame.prototype._end=function(won){
+      const forsta=!this._markeSlut;this._markeSlut=true;
+      const ut=_slut4.apply(this,arguments);
+      if(forsta){const g=this;setTimeout(()=>{try{
+        const res=g.results||[];
+        const allaRatt=res.length>0&&res.every((r)=>r.isCorrect);
+        // «Det sitter»: det fanns mogna frågor före rundan, alla svar blev rätt och inget är moget efteråt.
+        markeKoll({perfekt:res.length>=10&&allaRatt,rensat:g._mognaFore>0&&allaRatt&&bankMogna().length===0});
+      }catch(e){varna('märken',e)}},1400)}
+      return ut;
+    };
+    const _skarm4=showScreen;
+    showScreen=function(namn){const ut=_skarm4.apply(this,arguments);if(namn==='ranks'){try{malaMarken()}catch(e){}}return ut};
+  }catch(e){varna('hakar 4',e)}
+
   // ---------------------------------------------------------------- valen minns
   // Svårighet, antal frågor och värld fick väljas om varje gång sidan öppnades.
   try{
@@ -9157,7 +9307,7 @@ refreshWorldSelector();
     document.querySelectorAll('#diff-selector .diff-btn,#qcount-selector .diff-btn,#world-selector .diff-btn').forEach((b)=>b.addEventListener('click',()=>setTimeout(spara,0)));
   }catch(e){varna('valen',e)}
 
-  window.QRPro={lankFor,packaUpp,taEmotLank,visaKort,taBortFraga,FARDIGA,malaHem,bibLas,bibLaggTill,valjFragor,blandadKopia,svitNu,dagLas,toast};
+  window.QRPro={markeKoll,malaMarken,MARKE_LISTA,malAntal,kopiera,lankFor,packaUpp,taEmotLank,visaKort,taBortFraga,FARDIGA,malaHem,bibLas,bibLaggTill,valjFragor,blandadKopia,svitNu,dagLas,toast};
   try{malaHem()}catch(e){varna('hemskärmen',e)}
 })();
 
@@ -9219,6 +9369,17 @@ refreshWorldSelector();
     'Questions per run':'Frågor per runda','Mix all':'Blanda alla','Weakest and new questions from every quiz':'Svagaste och nya frågor ur alla quiz',
     'Share':'Dela','File':'Fil','Too big for a link — saved as a file instead':'För stort för en länk. Sparades som fil i stället',
     'Link copied — send it to a friend':'Länken är kopierad. Skicka den till en vän','Quiz added from link':'Quizet lades till från länken','That link is not a valid quiz':'Länken innehåller inget giltigt quiz',
+    'Daily goal reached!':'Dagens mål är nått!','Daily goal':'Dagsmål','New badge':'Nytt märke','BADGES':'MÄRKEN',
+    '💾 Backup':'💾 Säkerhetskopia','📥 Restore':'📥 Återställ','Backup saved — keep the file somewhere safe':'Säkerhetskopian är sparad. Förvara filen på ett säkert ställe',
+    'Could not save the backup':'Det gick inte att spara säkerhetskopian','Replace everything saved on this device with the backup?':'Ersätta allt som är sparat på enheten med säkerhetskopian?',
+    'That file is not a Quiz Rush backup':'Filen är ingen säkerhetskopia från Quiz Rush','Install Quiz Rush as an app':'Installera Quiz Rush som app',
+    'First run':'Första rundan','Finish your first run':'Spela klart din första runda','Fever':'Feber','Five right answers in a row':'Fem rätt i rad',
+    'Flawless':'Felfri','A run of at least 10 questions without a single mistake':'En runda med minst 10 frågor utan ett enda fel',
+    '100 answers':'100 svar','Answer 100 questions':'Svara på 100 frågor','500 answers':'500 svar','Answer 500 questions':'Svara på 500 frågor',
+    '1000 answers':'1000 svar','Answer 1000 questions':'Svara på 1000 frågor','3 days in a row':'3 dagar i rad','Play three days in a row':'Spela tre dagar i rad',
+    '7 days in a row':'7 dagar i rad','Play seven days in a row':'Spela sju dagar i rad','30 days in a row':'30 dagar i rad','Play thirty days in a row':'Spela trettio dagar i rad',
+    'Librarian':'Bibliotekarie','Save five quizzes in your library':'Spara fem quiz i biblioteket','Know every question in one of your quizzes':'Kunna varje fråga i ett av dina quiz',
+    'It sticks':'Det sitter','Clear every question that was due for review':'Klara av alla frågor som var mogna att repetera',
     'Read as cards':'Läs som kort','Close':'Stäng','tap a card to see the answer':'tryck på ett kort för att se svaret','Remove this question':'Ta bort den här frågan',
     'Show all answers':'Visa alla svar','Hide all answers':'Dölj alla svar','Anki file saved — import it with tab as separator':'Anki-filen är sparad. Importera den med tabb som avgränsare',
     'Answers per day, last 7 days':'Svar per dag, senaste 7 dagarna','No upload needed':'Ingen uppladdning behövs','QUICK PLAY':'SNABBSPEL',
@@ -9395,6 +9556,7 @@ refreshWorldSelector();
     if(k){k.textContent=sprak==='sv'?'🌐 English':'🌐 Svenska';k.setAttribute('aria-pressed',String(sprak==='sv'))}
     const kt=document.getElementById('qr-sprak-topp');if(kt)kt.textContent=sprak==='sv'?'🌐 EN':'🌐 SV';   // knappen visar språket man byter TILL
     try{if(window.QRPro)window.QRPro.malaHem()}catch(e){}
+    try{window.dispatchEvent(new Event('qr-sprak'))}catch(e){}
   }
   try{
     new MutationObserver((lista)=>{

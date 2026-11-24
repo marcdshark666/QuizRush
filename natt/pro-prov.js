@@ -118,6 +118,24 @@ const q = require('../quizcli.js');
     await ev("document.querySelector('.qr-bib-val .mix').click()"); await q.sov(800);
     ok('«Blanda alla» tar frågor ur flera quiz', await ev("(()=>{const n=curGame.qs.length;const alla=new Set();for(const p of QRPro.bibLas())for(const x of p.fragor)alla.add(x.question);return n===Math.min(25,alla.size)&&n>3})()"), await ev("curGame.qs.length"));
     await ev("curGame.cleanup();showScreen('upload');setQCount(10)");
+    // --- omgång 4: dagsmål, märken, säkerhetskopia
+    ok('Märket «Första rundan» delades ut', await ev("!!(JSON.parse(localStorage.getItem('quizrush_marken')||'{}').forsta)"));
+    ok('«Det sitter» delas inte ut av en vanlig runda med fel', await ev("!(JSON.parse(localStorage.getItem('quizrush_marken')||'{}').repetition)"));
+    await ev("showScreen('ranks')"); await q.sov(300);
+    ok('Märkena ritas under ranking', await ev("document.querySelectorAll('#qr-marken .qr-marke').length===QRPro.MARKE_LISTA.length&&document.querySelectorAll('#qr-marken .qr-marke.har').length>=1"));
+    await ev("showScreen('upload')"); await q.sov(300);
+    ok('Dagsmålet syns i statusrutan', await ev("/\\/20/.test(document.querySelector('.qr-status .idag b').textContent)"), await ev("document.querySelector('.qr-status .idag b').textContent"));
+    ok('Dagsmålsknappen byter mål', await ev("(()=>{const k=document.getElementById('qr-mal-knapp');k.click();const a=QRPro.malAntal();k.click();k.click();return a===40&&QRPro.malAntal()===20})()"));
+    ok('Dagsmålet nått ger bonus en gång', await ev("(()=>{const k=new Date();const dk=k.getFullYear()+'-'+String(k.getMonth()+1).padStart(2,'0')+'-'+String(k.getDate()).padStart(2,'0');const d={d:{}};d.d[dk]=[19,15];localStorage.setItem('quizrush_dag',JSON.stringify(d));localStorage.removeItem('quizrush_mal');const fore=CoinBank.getCoins();launchGame([{question:'Mål ett?',options:['a','b','c','d'],correct:0},{question:'Mål två?',options:['a','b','c','d'],correct:0}],{kalla:'ovning'});return fore})()") >= 0);
+    await q.sov(6800);
+    const mynt0 = await ev("CoinBank.getCoins()");
+    await ev("curGame._answer(curGame.qs[curGame.cur].correct)"); await q.sov(2600);
+    const mynt1 = await ev("CoinBank.getCoins()");
+    await ev("curGame._answer(curGame.qs[curGame.cur].correct)"); await q.sov(600);
+    const mynt2 = await ev("CoinBank.getCoins()");
+    ok('Bonus 100 mynt första gången målet nås, inte igen', mynt1 - mynt0 === 100 && mynt2 === mynt1, `${mynt0} → ${mynt1} → ${mynt2}`);
+    await q.sov(3000); await ev("curGame.cleanup();showScreen('upload')");
+    ok('Säkerhetskopian tar bara spelets egna nycklar', await ev("(()=>{localStorage.setItem('annat','x');let fangad=null;const o=URL.createObjectURL;URL.createObjectURL=(b)=>{fangad=b;return o.call(URL,b)};QRPro.kopiera();URL.createObjectURL=o;localStorage.removeItem('annat');return fangad?fangad.text().then(t=>{const d=JSON.parse(t);return d.format==='quizrush-backup'&&!('annat' in d.data)&&('quizrush_bibliotek' in d.data)}):false})()"));
     ok('Språkknappen överst byter språk', await ev("(()=>{const k=document.getElementById('qr-sprak-topp');const f=QRSprak.nu();k.click();const e=QRSprak.nu();k.click();return f!==e&&QRSprak.nu()===f})()"));
     ok('Inga konsolfel', c.fel.length === 0, c.fel.slice(0, 3).join(' | '));
   } catch (e) { ok('Provet kraschade', false, e.message); }

@@ -38,7 +38,7 @@ const path = require('path');
     ok('Ljudknappen stänger av', await c.utvardera("QRLjud.tyst()&&document.getElementById('qr-ljud-knapp').textContent==='🔇'"));
     await c.utvardera("document.getElementById('qr-ljud-knapp').click()");
     // Svara fel tills spelet tar slut, sedan RUN AGAIN: ljudet ska leva i runda två.
-    for (let i = 0; i < 12; i++) { await c.utvardera("(()=>{const g=curGame;if(g&&g.answering){const qq=g.qs[g.cur];g._answer((qq.correct+1)%4)}})()"); await q.sov(1900); if (await c.utvardera("document.getElementById('results-screen').classList.contains('active')")) break; }
+    for (let i = 0; i < 18; i++) { await c.utvardera("(()=>{const fo=document.getElementById('qr-forklar-ok');if(fo)fo.click();const g=curGame;if(g&&g.answering){const qq=g.qs[g.cur];g._answer((qq.correct+1)%4)}})()"); await q.sov(1900); if (await c.utvardera("document.getElementById('results-screen').classList.contains('active')")) break; }
     ok('Resultatskärmen visas', await c.utvardera("document.getElementById('results-screen').classList.contains('active')"));
     await c.foto(path.join(ut, 'resultat.png'));
     await c.utvardera("document.getElementById('retry-btn').click()");

@@ -592,7 +592,9 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .qr-bib-spela{width:52px;height:52px;border-radius:50%;border:0;background:linear-gradient(180deg,var(--relic-glow),#e07800);color:var(--relic-text);font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 6px 18px rgba(253,144,0,.3)}
 .qr-bib-stapel{grid-column:1/-1;height:6px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
 .qr-bib-stapel i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#39ef87,#75fd00)}
-.qr-bib-knappar{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
+.qr-bib-knappar{grid-column:1/-1;display:flex;gap:6px;align-items:center}
+.qr-bib-knappar .qr-bib-meta{flex:1;margin:0}
+.qr-bib-knappar button{min-width:40px;padding:0 10px}
 .qr-bib-knappar button,.qr-bib-fot button{min-height:36px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.1);background:transparent;color:var(--text-dim);font-size:12px;font-weight:700;cursor:pointer}
 .qr-bib-knappar button:hover,.qr-bib-fot button:hover{color:var(--text);border-color:rgba(255,255,255,.25)}
 .qr-bib-fot{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
@@ -652,7 +654,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
     <div class="upload-card" style="background:var(--bg-card)">
       <div class="card-header"><div class="card-icon" style="background:rgba(255,45,85,0.15)">🎯</div><span class="pill-badge" style="background:rgba(255,45,85,0.15);color:var(--danger)">Challenge</span></div>
       <h3>DIFFICULTY</h3>
-      <p class="card-desc">Harder = fewer lives <em>and</em> tougher questions: recall → understanding → application → expert traps. The AI writes them from your material.</p>
+      <p class="card-desc">Harder = fewer lives and tougher questions: recall → understanding → application → expert traps. The AI writes them from your material.</p>
       <div id="diff-selector" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
         <button class="diff-btn" data-diff="beginner" onclick="setDifficulty('beginner')">
           <span class="diff-icon">🌱</span><span class="diff-name">Beginner</span><span class="diff-hearts">❤️×10</span>
@@ -936,7 +938,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 <!-- ========== RESULTS SCREEN ========== -->
 <div id="results-screen" class="screen">
   <div class="app-header">
-    <div class="app-logo"><div class="logo-icon">🚀</div><div class="logo-text">QUIZ QUEST</div></div>
+    <div class="app-logo"><div class="logo-icon">🌴</div><div class="logo-text">QUIZ RUSH</div></div>
     <div class="hearts-badge" id="results-status" style="background:rgba(88,14,28,.45);color:#ff4c70">● 3</div>
   </div>
   <div class="results-scroll">
@@ -955,22 +957,22 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
       <div class="stat-card teal"><div class="sc-value" id="sc-accuracy">0%</div><div class="sc-label">Accuracy Rate</div></div>
       <div class="stat-card blue"><div class="sc-value" id="sc-time">00:00</div><div class="sc-label">Time Taken</div></div>
     </div>
+    <div class="results-actions">
+      <button class="big-btn primary" id="retry-btn">🔄 RUN AGAIN</button>
+      <button class="big-btn secondary" id="new-btn">📄 NEW MATERIAL</button>
+    </div>
     <div id="qr-svaga"></div>
     <div class="journal-section">
       <h2>📜 QUEST JOURNAL</h2>
       <div id="journal-list"></div>
       <div id="qr-rekord"></div>
     </div>
-    <div class="results-actions">
-      <button class="big-btn primary" id="retry-btn">🔄 RUN AGAIN</button>
-      <button class="big-btn secondary" id="new-btn">📄 NEW MATERIAL</button>
-    </div>
   </div>
   <div class="bottom-nav">
-    <div class="nav-item" onclick="showScreen('upload')"><span class="nav-icon">🗺️</span>MAP</div>
-    <div class="nav-item" onclick="showScreen('shop')"><span class="nav-icon">🏆</span>LOOT</div>
-    <div class="nav-item" onclick="showScreen('ranks')"><span class="nav-icon">🏛️</span>HALL</div>
-    <div class="nav-item active" onclick="showScreen('hero')"><span class="nav-icon">📖</span>LORE</div>
+    <div class="nav-item" onclick="showScreen('upload')"><span class="nav-icon">🧭</span>QUEST</div>
+    <div class="nav-item" onclick="showScreen('shop')"><span class="nav-icon">🛍</span>SHOP</div>
+    <div class="nav-item" onclick="showScreen('ranks')"><span class="nav-icon">📊</span>RANKS</div>
+    <div class="nav-item" onclick="showScreen('hero')"><span class="nav-icon">👤</span>HERO</div>
   </div>
 </div>
 
@@ -6309,10 +6311,10 @@ class QuizGame{
         const bd=document.createElement('div');bd.className='ji-badge '+(r.isCorrect?'correct':'wrong');bd.textContent=r.isCorrect?'✓':'✗';
         head.appendChild(qd);head.appendChild(bd);d.appendChild(head);
         const tag=document.createElement('span');tag.className='ji-tag '+(r.isCorrect?'ok':'bad');
-        tag.textContent=r.isCorrect?'Mastered':'Study Required';d.appendChild(tag);
+        tag.textContent=QRT(r.isCorrect?'Mastered':'Study Required');d.appendChild(tag);
         if(r.explanation||!r.isCorrect){
           const det=document.createElement('div');det.className='ji-detail';
-          if(!r.isCorrect){const b=document.createElement('b');b.textContent='Correct: '+r.correct;det.appendChild(b);det.appendChild(document.createElement('br'))}
+          if(!r.isCorrect){const b=document.createElement('b');b.textContent=QRT('Correct')+': '+String(r.correct).replace(/^[A-D]\)\s*/,'');det.appendChild(b);det.appendChild(document.createElement('br'))}
           if(r.explanation)det.appendChild(document.createTextNode(r.explanation));
           d.appendChild(det);
         }
@@ -8553,10 +8555,10 @@ refreshWorldSelector();
         st.title=T('Mastered')+' '+m+'%';st.setAttribute('role','img');st.setAttribute('aria-label',T('Mastered')+' '+m+'%');rad.appendChild(st);
         const kn=el('div','qr-bib-knappar');
         kn.appendChild(el('span','qr-bib-meta',T('Mastered')+' '+m+'%'));
-        const knapp=(text,fn)=>{const x=el('button',null,text);x.type='button';x.addEventListener('click',fn);kn.appendChild(x)};
-        knapp('✏️ '+T('Rename'),()=>{const ny=prompt(T('Name of the quiz'),post.titel);if(ny&&ny.trim()){bibAndra(post.id,(p)=>{p.titel=ny.replace(/\s+/g,' ').trim().slice(0,80)});malaHem()}});
-        knapp('📤 '+T('Export'),()=>exportera(post));
-        knapp('🗑 '+T('Delete'),()=>{if(confirm(T('Delete this quiz from the device?')+'\n\n'+post.titel)){bibAndra(post.id,()=>false);malaHem()}});
+        const knapp=(ikon,namn,fn)=>{const x=el('button',null,ikon);x.type='button';x.title=namn;x.setAttribute('aria-label',namn+': '+post.titel);x.addEventListener('click',fn);kn.appendChild(x)};
+        knapp('✏️',T('Rename'),()=>{const ny=prompt(T('Name of the quiz'),post.titel);if(ny&&ny.trim()){bibAndra(post.id,(p)=>{p.titel=ny.replace(/\s+/g,' ').trim().slice(0,80)});malaHem()}});
+        knapp('📤',T('Export'),()=>exportera(post));
+        knapp('🗑',T('Delete'),()=>{if(confirm(T('Delete this quiz from the device?')+'\n\n'+post.titel)){bibAndra(post.id,()=>false);malaHem()}});
         rad.appendChild(kn);lista.appendChild(rad);
       }
       kort.appendChild(lista);
@@ -8727,8 +8729,231 @@ refreshWorldSelector();
 
   // För funktionsprovet (qr-prov.html): curGame är en let och syns inte på window.
   window.curGameRef=()=>curGame;window.curGameAnswering=()=>!!(curGame&&curGame.answering);
+  // ---------------------------------------------------------------- valen minns
+  // Svårighet, antal frågor och värld fick väljas om varje gång sidan öppnades.
+  try{
+    const VAL='quizrush_val';
+    const v=LS.get(VAL,{})||{};
+    if(!P.get('demo')&&!P.get('aitest')&&!PROV){
+      if(v.svar&&DIFFICULTY[v.svar])setDifficulty(v.svar);
+      if([10,25,50].includes(v.antal))setQCount(v.antal);
+      if(v.varld&&WORLDS[v.varld])setWorld(v.varld);
+    }
+    const spara=()=>{LS.set(VAL,{svar:selectedDifficulty,antal:selectedQCount,varld:selectedWorld})};
+    document.querySelectorAll('#diff-selector .diff-btn,#qcount-selector .diff-btn,#world-selector .diff-btn').forEach((b)=>b.addEventListener('click',()=>setTimeout(spara,0)));
+  }catch(e){varna('valen',e)}
+
   window.QRPro={malaHem,bibLas,bibLaggTill,valjFragor,blandadKopia,svitNu,dagLas,toast};
   try{malaHem()}catch(e){varna('hemskärmen',e)}
+})();
+
+// ========================================================
+// SPRÅK (2026-11-24) — svenska eller engelska i gränssnittet
+// ========================================================
+// Spelets texter står på engelska i koden. I stället för att skriva om varje rad
+// översätts texten där den hamnar på skärmen: en ordlista slår upp hela textnoder
+// (och några mönster med siffror i), och en MutationObserver tar det som spelet
+// skriver ut under tiden. Spelarens eget material — frågor, svar, förklaringar,
+// quiznamn — rörs aldrig: de zonerna är undantagna.
+(function(){
+  'use strict';
+  const P=new URLSearchParams(location.search);
+  const LS={
+    get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+    set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}
+  };
+  const SV={
+    // hemskärmen
+    'FEED ME YOUR':'MATA MIG MED','KNOWLEDGE!':'KUNSKAP!',
+    'Drop a PDF, paste text, or enter notes.':'Släpp en PDF, klistra in text eller skriv anteckningar.',
+    "I'll turn them into a jungle escape quiz!":'Jag gör om dem till ett quiz där du springer för livet!',
+    'Archive Drop':'Filer','UPLOAD FILES':'LADDA UPP FILER',
+    'PDF, TXT or Markdown — big files are fine, the whole document is read and the questions are spread across it.':'PDF, TXT eller Markdown. Stora filer går bra: hela dokumentet läses och frågorna sprids över det.',
+    "DROP 'EM HERE!":'SLÄPP DEM HÄR!','Web Link':'Webblänk','PASTE A LINK':'KLISTRA IN EN LÄNK',
+    "Enter a URL and we'll extract the text content.":'Ange en adress så hämtas texten från sidan.',
+    'Quick Scribe':'Anteckningar','PASTE YOUR NOTES':'KLISTRA IN DINA ANTECKNINGAR',
+    'Challenge':'Utmaning','DIFFICULTY':'SVÅRIGHET',
+    'Harder = fewer lives and tougher questions: recall → understanding → application → expert traps. The AI writes them from your material.':'Svårare = färre liv och tuffare frågor: fakta → förståelse → tillämpning → expertfällor. AI:n skriver dem ur ditt material.',
+    'Beginner':'Nybörjare','Easy':'Lätt','Medium':'Medel','Hard':'Svår','Insane':'Galen',
+    'QUIZ':'QUIZ','QUESTIONS':'FRÅGOR','How many questions to generate?':'Hur många frågor ska skapas?',
+    'Quick':'Snabb','Standard':'Standard','Marathon':'Maraton',
+    'WORLD':'VÄRLD','CHOOSE WORLD':'VÄLJ VÄRLD',
+    'Eight arenas, eight chasers, eight soundtracks — all free. Pick your run.':'Åtta banor, åtta jagare, åtta ljudspår. Allt är gratis. Välj din bana.',
+    'Jungle':'Djungeln','Boulder':'Stenblock','Underwater':'Under vattnet','Shark':'Haj','City':'Staden','Police':'Polisen',
+    'Snake Pit':'Ormgropen','Giant Snake':'Jätteorm','Arctic':'Arktis','Polar Bear':'Isbjörn','Deep Ocean':'Djuphavet','Orca':'Späckhuggare',
+    'Dragon Lair':'Drakens håla','Drake':'Drake','Hospital':'Sjukhuset','Runaway Bed':'Skenande säng',
+    '🔒 This world is locked — buy it in the Shop!':'🔒 Den här världen är låst. Köp den i butiken!',
+    'ANALYZE & START':'ANALYSERA OCH STARTA','Generating quiz from your content...':'Skapar quiz ur ditt material...',
+    'NO CONTENT? TRY DEMO':'INGET MATERIAL? PROVA DEMOT',
+    'SETTINGS':'INSTÄLLNINGAR','SOUND & DISPLAY':'LJUD OCH BILD','🎵 Music':'🎵 Musik','🔔 Effects':'🔔 Effekter',
+    '🔇 Mute all':'🔇 Stäng av ljudet','🔊 Sound on':'🔊 Slå på ljudet','🔠 Large text':'🔠 Stor text','🧘 Calm motion':'🧘 Lugn rörelse',
+    '💡 Explain mistakes':'💡 Förklara fel svar','❔ HOW TO PLAY':'❔ SÅ SPELAR DU','📜 Credits & licences':'📜 Upphov och licenser',
+    'QUEST':'SPELA','SHOP':'BUTIK','RANKS':'RANKING','HERO':'HJÄLTE',
+    // biblioteket och dagens läge
+    'day streak':'dagar i rad','answered today':'svar i dag','due for review':'att repetera',
+    'PRACTICE MISSED':'ÖVA PÅ MISSADE','Saved on this device':'Sparat på enheten','MY QUIZZES':'MINA QUIZ',
+    'Every quiz you generate is saved here, so you can replay it offline without waiting for the AI.':'Varje quiz du skapar sparas här, så att du kan spela det igen utan nät och utan att vänta på AI:n.',
+    'question':'fråga','questions':'frågor','best':'bäst','played':'spelat','Play':'Spela','Plays':'Spelar',
+    'weakest and new questions first':'svagaste och nya frågor först','Mastered':'Kan','Rename':'Byt namn','Export':'Exportera','Delete':'Ta bort',
+    'Name of the quiz':'Quizets namn','Delete this quiz from the device?':'Ta bort det här quizet från enheten?',
+    'Show fewer':'Visa färre','Show all':'Visa alla','Import quiz file':'Importera quizfil','Untitled quiz':'Namnlöst quiz',
+    'Quiz file saved':'Quizfilen är sparad','Could not export the quiz':'Det gick inte att exportera quizet',
+    'Quiz imported':'Quizet är importerat','That file is not a Quiz Rush quiz':'Filen är inget Quiz Rush-quiz',
+    // spelet
+    'Your answer':'Ditt svar','Correct answer':'Rätt svar','GOT IT':'JAG FÖRSTÅR',
+    '50:50 — remove two wrong answers':'50:50 — ta bort två fel svar','Freeze the clock for this question':'Frys klockan för den här frågan',
+    'STREAK':'SVIT','×5 FEVER':'×5 FEBER','FEVER!':'FEBER!','⚡ ×5 BOOST ACTIVATED ⚡':'⚡ FEM GÅNGER POÄNGEN ⚡','▲ JUMP!':'▲ HOPPA!','RUN!':'SPRING!',
+    '⏸ Paused':'⏸ Pausat','Tap anywhere, press Esc or P to continue.':'Tryck var som helst, eller på Esc eller P, för att fortsätta.',
+    'Something broke':'Något gick sönder','Keep playing':'Spela vidare','Reload':'Ladda om',
+    // resultat
+    'MISSION COMPLETE! 🏆':'UPPDRAGET KLART! 🏆','EXPEDITION FAILED 💀':'EXPEDITIONEN MISSLYCKADES 💀','LEGEND!':'LEGEND!','GAME OVER':'SPELET SLUT',
+    'XP Gained':'Poäng','Accuracy Rate':'Andel rätt','Time Taken':'Tid','🔄 RUN AGAIN':'🔄 SPRING IGEN','📄 NEW MATERIAL':'📄 NYTT MATERIAL',
+    '📜 QUEST JOURNAL':'📜 DINA SVAR','Study Required':'Behöver övas','Correct':'Rätt','correct':'rätt','WEAK SPOTS':'SVAGA OMRÅDEN',
+    'RETRY MY MISTAKES':'ÖVA PÅ MINA FEL','📤 SHARE':'📤 DELA','📋 COPIED':'📋 KOPIERAT',
+    'You outran the boulder! The relic is yours.':'Du sprang ifrån stenblocket! Reliken är din.',
+    'The boulder crushed it. Study harder and try again!':'Stenblocket hann ikapp. Plugga lite till och försök igen!',
+    'You escaped the shark! Dive deeper next time.':'Du kom undan hajen! Dyk djupare nästa gång.',
+    'The shark caught up. Review your answers and resurface!':'Hajen hann ikapp. Gå igenom dina svar och kom upp igen!',
+    'Lost the police in the alleys. Clean getaway!':'Du skakade av dig polisen i gränderna. Ren flykt!',
+    'Caught red-handed. Study the material and run again!':'Tagen på bar gärning. Läs på och spring igen!',
+    "Slithered free! The pit couldn't hold you.":'Du slingrade dig fri! Gropen kunde inte hålla dig.',
+    'The serpent struck. Rise from the pit and retry!':'Ormen högg. Res dig ur gropen och försök igen!',
+    'Outskied the polar bear! Ice cold victory.':'Du åkte ifrån isbjörnen! En iskall seger.',
+    'The polar bear caught you. Shake it off and go again!':'Isbjörnen fick tag i dig. Skaka av dig det och kör igen!',
+    'Outswam the Orca! Legend of the deep!':'Du simmade ifrån späckhuggaren! Djupets legend!',
+    'The Orca closed in. Dive back in and fight!':'Späckhuggaren kom ikapp. Dyk i igen och kämpa!',
+    "Escaped the dragon! Fire couldn't touch you!":'Du undkom draken! Elden nådde dig inte!',
+    "The dragon's flame caught you. Rise from the ashes!":'Drakens eld nådde dig. Res dig ur askan!',
+    'You outran the runaway bed. Shift complete — great teamwork!':'Du sprang ifrån den skenande sängen. Passet är klart, bra jobbat!',
+    'The runaway bed tucked you in. Study up and run the corridor again!':'Den skenande sängen bäddade ner dig. Läs på och spring korridoren igen!',
+    // butik, ranking, hjälte
+    'COSTUME':'DRÄKTER','Earn coins by playing quizzes. Unlock characters & worlds!':'Tjäna mynt genom att spela quiz. Lås upp figurer och världar!',
+    '🌍 WORLDS':'🌍 VÄRLDAR','VIP Code':'VIP-kod','REDEEM CODE':'LÖS IN KOD','Got a VIP code? Unlock all premium costumes instantly!':'Har du en VIP-kod? Lås upp alla premiumdräkter direkt!',
+    'REDEEM':'LÖS IN','⬅ BACK TO QUEST':'⬅ TILLBAKA','YOUR':'DIN','RANKINGS':'RANKING','Level up by playing quizzes and earning XP!':'Gå upp i nivå genom att spela quiz och samla poäng!',
+    'Total Coins':'Mynt totalt','Games Played':'Spelade rundor','Best Score':'Bästa poäng','Best Streak':'Längsta svit',
+    'YOUR COSTUMES':'DINA DRÄKTER','CAREER STATS':'STATISTIK','Starting rank':'Startnivå',
+    '◀ ACTIVE':'◀ AKTIV','✓ ACTIVE':'✓ AKTIV','✓ EQUIPPED':'✓ VALD','FREE':'GRATIS','OWNED':'ÄGER','SELECT':'VÄLJ',
+    'Enter a code first!':'Skriv en kod först!','Invalid code. Try again!':'Ogiltig kod. Försök igen!','You already own everything from this code!':'Du äger redan allt som koden ger!',
+    // laddning och fel
+    'Reading PDF...':'Läser PDF...','Reading file...':'Läser filen...','Fetching webpage...':'Hämtar webbsidan...',
+    '✅ Text extracted from URL':'✅ Texten är hämtad från länken',
+    '⚠️ Please provide at least 50 characters of content! Upload a PDF, paste a URL, or type/paste text.':'⚠️ Ge minst 50 tecken material! Ladda upp en PDF, klistra in en länk eller skriv in text.',
+    // introduktionen
+    '🏃 How to play':'🏃 Så spelar du','Answer the questions':'Svara på frågorna',
+    'at the bottom while you run — tap an answer or press 1–4.':'längst ner medan du springer. Tryck på ett svar eller på 1–4.',
+    'Right answer':'Rätt svar','pushes the chaser back and earns coins.':'trycker tillbaka jagaren och ger mynt.',
+    'Wrong':'Fel svar','costs a heart and lets it close in.':'kostar ett hjärta och släpper jagaren närmare.',
+    '5 in a row = FEVER':'5 rätt i rad = FEBER',': five points per answer and a big push.':': fem gånger poängen och en rejäl knuff.',
+    'Jumps happen by themselves — swipe up (or Space) to jump yourself.':'Hoppen sker av sig själva. Svep uppåt (eller mellanslag) för att hoppa själv.',
+    'Pause and sound are on the right edge. Missed questions come back later in':'Paus och ljud sitter på högerkanten. Missade frågor kommer tillbaka senare i',
+    'Practice missed':'Öva på missade','Keyboard: 1–4 or A–D answer · Space jump · Esc/P pause':'Tangentbord: 1–4 eller A–D svarar · mellanslag hoppar · Esc/P pausar',
+    "LET'S RUN ▶":'NU SPRINGER VI ▶'
+  };
+  // Texter med tal eller namn i sig.
+  const MONSTER=[
+    [/^CORRECT! \+([\d\s,.]+)$/,'RÄTT! +$1'],
+    [/^⚡ FEVER! \+([\d\s,.]+)$/,'⚡ FEBER! +$1'],
+    [/^WRONG! -(\d+)s$/,'FEL! -$1 s'],
+    [/^⚡ (\d+) left$/,'⚡ $1 kvar'],
+    [/^🪙 \+([\d\s,.]+) COINS!$/,'🪙 +$1 MYNT!'],
+    [/^🪙 (-[\d\s,.]+) COINS!$/,'🪙 $1 MYNT!'],
+    [/^BEST ([\d\s,.]+)$/,'BÄST $1'],
+    [/^🎯 PRACTICE MISSED \((\d+)\)$/,'🎯 ÖVA PÅ MISSADE ($1)'],
+    [/^🎮 PLAY DEMO — (.+)$/,'🎮 SPELA DEMOT — $1'],
+    [/^Reading PDF\.\.\. page (\d+)\/(\d+)$/,'Läser PDF... sida $1/$2'],
+    [/^([\d\s,.]+) XP needed$/,'$1 poäng krävs'],
+    [/^AI is reading your material — writing (\d+) (\w+) questions \((\d+) parts?\)\.\.\.$/,'AI:n läser ditt material och skriver $1 frågor ($3 delar)...'],
+    [/^AI writing questions — part (\d+)\/(\d+) done\.\.\.$/,'AI:n skriver frågor, del $1/$2 klar...'],
+    [/^(.+) — building a basic quiz instead\.\.\.$/,'$1. Bygger ett enklare quiz i stället...'],
+    [/^⚠️ (.+) — questions were built by the simple generator\.$/,'⚠️ $1. Frågorna byggdes av den enkla generatorn.'],
+    [/^Rank: (.+?)  ·  NEW BEST \(was ([\d\s,.]+)\)$/,(m,a,b)=>'Nivå: '+rang(a)+'  ·  NYTT REKORD (förut '+b+')'],
+    [/^Rank: (.+?)  ·  Best ([\d\s,.]+)$/,(m,a,b)=>'Nivå: '+rang(a)+'  ·  Bäst '+b],
+    [/^Rank: (.+)$/,(m,a)=>'Nivå: '+rang(a)],
+    [/^(Nivå: .+?)  ·  NEW BEST \(was (.+)\)$/,'$1  ·  NYTT REKORD (förut $2)'],
+    [/^(Nivå: .+?)  ·  Best (.+)$/,'$1  ·  Bäst $2']
+  ];
+  const RANG={'Master Explorer':'Mästarutforskare','Relic Hunter':'Relikjägare','Scout':'Spanare','Novice':'Nybörjare'};
+  const rang=(a)=>RANG[a]||a;
+  const FEL_AI={'The study copy could not reach the AI server':'Studiekopian nådde inte AI-servern','No connection to the AI server':'Ingen kontakt med AI-servern',
+    'AI is not configured on the server':'AI:n är inte inställd på servern','AI quota reached for now':'AI-kvoten är slut för stunden',
+    'Too little text for the AI':'För lite text för AI:n','AI unavailable right now':'AI:n är inte tillgänglig just nu'};
+  Object.assign(SV,FEL_AI);
+  // Världarnas namn i versaler (demoknappen) och i brickan under HUD:en.
+  const VARLD_VERSAL={'JUNGLE':'DJUNGELN','UNDERWATER':'UNDER VATTNET','CITY CHASE':'STADEN','CITY':'STADEN','SNAKE PIT':'ORMGROPEN','ARCTIC':'ARKTIS','DEEP OCEAN':'DJUPHAVET','DRAGON LAIR':'DRAKENS HÅLA','HOSPITAL':'SJUKHUSET'};
+
+  const SPRAK='quizrush_sprak';
+  function sprakNu(){
+    const s=LS.get(SPRAK,null);if(s==='sv'||s==='en')return s;
+    const p=P.get('lang');if(p==='sv'||p==='en')return p;
+    if(P.get('demo')||P.get('selftest')||P.get('bench')||P.get('aitest'))return 'en';   // proven läser engelska texter
+    return /^sv/i.test(navigator.language||'')?'sv':'en';
+  }
+  let sprak=sprakNu();
+  // Zoner med spelarens eget material — översätts aldrig.
+  const UNDANTAG='#q-text,#q-opts,#journal-list,.qf-rad span,.qf-text,.qr-bib-titel,.qr-svaga-rad span,#file-selected,textarea,input,script,style,#qr-selftest,.qr-kred p,#qr-fel-text';
+  const original=new WeakMap();
+  function oversatt(t){
+    if(Object.prototype.hasOwnProperty.call(SV,t))return SV[t];
+    for(const [re,ut] of MONSTER){if(re.test(t)){let r=t.replace(re,ut);const m=/^🎮 SPELA DEMOT — (.+)$/.exec(r);if(m&&VARLD_VERSAL[m[1]])r='🎮 SPELA DEMOT — '+VARLD_VERSAL[m[1]];return r}}
+    return null;
+  }
+  function nod(n){
+    const raa=n.nodeValue;if(!raa||!/\p{L}/u.test(raa))return;
+    const p=n.parentElement;if(!p||p.closest(UNDANTAG))return;
+    const karna=raa.replace(/\s+/g,' ').trim();if(!karna)return;
+    if(sprak==='sv'){
+      const ny=oversatt(karna);if(ny==null||ny===karna)return;
+      const fore=/^\s*/.exec(raa)[0],efter=/\s*$/.exec(raa)[0];
+      original.set(n,raa);n.nodeValue=(fore?' ':'')+ny+(efter?' ':'');
+    }else if(original.has(n)){n.nodeValue=original.get(n);original.delete(n)}
+  }
+  const ATTR=['placeholder','aria-label','title'];
+  const ATTR_SV={'https://en.wikipedia.org/wiki/...':'https://sv.wikipedia.org/wiki/...',
+    'Paste your study material, lecture notes, article text here... The more detail, the better the quiz!':'Klistra in ditt studiematerial, dina föreläsningsanteckningar eller en artikel här. Ju mer detaljer, desto bättre quiz!',
+    'Music volume':'Musikvolym','Sound effects volume':'Effektvolym','Enter VIP code...':'Skriv VIP-kod...','Lifelines':'Livlinor','Pause':'Paus',
+    'Sound on — tap to mute':'Ljudet är på, tryck för att stänga av','Sound off — tap to unmute':'Ljudet är av, tryck för att slå på','Paused':'Pausat','Explanation':'Förklaring'};
+  const attrOrig=new WeakMap();
+  function element(e){
+    if(!e.getAttribute||e.closest('#q-opts,#journal-list'))return;
+    for(const a of ATTR){
+      const v=e.getAttribute(a);if(v==null)continue;
+      let m=attrOrig.get(e);
+      if(sprak==='sv'){if(Object.prototype.hasOwnProperty.call(ATTR_SV,v)){if(!m){m={};attrOrig.set(e,m)}m[a]=v;e.setAttribute(a,ATTR_SV[v])}}
+      else if(m&&m[a]!=null){e.setAttribute(a,m[a]);delete m[a]}
+    }
+  }
+  function tradet(rot){
+    if(!rot)return;
+    if(rot.nodeType===3){nod(rot);return}
+    if(rot.nodeType!==1)return;
+    element(rot);rot.querySelectorAll('[placeholder],[aria-label],[title]').forEach(element);
+    const w=document.createTreeWalker(rot,NodeFilter.SHOW_TEXT);const lista=[];
+    while(w.nextNode())lista.push(w.currentNode);
+    lista.forEach(nod);
+  }
+  window.QR_ORD=sprak==='sv'?SV:null;
+  function tillampa(){
+    window.QR_ORD=sprak==='sv'?SV:null;
+    document.documentElement.lang=sprak;
+    tradet(document.body);
+    const k=document.getElementById('qr-sprak-knapp');
+    if(k){k.textContent=sprak==='sv'?'🌐 English':'🌐 Svenska';k.setAttribute('aria-pressed',String(sprak==='sv'))}
+    try{if(window.QRPro)window.QRPro.malaHem()}catch(e){}
+  }
+  try{
+    new MutationObserver((lista)=>{
+      if(sprak!=='sv')return;
+      for(const m of lista){
+        if(m.type==='characterData')nod(m.target);
+        else if(m.type==='attributes')element(m.target);
+        else m.addedNodes.forEach(tradet);
+      }
+    }).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:ATTR});
+    const k=document.getElementById('qr-sprak-knapp');
+    if(k)k.addEventListener('click',()=>{sprak=sprak==='sv'?'en':'sv';LS.set(SPRAK,sprak);tillampa()});
+    tillampa();
+  }catch(e){try{console.warn('Språk:',e.message)}catch(x){}}
+  window.QRSprak={nu:()=>sprak,satt:(s)=>{if(s==='sv'||s==='en'){sprak=s;LS.set(SPRAK,s);tillampa()}}};
 })();
 </script>
 <pre id="qr-selftest" hidden></pre>

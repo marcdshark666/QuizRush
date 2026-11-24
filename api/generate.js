@@ -48,7 +48,9 @@ Rules that always apply:
 - Spread the questions across the whole material; do not cluster on one paragraph. No two questions may test the same fact.
 - Exactly 4 options per question, exactly one correct. Options must be of similar length and grammatical form, so the correct one cannot be guessed by its shape. No "all of the above" / "none of the above". Do NOT prefix options with letters.
 - Randomize which position (0-3) holds the correct answer; roughly equal counts of each.
-- "explanation": 1–2 sentences that state the correct answer and why, based on the material — useful for someone who got it wrong.
+- Every question must stand on its own: a reader who no longer has the material in front of them must understand what is asked. Never write "according to the text / the material / the author / the passage", "as mentioned above" or "in this section" — name the thing itself.
+- All four options must be different from each other, and the three wrong ones must be wrong according to the material (not merely absent from it).
+- "explanation": 1–2 sentences that state the correct answer and why, based on the material. When one wrong option is especially tempting, add in a few words why it is wrong — the explanation is shown to someone who just answered incorrectly.
 - "topic": 2–4 words naming the concept the question tests.
 - Write questions, options and explanations in ${langName ? langName : 'the same language as the material'}${langName ? ' (the language of the material)' : ''}.
 ${where}
@@ -105,6 +107,8 @@ function sanitize(list, count) {
     if (!q || typeof q.question !== 'string' || !Array.isArray(q.options)) continue;
     const options = q.options.map((o) => String(o == null ? '' : o).replace(/^\s*[A-Da-d][).:]\s*/, '').trim()).filter(Boolean);
     if (options.length !== 4) continue;
+    // Två likadana alternativ gör frågan omöjlig att rätta — släpp den.
+    if (new Set(options.map((o) => o.toLowerCase().replace(/s+/g, ' '))).size !== 4) continue;
     const correct = Number(q.correct);
     if (!Number.isInteger(correct) || correct < 0 || correct > 3) continue;
     const question = q.question.trim();
@@ -138,6 +142,22 @@ function cors(req, res) {
   return true;
 }
 
+// Enkel spärr mot att någon bränner nyckelns gratiskvot (granskningen 2026-10-17, 🟡14).
+// Minnet lever bara så länge funktionsinstansen är varm, men det räcker mot en slinga
+// som hamrar på samma instans. Ett 50-frågors quiz är högst 6 anrop.
+const RATE_WINDOW_MS = 10 * 60 * 1000, RATE_MAX = 40;
+const rateBuckets = new Map();
+function rateLimited(req) {
+  const fwd = req.headers && req.headers['x-forwarded-for'];
+  const ip = String((Array.isArray(fwd) ? fwd[0] : fwd) || (req.socket && req.socket.remoteAddress) || 'okand').split(',')[0].trim();
+  const now = Date.now();
+  if (rateBuckets.size > 5000) rateBuckets.clear();
+  const list = (rateBuckets.get(ip) || []).filter((t) => now - t < RATE_WINDOW_MS);
+  if (list.length >= RATE_MAX) { rateBuckets.set(ip, list); return true; }
+  list.push(now); rateBuckets.set(ip, list);
+  return false;
+}
+
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   cors(req, res);
@@ -146,6 +166,7 @@ module.exports = async (req, res) => {
     return res.status(200).json({ ok: true, model: MODEL, hasKey: !!(process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY) });
   }
   if (req.method !== 'POST') return res.status(405).json({ error: 'method' });
+  if (rateLimited(req)) return res.status(429).json({ error: 'rate', message: 'För många förfrågningar. Vänta några minuter.' });
 
   // BOM/blanksteg strippas: en nyckel som lagts in via en PowerShell-pipe fick ett
   // U+FEFF först, och fetch vägrar då sätta headern ("ByteString … 65279").

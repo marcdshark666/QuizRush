@@ -606,6 +606,8 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .qr-svaga-rad em{font-style:normal;color:var(--text-dim);font-weight:700;font-size:12px}
 .qr-svaga-rad .stapel{grid-column:1/-1;height:6px;border-radius:999px;background:rgba(255,45,85,.25);overflow:hidden}
 .qr-svaga-rad .stapel i{display:block;height:100%;background:var(--success)}
+.qr-studie{width:100%;min-height:46px;margin-top:10px;border-radius:14px;border:2px solid rgba(255,255,255,.1);background:var(--bg-card-lo);color:var(--text-dim);font-weight:800;font-size:13px;cursor:pointer}
+.qr-studie[aria-pressed=true]{border-color:var(--oasis-glow);color:var(--oasis-glow);background:rgba(38,230,255,.08)}
 .qr-toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:9996;background:var(--bg-card);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:10px 18px;font-size:13px;font-weight:700;color:var(--text);box-shadow:0 12px 36px rgba(0,0,0,.5);max-width:90vw;text-align:center}
 @media (max-width:640px){#qr-hjalp{top:28%}}
   </style>
@@ -672,6 +674,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
           <span class="diff-icon">💀</span><span class="diff-name">Insane</span><span class="diff-hearts">❤️×1</span>
         </button>
       </div>
+      <button type="button" id="qr-studie-knapp" class="qr-studie" aria-pressed="false">📖 Study mode: no clock, no lives</button>
     </div>
 
     <div class="upload-card jungle">
@@ -2000,7 +2003,7 @@ startBtn.addEventListener('click',async()=>{
     try{q=await buildQuiz(text,msg=>setLoading(msg))}
     catch(e){
       console.warn('AI quiz failed',e);
-      aiNote=e.code==='no_server'?'The study copy could not reach the AI server':e.code==='network'?'No connection to the AI server':e.code==='no_key'?'AI is not configured on the server':e.code==='quota'?'AI quota reached for now':e.code==='too_short'?'Too little text for the AI':'AI unavailable right now';
+      aiNote=e.code==='no_server'?'The study copy could not reach the AI server':e.code==='network'?'No connection to the AI server':e.code==='no_key'?'AI is not configured on the server':e.code==='quota'?'AI quota reached for now':e.code==='rate'?'Too many AI requests — wait a few minutes':e.code==='too_short'?'Too little text for the AI':'AI unavailable right now';
     }
     if(!q||q.length<1){
       setLoading(aiNote+' — building a basic quiz instead...');
@@ -6023,6 +6026,8 @@ class QuizGame{
     this.maxHearts=diff.hearts;
     this.timer=null;this.engine=null;this.answering=false;this.results=[];this.target=qs.length;
     this.difficulty=selectedDifficulty;
+    // Studieläge: klockan står still och hjärtan förloras inte — halva poängen.
+    this.studie=!!(window.QRStudie&&window.QRStudie());
     this.worldId=selectedWorld||'jungle';
     this.boostActive=false;this.boostQuestionsLeft=0;if(this.engine)this.engine.fever=false;
   }
@@ -6050,6 +6055,7 @@ class QuizGame{
   }
   _startTimer(){
     clearInterval(this.timer);   // aldrig två intervall samtidigt
+    if(this.studie){this.timer=null;return}
     this.timer=setInterval(()=>{
       this.left--;this._hud();
       if(this.engine){this.engine.moveBoulderCloser(.25);if(this.engine.boulderDist<15)this.engine.shake=.03+(15-this.engine.boulderDist)*.008}
@@ -6058,9 +6064,9 @@ class QuizGame{
   }
   _hud(){
     const m=Math.floor(Math.max(0,this.left)/60),s=Math.max(0,this.left)%60;
-    document.getElementById('hud-time').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+    document.getElementById('hud-time').textContent=this.studie?'∞':String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
     document.getElementById('hud-score').textContent=this.score.toLocaleString();
-    document.getElementById('hud-hearts').textContent='💖'.repeat(Math.max(0,this.hearts))+'🖤'.repeat(Math.max(0,this.maxHearts-this.hearts));
+    document.getElementById('hud-hearts').textContent=this.studie?'📖':'💖'.repeat(Math.max(0,this.hearts))+'🖤'.repeat(Math.max(0,this.maxHearts-this.hearts));
     document.getElementById('q-count').textContent=`${Math.min(this.cur+1,this.target)}/${Math.min(this.target,this.qs.length)}`;
     // Update dots
     const dots=document.querySelectorAll('.q-dot');
@@ -6116,7 +6122,7 @@ class QuizGame{
         this.boostQuestionsLeft--;
         const bonus=Math.min(this.streak*50,250),tb=Math.floor(this.left/this.total*100);
         const raw=100+bonus+tb;
-        const pts=Math.round(raw*diff.scoreMulti*5);// 5× points
+        const pts=Math.round(raw*diff.scoreMulti*5*(this.studie?.5:1));// 5× points
         this.score+=pts;
         this.left=Math.min(this.left+diff.timer,this.left+15);// +15s time bonus per question
         if(this.engine){this.engine.pushBoulderBack(diff.boulderReward*2);this.engine.boost();this.engine._playSound('coin')}
@@ -6126,7 +6132,7 @@ class QuizGame{
         // --- Normal scoring ---
         const bonus=Math.min(this.streak*50,250),tb=Math.floor(this.left/this.total*100);
         const raw=100+bonus+tb;
-        const pts=Math.round(raw*diff.scoreMulti);
+        const pts=Math.round(raw*diff.scoreMulti*(this.studie?.5:1));
         this.score+=pts;
         if(this.engine){this.engine.pushBoulderBack(diff.boulderReward);this.engine.boost();this.engine._playSound('coin')}
         this._fb(true,'CORRECT! +'+pts);
@@ -6136,7 +6142,7 @@ class QuizGame{
     }else{
       const wasBoosting=this.boostActive;
       if(wasBoosting)this._deactivateFever();
-      this.streak=0;this.hearts--;
+      this.streak=0;if(!this.studie)this.hearts--;
       if(this.engine){
         // Proportional boulder distance: quadratic drop (5 + ratio² × 45)
         const ratio=Math.max(0,this.hearts)/this.maxHearts;
@@ -6144,9 +6150,9 @@ class QuizGame{
         this.engine.setBoulderDist(newDist);
         this.engine.shake=.5;this.engine.stumble();
       }
-      this.left=Math.max(0,this.left-diff.timePenalty);
+      if(!this.studie)this.left=Math.max(0,this.left-diff.timePenalty);
       if(this.engine)this.engine._playSound('hurt');
-      this._fb(false,'WRONG! -'+diff.timePenalty+'s');
+      this._fb(false,this.studie?'WRONG!':'WRONG! -'+diff.timePenalty+'s');
       if(this.hearts<=0){if(this.engine)this.engine.triggerDevour();setTimeout(()=>this._end(false),2200);return}
     }
     this._hud();
@@ -6323,6 +6329,7 @@ class QuizGame{
     },800);
   }
   cleanup(){
+    if(this._stadad)return;this._stadad=true;   // två städningar av samma runda stängde ljudkontexten två gånger (InvalidStateError)
     clearInterval(this.timer);
     this._slut=true;   // inga sena återanrop (nedräkning, förklaringsruta) får röra en nedlagd runda
     try{if(this._stangForklaring)this._stangForklaring()}catch(e){}
@@ -8679,7 +8686,8 @@ refreshWorldSelector();
     const _start=QuizGame.prototype.start;
     QuizGame.prototype.start=function(){
       const m=HJ[this.difficulty]||HJ.easy;
-      this._hj={halv:m[0],frys:m[1],halvMax:m[0],frysMax:m[1]};this._halvFraga=-1;this._fryst=false;frysVisa(false);
+      const fr=this.studie?0:m[1];                       // utan klocka finns inget att frysa
+      this._hj={halv:m[0],frys:fr,halvMax:m[0],frysMax:fr};this._halvFraga=-1;this._fryst=false;frysVisa(false);
       const ut=_start.apply(this,arguments);
       try{malaHjalp(this)}catch(e){}
       return ut;
@@ -8739,7 +8747,11 @@ refreshWorldSelector();
       if([10,25,50].includes(v.antal))setQCount(v.antal);
       if(v.varld&&WORLDS[v.varld])setWorld(v.varld);
     }
-    const spara=()=>{LS.set(VAL,{svar:selectedDifficulty,antal:selectedQCount,varld:selectedWorld})};
+    let studie=!!v.studie&&!P.get('demo')&&!PROV;
+    window.QRStudie=()=>studie;
+    const spara=()=>{LS.set(VAL,{svar:selectedDifficulty,antal:selectedQCount,varld:selectedWorld,studie})};
+    const sk=document.getElementById('qr-studie-knapp');
+    if(sk){sk.setAttribute('aria-pressed',String(studie));sk.addEventListener('click',()=>{studie=!studie;sk.setAttribute('aria-pressed',String(studie));spara()})}
     document.querySelectorAll('#diff-selector .diff-btn,#qcount-selector .diff-btn,#world-selector .diff-btn').forEach((b)=>b.addEventListener('click',()=>setTimeout(spara,0)));
   }catch(e){varna('valen',e)}
 
@@ -8787,7 +8799,7 @@ refreshWorldSelector();
     'NO CONTENT? TRY DEMO':'INGET MATERIAL? PROVA DEMOT',
     'SETTINGS':'INSTÄLLNINGAR','SOUND & DISPLAY':'LJUD OCH BILD','🎵 Music':'🎵 Musik','🔔 Effects':'🔔 Effekter',
     '🔇 Mute all':'🔇 Stäng av ljudet','🔊 Sound on':'🔊 Slå på ljudet','🔠 Large text':'🔠 Stor text','🧘 Calm motion':'🧘 Lugn rörelse',
-    '💡 Explain mistakes':'💡 Förklara fel svar','❔ HOW TO PLAY':'❔ SÅ SPELAR DU','📜 Credits & licences':'📜 Upphov och licenser',
+    '💡 Explain mistakes':'💡 Förklara fel svar','📖 Study mode: no clock, no lives':'📖 Studieläge: ingen klocka, inga liv','WRONG!':'FEL!','❔ HOW TO PLAY':'❔ SÅ SPELAR DU','📜 Credits & licences':'📜 Upphov och licenser',
     'QUEST':'SPELA','SHOP':'BUTIK','RANKS':'RANKING','HERO':'HJÄLTE',
     // biblioteket och dagens läge
     'day streak':'dagar i rad','answered today':'svar i dag','due for review':'att repetera',
@@ -8866,16 +8878,17 @@ refreshWorldSelector();
     [/^AI writing questions — part (\d+)\/(\d+) done\.\.\.$/,'AI:n skriver frågor, del $1/$2 klar...'],
     [/^(.+) — building a basic quiz instead\.\.\.$/,'$1. Bygger ett enklare quiz i stället...'],
     [/^⚠️ (.+) — questions were built by the simple generator\.$/,'⚠️ $1. Frågorna byggdes av den enkla generatorn.'],
-    [/^Rank: (.+?)  ·  NEW BEST \(was ([\d\s,.]+)\)$/,(m,a,b)=>'Nivå: '+rang(a)+'  ·  NYTT REKORD (förut '+b+')'],
-    [/^Rank: (.+?)  ·  Best ([\d\s,.]+)$/,(m,a,b)=>'Nivå: '+rang(a)+'  ·  Bäst '+b],
+    // Textnoden jämförs med blanksteg hopslagna till ett — därför ett mellanslag kring punkten.
+    [/^Rank: (.+?) · NEW BEST \(was ([\d\s,.]+)\)$/,(m,a,b)=>'Nivå: '+rang(a)+'  ·  NYTT REKORD (förut '+b+')'],
+    [/^Rank: (.+?) · Best ([\d\s,.]+)$/,(m,a,b)=>'Nivå: '+rang(a)+'  ·  Bäst '+b],
     [/^Rank: (.+)$/,(m,a)=>'Nivå: '+rang(a)],
-    [/^(Nivå: .+?)  ·  NEW BEST \(was (.+)\)$/,'$1  ·  NYTT REKORD (förut $2)'],
-    [/^(Nivå: .+?)  ·  Best (.+)$/,'$1  ·  Bäst $2']
+    [/^(Nivå: .+?) · NEW BEST \(was (.+)\)$/,'$1  ·  NYTT REKORD (förut $2)'],
+    [/^(Nivå: .+?) · Best (.+)$/,'$1  ·  Bäst $2']
   ];
   const RANG={'Master Explorer':'Mästarutforskare','Relic Hunter':'Relikjägare','Scout':'Spanare','Novice':'Nybörjare'};
   const rang=(a)=>RANG[a]||a;
   const FEL_AI={'The study copy could not reach the AI server':'Studiekopian nådde inte AI-servern','No connection to the AI server':'Ingen kontakt med AI-servern',
-    'AI is not configured on the server':'AI:n är inte inställd på servern','AI quota reached for now':'AI-kvoten är slut för stunden',
+    'AI is not configured on the server':'AI:n är inte inställd på servern','AI quota reached for now':'AI-kvoten är slut för stunden','Too many AI requests — wait a few minutes':'För många AI-förfrågningar. Vänta några minuter',
     'Too little text for the AI':'För lite text för AI:n','AI unavailable right now':'AI:n är inte tillgänglig just nu'};
   Object.assign(SV,FEL_AI);
   // Världarnas namn i versaler (demoknappen) och i brickan under HUD:en.

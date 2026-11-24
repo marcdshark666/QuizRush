@@ -1,0 +1,81 @@
+// Prov av QUIZ RUSH PRO (2026-11-24) i riktig tid: bibliotek, studieläge, import, språk, öva på felen.
+const q = require('../quizcli.js');
+(async () => {
+  const server = await q.serva(5295);
+  const c = await q.cdpOppna({ dpr: 1 });
+  const r = []; let fel = 0;
+  const ok = (namn, v, d) => { if (!v) fel++; r.push(`${v ? 'OK ' : 'FEL'} ${namn}${d != null && d !== '' ? ' — ' + d : ''}`); };
+  const ev = (s) => c.utvardera(s);
+  try {
+    await c.ga(`${q.bas(server)}/index.html?lang=en`);
+    await q.sov(2500);
+    await ev("localStorage.setItem('quizrush_intro','1')");
+    // --- biblioteket: ett nytt quiz sparas, dubbletter ersätts
+    const fragor = "[{question:'Huvudstad i Sverige?',options:['Stockholm','Oslo','Bergen','Malmö'],correct:0,explanation:'Stockholm är huvudstad.',topic:'Geografi'},{question:'2+2?',options:['3','4','5','6'],correct:1,explanation:'Två plus två är fyra.',topic:'Matematik'},{question:'Hjärtats kammare?',options:['2','3','4','5'],correct:2,explanation:'Fyra hålrum, två kammare.',topic:'Anatomi'}]";
+    await ev(`launchGame(${fragor}.map(x=>Object.assign({ai:true},x)),{kalla:'ny',titel:'Prov <b>quiz</b>'})`);
+    await q.sov(600);
+    ok('Nytt quiz sparas i biblioteket', await ev("QRPro.bibLas().length===1&&QRPro.bibLas()[0].fragor.length===3"));
+    ok('Titeln lagras som text', (await ev("QRPro.bibLas()[0].titel")) === 'Prov <b>quiz</b>');
+    await q.sov(6500);
+    ok('Rundan går', await ev("!!(curGame&&curGame.answering)"));
+    ok('Tre korta frågor får minst grundtiden', (await ev("curGame.total")) >= 45, String(await ev("curGame.total")) + ' s');
+    // svara fel på första, rätt på resten
+    await ev("(()=>{const g=curGame,qq=g.qs[g.cur];g._answer((qq.correct+1)%4)})()");
+    await q.sov(1200);
+    ok('Förklaringsrutan har förklaringstexten', await ev("!!document.querySelector('#qr-forklar .qf-text')"));
+    await ev("document.getElementById('qr-forklar-ok').click()");
+    for (let i = 0; i < 6; i++) {
+      await q.sov(2100);
+      await ev("(()=>{const fo=document.getElementById('qr-forklar-ok');if(fo)fo.click();const g=curGame;if(g&&g.answering){g._answer(g.qs[g.cur].correct)}})()");
+      if (await ev("document.getElementById('results-screen').classList.contains('active')")) break;
+    }
+    await q.sov(3200);
+    ok('Resultatskärmen visas', await ev("document.getElementById('results-screen').classList.contains('active')"));
+    ok('Biblioteket räknar spelningen (1 gång, bäst 67 %)', await ev("QRPro.bibLas()[0].spelad===1&&QRPro.bibLas()[0].basta.traff===67"), await ev("JSON.stringify(QRPro.bibLas()[0].basta)+' spelad '+QRPro.bibLas()[0].spelad"));
+    ok('Svaga områden har ett ämne', await ev("document.querySelectorAll('#qr-svaga .qr-svaga-rad').length===1"), await ev("(document.querySelector('#qr-svaga .qr-svaga')||{}).textContent||''"));
+    ok('«Öva på mina fel» säger (1)', await ev("/\\(1\\)/.test((document.getElementById('qr-fel-igen')||{}).textContent||'')"), await ev("(document.getElementById('qr-fel-igen')||{}).textContent||''"));
+    await ev("document.getElementById('qr-fel-igen').click()");
+    await q.sov(700);
+    ok('Felrundan har en fråga', await ev("curGame.qs.length===1"));
+    await ev("curGame.cleanup();showScreen('upload')");
+    await q.sov(400);
+    ok('Samma quiz igen blir ingen dubblett', (await ev(`(()=>{QRPro.bibLaggTill({titel:'Prov igen',fragor:${fragor}});return QRPro.bibLas().length})()`)) === 1);
+    // --- raden ritas som text (ingen HTML ur titeln körs)
+    await ev("QRPro.bibLaggTill({titel:'<img src=x onerror=alert(1)> elak',fragor:[{question:'Elak fråga?',options:['a','b','c','d'],correct:0}]});QRPro.malaHem()");
+    ok('Titeln ritas som text, inte HTML', await ev("document.querySelectorAll('.qr-bib-titel img,.qr-bib-titel b').length===0"));
+    // --- urval: senast fel först
+    ok('Urvalet tar svaga frågor först', (await ev(`(()=>{const p=QRPro.bibLas().find(x=>x.fragor.length===3);const bank=JSON.parse(localStorage.getItem('quizrush_bank')||'{}');const fel=Object.values(bank).filter(x=>x.fel>0&&(x.steg||0)===0).map(x=>x.q.question);if(!fel.length)return 'ingen fel i banken';const v=QRPro.valjFragor(p,1)[0].question;return fel.includes(v)?true:'valde '+v})()`)) === true);
+    // --- studieläge
+    await ev("document.getElementById('qr-studie-knapp').click()");
+    ok('Studieknappen slås på', await ev("document.getElementById('qr-studie-knapp').getAttribute('aria-pressed')==='true'&&QRStudie()"));
+    await ev("document.querySelector('.qr-bib-spela').click()");
+    await q.sov(7000);
+    ok('Studieläge: ingen klocka', await ev("curGame.studie===true&&curGame.timer===null&&document.getElementById('hud-time').textContent==='∞'"));
+    const hj = await ev("curGame.hearts");
+    await ev("(()=>{const g=curGame,qq=g.qs[g.cur];g._answer((qq.correct+1)%qq.options.length)})()");
+    await q.sov(1300);
+    ok('Studieläge: fel svar kostar inget hjärta', (await ev("curGame.hearts")) === hj, String(hj));
+    ok('Studieläge: ingen frysknapp', await ev("document.getElementById('qr-hj-frys').style.display==='none'"));
+    await ev("(()=>{const fo=document.getElementById('qr-forklar-ok');if(fo)fo.click()})()");
+    await q.sov(300);
+    await ev("curGame.cleanup();showScreen('upload');document.getElementById('qr-studie-knapp').click()");
+    // --- import: skräp nekas, riktig fil tas emot
+    ok('Import nekar skräp', await ev("QRPro.bibLaggTill({titel:'x',fragor:[{question:'a',options:['1'],correct:0},{question:'',options:['a','b'],correct:0},{question:'q',options:['a','b'],correct:5}]})===null"));
+    ok('Import tar ett riktigt quiz', await ev("(()=>{const f=QRPro.bibLaggTill({titel:'Importerat',fragor:[{question:'Ny fråga?',options:['A) ja','B) nej'],correct:1}]});const p=QRPro.bibLas().find(x=>x.id===f);return !!p&&p.fragor[0].options[0]==='ja'&&p.fragor[0].correct===1})()"));
+    // --- språk
+    await ev("QRSprak.satt('sv')"); await q.sov(300);
+    ok('Svenska: startknappen översatt', await ev("document.querySelector('#start-btn .btn-label').textContent==='ANALYSERA OCH STARTA'"), await ev("document.querySelector('#start-btn .btn-label').textContent"));
+    ok('Svenska: bibliotekets rubrik', await ev("/MINA QUIZ/.test(document.querySelector('.qr-bib h3').textContent)"));
+    ok('Svenska: quiznamnet orört', await ev("[...document.querySelectorAll('.qr-bib-titel')].some(e=>e.textContent==='Importerat')"));
+    await ev("QRSprak.satt('en')"); await q.sov(300);
+    ok('Engelska kommer tillbaka', await ev("document.querySelector('#start-btn .btn-label').textContent==='ANALYZE & START'&&/MY QUIZZES/.test(document.querySelector('.qr-bib h3').textContent)"));
+    // --- dagens läge
+    ok('Dagens svar räknas', await ev("(()=>{const d=QRPro.dagLas().d;const v=Object.values(d)[0];return !!v&&v[0]>=4})()"));
+    ok('Sviten är 1 dag', (await ev("QRPro.svitNu(QRPro.dagLas())")) === 1);
+    ok('Sviten bryts av en överhoppad dag', await ev("(()=>{const t=new Date();t.setDate(t.getDate()-2);const k=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');const d={d:{}};d.d[k]=[5,5];return QRPro.svitNu(d)===0})()"));
+    ok('Inga konsolfel', c.fel.length === 0, c.fel.slice(0, 3).join(' | '));
+  } catch (e) { ok('Provet kraschade', false, e.message); }
+  finally { await c.stang(); q.stoppa(server); }
+  console.log(r.join('\n')); console.log(`${r.length} kontroller, ${fel} fel`);
+  process.exitCode = fel ? 1 : 0;
+})();

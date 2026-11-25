@@ -36,17 +36,33 @@ const LEVELS = {
   insane: `INSANE (expert): precise numbers, thresholds, exceptions, edge cases, mechanisms and multi-step reasoning. Wrong options must differ from the correct one by a subtle but decisive detail (a number, a condition, a direction, an exception). Include negations ("NOT", "EXCEPT"), "most likely" and "best next step" items. Never ask about trivia such as layout, page numbers or authorship — only substance.`,
 };
 
+// Ämnesprofiler (Marc 2026-11-25): samma material ska ge frågor som passar utbildningen. Klienten skickar "subject".
+const SUBJECTS = {
+  medicine: `MEDICINE: write for medical students and junior doctors. Prefer clinically relevant facts: diagnosis, criteria, first-line management, doses with drug, route and situation, contraindications, red flags, and what to do next. Use short patient vignettes where the material allows.`,
+  physics: `PHYSICS: write for university physics and engineering students. Test laws, concepts, what a quantity depends on, units and orders of magnitude, and small calculations that can be done with the formulas and values in the material. Always give SI units. When a formula is involved, name every quantity in words so the question can be understood without the source.`,
+  math: `MATHEMATICS: write for university mathematics students. Test definitions, the exact conditions of theorems, which statement follows from which, typical examples and counterexamples, and short computations that follow directly from the material. All four options must have the same mathematical form.`,
+  engineering: `ENGINEERING: write for engineering students (for example at KTH). Test principles, how components and systems work, design trade-offs, standard methods, units, safety margins and small calculations based on formulas in the material. Prefer applied "what happens if" and "which solution is appropriate" questions.`,
+  computer: `COMPUTER SCIENCE: write for computer science students. Test what algorithms and data structures do, time and space complexity, what a short piece of code or pseudocode outputs, protocol and system behaviour, and the difference between closely related concepts. Keep code in options short and on one line.`,
+  chemistry: `CHEMISTRY: write for chemistry students. Test nomenclature, reaction types and products, mechanisms, periodic trends, stoichiometry, equilibria and units. Write chemical formulas in plain text (H2SO4, CO2, Fe3+).`,
+  biology: `BIOLOGY: write for biology and life-science students. Test structures and their function, processes step by step, cause and effect, classification and experimental reasoning.`,
+  economics: `ECONOMICS AND BUSINESS: write for economics and business students. Test definitions, how models work (supply and demand, elasticity, market forms, national accounts, monetary and fiscal policy, accounting and finance concepts), cause and effect ("what happens to X if Y rises"), and small numerical examples whose numbers come from the material. State whether a question concerns micro- or macroeconomics when it matters.`,
+  law: `LAW: write for law students. Test which rule applies, its requisites and legal consequences, the difference between closely related legal concepts, and short cases ("A does X — what applies?"). Name the statute or principle when the material does.`,
+};
+const FORMULA_RULE = `- FORMULAS: write mathematical and physical formulas in plain, readable text that works on a phone screen without rendering: x^2, sqrt(x), a/b, pi, Greek letters as symbols (α, β, Δ, λ, Σ) or names, integral(f(x) dx), d/dx. Never output LaTeX commands such as \\frac, \\displaystyle or dollar signs.`;
+
 const LANG_NAMES = { sv: 'Swedish', en: 'English', fr: 'French', es: 'Spanish', de: 'German', no: 'Norwegian', da: 'Danish', fi: 'Finnish' };
 
-function buildPrompt({ text, count, difficulty, lang, part, parts }) {
+function buildPrompt({ text, count, difficulty, lang, part, parts, subject }) {
+  const subjectRule = SUBJECTS[subject] ? `\nSUBJECT PROFILE — ${SUBJECTS[subject]}\n` : '';
   const level = LEVELS[difficulty] || LEVELS.easy;
   const langName = LANG_NAMES[lang] || null;
   const where = parts > 1 ? `This is part ${part} of ${parts} of a longer document; write questions ONLY about this part.` : '';
   return `You are an expert exam writer. From the STUDY MATERIAL below, write exactly ${count} multiple-choice questions.
 
 DIFFICULTY — ${level}
-
+${subjectRule}
 Rules that always apply:
+${FORMULA_RULE}
 - Use ONLY facts stated in the material. Never invent facts, never ask about things the material does not say.
 - Never ask about metadata: page numbers, headers, footers, authors, dates of publication, file names, figure numbers, formatting.
 - Spread the questions across the whole material; do not cluster on one paragraph. No two questions may test the same fact.
@@ -205,7 +221,8 @@ module.exports = async (req, res) => {
   const part = Math.max(1, parseInt(body.part, 10) || 1);
   const parts = Math.max(part, parseInt(body.parts, 10) || 1);
 
-  const prompt = buildPrompt({ text, count, difficulty, lang, part, parts });
+  const subject = typeof body.subject === 'string' && SUBJECTS[body.subject] ? body.subject : null;
+  const prompt = buildPrompt({ text, count, difficulty, lang, part, parts, subject });
   try {
     let raw = null, used = null, lastErr = null;
     const started = Date.now();
@@ -228,7 +245,7 @@ module.exports = async (req, res) => {
     const parsed = extractJson(raw);
     const questions = sanitize(parsed && (parsed.questions || parsed), count);
     if (!questions.length) return res.status(502).json({ error: 'empty', message: 'Modellen gav inga användbara frågor.' });
-    return res.status(200).json({ questions, model: used, part, parts });
+    return res.status(200).json({ questions, model: used, part, parts, subject });
   } catch (e) {
     console.error('generate misslyckades:', e && e.status, e && e.name, String(e && e.message || e).slice(0, 400));
     const quota = e.status === 429 || /quota|RESOURCE_EXHAUSTED|rate limit/i.test(e.message || '');

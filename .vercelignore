@@ -24,3 +24,6 @@ soak.json
 README.md
 FABLE-GRANSKNING.md
 .gitattributes
+
+# Säkerhetskopior ska inte publiceras (2026-11-25)
+*.bak-*

@@ -668,7 +668,12 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .qr-marke span{display:block;margin-top:3px;font-size:11px;color:var(--text-dim);line-height:1.35}
 .qr-toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:9996;background:var(--bg-card);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:10px 18px;font-size:13px;font-weight:700;color:var(--text);box-shadow:0 12px 36px rgba(0,0,0,.5);max-width:90vw;text-align:center}
 @media (max-width:640px){#qr-hjalp{top:28%}}
-  </style>
+  .amne-rad{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.amne-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;border:2px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:inherit;font:inherit;font-weight:700;font-size:14px;cursor:pointer;min-height:44px}
+.amne-btn.active{border-color:#ffc83c;background:rgba(255,200,60,.16)}
+.amne-btn:focus-visible{outline:3px solid #26e6ff;outline-offset:2px}
+.amne-status{min-height:1.2em;margin-top:8px;font-size:13px;font-weight:700;opacity:.85}
+</style>
 </head>
 <body>
 
@@ -735,6 +740,25 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
         </button>
       </div>
       <button type="button" id="qr-studie-knapp" class="qr-studie" aria-pressed="false">📖 Study mode: no clock, no lives</button>
+    </div>
+
+    <div class="upload-card" style="background:var(--bg-card)">
+      <div class="card-header"><div class="card-icon" style="background:rgba(255,200,60,0.14)">🎓</div><span class="pill-badge cyan">SUBJECT</span></div>
+      <h3>SUBJECT / PROGRAMME</h3>
+      <p class="card-desc">Pick what you study and the AI writes questions the way that subject is examined. Auto reads your material and decides.</p>
+      <div id="amne-selector" class="amne-rad">
+        <button type="button" class="amne-btn active" data-amne="auto"><span>✨</span> Auto</button>
+        <button type="button" class="amne-btn" data-amne="medicine"><span>🩺</span> Medicine</button>
+        <button type="button" class="amne-btn" data-amne="physics"><span>⚛️</span> Physics</button>
+        <button type="button" class="amne-btn" data-amne="math"><span>📐</span> Mathematics</button>
+        <button type="button" class="amne-btn" data-amne="engineering"><span>⚙️</span> Engineering</button>
+        <button type="button" class="amne-btn" data-amne="computer"><span>💻</span> Computer science</button>
+        <button type="button" class="amne-btn" data-amne="chemistry"><span>🧪</span> Chemistry</button>
+        <button type="button" class="amne-btn" data-amne="biology"><span>🧬</span> Biology</button>
+        <button type="button" class="amne-btn" data-amne="economics"><span>📈</span> Economics</button>
+        <button type="button" class="amne-btn" data-amne="law"><span>⚖️</span> Law</button>
+      </div>
+      <div id="amne-status" class="amne-status"></div>
     </div>
 
     <div class="upload-card jungle">
@@ -1179,6 +1203,13 @@ async function extractURL(url){
 // som "- punkt", tabellrader som "Kolumnrubrik: värde ; Kolumnrubrik: värde", och sidans ämne överst.
 function htmlTillStudietext(doc,url){
   doc.querySelectorAll('script,style,nav,footer,header,aside,iframe,noscript,form,button,svg,select,[aria-hidden="true"],[role="navigation"],[role="banner"],[role="contentinfo"],sup.reference,.mw-editsection,.reflist,.references,.navbox,.noprint,.mw-jump-link').forEach(el=>el.remove()); // även Wikipedias fotnotssiffror [2], redigeringslänkar och källistor
+  // Formler (Wikipedia med flera): MathML-elementets alttext är formeln i klartext; utan detta blir formeln upprepade lösa tecken.
+  doc.querySelectorAll('math').forEach(m=>{
+    let a=(m.getAttribute('alttext')||'').replace(/^\{\\displaystyle\s*/,'').replace(/\}\s*$/,'').replace(/\\(?:displaystyle|textstyle|scriptstyle|left|right|,|;|!|quad|qquad)\b ?/g,' ').replace(/\s+/g,' ').trim();
+    const hallare=m.closest('.mwe-math-element')||m;
+    hallare.replaceWith(doc.createTextNode(a?' '+a+' ':' '));
+  });
+  doc.querySelectorAll('img.mwe-math-fallback-image-inline,img.mwe-math-fallback-image-display,img.tex,img[class*="math"]').forEach(el=>{const alt=(el.getAttribute('alt')||'').replace(/\\(?:displaystyle|textstyle)\b ?/g,'').replace(/\s+/g,' ').trim();el.replaceWith(doc.createTextNode(alt&&alt.length<200?' '+alt+' ':' '))}); // formelbilder: alt-texten är formeln
   const rot=doc.querySelector('article')||doc.querySelector('main')||doc.querySelector('[role="main"]')||doc.querySelector('.content')||doc.body;
   if(!rot)return '';
   const ren=s=>String(s||'').replace(/[\u00ad\u200b]/g,'').replace(/\s+/g,' ').trim();
@@ -1225,7 +1256,7 @@ function htmlTillStudietext(doc,url){
     const tag=n.tagName;
     if(tag==='TABLE')return tabell(n);
     if(tag==='BR')return '\n';
-    if(tag==='SUP'){const r=ren(n.textContent);return /^[-+]?\d+$/.test(r)?'^'+r:r} // upphöjda tal: "10^9/l", inte "109/l"
+    if(tag==='SUP'){const r=ren(n.textContent);return !r?'':/^[-+]?[\wα-ω]+$/.test(r)?'^'+r:(r.length<=14?'^('+r+')':r)} // upphöjda tal: "10^9/l", inte "109/l"
     let inre='';for(const b of n.childNodes)inre+=ga(b);
     if(/^H[1-6]$/.test(tag)){const r=ren(inre);return r?'\n\n'+(tag==='H1'?'# ':tag==='H2'?'## ':'### ')+r+'\n':''}
     if(tag==='LI'){const r=inre.replace(/[ \t]+/g,' ').trim();return r?'\n- '+r:''}
@@ -2083,9 +2114,49 @@ function splitForAI(text,count){
   }
   return out;
 }
+// ========================================================
+// ÄMNE / UTBILDNING (Marc 2026-11-25)
+// Ämnet skickas till AI:n, som då skriver frågor på det sätt ämnet brukar examineras. "Auto" känner igen ämnet
+// ur texten med nyckelord (svenska och engelska). Okänt ämne = allmän profil, som förut.
+// ========================================================
+const AMNEN={auto:'Auto',medicine:'Medicine',physics:'Physics',math:'Mathematics',engineering:'Engineering',computer:'Computer science',chemistry:'Chemistry',biology:'Biology',economics:'Economics',law:'Law'};
+let selectedSubject=(()=>{try{const v=localStorage.getItem('qr-amne');return AMNEN[v]?v:'auto'}catch(e){return 'auto'}})();
+const AMNESORD={
+  medicine:/\b(patient\w*|diagnos\w*|symtom\w*|symptom\w*|behandling\w*|treatment|klinisk\w*|clinical|läkemed\w*|dosering|mg\/kg|mmol\/l|anamnes|status|utredning|remiss|infektion\w*|infection|syndrom\w*|kirurgi\w*|surgery|akutmottag\w*|vårdprogram|prognos|terapi|therapy|blodtryck|ekg|ecg)\b/gi,
+  physics:/\b(kraft\w*|force|energi\w*|energy|hastighet\w*|velocity|acceleration\w*|massa|momentum|rörelsemängd|newton\w*|joule|elektr\w*|electric\w*|magnet\w*|kvant\w*|quantum|foton\w*|photon\w*|våglängd|wavelength|termodynam\w*|thermodynam\w*|entropi|entropy|relativitet\w*|relativity|gravitation\w*|frekvens|frequency)\b/gi,
+  math:/\b(sats\w*|theorem\w*|bevis\w*|proof\w*|lemma|derivat\w*|derivative\w*|integral\w*|matris\w*|matrix|matrices|vektor\w*|vector\w*|funktion\w*|ekvation\w*|equation\w*|polynom\w*|polynomial\w*|gränsvärde\w*|limit|konverge\w*|converge\w*|primtal|prime number\w*|mängd\w*|topolog\w*|egenvärde\w*|eigenvalue\w*)\b/gi,
+  engineering:/\b(konstruktion\w*|hållfast\w*|spänning\w*|stress|strain|töjning|balk\w*|beam\w*|reglerteknik|control system\w*|krets\w*|circuit\w*|transistor\w*|motor\w*|engine\w*|turbin\w*|turbine\w*|verkningsgrad|efficiency|material\w*|tolerans\w*|tillverkning\w*|manufacturing|signalbehandling|sensor\w*|ventil\w*|pump\w*)\b/gi,
+  computer:/\b(algoritm\w*|algorithm\w*|datastruktur\w*|data structure\w*|komplexitet|complexity|kompilator\w*|compiler\w*|programmering\w*|programming|kod\w*|code|databas\w*|database\w*|nätverk\w*|protocol\w*|protokoll\w*|operativsystem\w*|operating system\w*|rekursi\w*|recursi\w*|maskininlärning|machine learning|neural\w*|kryptering|encryption|python|java|javascript)\b/gi,
+  chemistry:/\b(molekyl\w*|molecule\w*|atom\w*|reaktion\w*|reaction\w*|syra|syror|acid\w*|bas(?:er)?|jon\w*|ion\w*|oxidation\w*|reduktion\w*|katalys\w*|catalys\w*|bindning\w*|bond\w*|organisk\w*|organic|polymer\w*|grundämne\w*|element\w*|mol|stökiometri|stoichiometry|ph-värde|elektrolyt\w*)\b/gi,
+  biology:/\b(cell\w*|protein\w*|dna|rna|gen(?:er|en)?|gene\w*|evolution\w*|art(?:er|en)?|species|ekosystem\w*|ecosystem\w*|fotosyntes\w*|photosynthes\w*|enzym\w*|enzyme\w*|organism\w*|bakterie\w*|bacteria\w*|mitokondri\w*|mitochondri\w*|cellandning\w*|glykolys\w*|glycolysis|atp|metabol\w*|membran\w*|citronsyracykel\w*|andningskedja\w*|ribosom\w*|ribosome\w*|vävnad\w*|tissue\w*|kromosom\w*|chromosome\w*|population\w*|habitat\w*)\b/gi,
+  economics:/\b(efterfrågan|utbud\w*|demand|supply|marknad\w*|market\w*|pris\w*|price\w*|inflation\w*|ränta\w*|interest rate\w*|bnp|gdp|konjunktur\w*|elasticitet|elasticity|monopol\w*|monopoly|redovisning\w*|accounting|balansräkning|resultaträkning|kassaflöde|cash flow|investering\w*|investment\w*|aktie\w*|penningpolitik|finanspolitik|nationalekonomi|företagsekonomi|marginalkostnad|arbetslöshet)\b/gi,
+  law:/\b(lag(?:en|ar)?|balk\w*|paragraf\w*|rätts\w*|domstol\w*|court\w*|avtal\w*|contract\w*|skadestånd\w*|brott\w*|straff\w*|åklagar\w*|tingsrätt\w*|hovrätt\w*|högsta domstolen|rekvisit\w*|förvaltnings\w*|statute\w*|liability|plaintiff|defendant|juridisk\w*)\b/gi
+};
+function detectSubject(text){
+  const t=String(text||'').slice(0,60000);if(t.length<200)return '';
+  const ord=Math.max(1,(t.match(/\S+/g)||[]).length);
+  let bast='',bastP=0,nast=0;
+  for(const k in AMNESORD){const n=(t.match(AMNESORD[k])||[]).length;const p=n/ord;if(p>bastP){nast=bastP;bastP=p;bast=k}else if(p>nast)nast=p}
+  // Ämnet ska både vara tydligt (minst 1,2 % av orden) och klart före tvåan, annars allmän profil.
+  return bastP>=0.012&&bastP>=nast*1.25?bast:'';
+}
+function visaAmne(){
+  document.querySelectorAll('#amne-selector .amne-btn').forEach(b=>{const pa=b.dataset.amne===selectedSubject;b.classList.toggle('active',pa);b.setAttribute('aria-pressed',String(pa))});
+}
+function setSubject(a){if(!AMNEN[a])return;selectedSubject=a;try{localStorage.setItem('qr-amne',a)}catch(e){}visaAmne();const s=document.getElementById('amne-status');if(s)s.textContent=''}
+document.addEventListener('DOMContentLoaded',()=>{const r=document.getElementById('amne-selector');if(r)r.addEventListener('click',e=>{const b=e.target.closest('.amne-btn');if(b)setSubject(b.dataset.amne)});visaAmne()});
+if(document.readyState!=='loading'){const r=document.getElementById('amne-selector');if(r&&!r._kopplad){r._kopplad=1;r.addEventListener('click',e=>{const b=e.target.closest('.amne-btn');if(b)setSubject(b.dataset.amne)});visaAmne()}}
+/** Ämnet som gäller för just det här materialet: användarens val, eller det Auto känner igen. */
+function aktivtAmne(text){
+  const a=selectedSubject==='auto'?detectSubject(text):selectedSubject;
+  const s=document.getElementById('amne-status');
+  if(s)s.textContent=selectedSubject==='auto'?(a?'Auto → '+AMNEN[a]:'Auto → General'):'';
+  return a||'';
+}
+
 async function aiGenerate(seg,count,difficulty,lang,part,parts){
   let r;
-  try{r=await fetch(AI_ENDPOINT,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({text:seg,count,difficulty,lang,part,parts}),signal:AbortSignal.timeout(70000)})}
+  try{r=await fetch(AI_ENDPOINT,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({text:seg,count,difficulty,lang,part,parts,subject:window._qrAmne||''}),signal:AbortSignal.timeout(70000)})}
   catch(err){ // nät, CORS eller timeout — i studiekopian betyder det den lånade servern, inte ett API-fel
     const e=new Error(AI_HOST?'the study copy could not reach the AI server':(err.message||'network error'));
     e.code=AI_HOST?'no_server':'network';throw e}
@@ -2097,6 +2168,7 @@ async function aiGenerate(seg,count,difficulty,lang,part,parts){
 }
 async function buildQuiz(text,onProgress){
   const count=selectedQCount||10,difficulty=selectedDifficulty||'easy',lang=detectLanguage(text);
+  window._qrAmne=aktivtAmne(text); // ämnet styr AI:ns frågeprofil
   const segs=splitForAI(text,count);
   const per=Math.min(30,Math.ceil(count*1.25/segs.length)); // small surplus → dedupe + selection
   const label={beginner:'beginner',easy:'easy',medium:'medium',hard:'hard',insane:'insane'}[difficulty]||difficulty;
@@ -6624,7 +6696,7 @@ const CoinBank={
   _worldKey:'quizrush_worlds',_gearKey:'quizrush_wintergear',
   getCoins(){return parseInt(localStorage.getItem(this._key)||'0')},
   addCoins(n){const c=this.getCoins()+n;localStorage.setItem(this._key,c);return c},
-  getOwned(){try{return JSON.parse(localStorage.getItem(this._costumeKey)||'["explorer"]')}catch(e){return['explorer']}},
+  getOwned(){let o;try{o=JSON.parse(localStorage.getItem(this._costumeKey)||'["explorer"]')}catch(e){o=['explorer']}if(!Array.isArray(o))o=['explorer'];for(const k of ['doctor','engineer','physicist','economist'])if(!o.includes(k))o.push(k);return o}, // utbildningskaraktärerna är gratis
   own(id){const o=this.getOwned();if(!o.includes(id)){o.push(id);localStorage.setItem(this._costumeKey,JSON.stringify(o))}},
   getEquipped(){return localStorage.getItem(this._equippedKey)||'explorer'},
   equip(id){localStorage.setItem(this._equippedKey,id)},
@@ -6698,7 +6770,12 @@ const COSTUMES={
   cityrunner:  {name:'City Runner',  price:115000},
   snakehunter: {name:'Snake Hunter', price:118000},
   knight:      {name:'Fire Knight',  price:132000},
-  icewarrior:  {name:'Ice Warrior',  price:128000}
+  icewarrior:  {name:'Ice Warrior',  price:128000},
+  // Utbildningskaraktärer (2026-11-25): gratis, ägda från start
+  doctor:      {name:'Doctor',       price:0},
+  engineer:    {name:'Engineer',     price:0},
+  physicist:   {name:'Physicist',    price:0},
+  economist:   {name:'Economist',    price:0}
 };
 
 let shopPreviews={};
@@ -6715,7 +6792,11 @@ const COSTUME_META={
   cityrunner:  {emoji:'🏃', desc:'Urban street sprinter. Hoodie, kicks, headphones — city is home turf.'},
   snakehunter: {emoji:'🔍', desc:'Fearless pit explorer. Pith helmet, machete, nerves of steel.'},
   knight:      {emoji:'⚔️', desc:'Armoured Fire Knight. Plate steel and dragon-slayer instincts.'},
-  icewarrior:  {emoji:'❄️', desc:'Glacial warrior with glowing ice-blue eyes. Shreds slopes with style!'}
+  icewarrior:  {emoji:'❄️', desc:'Glacial warrior with glowing ice-blue eyes. Shreds slopes with style!'},
+  doctor:      {emoji:'🩺', desc:'Junior doctor on call. White coat, scrubs and a stethoscope.'},
+  engineer:    {emoji:'👷', desc:'Site engineer. Hard hat, hi-vis vest and a plan for everything.'},
+  physicist:   {emoji:'⚛️', desc:'Theoretical physicist. Wild white hair, round glasses, big ideas.'},
+  economist:   {emoji:'📈', desc:'Sharp-suited economist. Navy suit, red tie, always watching the curve.'}
 };
 
 function _refreshShopGear(coins){
@@ -6908,7 +6989,7 @@ const QRStudio={
     p.model.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose())});
   }
 };
-const _QR_FIGURER={explorer:()=>buildExplorerModel(),gecko:()=>buildGeckoModel(),karate:()=>buildKarateModel(),tarzan:()=>buildTarzanModel(),gorilla:()=>buildGorillaModel(),inca:()=>buildIncaModel(),eskimo:()=>buildEskimoModel(),diver:()=>buildDiverModel(),cityrunner:()=>buildCityrunnerModel(),snakehunter:()=>buildSnakehunterModel(),knight:()=>buildKnightModel(),icewarrior:()=>buildIcewarriorModel()};
+const _QR_FIGURER={explorer:()=>buildExplorerModel(),gecko:()=>buildGeckoModel(),karate:()=>buildKarateModel(),tarzan:()=>buildTarzanModel(),gorilla:()=>buildGorillaModel(),inca:()=>buildIncaModel(),eskimo:()=>buildEskimoModel(),diver:()=>buildDiverModel(),cityrunner:()=>buildCityrunnerModel(),snakehunter:()=>buildSnakehunterModel(),knight:()=>buildKnightModel(),icewarrior:()=>buildIcewarriorModel(),doctor:()=>buildStudieModel('doctor'),engineer:()=>buildStudieModel('engineer'),physicist:()=>buildStudieModel('physicist'),economist:()=>buildStudieModel('economist')};
 function _qrFigur(id){return (_QR_FIGURER[id]||_QR_FIGURER.explorer)()}
 
 function renderPreview(containerId,costumeId){
@@ -7486,6 +7567,94 @@ JungleEngine.prototype._karatePlayer=function(){
 };
 
 // ========================================================
+// UTBILDNINGSKARAKTÄRER (Marc 2026-11-25): läkare, ingenjör, fysiker, ekonom
+// Byggda på den delade människofiguren, som de övriga dräkterna.
+// ========================================================
+JungleEngine.prototype._studieDetaljer=function(g,typ,base){
+  const M=(c,r,m)=>new THREE.MeshStandardMaterial({color:c,roughness:r===undefined?.6:r,metalness:m||0});
+  const lagg=(geo,mat,x,y,z)=>{const o=new THREE.Mesh(geo,mat);o.position.set(x,y,z);o.castShadow=true;g.add(o);return o};
+  if(typ==='doctor'){
+    // Kort mörkt hår, öppen vit rock med slag, stetoskop runt halsen, namnskylt
+    lagg(new THREE.SphereGeometry(.2,14,10),base.hairMat,0,1.92,-.02).scale.set(.96,.6,.95);
+    for(let s=-1;s<=1;s+=2){const slag=lagg(new THREE.BoxGeometry(.08,.42,.03),M(0xe4e8ec,.6),s*.09,1.34,.24);slag.rotation.z=s*.28}
+    lagg(new THREE.BoxGeometry(.1,.5,.02),M(0x2a8f8f,.7),0,1.22,.245); // operationsblus under rocken
+    const slang=lagg(new THREE.TorusGeometry(.15,.016,8,20,Math.PI*1.25),M(0x1c1c22,.4),0,1.5,.08);slang.rotation.set(1.2,0,Math.PI*.875);
+    lagg(new THREE.CylinderGeometry(.045,.045,.02,14),M(0xc8ccd2,.25,.8),.1,1.2,.27).rotation.x=Math.PI/2; // bröststycke
+    lagg(new THREE.BoxGeometry(.1,.06,.012),M(0x1e6fd8,.5),-.13,1.36,.262); // namnskylt
+  }else if(typ==='engineer'){
+    // Gul skyddshjälm med skärm, varselväst med reflexband, linjal i handen
+    const hjalm=lagg(new THREE.SphereGeometry(.225,16,10,0,Math.PI*2,0,Math.PI/2),M(0xffd21f,.35),0,1.9,0);hjalm.scale.set(1,.9,1.05);
+    lagg(new THREE.CylinderGeometry(.25,.25,.025,18),M(0xffd21f,.35),0,1.9,.03);
+    lagg(new THREE.BoxGeometry(.26,.03,.14),M(0xffd21f,.35),0,1.9,.22);
+    for(const y of [1.02,1.36])lagg(new THREE.CylinderGeometry(.268,.268,.05,16),M(0xdfe6ea,.2,.5),0,y,0); // reflexband
+    for(let s=-1;s<=1;s+=2)lagg(new THREE.BoxGeometry(.05,.5,.03),M(0xdfe6ea,.2,.5),s*.12,1.3,.235);
+    lagg(new THREE.BoxGeometry(.03,.42,.012),M(0xf2e9c9,.7),.4,.98,.1).rotation.z=-.2; // ritlinjal
+  }else if(typ==='physicist'){
+    // Vilt vitt hår, runda glasögon, fluga
+    const har=M(0xf2f2f2,.95);
+    for(const [x,y,z,r] of [[0,1.99,-.03,.17],[-.17,1.93,-.02,.12],[.17,1.93,-.02,.12],[-.1,2.03,.02,.1],[.1,2.03,.02,.1],[0,1.9,-.17,.14]])lagg(new THREE.SphereGeometry(r,10,8),har,x,y,z);
+    for(let s=-1;s<=1;s+=2)lagg(new THREE.TorusGeometry(.05,.009,6,16),M(0x15151a,.3,.6),s*.075,1.86,.185);
+    lagg(new THREE.BoxGeometry(.05,.008,.008),M(0x15151a,.3,.6),0,1.86,.19);
+    lagg(new THREE.BoxGeometry(.03,.045,.03),M(0x8a1c1c,.5),0,1.53,.21);
+    for(let s=-1;s<=1;s+=2){const v=lagg(new THREE.ConeGeometry(.04,.09,4),M(0x8a1c1c,.5),s*.055,1.53,.21);v.rotation.z=s*Math.PI/2}
+    lagg(new THREE.BoxGeometry(.2,.26,.02),M(0xf7f5ec,.8),-.4,1.0,.12).rotation.z=.15; // anteckningar med formler
+  }else if(typ==='economist'){
+    // Prydligt mörkt hår, vit skjorta med röd slips under marinblå kavaj, portfölj
+    lagg(new THREE.SphereGeometry(.2,14,10),base.hairMat,0,1.93,-.02).scale.set(.97,.58,.96);
+    lagg(new THREE.BoxGeometry(.13,.46,.02),M(0xf6f6f2,.6),0,1.3,.243);
+    lagg(new THREE.BoxGeometry(.045,.36,.022),M(0xc0202a,.5),0,1.28,.252);
+    lagg(new THREE.BoxGeometry(.06,.05,.024),M(0xc0202a,.5),0,1.49,.25);
+    for(let s=-1;s<=1;s+=2){const slag=lagg(new THREE.BoxGeometry(.09,.4,.03),M(0x141c30,.55),s*.11,1.34,.245);slag.rotation.z=s*.3}
+    lagg(new THREE.BoxGeometry(.3,.22,.07),M(0x5a3a1c,.6),.42,.72,.02); // portfölj
+    lagg(new THREE.TorusGeometry(.05,.012,6,12,Math.PI),M(0x3a2410,.6),.42,.84,.02);
+  }
+};
+for(const [typ,o] of [
+  ['doctor',{skin:0xe0b48c,top:0xf4f6f8,topRough:.6,bottom:0x2a8f8f,boots:0xf0f0f0,hair:0x2a1a10,sleeves:'full'}],
+  ['engineer',{skin:0xd4a574,top:0xff7a1a,topRough:.7,bottom:0x25303a,boots:0x3a2a1a,hair:0x2a1a10,sleeves:'full'}],
+  ['physicist',{skin:0xe6c3a0,top:0x2b3a67,topRough:.85,bottom:0x55595f,boots:0x2a2018,hair:0xf2f2f2,sleeves:'full'}],
+  ['economist',{skin:0xdcb089,top:0x1c2740,topRough:.55,bottom:0x1c2740,boots:0x111111,hair:0x1a1410,sleeves:'full'}]
+]){
+  JungleEngine.prototype['_'+typ+'Player']=function(){
+    const base=this._humanoidBase(o);const g=base.g;
+    this._studieDetaljer(g,typ,base);
+    g.position.set(0,0,3);this.player=g;this.scene.add(g);
+  };
+}
+// Butikens och hjältesidans förhandsfigur för utbildningskaraktärerna (enkel modell, samma färger som i spelet)
+function buildStudieModel(typ){
+  const F={doctor:{skin:0xe0b48c,top:0xf4f6f8,bot:0x2a8f8f,hair:0x2a1a10},engineer:{skin:0xd4a574,top:0xff7a1a,bot:0x25303a,hair:0x2a1a10},physicist:{skin:0xe6c3a0,top:0x2b3a67,bot:0x55595f,hair:0xf2f2f2},economist:{skin:0xdcb089,top:0x1c2740,bot:0x1c2740,hair:0x1a1410}}[typ];
+  const g=new THREE.Group();
+  const M=(c,r,m)=>new THREE.MeshStandardMaterial({color:c,roughness:r===undefined?.6:r,metalness:m||0});
+  const skin=M(F.skin),top=M(F.top),bot=M(F.bot),hair=M(F.hair,.85);
+  _addM(g,new THREE.BoxGeometry(.55,.75,.3),top,0,1.2,0);
+  const head=new THREE.Mesh(new THREE.SphereGeometry(.2,10,8),skin);head.position.y=1.82;g.add(head);
+  for(let s=-1;s<=1;s+=2){const e=new THREE.Mesh(new THREE.SphereGeometry(.025,6,4),new THREE.MeshBasicMaterial({color:0x111111}));e.position.set(s*.07,1.83,.18);g.add(e)}
+  for(let s=-1;s<=1;s+=2){_addM(g,new THREE.BoxGeometry(.18,.55,.22),bot,s*.14,.5,0);_addM(g,new THREE.BoxGeometry(.14,.5,.16),top,s*.38,1.15,0);_addM(g,new THREE.SphereGeometry(.06,5,4),skin,s*.38,.85,0)}
+  if(typ==='doctor'){
+    const h=new THREE.Mesh(new THREE.SphereGeometry(.19,8,6),hair);h.position.set(0,1.9,0);h.scale.y=.6;g.add(h);
+    _addM(g,new THREE.BoxGeometry(.1,.5,.02),M(0x2a8f8f),0,1.22,.16);
+    const sl=new THREE.Mesh(new THREE.TorusGeometry(.15,.018,6,16,Math.PI*1.25),M(0x1c1c22,.4));sl.position.set(0,1.5,.06);sl.rotation.set(1.2,0,Math.PI*.875);g.add(sl);
+    _addM(g,new THREE.CylinderGeometry(.045,.045,.02,10),M(0xc8ccd2,.25,.8),.1,1.2,.17).rotation.x=Math.PI/2;
+  }else if(typ==='engineer'){
+    const hj=new THREE.Mesh(new THREE.SphereGeometry(.225,10,8,0,Math.PI*2,0,Math.PI/2),M(0xffd21f,.35));hj.position.y=1.9;g.add(hj);
+    _addM(g,new THREE.BoxGeometry(.3,.03,.42),M(0xffd21f,.35),0,1.9,.06);
+    for(const y of [1.0,1.36])_addM(g,new THREE.BoxGeometry(.57,.05,.32),M(0xdfe6ea,.2,.5),0,y,0);
+  }else if(typ==='physicist'){
+    const har=M(0xf2f2f2,.95);
+    for(const [x,y,z,r] of [[0,1.99,-.03,.17],[-.17,1.93,-.02,.12],[.17,1.93,-.02,.12],[0,1.9,-.17,.14]]){const h=new THREE.Mesh(new THREE.SphereGeometry(r,8,6),har);h.position.set(x,y,z);g.add(h)}
+    for(let s=-1;s<=1;s+=2){const gl=new THREE.Mesh(new THREE.TorusGeometry(.05,.01,6,12),M(0x15151a,.3,.6));gl.position.set(s*.075,1.84,.19);g.add(gl)}
+    _addM(g,new THREE.BoxGeometry(.1,.045,.03),M(0x8a1c1c,.5),0,1.56,.16);
+  }else{
+    const h=new THREE.Mesh(new THREE.SphereGeometry(.19,8,6),hair);h.position.set(0,1.9,0);h.scale.y=.6;g.add(h);
+    _addM(g,new THREE.BoxGeometry(.13,.46,.02),M(0xf6f6f2),0,1.3,.16);
+    _addM(g,new THREE.BoxGeometry(.045,.36,.022),M(0xc0202a,.5),0,1.28,.17);
+    _addM(g,new THREE.BoxGeometry(.3,.22,.07),M(0x5a3a1c),.42,.72,.02);
+  }
+  return g;
+}
+
+// ========================================================
 // TARZAN PLAYER FOR IN-GAME (animated limbs)
 // ========================================================
 JungleEngine.prototype._tarzanPlayer=function(){
@@ -7916,6 +8085,10 @@ JungleEngine.prototype._player=function(){
   else if(eq==='snakehunter')this._snakehunterPlayer();
   else if(eq==='knight')this._knightPlayer();
   else if(eq==='icewarrior')this._icewarriorPlayer();
+  else if(eq==='doctor')this._doctorPlayer();
+  else if(eq==='engineer')this._engineerPlayer();
+  else if(eq==='physicist')this._physicistPlayer();
+  else if(eq==='economist')this._economistPlayer();
   else _origPlayerFn.call(this);
   // Add environment-specific gear overlay
   this._addWorldGear();
@@ -8021,7 +8194,8 @@ function refreshHero(){
     explorer:'EXPLORER 🤠',gecko:'JUNGLE GECKO 🦎',karate:'KARATE KID 🥋',
     tarzan:'TARZAN 🌿',gorilla:'GORILLA 🦍',inca:'INCA WARRIOR ☀️',
     eskimo:'ARCTIC SCOUT 🧊',diver:'DEEP DIVER 🤿',cityrunner:'CITY RUNNER 🏃',
-    snakehunter:'SNAKE HUNTER 🔍',knight:'FIRE KNIGHT ⚔️',icewarrior:'ICE WARRIOR ❄️'
+    snakehunter:'SNAKE HUNTER 🔍',knight:'FIRE KNIGHT ⚔️',icewarrior:'ICE WARRIOR ❄️',
+    doctor:'DOCTOR 🩺',engineer:'ENGINEER 👷',physicist:'PHYSICIST ⚛️',economist:'ECONOMIST 📈'
   };
   const descs={
     explorer:'The legendary jungle adventurer. Fedora, whip, nerves of steel.',
@@ -8035,7 +8209,11 @@ function refreshHero(){
     cityrunner:'Street-smart urban sprinter. Neon hoodie, fresh kicks, headphones always on.',
     snakehunter:'Fearless pit explorer. Pith helmet, machete, zero fear of serpents.',
     knight:'Armoured Fire Knight. Plate steel, crusader shield — born to face dragons.',
-    icewarrior:'Glacial warrior with glowing blue eyes. Fur cloak + ice axe — shreds every slope!'
+    icewarrior:'Glacial warrior with glowing blue eyes. Fur cloak + ice axe — shreds every slope!',
+    doctor:'Junior doctor on call. White coat, scrubs and a stethoscope — never misses a diagnosis.',
+    engineer:'Site engineer. Hard hat, hi-vis vest and a plan for everything.',
+    physicist:'Theoretical physicist. Wild white hair, round glasses, big ideas.',
+    economist:'Sharp-suited economist. Navy suit, red tie, always watching the curve.'
   };
   document.getElementById('hero-active-name').textContent=names[equipped]||'EXPLORER';
   document.getElementById('hero-active-desc').textContent=descs[equipped]||'';
@@ -9138,7 +9316,7 @@ refreshWorldSelector();
 
   // ---------------------------------------------------------------- färdiga quiz
   // Spelet krävde eget material (eller det enda demot) för att gå att spela. Tre
-  // färdiga quiz på svenska och engelska — allmänbildning, inga ämnen som kräver källgranskning.
+  // färdiga quiz på svenska och engelska — allmänbildning plus grunderna i fysik, matematik, teknik och ekonomi (2026-11-25); inga ämnen som kräver källgranskning.
   const F=(question,ratt,fel,explanation,topic)=>({question,options:[ratt].concat(fel),correct:0,explanation,topic});
   const FARDIGA=[
     {id:'geo',ikon:'🌍',titel:{sv:'Världens geografi',en:'World geography'},fragor:{
@@ -9215,6 +9393,106 @@ refreshWorldSelector();
         F('What is the molecule that carries the genes in cells called?','DNA',['ATP','Haemoglobin','Insulin'],'DNA carries the genetic information in almost all living organisms.','Biology'),
         F('At what temperature does pure water freeze at normal air pressure?','0 degrees Celsius',['4 degrees Celsius','32 degrees Celsius','100 degrees Celsius'],'Water freezes at 0 degrees Celsius and boils at 100 degrees at normal air pressure.','Physics'),
         F('Who received Nobel Prizes in both physics and chemistry?','Marie Curie',['Albert Einstein','Linus Pauling','Niels Bohr'],'Marie Curie received the physics prize in 1903 and the chemistry prize in 1911. Pauling received chemistry and peace.','Discoveries')
+      ]}},
+    {id:'fysik',ikon:'⚛️',titel:{sv:'Fysik: grunderna',en:'Physics: the basics'},fragor:{
+      sv:[
+        F('Vilken är SI-enheten för kraft?','Newton',['Joule','Watt','Pascal'],'Kraft mäts i newton (N). Joule är energi, watt är effekt och pascal är tryck.','Enheter'),
+        F('Hur lyder Newtons andra lag för en kropp med konstant massa?','F = m * a',['F = m * v','F = m / a','F = m * g * h'],'Kraften är massan gånger accelerationen. m * v är rörelsemängd och m * g * h är lägesenergi.','Mekanik'),
+        F('Ungefär hur snabbt går ljuset i vakuum?','300 000 km/s',['300 000 km/h','30 000 km/s','3 000 000 km/s'],'Ljusets hastighet i vakuum är cirka 3,0 * 10^8 m/s, alltså ungefär 300 000 km/s.','Ljus'),
+        F('Hur beräknas rörelseenergin hos en kropp med massan m och farten v?','E = m * v^2 / 2',['E = m * v','E = m * g * h','E = m * v^2'],'Rörelseenergin är halva massan gånger farten i kvadrat. Dubbel fart ger fyra gånger så stor rörelseenergi.','Energi'),
+        F('Vad säger Ohms lag om sambandet mellan spänning U, resistans R och ström I?','U = R * I',['U = R / I','U = I / R','U = R + I'],'Spänningen över en resistor är resistansen gånger strömmen.','Ellära'),
+        F('Ungefär hur stor är tyngdaccelerationen vid jordytan?','9,8 m/s^2',['1,6 m/s^2','3,7 m/s^2','98 m/s^2'],'Tyngdaccelerationen är cirka 9,8 m/s^2. På månen är den cirka 1,6 m/s^2.','Gravitation'),
+        F('I vilken enhet mäts frekvens?','Hertz',['Newton','Ohm','Tesla'],'Frekvens mäts i hertz (Hz), som betyder svängningar per sekund.','Enheter'),
+        F('Vad säger termodynamikens första huvudsats?','Energi kan varken skapas eller förstöras, bara omvandlas',['Värme går alltid från kallt till varmt','Entropin i ett slutet system minskar alltid','All energi blir till slut rörelseenergi'],'Första huvudsatsen är energiprincipen. Att entropin inte minskar i ett slutet system hör till andra huvudsatsen.','Termodynamik'),
+        F('Vad händer med trycket i en ideal gas om volymen halveras vid konstant temperatur?','Trycket fördubblas',['Trycket halveras','Trycket är oförändrat','Trycket blir fyra gånger så stort'],'Enligt Boyles lag är tryck gånger volym konstant vid konstant temperatur.','Gaser'),
+        F('I vilken enhet mäts energi?','Joule',['Watt','Newton','Volt'],'Energi mäts i joule (J). Watt är effekt, det vill säga joule per sekund.','Enheter')
+      ],
+      en:[
+        F('What is the SI unit of force?','Newton',['Joule','Watt','Pascal'],'Force is measured in newtons (N). Joule is energy, watt is power and pascal is pressure.','Units'),
+        F('What is Newton\'s second law for a body of constant mass?','F = m * a',['F = m * v','F = m / a','F = m * g * h'],'Force equals mass times acceleration. m * v is momentum and m * g * h is potential energy.','Mechanics'),
+        F('Roughly how fast does light travel in a vacuum?','300,000 km/s',['300,000 km/h','30,000 km/s','3,000,000 km/s'],'The speed of light in a vacuum is about 3.0 * 10^8 m/s, roughly 300,000 km/s.','Light'),
+        F('How is the kinetic energy of a body with mass m and speed v calculated?','E = m * v^2 / 2',['E = m * v','E = m * g * h','E = m * v^2'],'Kinetic energy is half the mass times the speed squared. Twice the speed gives four times the kinetic energy.','Energy'),
+        F('What does Ohm\'s law say about voltage U, resistance R and current I?','U = R * I',['U = R / I','U = I / R','U = R + I'],'The voltage across a resistor is the resistance times the current.','Electricity'),
+        F('Roughly how large is the gravitational acceleration at the Earth\'s surface?','9.8 m/s^2',['1.6 m/s^2','3.7 m/s^2','98 m/s^2'],'Gravitational acceleration is about 9.8 m/s^2. On the Moon it is about 1.6 m/s^2.','Gravity'),
+        F('In which unit is frequency measured?','Hertz',['Newton','Ohm','Tesla'],'Frequency is measured in hertz (Hz), meaning cycles per second.','Units'),
+        F('What does the first law of thermodynamics state?','Energy can be neither created nor destroyed, only converted',['Heat always flows from cold to hot','The entropy of a closed system always decreases','All energy eventually becomes kinetic energy'],'The first law is the conservation of energy. That entropy does not decrease in a closed system belongs to the second law.','Thermodynamics'),
+        F('What happens to the pressure of an ideal gas if its volume is halved at constant temperature?','The pressure doubles',['The pressure halves','The pressure is unchanged','The pressure becomes four times as large'],'By Boyle\'s law, pressure times volume is constant at constant temperature.','Gases'),
+        F('In which unit is energy measured?','Joule',['Watt','Newton','Volt'],'Energy is measured in joules (J). Watt is power, that is joules per second.','Units')
+      ]}},
+    {id:'matte',ikon:'📐',titel:{sv:'Matematik: grunderna',en:'Mathematics: the basics'},fragor:{
+      sv:[
+        F('Vad är derivatan av f(x) = x^2?','2x',['x','x^2 / 2','2'],'Enligt potensregeln blir derivatan av x^n lika med n * x^(n-1), alltså 2x.','Derivata'),
+        F('Vad är en primitiv funktion till f(x) = 2x?','x^2 + C',['2x^2 + C','x + C','2 + C'],'Derivatan av x^2 är 2x, så x^2 + C är en primitiv funktion.','Integraler'),
+        F('En rätvinklig triangel har kateterna 3 och 4. Hur lång är hypotenusan?','5',['6','7','25'],'Pythagoras sats ger 3^2 + 4^2 = 25, och roten ur 25 är 5.','Geometri'),
+        F('Vilken lösning har ekvationen 2x + 6 = 0?','x = -3',['x = 3','x = -6','x = 12'],'2x = -6 ger x = -3.','Ekvationer'),
+        F('Vad är derivatan av sin(x)?','cos(x)',['-cos(x)','-sin(x)','tan(x)'],'Derivatan av sin(x) är cos(x). Derivatan av cos(x) är -sin(x).','Derivata'),
+        F('Hur stor är vinkelsumman i en triangel?','180 grader',['90 grader','270 grader','360 grader'],'Vinklarna i en plan triangel blir tillsammans 180 grader. I en fyrhörning är summan 360 grader.','Geometri'),
+        F('Vad är värdet av den naturliga logaritmen ln(e)?','1',['0','e','2,718'],'ln är logaritmen med basen e, så ln(e) = 1. ln(1) = 0.','Logaritmer'),
+        F('Vad är determinanten av 2x2-matrisen med raderna (1, 2) och (3, 4)?','-2',['2','10','-10'],'Determinanten är 1 * 4 - 2 * 3 = -2.','Linjär algebra'),
+        F('Vilket av talen är ett primtal?','17',['15','21','27'],'17 är bara delbart med 1 och sig självt. 15 = 3 * 5, 21 = 3 * 7 och 27 = 3 * 9.','Talteori'),
+        F('Vad blir talet pi avrundat till två decimaler?','3,14',['3,41','3,12','2,72'],'Pi är ungefär 3,14159. Talet 2,72 är en avrundning av e.','Konstanter')
+      ],
+      en:[
+        F('What is the derivative of f(x) = x^2?','2x',['x','x^2 / 2','2'],'By the power rule the derivative of x^n is n * x^(n-1), so 2x.','Derivatives'),
+        F('What is an antiderivative of f(x) = 2x?','x^2 + C',['2x^2 + C','x + C','2 + C'],'The derivative of x^2 is 2x, so x^2 + C is an antiderivative.','Integrals'),
+        F('A right triangle has legs 3 and 4. How long is the hypotenuse?','5',['6','7','25'],'The Pythagorean theorem gives 3^2 + 4^2 = 25, and the square root of 25 is 5.','Geometry'),
+        F('What is the solution of the equation 2x + 6 = 0?','x = -3',['x = 3','x = -6','x = 12'],'2x = -6 gives x = -3.','Equations'),
+        F('What is the derivative of sin(x)?','cos(x)',['-cos(x)','-sin(x)','tan(x)'],'The derivative of sin(x) is cos(x). The derivative of cos(x) is -sin(x).','Derivatives'),
+        F('What is the sum of the angles in a triangle?','180 degrees',['90 degrees','270 degrees','360 degrees'],'The angles of a plane triangle add up to 180 degrees. In a quadrilateral the sum is 360 degrees.','Geometry'),
+        F('What is the value of the natural logarithm ln(e)?','1',['0','e','2.718'],'ln is the logarithm with base e, so ln(e) = 1. ln(1) = 0.','Logarithms'),
+        F('What is the determinant of the 2x2 matrix with rows (1, 2) and (3, 4)?','-2',['2','10','-10'],'The determinant is 1 * 4 - 2 * 3 = -2.','Linear algebra'),
+        F('Which of these numbers is prime?','17',['15','21','27'],'17 is divisible only by 1 and itself. 15 = 3 * 5, 21 = 3 * 7 and 27 = 3 * 9.','Number theory'),
+        F('What is pi rounded to two decimals?','3.14',['3.41','3.12','2.72'],'Pi is about 3.14159. The number 2.72 is a rounding of e.','Constants')
+      ]}},
+    {id:'teknik',ikon:'⚙️',titel:{sv:'Teknik för ingenjörer',en:'Engineering basics'},fragor:{
+      sv:[
+        F('Hur beräknas normalspänningen i en stång som dras med kraften F och har tvärsnittsarean A?','Spänning = F / A',['Spänning = F * A','Spänning = A / F','Spänning = F + A'],'Normalspänning är kraft per tvärsnittsarea och mäts i pascal.','Hållfasthet'),
+        F('I vilken enhet mäts mekanisk spänning och tryck?','Pascal',['Newton','Joule','Watt'],'En pascal är en newton per kvadratmeter. Stål anges ofta i megapascal (MPa).','Enheter'),
+        F('Hur beräknas elektrisk effekt ur spänning U och ström I?','P = U * I',['P = U / I','P = U + I','P = I / U'],'Effekten är spänningen gånger strömmen och mäts i watt.','Ellära'),
+        F('Vad säger Hookes lag för ett linjärt elastiskt material?','Spänningen är elasticitetsmodulen gånger töjningen',['Spänningen är oberoende av töjningen','Töjningen är elasticitetsmodulen gånger spänningen','Spänningen är kraften gånger arean'],'I det elastiska området gäller spänning = E * töjning, där E är elasticitetsmodulen.','Hållfasthet'),
+        F('Vad menas med verkningsgrad?','Nyttig energi delad med tillförd energi',['Tillförd energi delad med nyttig energi','Nyttig energi minus förluster','Effekt gånger tid'],'Verkningsgraden är alltid mindre än 1 (100 procent) i verkliga maskiner, eftersom en del blir förluster.','Energi'),
+        F('Hur stor blir den totala resistansen när två resistorer R1 och R2 seriekopplas?','R1 + R2',['R1 * R2','R1 * R2 / (R1 + R2)','R1 - R2'],'I serie adderas resistanserna. R1 * R2 / (R1 + R2) gäller vid parallellkoppling.','Ellära'),
+        F('Hur beräknas momentet (vridmomentet) av en kraft F som verkar vinkelrätt på hävarmen l?','M = F * l',['M = F / l','M = F + l','M = l / F'],'Momentet är kraften gånger hävarmen och mäts i newtonmeter.','Mekanik'),
+        F('I vilken enhet mäts effekt?','Watt',['Joule','Volt','Ampere'],'Effekt mäts i watt, som är joule per sekund.','Enheter'),
+        F('Vilken frekvens har växelströmmen i det svenska elnätet?','50 Hz',['60 Hz','100 Hz','230 Hz'],'Elnätet i Sverige och resten av Europa har 50 Hz. 230 är nätspänningen i volt i ett vanligt vägguttag.','Elkraft'),
+        F('Vad mäter du med en multimeter inställd på V?','Spänning',['Ström','Resistans','Effekt'],'V står för volt, enheten för spänning. Ström mäts i ampere och resistans i ohm.','Mätteknik')
+      ],
+      en:[
+        F('How is the normal stress calculated in a bar pulled with force F and cross-sectional area A?','Stress = F / A',['Stress = F * A','Stress = A / F','Stress = F + A'],'Normal stress is force per cross-sectional area and is measured in pascals.','Strength of materials'),
+        F('In which unit are mechanical stress and pressure measured?','Pascal',['Newton','Joule','Watt'],'One pascal is one newton per square metre. Steel is often given in megapascals (MPa).','Units'),
+        F('How is electrical power calculated from voltage U and current I?','P = U * I',['P = U / I','P = U + I','P = I / U'],'Power is voltage times current and is measured in watts.','Electricity'),
+        F('What does Hooke\'s law say for a linear elastic material?','Stress equals the modulus of elasticity times the strain',['Stress is independent of strain','Strain equals the modulus of elasticity times the stress','Stress equals force times area'],'In the elastic region, stress = E * strain, where E is the modulus of elasticity.','Strength of materials'),
+        F('What is meant by efficiency?','Useful energy divided by supplied energy',['Supplied energy divided by useful energy','Useful energy minus losses','Power times time'],'Efficiency is always below 1 (100 percent) in real machines, because part becomes losses.','Energy'),
+        F('What is the total resistance when two resistors R1 and R2 are connected in series?','R1 + R2',['R1 * R2','R1 * R2 / (R1 + R2)','R1 - R2'],'In series the resistances add. R1 * R2 / (R1 + R2) applies to a parallel connection.','Electricity'),
+        F('How is the moment (torque) of a force F acting perpendicular to the lever arm l calculated?','M = F * l',['M = F / l','M = F + l','M = l / F'],'The moment is the force times the lever arm and is measured in newton metres.','Mechanics'),
+        F('In which unit is power measured?','Watt',['Joule','Volt','Ampere'],'Power is measured in watts, which is joules per second.','Units'),
+        F('What frequency does the alternating current in the Swedish grid have?','50 Hz',['60 Hz','100 Hz','230 Hz'],'The grid in Sweden and the rest of Europe runs at 50 Hz. 230 is the mains voltage in volts in an ordinary socket.','Power systems'),
+        F('What do you measure with a multimeter set to V?','Voltage',['Current','Resistance','Power'],'V stands for volt, the unit of voltage. Current is measured in amperes and resistance in ohms.','Measurement')
+      ]}},
+    {id:'ekonomi',ikon:'📈',titel:{sv:'Ekonomi: grunderna',en:'Economics: the basics'},fragor:{
+      sv:[
+        F('Vad händer normalt med den efterfrågade mängden av en vara när priset stiger?','Den minskar',['Den ökar','Den är oförändrad','Den fördubblas'],'Efterfrågekurvan lutar normalt nedåt: högre pris ger lägre efterfrågad mängd.','Mikroekonomi'),
+        F('Vad mäter bruttonationalprodukten (BNP)?','Värdet av alla varor och tjänster som produceras i ett land under en period',['Statens samlade skulder','Värdet av landets export minus import','Hushållens samlade sparande'],'BNP är ett mått på den totala produktionen i ett land, oftast per år eller kvartal.','Makroekonomi'),
+        F('Vad menas med inflation?','Att den allmänna prisnivån stiger',['Att arbetslösheten stiger','Att växelkursen faller','Att priset på en enskild vara stiger'],'Inflation är en allmän och varaktig prisökning, så att pengar blir mindre värda.','Makroekonomi'),
+        F('Vilket inflationsmål har Sveriges riksbank?','2 procent',['0 procent','1 procent','4 procent'],'Riksbankens mål är att inflationen ska vara 2 procent per år.','Penningpolitik'),
+        F('Vad menas med alternativkostnad?','Värdet av det bästa alternativ man avstår från',['Kostnaden för det billigaste alternativet','Summan av alla fasta kostnader','Skillnaden mellan pris och kostnad'],'Varje val har en alternativkostnad: det man kunde ha fått om resurserna använts på näst bästa sätt.','Mikroekonomi'),
+        F('Vad kännetecknar ett monopol?','Det finns bara en säljare på marknaden',['Det finns bara en köpare på marknaden','Det finns många små säljare','Staten bestämmer alla priser'],'Vid monopol finns en enda säljare. En enda köpare kallas monopson.','Marknadsformer'),
+        F('Vilket samband gäller alltid i en balansräkning?','Tillgångar = eget kapital + skulder',['Tillgångar = intäkter - kostnader','Eget kapital = tillgångar + skulder','Skulder = tillgångar + eget kapital'],'Balansräkningens två sidor är alltid lika stora: tillgångarna är finansierade med eget kapital och skulder.','Redovisning'),
+        F('Vad mäter efterfrågans priselasticitet?','Hur mycket den efterfrågade mängden ändras när priset ändras',['Hur mycket priset ändras när kostnaderna ändras','Hur snabbt en vara säljs slut','Hur stor vinsten är per såld enhet'],'Priselasticiteten är den procentuella ändringen i efterfrågad mängd delad med den procentuella prisändringen.','Mikroekonomi'),
+        F('Varför höjer en centralbank vanligen styrräntan?','För att dämpa inflationen',['För att öka inflationen','För att sänka arbetslösheten på kort sikt','För att försvaga valutan'],'Högre ränta gör det dyrare att låna, vilket dämpar efterfrågan och därmed prisökningarna.','Penningpolitik'),
+        F('Hur beräknas ett företags resultat?','Intäkter minus kostnader',['Tillgångar minus skulder','Intäkter plus kostnader','Kassa minus skulder'],'Resultatet är intäkterna minus kostnaderna under en period. Tillgångar minus skulder är eget kapital.','Redovisning')
+      ],
+      en:[
+        F('What normally happens to the quantity demanded of a good when its price rises?','It falls',['It rises','It is unchanged','It doubles'],'The demand curve normally slopes downward: a higher price gives a lower quantity demanded.','Microeconomics'),
+        F('What does gross domestic product (GDP) measure?','The value of all goods and services produced in a country during a period',['The total debt of the state','The value of exports minus imports','The total savings of households'],'GDP is a measure of the total production in a country, usually per year or quarter.','Macroeconomics'),
+        F('What is meant by inflation?','That the general price level rises',['That unemployment rises','That the exchange rate falls','That the price of a single good rises'],'Inflation is a general and sustained rise in prices, so that money loses value.','Macroeconomics'),
+        F('What inflation target does the Swedish central bank (Riksbanken) have?','2 percent',['0 percent','1 percent','4 percent'],'The Riksbank\'s target is an inflation rate of 2 percent per year.','Monetary policy'),
+        F('What is meant by opportunity cost?','The value of the best alternative you give up',['The cost of the cheapest alternative','The sum of all fixed costs','The difference between price and cost'],'Every choice has an opportunity cost: what you could have had if the resources were used in the next best way.','Microeconomics'),
+        F('What characterises a monopoly?','There is only one seller in the market',['There is only one buyer in the market','There are many small sellers','The state sets all prices'],'In a monopoly there is a single seller. A single buyer is called a monopsony.','Market forms'),
+        F('Which relationship always holds in a balance sheet?','Assets = equity + liabilities',['Assets = revenue - costs','Equity = assets + liabilities','Liabilities = assets + equity'],'The two sides of a balance sheet are always equal: assets are financed by equity and liabilities.','Accounting'),
+        F('What does the price elasticity of demand measure?','How much the quantity demanded changes when the price changes',['How much the price changes when costs change','How quickly a good sells out','How large the profit is per unit sold'],'Price elasticity is the percentage change in quantity demanded divided by the percentage change in price.','Microeconomics'),
+        F('Why does a central bank usually raise its policy rate?','To dampen inflation',['To increase inflation','To lower unemployment in the short run','To weaken the currency'],'A higher rate makes borrowing more expensive, which dampens demand and thereby price increases.','Monetary policy'),
+        F('How is a company\'s profit calculated?','Revenue minus costs',['Assets minus liabilities','Revenue plus costs','Cash minus liabilities'],'Profit is revenue minus costs over a period. Assets minus liabilities is equity.','Accounting')
       ]}}
   ];
   function malaFardiga(rot){
@@ -9525,6 +9803,9 @@ refreshWorldSelector();
     'Beginner':'Nybörjare','Easy':'Lätt','Medium':'Medel','Hard':'Svår','Insane':'Galen',
     'QUIZ':'QUIZ','QUESTIONS':'FRÅGOR','How many questions to generate?':'Hur många frågor ska skapas?',
     'Quick':'Snabb','Standard':'Standard','Marathon':'Maraton',
+    'Doctor':'Läkare','Engineer':'Ingenjör','Physicist':'Fysiker','Economist':'Ekonom',
+    'SUBJECT':'ÄMNE','SUBJECT / PROGRAMME':'ÄMNE / UTBILDNING','Pick what you study and the AI writes questions the way that subject is examined. Auto reads your material and decides.':'Välj vad du läser, så skriver AI:n frågor på det sätt ämnet brukar tentas. Auto läser ditt material och avgör själv.',
+    'Medicine':'Medicin','Physics':'Fysik','Mathematics':'Matematik','Engineering':'Teknik / ingenjör','Computer science':'Datateknik','Chemistry':'Kemi','Biology':'Biologi','Economics':'Ekonomi','Law':'Juridik',
     'WORLD':'VÄRLD','CHOOSE WORLD':'VÄLJ VÄRLD',
     'Eight arenas, eight chasers, eight soundtracks — all free. Pick your run.':'Åtta banor, åtta jagare, åtta ljudspår. Allt är gratis. Välj din bana.',
     'Jungle':'Djungeln','Boulder':'Stenblock','Underwater':'Under vattnet','Shark':'Haj','City':'Staden','Police':'Polisen',

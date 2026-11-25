@@ -57,6 +57,7 @@ Rules that always apply:
 - CONTEXT IS MANDATORY (most important rule). The material may begin with a line "ÄMNE: ..." naming its subject, and uses "## headings", "- list items" and table rows written as "row label ; column heading: value". Use that structure to know what every fact belongs to. Each question must itself name the condition or clinical situation it concerns (for example "Vid diabetesketoacidos (DKA) hos vuxna ..."), unless the point of the question is to identify the condition from a description.
 - NUMBERS AND DOSES: a question about a dose, rate, volume, concentration, threshold, target value or time must state WHAT it is a dose/value of (drug, fluid or lab test, with route if given), FOR WHICH condition, and IN WHICH situation or phase (for example the hour of treatment, the lab value interval, the patient group). Never write a bare question such as "Vilken dos rekommenderas?" or "Vilken infusionstakt gäller?". A value read from a table must mention both its row and its column condition. All four options must then be the same kind of thing with the same unit.
 - If you cannot tell from the material what a number, dose or fragment refers to, do NOT build a question on it — choose another fact.
+- COPY NUMBERS EXACTLY: every number in the correct option and in the explanation must appear in the material with the SAME unit. When the material gives the same quantity in two ways (for example "20 ml/l=40 mmol/l"), keep each number with its own unit — never combine the number of one with the unit of the other. Do not round, convert or recalculate values. Before answering, re-check each numeric correct option against the material character by character.
 - Options must be complete and meaningful on their own: no cut-off phrases, no lone numbers without units, no options that only make sense next to the source text.
 - Never ask about the "ÄMNE:" or "KÄLLA:" lines themselves, about update dates, or about which document or region the text comes from. Never ask about the document as such: its purpose, preface, authors, target readers, where it refers the reader for more information, or sections like "Om innehållet". Never write "enligt behandlingshandboken / vårdprogrammet / översikten / riktlinjen" in a question — ask about the medicine, not about the document.
 - Write correct, natural language in the output language only. Never mix in words or characters from another language or script.
@@ -122,7 +123,11 @@ function sanitize(list, count) {
     if (new Set(options.map((o) => o.toLowerCase().replace(/\s+/g, ' ').trim())).size !== 4) continue;
     const correct = Number(q.correct);
     if (!Number.isInteger(correct) || correct < 0 || correct > 3) continue;
-    const question = q.question.trim();
+    // Hänvisningar till källtexten städas bort: frågan ska gälla medicinen, inte dokumentet (lättmodellen skriver dem ibland trots prompten).
+    const question = q.question.trim()
+      .replace(/\s+(?:enligt|i)\s+(?:texten|materialet|dokumentet|källan|underlaget|vårdprogrammet|behandlingshandboken|behandlingsöversikten|riktlinjen)(?=[\s?,.]|$)/gi, '')
+      .replace(/\s+according to the (?:text|material|document|passage|source)(?=[\s?,.]|$)/gi, '')
+      .replace(/\s{2,}/g, ' ').replace(/\s+\?/g, '?').trim();
     // Skräptecken från modellen (t.ex. koreanska eller kinesiska tecken mitt i ett svenskt ord, sett 2026-11-24) gör frågan oanvändbar.
     if (/[぀-ヿ㐀-鿿가-힯Ѐ-ӿ؀-ۿ]/.test(question + " " + options.join(" ")) && !/[぀-ヿ㐀-鿿가-힯Ѐ-ӿ؀-ۿ]{4,}/.test(question)) continue;
     const key = question.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();

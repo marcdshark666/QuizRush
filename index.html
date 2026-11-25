@@ -1178,7 +1178,7 @@ async function extractURL(url){
 // vilken dos som hörde till vilket läge och skrev frågor utan sammanhang. Nu: rubriker som "## Rubrik", listpunkter
 // som "- punkt", tabellrader som "Kolumnrubrik: värde ; Kolumnrubrik: värde", och sidans ämne överst.
 function htmlTillStudietext(doc,url){
-  doc.querySelectorAll('script,style,nav,footer,header,aside,iframe,noscript,form,button,svg,select,[aria-hidden="true"],[role="navigation"],[role="banner"],[role="contentinfo"]').forEach(el=>el.remove());
+  doc.querySelectorAll('script,style,nav,footer,header,aside,iframe,noscript,form,button,svg,select,[aria-hidden="true"],[role="navigation"],[role="banner"],[role="contentinfo"],sup.reference,.mw-editsection,.reflist,.references,.navbox,.noprint,.mw-jump-link').forEach(el=>el.remove()); // även Wikipedias fotnotssiffror [2], redigeringslänkar och källistor
   const rot=doc.querySelector('article')||doc.querySelector('main')||doc.querySelector('[role="main"]')||doc.querySelector('.content')||doc.body;
   if(!rot)return '';
   const ren=s=>String(s||'').replace(/[\u00ad\u200b]/g,'').replace(/\s+/g,' ').trim();
@@ -1225,6 +1225,7 @@ function htmlTillStudietext(doc,url){
     const tag=n.tagName;
     if(tag==='TABLE')return tabell(n);
     if(tag==='BR')return '\n';
+    if(tag==='SUP'){const r=ren(n.textContent);return /^[-+]?\d+$/.test(r)?'^'+r:r} // upphöjda tal: "10^9/l", inte "109/l"
     let inre='';for(const b of n.childNodes)inre+=ga(b);
     if(/^H[1-6]$/.test(tag)){const r=ren(inre);return r?'\n\n'+(tag==='H1'?'# ':tag==='H2'?'## ':'### ')+r+'\n':''}
     if(tag==='LI'){const r=inre.replace(/[ \t]+/g,' ').trim();return r?'\n- '+r:''}

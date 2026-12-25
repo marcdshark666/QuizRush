@@ -12,12 +12,14 @@
  * Höj CACHE när något av det som ligger i SKAL byts ut — gamla cachar städas
  * bort vid activate.
  */
-const CACHE = 'quizrush-v11';
+const CACHE = 'quizrush-v12'; // v12: PROFFS-designen (proffs.css, ikon.svg, nya appikoner) 2026-12-25
 const SKAL = [
   './',
   './index.html',
   './js-gltfloader.js',
   './egna-ikoner.js',
+  './proffs.css',
+  './ikon.svg',
   './manifest.webmanifest',
 ];
 

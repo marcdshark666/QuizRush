@@ -172,3 +172,30 @@ tre reguljära uttryck utan bakstreck (`/s+/g` i titeln och i `api/generate.js`)
 Enter på «Dålig fråga» i förklaringsrutan, uppläsningen tystnar vid paus, rundans bibliotekskälla följer spelobjektet (`g._bib`), attribut i språkmodulen,
 PowerPoint-anteckningar kopplas via `_rels`, delad text cachas aldrig av `sw.js`, spärren i API:t litar på Vercels egna huvuden.
 Grindar efter rättningen: audit 20/0 · prov 20/20 · ux-prov 18/18 · smoke --all 8/8 · pro-prov 64/64.
+
+## INTRO OCH MENYMUSIK 2026-11-28 (Pixel, v13)
+- Introt visas vid varje sidladdning och väntar på START (webbläsaren kräver tryck före ljud). «Starta utan musik» finns.
+- Menymusik = valt temas låt (8 teman, samma sekvenserare som i spelet, `window.QRMeny`). Musikreglaget och tyst-läget gäller.
+- Prov: `node natt/intro-prov.js` (0 fel; processen avslutas inte själv, kör med timeout), `node natt/intro-spel-prov.js`. Backup `index.html.bak-20261128-intromusik`. Ej deployat, ej committat.
+- Gemini/Lyria: enligt tredjepartskällor betald API utan gratisnivå. Inte använt.
+
+## PROFFS-DESIGN 2026-12-25 (site:quiz-runner, Ärende 3)
+Marc: "sidan ska inte se vibe-kodad ut … inga emojis från Android eller Apple, våra egna designer".
+- `proffs.css` (ny, länkas sist i `<head>` med id `qr-proffs`): en accentfärg (#ff8a1f), neutrala ytor, 1 px kanter i stället för glöd/3D-kanter, rubriker i normal skiftläge via CSS (texterna och ordlistan SV är orörda), segmenterade flikar, lugn flikrad. Spelet (#game-screen) behåller sina färger.
+- `egna-ikoner.js`: egen linjeikonuppsättning `LIN` (89 namn, 24x24, streck 1.8, currentColor). Utanför spelet används linjeikoner (stilla i vila, egen rörelse vid hovring/fokus, plopp när något väljs); inne i spelet och i `.qri-farg` de färgade figurerna. Flikradens etiketter läggs i `span.qr-etikett` (samma textnod).
+- Eget märke `ikon.svg` (favicon i stället för emojin 🏃, sidhuvud, intro). `icon-192.png`/`icon-512.png` var en telefonemoji: nu ritade från märket (`node natt/design/appikon.js`). `sw.js` CACHE v12 med de nya filerna.
+- Av: `?design=gammal`. Backuper: `*.bak-20261225-proffs`. Bilder: `skarmbilder/design/` (fore-/efter-/slut-). Pinterest-inspiration: `natt/design-inspo/` (publiceras inte).
+- Bugg rättad: resultatets "Tid" blev negativ (total-left, men rätt svar ger bonustid). Nu `curGame._gatt` (spelade sekunder). Prov `node natt/design/tidprov.js`.
+- `natt/figur/figur-prov.js` anpassat: galleriet med färgfigurer ligger i `.qri-farg`; två nya PROFFS-kontroller.
+Grindar: audit 20/0 · smoke --all 8/8 · prov 20/0 · pro-prov 64/0 · ux-prov 18/18 · figur-prov 101/0 · tidprov OK. Inte publicerat.
+
+## EFTER KVOTSTOPPET 2026-12-25 kl 10–12 (Quiz Rush agent, Fable)
+Commit aec3b7f kallades «felfri (2000 scenarier)» men hela körningen efter de sista rättningarna var aldrig gjord: omkörd kl 10:32 gav den 129 av 2000 med fel.
+- Riktiga appfel, rättade i `index.html` (`natt/scen/patch-efterkvot.cjs`, backup `index.html.bak-20261225-efterkvot`):
+  PDF-tabellrad som bryts mitt i ett avstavat ord («armtr-» + «ycksindex»); `detectLanguage` kastade långa stycken med «(1789)» och gav okänt språk
+  för svensk text när norskan kom nära, och engelska källistor avgjorde språket; flera fotnoter i rad («.[2][1]»); Wikipedias fotnotsrader och källrader med lång författarlista över 600 tecken.
+- Falsklarm i provet, rättade (`natt/scen/patch-prov-efterkvot.cjs`): nyckelmeningar tagna ur författarrader, källistor och stycken efter slutrubrik («Om innehållet», «Tipsa & dela»),
+  «function (» i löptext räknat som kod, bindestreck som står så i källan, scenarier vars stoff bara är källistor/länklistor, scenario 33 (riktig sida = ren länklista), modellsimulatorn klippte mitt i «150 000».
+- Grindar efteråt: 2000/2000 scenarier utan fel (24 609 frågor, `natt/scen/korning-1125.log`) · figurprov 101/0 · audit 20/0 · prov 20/0 · pro-prov 64/0 · ux-prov 0 fel. `sw.js` v12.
+- Känd begränsning: inklistrad sida som BARA består av en källista behåller några menyrader (färre än tre textstycken, då klipps inget).
+- Inte gjort: deploy (kräver Marcs ja), riktig telefon, riktigt Gemini-anrop.

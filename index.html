@@ -14,7 +14,7 @@
   <meta name="theme-color" content="#0d1117">
   <meta property="og:title" content="Quiz Rush - Jungle Escape">
   <meta property="og:description" content="Turn any study material into a 3D runner quiz. 7 worlds, real 3D monsters, coins & costumes.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏃</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="ikon.svg"><!-- eget märke (PROFFS 2026-12-25), ersätter telefonemojin 🏃 -->
   <title>Quiz Rush - Jungle Escape</title>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
@@ -779,6 +779,8 @@ button,input,select,textarea{font-family:'Be Vietnam Pro',sans-serif}
 #qr-stad span{flex:1;min-width:180px}
 #qr-stad button{min-height:40px;padding:0 14px;border-radius:99px;border:1px solid rgba(255,255,255,.18);background:transparent;color:var(--text);font-weight:700;cursor:pointer}
 </style>
+<!-- QUIZ RUSH PROFFS 2026-12-25: designlager sist i head (en accentfärg, neutrala ytor, egna linjeikoner). ?design=gammal = av. -->
+<link rel="stylesheet" href="proffs.css" id="qr-proffs"><script>if(/[?&]design=gammal\b/.test(location.search))document.getElementById('qr-proffs').disabled=true</script>
 </head>
 <body>
 <!-- ===== QUIZ RUSH REFINE: appintro (2026-11-27). Visas vid varje sidladdning; START låser upp ljudet (2026-11-28). ===== -->
@@ -1359,7 +1361,10 @@ function pdfTillStudietext(sidor){
         forra=r;forst=false;continue;
       }
       let ny=!st||st.typ==='h'||st.typ==='rad'||punkt||nummer||tabell;
-      if(!ny&&forra){
+      // Raden före slutar mitt i ett avstavat ord («armtr-» + «ycksindex»): då hör raderna ihop, även i en tabellrad.
+      const delat=!!st&&st.typ!=='h'&&!punkt&&!nummer&&!!forra&&/\p{Ll}{2}-$/u.test(st.t)&&/^\p{Ll}{2}/u.test(r.t)&&!BINDEORD.test(r.t)&&(forst||r.y>forra.y||forra.y-r.y<=styckeglapp);
+      if(delat)ny=false;
+      if(!ny&&forra&&!delat){
         if(forst||r.y>forra.y+forra.h*0.5)ny=MENINGSSLUT.test(st.t)&&!/-$/.test(st.t); // ny sida eller ny spalt: stycket fortsätter om meningen inte är slut
         else ny=forra.y-r.y>styckeglapp||Math.abs(r.h-forra.h)>forra.h*0.2
           ||(st.typ==='li'&&r.x<=st.x+1&&MENINGSSLUT.test(st.t)); // löptext efter en lista börjar vid marginalen igen
@@ -1368,7 +1373,7 @@ function pdfTillStudietext(sidor){
         const efterRubrik=st&&st.typ==='h';
         avsluta();if(efterRubrik)ut.push('');
         st={typ:tabell?'rad':punkt?'li':'p',h:r.h,x:r.x,t:punkt?'- '+r.t.replace(PUNKT,''):tabell?'- '+r.t.replace(/ \| /g,' ; '):r.t};
-      }else if(/\p{Ll}-$/u.test(st.t)&&/^\p{Ll}/u.test(r.t)&&!BINDEORD.test(r.t))st.t=st.t.slice(0,-1)+r.t; // avstavat ord i radslutet lagas
+      }else if(/\p{Ll}-$/u.test(st.t)&&/^\p{Ll}/u.test(r.t)&&!BINDEORD.test(r.t))st.t=st.t.slice(0,-1)+(tabell?r.t.replace(/ \| /g,' ; '):r.t); // avstavat ord i radslutet lagas
       else st.t+=' '+r.t;
       forra=r;forst=false;
     }
@@ -1709,12 +1714,14 @@ const QRSida=(function(){
       r=r.replace(MARKE,'');
       // Fotnotssiffror: «risken.[3]». I varsamt läge bara efter skiljetecken eller blanksteg, så att «lista[0]» i kod står kvar.
       // (Kod rörs aldrig: «a = [1]» och «lista[0]» ska stå kvar.)
-      if(varsam)r=r.replace(/([.,;:!?"”’])\[\s*\d{1,3}\s*\]/g,'$1').replace(/(\p{L})\[\s*\d{1,3}\s*\]([.,;:!?])/gu,'$1$2');
+      if(varsam)r=r.replace(/([.,;:!?"”’])(?:\[\s*\d{1,3}\s*\])+/g,'$1').replace(/(\p{L})(?:\[\s*\d{1,3}\s*\])+([.,;:!?])/gu,'$1$2');
       else if(!/[=;{}]|\(\)|^\s*(?:>>>|\$ |#include|def |function |var |let |const |import )/.test(r))r=r.replace(/\[\s*(?:\d{1,3}|[a-z])\s*\]/gi,'');
       return r.trim();
     }).filter(r=>{
       if(!r)return true;
       if(r.length<600&&(KALLRAD.test(r)||KALLRAD2.test(r)))return false;
+      if(/^(?:[-•*]\s*)?↑\s/.test(r)&&KALLRAD.test(r))return false; // Wikipedias fotnotsrad med långt citat
+      if(r.length<2500&&KALLRAD.test(r)&&(r.match(/\p{Lu}[\p{L}'’-]+ \p{Lu}{1,3}[,.]/gu)||[]).length>=8)return false; // «Khoury JD, Solary E, Abla O, …» i en lång rad
       const k=r.replace(/^(?:[-•*·»›>|]|#{1,6})\s*/,'').replace(/\s*[›»>|▼▾]+$/,'');
       // En listpunkt eller rubrik med ett enda ord är i varsamt läge oftast innehåll («- Svenska», «## Verktyg»).
       if(SKRAP.test(k)&&!(varsam&&/^(?:- |#)/.test(r)&&!/\s/.test(k)))return false;
@@ -1883,13 +1890,22 @@ const SPRAKORD=Object.entries({
 }).map(([k,v])=>[k,new Set(v.split(' '))]);
 function detectLanguage(text){
   // Källistor på engelska under en kort svensk text får inte avgöra språket: rader med doi, årtal i parentes och liknande hoppas över.
-  const ren=String(text||'').replace(/^(?:ÄMNE|KÄLLA): .*$/gm,' ').split('\n').filter(r=>!/\bdoi\b|\bISBN\b|\bPMID\b|https?:\/\/|\((?:19|20)\d{2}\)|\b(?:19|20)\d{2};/.test(r)).join('\n');
+  const kallrad=r=>r.length<600&&(/\bdoi\b|\bISBN\b|\bPMID\b|https?:\/\/|\((?:19|20)\d{2}\)|\b(?:19|20)\d{2};/.test(r)
+    ||(/\b(?:19|20)\d{2}\b/.test(r)&&(/^\W*\p{Lu}[\p{L}'’-]+,? (?:\p{Lu}\.? ?){1,3}[,.;:]/u.test(r)||/\d\s*\(\d+\)\s*[:,]|\bpp?\.? ?\d|\bVol\.? ?\d|:\s*\d+\s*[-–]\s*\d+|\bet al\b|\beditors?\b|\bLänk$|^[-•*]?\s*↑/i.test(r))));
+  const ren=String(text||'').replace(/^(?:ÄMNE|KÄLLA): .*$/gm,' ').split('\n').filter(r=>!kallrad(r)).join('\n');
   const ord=ren.slice(0,8000).toLowerCase().match(/\p{L}+/gu)||[];
   if(ord.length<4)return '';
   const tal=SPRAKORD.map(([k,lista])=>{let n=0;for(const o of ord)if(lista.has(o))n++;return [k,n]}).sort((a,b)=>b[1]-a[1]);
   const [bast,n1]=tal[0],[tvaa,n2]=tal[1];
   if(n1<2)return '';
   if(n1>=n2*1.3)return bast;
+  // Svenska mot norska/danska: de gemensamma småorden väger lika, så bara orden som finns i det ena språket räknas.
+  if((bast==='sv'&&(tvaa==='no'||tvaa==='da'))||(tvaa==='sv'&&(bast==='no'||bast==='da'))){
+    const m=new Map(SPRAKORD);const egna=(a,b)=>{let k=0;for(const o of ord)if(m.get(a).has(o)&&!m.get(b).has(o))k++;return k};
+    const eb=egna(bast,tvaa),et=egna(tvaa,bast);
+    if(eb>=2&&eb>=et*2)return bast;
+    if(et>=2&&et>=eb*2)return tvaa;
+  }
   // Norska och danska delar nästan alla småord: där avgör orden som bara finns i det ena språket.
   if((bast==='no'&&tvaa==='da')||(bast==='da'&&tvaa==='no')){
     const egna=s=>{const l=new Set(s.split(' '));let n=0;for(const o of ord)if(l.has(o))n++;return n};
@@ -6923,7 +6939,7 @@ class QuizGame{
   constructor(qs){
     const diff=DIFFICULTY[selectedDifficulty]||DIFFICULTY.easy;
     this.qs=qs;this.cur=0;this.score=0;this.streak=0;this.best=0;
-    this.correct=0;this.total=QRTid(qs,diff);this.left=this.total;this.hearts=diff.hearts;
+    this.correct=0;this.total=QRTid(qs,diff);this.left=this.total;this._gatt=0;this.hearts=diff.hearts;
     // Jagaren kryper närmare varje sekund. Med den längre klockan (tid per fråga) skulle den
     // hinna ikapp även den som svarar rätt men läser noga — krypet skalas så att det över en
     // hel runda blir lika långt som med den gamla korta klockan.
@@ -6962,7 +6978,7 @@ class QuizGame{
     clearInterval(this.timer);   // aldrig två intervall samtidigt
     if(this.studie){this.timer=null;return}
     this.timer=setInterval(()=>{
-      this.left--;this._hud();
+      this.left--;this._gatt=(this._gatt||0)+1;this._hud();   // _gatt = verkligt spelade sekunder (klockan får bonus, se _end)
       if(this.engine){this.engine.moveBoulderCloser(.25*(this._kryp||1));if(this.engine.boulderDist<15)this.engine.shake=.03+(15-this.engine.boulderDist)*.008}
       if(this.left<=0)this._end(false);
     },1000);
@@ -7215,7 +7231,8 @@ class QuizGame{
       document.getElementById('xp-rank').textContent='Rank: '+rank;
       const acc=this.cur>0?Math.round(this.correct/this.cur*100):0;
       document.getElementById('sc-accuracy').textContent=acc+'%';
-      const elapsed=this.total-this.left;
+      // Spelad tid räknas per tick. total-left blev negativ (-1:-19) när rätt svar gav mer bonustid (+15 s) än som gått (2026-12-25).
+      const elapsed=Math.max(0,this._gatt||0);
       document.getElementById('sc-time').textContent=String(Math.floor(elapsed/60)).padStart(2,'0')+':'+String(elapsed%60).padStart(2,'0');
       const jl=document.getElementById('journal-list');jl.innerHTML='';
       this.results.forEach(r=>{

@@ -780,7 +780,7 @@ button,input,select,textarea{font-family:'Be Vietnam Pro',sans-serif}
 #qr-stad button{min-height:40px;padding:0 14px;border-radius:99px;border:1px solid rgba(255,255,255,.18);background:transparent;color:var(--text);font-weight:700;cursor:pointer}
 </style>
 <!-- QUIZ RUSH PROFFS 2026-12-25: designlager sist i head (en accentfärg, neutrala ytor, egna linjeikoner). ?design=gammal = av. -->
-<link rel="stylesheet" href="proffs.css" id="qr-proffs"><script>if(/[?&]design=gammal\b/.test(location.search))document.getElementById('qr-proffs').disabled=true</script>
+<link rel="stylesheet" href="proffs.css" id="qr-proffs"><script>if(/[?&]design=gammal\b/.test(location.search))document.getElementById('qr-proffs').disabled=true;try{var _t=localStorage.getItem('quizrush_tema');if(/^(nordic|forest|amethyst|crimson|paper)$/.test(_t)){document.documentElement.dataset.theme=_t;var _mc={nordic:'#0b111a',forest:'#0a120e',amethyst:'#0f0b17',crimson:'#120b0d',paper:'#f5f6f8'}[_t];var _m=document.querySelector('meta[name="theme-color"]');if(_m&&_mc)_m.content=_mc}}catch(e){}</script>
 </head>
 <body>
 <!-- ===== QUIZ RUSH REFINE: appintro (2026-11-27). Visas vid varje sidladdning; START låser upp ljudet (2026-11-28). ===== -->
@@ -1010,6 +1010,17 @@ button,input,select,textarea{font-family:'Be Vietnam Pro',sans-serif}
           <button type="button" id="qr-forklara-knapp" aria-pressed="true">💡 Explain mistakes</button>
           <button type="button" id="qr-las-knapp" aria-pressed="false">🔈 Read questions aloud</button>
           <button type="button" id="qr-sprak-knapp" aria-pressed="false">🌐 Svenska</button>
+        </div>
+        <div class="qr-tema-sektion">
+          <div class="qr-tema-rubrik">THEME</div>
+          <div class="qr-tema-rad" id="qr-tema-val" role="group" aria-label="Theme">
+            <button type="button" class="qr-tema-btn" data-tema="default" aria-pressed="true"><i class="qr-tema-prick" style="--tb:#0b0d12;--ta:#ff8a1f"></i><span>Ember</span></button>
+            <button type="button" class="qr-tema-btn" data-tema="nordic" aria-pressed="false"><i class="qr-tema-prick" style="--tb:#0b111a;--ta:#38bdf8"></i><span>Nordic</span></button>
+            <button type="button" class="qr-tema-btn" data-tema="forest" aria-pressed="false"><i class="qr-tema-prick" style="--tb:#0a120e;--ta:#22c55e"></i><span>Forest</span></button>
+            <button type="button" class="qr-tema-btn" data-tema="amethyst" aria-pressed="false"><i class="qr-tema-prick" style="--tb:#0f0b17;--ta:#a78bfa"></i><span>Amethyst</span></button>
+            <button type="button" class="qr-tema-btn" data-tema="crimson" aria-pressed="false"><i class="qr-tema-prick" style="--tb:#120b0d;--ta:#f43f5e"></i><span>Crimson</span></button>
+            <button type="button" class="qr-tema-btn" data-tema="paper" aria-pressed="false"><i class="qr-tema-prick" style="--tb:#f5f6f8;--ta:#ea580c"></i><span>Paper</span></button>
+          </div>
         </div>
         <div class="qr-vaxla">
           <button type="button" id="qr-mal-knapp">🎯 Daily goal: 20</button>
@@ -2692,13 +2703,15 @@ const AI_CHUNK=24000;    // characters per request (well inside the model's wind
 const AI_MAX_PARTS=6;    // parallel requests at most
 function splitForAI(text,count){
   const clean=text.replace(/\r/g,'').replace(/[ \t]+/g,' ').replace(/\n{3,}/g,'\n\n').trim();
-  if(clean.length<=AI_CHUNK)return[clean];
-  const parts=Math.min(AI_MAX_PARTS,Math.max(2,Math.ceil(count/6)),Math.ceil(clean.length/AI_CHUNK));
+  // Dela även medellånga texter i parallella anrop när många frågor begärs (>10), så varje anrop bara skriver ~8 frågor parallellt.
+  const wantParts=count>10&&clean.length>=1200?Math.min(AI_MAX_PARTS,Math.ceil(count/8)):1;
+  if(clean.length<=AI_CHUNK&&wantParts<=1)return[clean];
+  const parts=Math.min(AI_MAX_PARTS,Math.max(wantParts,clean.length>AI_CHUNK?Math.max(2,Math.ceil(count/6)):1,Math.ceil(clean.length/AI_CHUNK)));
   const block=Math.floor(clean.length/parts);
   const out=[];
   for(let i=0;i<parts;i++){
     let start=i*block;const end=i===parts-1?clean.length:(i+1)*block;
-    if(i>0){const nl=clean.indexOf('\n',start);if(nl!==-1&&nl-start<2000)start=nl+1} // snap to a paragraph edge
+    if(i>0){const nl=clean.indexOf('\n',start);if(nl!==-1&&nl-start<2000&&nl+80<end)start=nl+1} // snap to a paragraph edge
     let seg=clean.slice(start,end);
     if(seg.length>AI_CHUNK){const mid=Math.floor((seg.length-AI_CHUNK)/2);seg=seg.slice(mid,mid+AI_CHUNK)} // representative window from the block's middle
     out.push(seg);
@@ -2764,7 +2777,7 @@ function qrLank(s,strang){
 }
 async function aiGenerate(seg,count,difficulty,lang,part,parts){
   let r;
-  try{r=await fetch(AI_ENDPOINT,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({text:seg,count,difficulty,lang,part,parts,subject:window._qrAmne||''}),signal:AbortSignal.timeout(70000)})}
+  try{r=await fetch(AI_ENDPOINT,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({text:seg,count,difficulty,lang,part,parts,subject:window._qrAmne||''}),signal:AbortSignal.timeout(45000)})}
   catch(err){ // nät, CORS eller timeout — i studiekopian betyder det den lånade servern, inte ett API-fel
     const e=new Error(AI_HOST?'the study copy could not reach the AI server':(err.message||'network error'));
     e.code=AI_HOST?'no_server':'network';throw e}
@@ -2778,12 +2791,12 @@ async function buildQuiz(text,onProgress){
   const count=selectedQCount||10,difficulty=selectedDifficulty||'easy',lang=detectLanguage(text);
   window._qrAmne=aktivtAmne(text); // ämnet styr AI:ns frågeprofil
   const segs=splitForAI(text,count);
-  const per=Math.min(30,Math.ceil(count*1.25/segs.length)); // small surplus → dedupe + selection
+  const per=Math.min(30,Math.ceil(count/segs.length)+2); // lagom marginal för dubblettrensning utan onödiga tokens
   const label={beginner:'beginner',easy:'easy',medium:'medium',hard:'hard',insane:'insane'}[difficulty]||difficulty;
   let done=0;
   if(onProgress)onProgress(`AI is reading your material — writing ${count} ${label} questions (${segs.length} part${segs.length>1?'s':''})...`);
   // Ett övergående fel (503, timeout, nät) på en del ska inte kosta en sjättedel av frågorna: ett nytt försök.
-  const medOmforsok=async(seg,i)=>{try{return await aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}catch(e){if(['no_key','no_server','quota','rate','too_short','bad_request'].includes(String(e.code)))throw e;await new Promise(r=>setTimeout(r,1500));try{return await aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}catch(e2){if(['no_key','no_server','quota','rate','too_short','bad_request'].includes(String(e2.code)))throw e2;if(onProgress)onProgress('AI is slow right now — trying once more...');await new Promise(r=>setTimeout(r,4000));return aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}}};
+  const medOmforsok=async(seg,i)=>{try{return await aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}catch(e){if(['no_key','no_server','quota','rate','too_short','bad_request'].includes(String(e.code)))throw e;await new Promise(r=>setTimeout(r,800));try{return await aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}catch(e2){if(['no_key','no_server','quota','rate','too_short','bad_request'].includes(String(e2.code)))throw e2;if(onProgress)onProgress('AI is slow right now — trying once more...');await new Promise(r=>setTimeout(r,2000));return aiGenerate(seg,per,difficulty,lang,i+1,segs.length)}}};
   const results=await Promise.allSettled(segs.map((seg,i)=>medOmforsok(seg,i).then(qs=>{done++;if(onProgress)onProgress(`AI writing questions — part ${done}/${segs.length} done...`);return qs})));
   const lists=results.filter(r=>r.status==='fulfilled').map(r=>r.value).filter(l=>l.length);
   if(!lists.length){const first=results.find(r=>r.status==='rejected');const e=first?first.reason:new Error('AI returned nothing');throw e}
@@ -9828,6 +9841,24 @@ refreshWorldSelector();
       const upd=()=>fk.setAttribute('aria-pressed',String(vyLas().forklara!==false));upd();
       fk.addEventListener('click',()=>{const v=vyLas();v.forklara=v.forklara===false;LS.set(VY,v);upd()});
     }
+    // Temaväljare (2026-12-25): 6 teman (Standard/Ember + 5 nya: Nordic, Forest, Amethyst, Crimson, Paper).
+    const TEMAN={default:'#0b0d12',nordic:'#0b111a',forest:'#0a120e',amethyst:'#0f0b17',crimson:'#120b0d',paper:'#f5f6f8'};
+    const temaRad=document.getElementById('qr-tema-val');
+    const setTema=(id)=>{
+      const t=TEMAN[id]?id:'default';
+      if(t==='default')delete document.documentElement.dataset.theme;
+      else document.documentElement.dataset.theme=t;
+      try{if(t==='default')localStorage.removeItem('quizrush_tema');else localStorage.setItem('quizrush_tema',t)}catch(e){}
+      const mc=document.querySelector('meta[name="theme-color"]');if(mc)mc.content=TEMAN[t];
+      if(temaRad)temaRad.querySelectorAll('.qr-tema-btn').forEach((b)=>b.setAttribute('aria-pressed',String(b.dataset.tema===t)));
+      return t;
+    };
+    window.qrSetTheme=setTema;
+    if(temaRad){
+      let aktiv='default';try{const s=localStorage.getItem('quizrush_tema');if(TEMAN[s])aktiv=s}catch(e){}
+      setTema(aktiv);
+      temaRad.addEventListener('click',(e)=>{const b=e.target.closest('.qr-tema-btn');if(b)setTema(b.dataset.tema)});
+    }
     // Antalet frågor styr också hur många som spelas ur biblioteket — rita om tipsen.
     document.querySelectorAll('#qcount-selector .diff-btn').forEach((b)=>b.addEventListener('click',()=>{try{malaHem()}catch(e){}}));
   }catch(e){varna('inställningar',e)}
@@ -10495,6 +10526,7 @@ refreshWorldSelector();
     'ANALYZE & START':'ANALYSERA OCH STARTA','Generating quiz from your content...':'Skapar quiz ur ditt material...',
     'NO CONTENT? TRY DEMO':'INGET MATERIAL? PROVA DEMOT',
     'SETTINGS':'INSTÄLLNINGAR','SOUND & DISPLAY':'LJUD OCH BILD','🎵 Music':'🎵 Musik','🔔 Effects':'🔔 Effekter',
+    'THEME':'TEMA','Theme':'Tema','Ember':'Glöd','Nordic':'Nordisk','Forest':'Skog','Amethyst':'Ametist','Crimson':'Rubin','Paper':'Papper',
     '🔇 Mute all':'🔇 Stäng av ljudet','🔊 Sound on':'🔊 Slå på ljudet','🔠 Large text':'🔠 Stor text','🧘 Calm motion':'🧘 Lugn rörelse',
     '💡 Explain mistakes':'💡 Förklara fel svar','🔈 Read questions aloud':'🔈 Läs upp frågorna','📖 Study mode: no clock, no lives':'📖 Studieläge: ingen klocka, inga liv','WRONG!':'FEL!','❔ HOW TO PLAY':'❔ SÅ SPELAR DU','📜 Credits & licences':'📜 Upphov och licenser',
     'QUEST':'SPELA','SHOP':'BUTIK','RANKS':'RANKING','HERO':'HJÄLTE',

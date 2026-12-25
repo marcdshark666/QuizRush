@@ -1,0 +1,302 @@
+/* ===== QUIZ RUSH PROFFS 2026-12-25 (Marc: "sidan ska inte se vibe-kodad ut", egna designer, inga telefonemojis) =====
+   Designlager som laddas sist i <head>, ovanpå all äldre stil. Bara utseende, ingen logik.
+   Förebilder: proffsiga mallar och designsystem (Linear, Vercel, shadcn/ui, Duolingo) och Pinterest-tavlan
+   i natt/design-inspo/moodboard.jpg (mörka quizappar).
+   Principer: EN accentfärg (orange) och neutrala ytor; tunna kanter i stället för glöd och 3D-kanter;
+   rubriker i normal skiftläge; en enda egen ikonstil (linjeikoner i egna-ikoner.js); lugn rörelse.
+   Själva spelet (#game-screen) behåller sina färger och figurer.
+   Av: lägg ?design=gammal i adressen. Ta bort <link id="qr-proffs"> i index.html för att ta bort lagret helt. */
+
+:root{
+  --p-bg:#0b0d12;--p-s1:#12151b;--p-s2:#171b22;--p-s3:#1e232c;
+  --p-line:rgba(255,255,255,.075);--p-line2:rgba(255,255,255,.13);
+  --p-text:#eef1f5;--p-text2:#a3abb8;--p-text3:#717a88;
+  --p-acc:#ff8a1f;--p-acc-h:#ff9a3d;--p-acc-ink:#1c0f02;--p-acc-soft:rgba(255,138,31,.11);--p-acc-line:rgba(255,138,31,.5);
+  --p-acc-glow:rgba(255,138,31,.07);--p-acc-glow-hi:rgba(255,138,31,.22);--p-acc-sel:rgba(255,138,31,.35);
+  --p-head-bg:rgba(11,13,18,.8);--p-nav-bg:rgba(11,13,18,.92);--p-overlay:rgba(5,6,9,.78);
+  --p-ok:#22c55e;--p-bad:#f05252;--p-gold:#f5b400;
+  --p-r:12px;--p-r-lg:18px;
+  /* De äldre variablerna pekas om: en accent i stället för fyra (orange, cyan, neongrönt, rosa). */
+  --bg:var(--p-bg);--bg-card:var(--p-s1);--bg-card-hi:var(--p-s3);--bg-card-lo:var(--p-s2);
+  --text:var(--p-text);--text-dim:var(--p-text2);--edge:var(--p-line);--outline:var(--p-line);
+  --relic-glow:var(--p-acc);--oasis-glow:var(--p-acc);--jungle-glow:var(--p-ok);
+  --success:var(--p-ok);--success-bg:rgba(34,197,94,.12);--danger:var(--p-bad);--danger-bg:rgba(240,82,82,.12);
+  --lyft:none;--qri-bg:var(--p-s2)
+}
+
+/* ===== 5 VALBARA TEMAN (2026-12-25) ===== */
+html[data-theme="nordic"]{
+  --p-bg:#0b111a;--p-s1:#111926;--p-s2:#172233;--p-s3:#1f2d42;
+  --p-line:rgba(186,214,255,.09);--p-line2:rgba(186,214,255,.16);
+  --p-text:#edf4fc;--p-text2:#9cb1c9;--p-text3:#6d829c;
+  --p-acc:#38bdf8;--p-acc-h:#5ccbfa;--p-acc-ink:#041824;--p-acc-soft:rgba(56,189,248,.12);--p-acc-line:rgba(56,189,248,.5);
+  --p-acc-glow:rgba(56,189,248,.08);--p-acc-glow-hi:rgba(56,189,248,.24);--p-acc-sel:rgba(56,189,248,.32);
+  --p-head-bg:rgba(11,17,26,.82);--p-nav-bg:rgba(11,17,26,.93);--p-overlay:rgba(5,9,15,.8)
+}
+html[data-theme="forest"]{
+  --p-bg:#0a120e;--p-s1:#101c16;--p-s2:#16261e;--p-s3:#1e3328;
+  --p-line:rgba(180,240,205,.085);--p-line2:rgba(180,240,205,.15);
+  --p-text:#edf7f1;--p-text2:#9bb8a8;--p-text3:#6c8a79;
+  --p-acc:#22c55e;--p-acc-h:#3bd674;--p-acc-ink:#041b0c;--p-acc-soft:rgba(34,197,94,.12);--p-acc-line:rgba(34,197,94,.5);
+  --p-acc-glow:rgba(34,197,94,.08);--p-acc-glow-hi:rgba(34,197,94,.22);--p-acc-sel:rgba(34,197,94,.32);
+  --p-head-bg:rgba(10,18,14,.82);--p-nav-bg:rgba(10,18,14,.93);--p-overlay:rgba(4,10,7,.8)
+}
+html[data-theme="amethyst"]{
+  --p-bg:#0f0b17;--p-s1:#171124;--p-s2:#201831;--p-s3:#2b2040;
+  --p-line:rgba(215,195,255,.09);--p-line2:rgba(215,195,255,.16);
+  --p-text:#f3effa;--p-text2:#b3a4cc;--p-text3:#82729e;
+  --p-acc:#a78bfa;--p-acc-h:#bc9fff;--p-acc-ink:#190b33;--p-acc-soft:rgba(167,139,250,.13);--p-acc-line:rgba(167,139,250,.52);
+  --p-acc-glow:rgba(167,139,250,.09);--p-acc-glow-hi:rgba(167,139,250,.24);--p-acc-sel:rgba(167,139,250,.35);
+  --p-head-bg:rgba(15,11,23,.82);--p-nav-bg:rgba(15,11,23,.93);--p-overlay:rgba(8,5,14,.8)
+}
+html[data-theme="crimson"]{
+  --p-bg:#120b0d;--p-s1:#1c1114;--p-s2:#26171b;--p-s3:#331f25;
+  --p-line:rgba(255,195,205,.09);--p-line2:rgba(255,195,205,.16);
+  --p-text:#fbf0f2;--p-text2:#c4a1a9;--p-text3:#916f77;
+  --p-acc:#f43f5e;--p-acc-h:#fb5a75;--p-acc-ink:#24040a;--p-acc-soft:rgba(244,63,94,.13);--p-acc-line:rgba(244,63,94,.52);
+  --p-acc-glow:rgba(244,63,94,.08);--p-acc-glow-hi:rgba(244,63,94,.24);--p-acc-sel:rgba(244,63,94,.35);
+  --p-head-bg:rgba(18,11,13,.82);--p-nav-bg:rgba(18,11,13,.93);--p-overlay:rgba(10,5,7,.8)
+}
+html[data-theme="paper"]{
+  --p-bg:#f5f6f8;--p-s1:#ffffff;--p-s2:#eef1f5;--p-s3:#e3e8ef;
+  --p-line:rgba(15,23,42,.09);--p-line2:rgba(15,23,42,.16);
+  --p-text:#111827;--p-text2:#4b5563;--p-text3:#6b7280;
+  --p-acc:#ea580c;--p-acc-h:#f97316;--p-acc-ink:#ffffff;--p-acc-soft:rgba(234,88,12,.1);--p-acc-line:rgba(234,88,12,.45);
+  --p-acc-glow:rgba(234,88,12,.06);--p-acc-glow-hi:rgba(234,88,12,.18);--p-acc-sel:rgba(234,88,12,.22);
+  --p-head-bg:rgba(245,246,248,.88);--p-nav-bg:rgba(255,255,255,.94);--p-overlay:rgba(15,23,42,.45);
+  --p-ok:#16a34a;--p-bad:#dc2626;--p-gold:#d97706;
+  --success-bg:rgba(22,163,74,.12);--danger-bg:rgba(220,38,38,.1)
+}
+html[data-theme="paper"] .qn-rad{box-shadow:0 4px 16px rgba(15,23,42,.06)}
+html[data-theme="paper"] .qn-rad button[aria-selected=true],html[data-theme="paper"] #qn-kallor button[aria-selected=true]{background:var(--p-s1);box-shadow:0 1px 3px rgba(15,23,42,.12),0 0 0 1px var(--p-line)}
+html[data-theme="paper"] .qr-sprak-topp:hover,html[data-theme="paper"] .qr-studie:hover,html[data-theme="paper"] .qr-inst .qr-vaxla button:hover{border-color:rgba(15,23,42,.26)}
+html[data-theme="paper"] .upload-card,html[data-theme="paper"] .costume-card,html[data-theme="paper"] .world-card,html[data-theme="paper"] .rank-card,html[data-theme="paper"] .mini-stat,html[data-theme="paper"] .xp-card,html[data-theme="paper"] .stat-card{box-shadow:0 1px 3px rgba(15,23,42,.05)}
+/* Spelet behåller sina egna färger. */
+#game-screen{--oasis-glow:#26e6ff;--jungle-glow:#75fd00;--relic-glow:#fd9000;--danger:#ff2d55;--success:#00e676}
+
+html,body{background:var(--p-bg)}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+*:focus-visible{outline:2px solid var(--p-acc)!important;outline-offset:2px}
+::selection{background:var(--p-acc-sel)}
+@media (hover:hover){
+  ::-webkit-scrollbar{width:10px;height:10px}
+  ::-webkit-scrollbar-thumb{background:var(--p-s3);border-radius:10px;border:2px solid var(--p-bg)}
+  ::-webkit-scrollbar-track{background:transparent}
+}
+#upload-screen,#shop-screen,#ranks-screen,#hero-screen,#results-screen{
+  background:radial-gradient(90% 38% at 50% -6%,var(--p-acc-glow),transparent 70%),var(--p-bg)}
+
+/* Rubriker i normal skiftläge (texterna står i versaler i HTML/ordlistan; CSS gör "MATA MIG" till "Mata mig"). */
+.upload-hero h1,.shop-hero h1,.ranks-hero h1,.hero-header h1,.upload-card h3,.result-hero h1,.journal-section h2,.drop-zone p,.qr-intro h2,.qr-etikett,.hero-name-tag h2{text-transform:lowercase}
+.upload-hero h1::first-letter,.shop-hero h1::first-letter,.ranks-hero h1::first-letter,.hero-header h1::first-letter,.upload-card h3::first-letter,
+.result-hero h1::first-letter,.journal-section h2::first-letter,.drop-zone p::first-letter,.qr-intro h2::first-letter,.qr-etikett::first-letter,.hero-name-tag h2::first-letter{text-transform:uppercase}
+/* Bibliotekets rubrik var flex (::first-letter fungerar inte i flex): blockrubrik med antalet till höger. */
+.qr-bib h3{display:block}.qr-bib h3 small{float:right;margin-top:3px}
+.qr-etikett{display:inline-block}
+
+/* ---------- Sidhuvud och märke ---------- */
+.app-header{padding:12px 20px;border-bottom:1px solid var(--p-line);background:var(--p-head-bg);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px)}
+.app-logo{gap:10px}
+.logo-icon{width:32px;height:32px;border-radius:9px;background:url(ikon.svg) center/cover no-repeat!important;box-shadow:0 4px 14px var(--p-acc-glow-hi);font-size:0}
+.logo-icon>*{display:none!important}
+.logo-text{background:none;-webkit-text-fill-color:currentColor;color:var(--p-text);font-size:16px;font-weight:800;letter-spacing:.06em}
+.qr-sprak-topp{min-width:56px;min-height:34px;border-radius:10px;border:1px solid var(--p-line2);background:transparent;color:var(--p-text2);font-size:12px;font-weight:700;letter-spacing:.04em}
+.qr-sprak-topp:hover{color:var(--p-text);border-color:rgba(255,255,255,.22)}
+.coin-display{margin:0;min-height:34px;padding:0 12px;gap:7px;border-radius:10px;background:var(--p-s2);border:1px solid var(--p-line2);color:var(--p-text);font-size:14px;font-weight:700}
+.coin-display .coin-icon{font-size:17px}
+
+/* ---------- Flikar (segmenterad kontroll) ---------- */
+.qn-rad{padding:4px;gap:4px;border-radius:12px;background:var(--p-s1);border:1px solid var(--p-line);box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.qn-rad button{min-height:40px;border:0;border-radius:9px;color:var(--p-text2);font-weight:600;font-size:13.5px;letter-spacing:0;transition:color .15s,background-color .15s}
+.qn-rad button:hover{color:var(--p-text)}
+.qn-rad button[aria-selected=true],#qn-kallor button[aria-selected=true]{background:var(--p-s3);color:var(--p-text);border-color:transparent;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 1px 3px rgba(0,0,0,.45)}
+#qn-flikar button[aria-selected=true] .qri{color:var(--p-acc)}
+#qn-kallor{box-shadow:none}
+#qn-kallor button.fylld::after{content:'';display:inline-block;width:6px;height:6px;margin-left:6px;border-radius:50%;background:var(--p-ok);vertical-align:middle}
+
+/* ---------- Rubrikyta ---------- */
+.upload-hero{margin:14px 0 16px}
+.upload-hero h1,.shop-hero h1,.ranks-hero h1,.hero-header h1{font-size:clamp(1.45rem,5.6vw,1.85rem);font-weight:800;letter-spacing:-.025em;line-height:1.15}
+.upload-hero h1 span,.shop-hero h1 span,.ranks-hero h1 span,.hero-header h1 span{background:none;-webkit-text-fill-color:currentColor;color:var(--p-acc)}
+.upload-hero p,.shop-hero p,.ranks-hero p,.hero-name-tag p{color:var(--p-text2);font-size:14px;line-height:1.55}
+.shop-hero,.ranks-hero,.hero-header{margin:18px 0 18px}
+
+/* ---------- Kort ---------- */
+.upload-card,.costume-card,.world-card,.rank-card,.mini-stat,.journal-item,.qr-marke{background:var(--p-s1)!important;border:1px solid var(--p-line);box-shadow:none}
+.upload-card::before,.costume-card::before,.world-card::before,.rank-card::before,.rank-card.current::before{display:none!important}
+.upload-card{padding:18px;border-radius:var(--p-r-lg);margin-bottom:12px}
+.upload-card .card-header{margin-bottom:12px}
+.upload-card .card-icon,.rank-icon,.world-card-icon{width:36px;height:36px;border-radius:10px;background:var(--p-s3)!important;border:1px solid var(--p-line);box-shadow:none;color:var(--p-text);font-size:18px;filter:none}
+.pill-badge,.pill-badge.orange,.pill-badge.cyan,.pill-badge.green{padding:0;background:none!important;box-shadow:none;color:var(--p-text3)!important;font-size:10.5px;font-weight:700;letter-spacing:.09em}
+.upload-card h3{font-size:16.5px;font-weight:700;letter-spacing:-.01em;margin-bottom:4px}
+.upload-card .card-desc,.costume-desc{font-size:13.5px;color:var(--p-text2);line-height:1.55}
+.upload-card:has(.card-icon):hover{border-color:var(--p-line2)}
+
+/* ---------- Fält och släppyta ---------- */
+.text-field{background:var(--p-s2);border:1px solid var(--p-line2);border-radius:var(--p-r);box-shadow:none;font-size:15px;min-height:46px}
+.text-field:focus{border-color:var(--p-acc-line);box-shadow:0 0 0 3px var(--p-acc-soft)}
+.text-field::placeholder{color:var(--p-text3)}
+.drop-zone{padding:26px 16px;border:1.5px dashed var(--p-line2);border-radius:14px;background:var(--p-s2);transition:border-color .15s,background-color .15s}
+.drop-zone:hover,.drop-zone.dragover{border-color:var(--p-acc-line);background:var(--p-acc-soft)}
+.drop-zone .dz-icon{font-size:28px;opacity:1;color:var(--p-text2);margin-bottom:6px}
+.drop-zone p{font-size:13.5px;color:var(--p-text2);font-weight:600}
+.file-selected{border-radius:10px;font-weight:600}
+.qr-inst input[type=range]{accent-color:var(--p-acc)}
+
+/* ---------- Knappar ---------- */
+.big-btn{min-height:52px;padding:14px 20px;border-radius:var(--p-r);font-family:'Be Vietnam Pro',sans-serif;font-size:15px;font-weight:700;letter-spacing:.04em;gap:10px;filter:none;transition:background-color .15s,border-color .15s,transform .1s}
+.big-btn.primary{background:var(--p-acc);color:var(--p-acc-ink);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 8px 22px var(--p-acc-glow-hi)}
+.big-btn.primary:hover:not(:disabled){background:var(--p-acc-h);filter:none}
+.big-btn.primary:active:not(:disabled){transform:translateY(1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}
+.big-btn.secondary{background:var(--p-s2);border:1px solid var(--p-line2);color:var(--p-text);box-shadow:none}
+.big-btn.secondary:hover:not(:disabled){background:var(--p-s3);filter:none}
+.big-btn.secondary:active:not(:disabled){transform:translateY(1px);box-shadow:none}
+.big-btn .qri-l,.costume-btn.buy .qri-l,.qr-intro button .qri-l,.qr-forklar button .qri-l{color:inherit}
+#start-btn>span:first-child{display:none}
+.upload-scroll[data-aktiv=skapa]>#start-btn{min-height:52px;padding:12px 16px;font-size:15px;letter-spacing:.04em}
+.demo-divider{font-size:11px;font-weight:700;letter-spacing:.09em;color:var(--p-text3)}
+.demo-divider::before,.demo-divider::after{background:var(--p-line)}
+
+/* ---------- Anpassa-raden ---------- */
+#qn-anpassa{min-height:58px;border-radius:var(--p-r-lg);border:1px solid var(--p-line);background:var(--p-s1);transition:border-color .15s}
+#qn-anpassa:hover{border-color:var(--p-line2)}
+#qn-anpassa>span:first-child{flex:none;width:36px;height:36px;display:grid;place-items:center;border-radius:10px;background:var(--p-s3);border:1px solid var(--p-line);font-size:18px;color:var(--p-text)}
+#qn-anpassa b{font-weight:700}
+#qn-anpassa small{color:var(--p-text2)}
+#qn-anpassa .qn-pil{font-size:0;width:8px;height:8px;margin-right:4px;border-right:2px solid var(--p-text3);border-bottom:2px solid var(--p-text3);transform:rotate(45deg) translateY(-2px)}
+#qn-anpassa[aria-expanded=true] .qn-pil{transform:rotate(225deg) translateY(-2px)}
+#qn-val{color:var(--p-text2)}
+#qn-rensa{border-color:var(--p-line2);border-radius:10px}
+
+/* ---------- Valrutor (svårighet, antal, värld) och ämneschips ---------- */
+.diff-btn{padding:12px 8px;border:1px solid var(--p-line);border-radius:var(--p-r);background:var(--p-s2);box-shadow:none;transition:border-color .15s,background-color .15s,transform .1s}
+.diff-btn:hover{border-color:var(--p-line2);background:var(--p-s3);transform:none}
+.diff-btn.active,.diff-btn[data-world].active{border-color:var(--p-acc-line);background:var(--p-acc-soft);box-shadow:inset 0 0 0 1px var(--p-acc-line)}
+.diff-btn .diff-name{font-family:'Be Vietnam Pro',sans-serif;font-size:13px;font-weight:700;letter-spacing:0;text-transform:none;color:var(--p-text)}
+.diff-btn.active .diff-name,.diff-btn[data-world].active .diff-name{color:var(--p-text)}
+.diff-btn .diff-hearts{font-size:11px;color:var(--p-text3)}
+.diff-btn .diff-icon{font-size:20px;filter:none;color:var(--p-text2)}
+.diff-btn.active .diff-icon{color:var(--p-acc)}
+.amne-btn{min-height:38px;padding:7px 13px;border:1px solid var(--p-line2);border-radius:999px;background:transparent;font-weight:600;font-size:13.5px;transition:border-color .15s,background-color .15s}
+.amne-btn:hover{background:var(--p-s3)}
+.amne-btn span{color:var(--p-text2)}
+.amne-btn.active{border-color:var(--p-acc-line);background:var(--p-acc-soft)}
+.amne-btn.active span{color:var(--p-acc)}
+
+/* ---------- Växlar, små knappar, inställningar ---------- */
+.qr-studie,.qr-inst .qr-vaxla button,.qr-fardiga-rad button,.qr-klistra,.qr-installera,.qr-installera-x,#qr-stad button,.qr-lasa .kort .qr-lasa-fot button{
+  border:1px solid var(--p-line2);border-radius:var(--p-r);background:var(--p-s2);color:var(--p-text);font-weight:600;letter-spacing:0;box-shadow:none;transition:border-color .15s,background-color .15s}
+.qr-studie:hover,.qr-inst .qr-vaxla button:hover,.qr-fardiga-rad button:hover,.qr-klistra:hover,.qr-installera:hover{background:var(--p-s3);border-color:rgba(255,255,255,.2)}
+.qr-studie[aria-pressed=true],.qr-inst .qr-vaxla button[aria-pressed=true]{border-color:var(--p-acc-line);background:var(--p-acc-soft);color:var(--p-text)}
+.qr-studie[aria-pressed=true] .qri-l,.qr-inst .qr-vaxla button[aria-pressed=true] .qri-l{color:var(--p-acc)}
+.qr-inst label{font-weight:600}
+.qr-installera{color:var(--p-text)}
+#qr-stad{background:rgba(34,197,94,.08);border-color:rgba(34,197,94,.28);border-radius:var(--p-r)}
+.qr-kred summary{color:var(--p-text2)}
+.qr-bib-rad,.qr-lk{background:var(--p-s2);border:1px solid var(--p-line)}
+
+/* ---------- Temaväljare (2026-12-25) ---------- */
+.qr-tema-sektion{display:grid;gap:8px;margin:2px 0}
+.qr-tema-rubrik{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--p-text3)}
+.qr-tema-rad{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr));gap:8px}
+.qr-tema-btn{display:flex;align-items:center;gap:8px;min-height:42px;padding:8px 11px;border:1px solid var(--p-line2);border-radius:var(--p-r);background:var(--p-s2);color:var(--p-text);font:600 13px 'Be Vietnam Pro',sans-serif;cursor:pointer;transition:border-color .15s,background-color .15s}
+.qr-tema-btn:hover{background:var(--p-s3);border-color:var(--p-acc-line)}
+.qr-tema-btn[aria-pressed=true]{border-color:var(--p-acc-line);background:var(--p-acc-soft);box-shadow:inset 0 0 0 1px var(--p-acc-line)}
+.qr-tema-prick{flex:none;width:18px;height:18px;border-radius:50%;background:linear-gradient(135deg,var(--tb) 50%,var(--ta) 50%);border:1.5px solid var(--p-line2);box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+
+/* ---------- Flikraden längst ned ---------- */
+.bottom-nav{padding:6px 8px calc(8px + env(safe-area-inset-bottom,0px));gap:4px;background:var(--p-nav-bg);border-top:1px solid var(--p-line);box-shadow:none;-webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px)}
+.nav-item{min-height:54px;gap:3px;border:0;border-radius:12px;background:none!important;color:var(--p-text3);font-size:11.5px;font-weight:600;letter-spacing:0;text-transform:none;transition:color .15s}
+.nav-item:hover{color:var(--p-text)}
+.nav-item .nav-icon{display:grid;place-items:center;width:52px;height:28px;border-radius:999px;font-size:20px;transition:background-color .2s}
+.nav-item.active{color:var(--p-text)}
+.nav-item.active .nav-icon{transform:none;background:var(--p-acc-soft);color:var(--p-acc)}
+
+/* ---------- Butik ---------- */
+.costume-card{padding:16px;border-radius:var(--p-r-lg);margin-bottom:12px}
+.costume-card.equipped,.world-card.active-world,.rank-card.current{border-color:var(--p-acc-line);box-shadow:inset 0 0 0 1px var(--p-acc-line)}
+.costume-preview{background:radial-gradient(60% 60% at 50% 70%,var(--p-acc-glow),transparent 70%),var(--p-s2);border:1px solid var(--p-line);border-radius:var(--p-r)}
+.costume-name{font-size:17px;font-weight:700;letter-spacing:-.01em}
+.costume-name .qri,#hero-active-name .qri{display:none}
+.costume-price{font-family:'Be Vietnam Pro',sans-serif;font-size:14px;font-weight:700;color:var(--p-text)}
+.costume-price.free,.world-card-price.free{color:var(--p-ok)}
+.costume-btn{min-height:40px;padding:9px 18px;border-radius:10px;font-family:'Be Vietnam Pro',sans-serif;font-size:13px;font-weight:700;letter-spacing:.04em;box-shadow:none}
+.costume-btn.buy{background:var(--p-acc);color:var(--p-acc-ink)}
+.costume-btn.equip{background:var(--p-s3);color:var(--p-text);border:1px solid var(--p-line2)}
+.costume-btn.equipped{background:var(--p-acc-soft);color:var(--p-acc)}
+.progress-bar{height:6px;background:var(--p-s3)}
+.progress-bar-fill{background:var(--p-acc)}
+.world-section-title,.hero-costumes-label,.hero-stats-section h3,.qr-marken-rubrik{font-family:'Be Vietnam Pro',sans-serif;font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--p-text2)}
+.world-card{padding:14px 16px;border-radius:16px;gap:14px}
+.world-card:hover{transform:none;box-shadow:none;border-color:var(--p-line2)}
+.world-card-name{font-family:'Be Vietnam Pro',sans-serif;font-size:15px;font-weight:700;letter-spacing:0}
+.world-card-price{font-family:'Be Vietnam Pro',sans-serif;color:var(--p-text)}
+
+/* ---------- Ranking och hjälte ---------- */
+.mini-stat{border-radius:16px;padding:16px 12px}
+.mini-stat .ms-val,.mini-stat.orange .ms-val,.mini-stat.cyan .ms-val,.mini-stat.green .ms-val,.mini-stat.red .ms-val{color:var(--p-text);font-size:1.6rem}
+.mini-stat .ms-label{color:var(--p-text3);font-size:10.5px;letter-spacing:.08em;font-weight:700}
+.rank-card{padding:14px 16px;border-radius:16px;gap:14px}
+.rank-card.locked{opacity:.5}
+.rank-name{font-family:'Be Vietnam Pro',sans-serif;font-size:15px;font-weight:700;letter-spacing:0;color:var(--p-text)!important}
+.rank-req{color:var(--p-text2)}
+.rank-card.current .rank-icon{color:var(--p-acc);border-color:var(--p-acc-line)}
+.rank-check{color:var(--p-text3);font-size:18px}
+.rank-card.current .rank-check{color:var(--p-acc)}
+.hero-3d-preview{border:1px solid var(--p-line);border-radius:20px;background:radial-gradient(60% 50% at 50% 62%,var(--p-acc-glow),transparent 70%),var(--p-s1);box-shadow:none}
+.hero-name-tag h2{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.hero-costume-thumb{background:var(--p-s1);border-width:1.5px;border-radius:14px;box-shadow:none}
+.hero-costume-item{color:var(--p-text2)}
+.hero-costume-row{scrollbar-width:none}.hero-costume-row::-webkit-scrollbar{display:none}
+
+/* ---------- Resultat ---------- */
+.result-hero{padding:30px 20px 26px;border-radius:20px;border:1px solid var(--p-line);background:var(--p-s1)!important;box-shadow:none;color:var(--p-text)}
+.result-hero::before{display:none}
+.result-hero.win{border-color:rgba(34,197,94,.35);background:linear-gradient(180deg,rgba(34,197,94,.13),transparent 75%),var(--p-s1)!important}
+.result-hero.lose{border-color:rgba(240,82,82,.35);background:linear-gradient(180deg,rgba(240,82,82,.13),transparent 75%),var(--p-s1)!important}
+.result-badge{padding:6px 14px;background:transparent;border:1px solid var(--p-line2);font-size:11px;letter-spacing:.1em;color:var(--p-text2)}
+.result-hero.win .result-badge{color:var(--p-ok);border-color:rgba(34,197,94,.45)}
+.result-hero.lose .result-badge{color:var(--p-bad);border-color:rgba(240,82,82,.45)}
+.result-hero h1{font-size:clamp(2rem,9vw,2.8rem);letter-spacing:-.03em}
+.result-hero p{font-size:15px;color:var(--p-text2);opacity:1}
+.xp-card{margin:0 auto 14px;padding:22px 20px;border-radius:var(--p-r-lg);border:1px solid var(--p-line);background:var(--p-s1);box-shadow:none}
+.xp-label,.xp-rank{color:var(--p-text3);font-size:11px;letter-spacing:.09em}
+.xp-value{color:var(--p-text);text-shadow:none;font-size:clamp(2.4rem,11vw,3.2rem);letter-spacing:-.03em}
+.xp-bar{height:8px;background:var(--p-s3)}
+.xp-bar-fill{background:var(--p-acc)}
+.stat-cards{gap:10px}
+.stat-card,.stat-card.teal,.stat-card.blue{padding:18px 12px;border-radius:16px;border:1px solid var(--p-line);background:var(--p-s1)!important;color:var(--p-text)!important;box-shadow:none}
+.stat-card .sc-value{font-size:clamp(1.8rem,8vw,2.4rem);letter-spacing:-.02em}
+.stat-card .sc-label{color:var(--p-text2);font-size:13px;opacity:1}
+.journal-section h2{font-size:18px;letter-spacing:-.01em}
+.journal-item{border-radius:14px}
+
+/* ---------- Dialoger och notiser ---------- */
+.qr-intro{background:var(--p-overlay);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.qr-intro .kort{border:1px solid var(--p-line2);border-radius:18px;background:var(--p-s1);box-shadow:0 24px 64px rgba(0,0,0,.55)}
+.qr-intro h2{font-size:20px;letter-spacing:-.015em}
+.qr-intro li i{flex:none;width:32px;height:32px;display:grid;place-items:center;border-radius:9px;background:var(--p-s3);border:1px solid var(--p-line);font-size:17px;color:var(--p-text)}
+.qr-intro button,.qr-forklar button{border-radius:var(--p-r);background:var(--p-acc);color:var(--p-acc-ink);font-weight:700;letter-spacing:.04em}
+.qr-toast{border-radius:12px;background:var(--p-s2);border:1px solid var(--p-line2)}
+.qr-marke{border-radius:14px}
+.qr-marke.har{box-shadow:none;border-color:var(--p-acc-line)}
+.qr-marke i{color:var(--p-text2)}.qr-marke.har i{color:var(--p-acc)}
+
+/* ---------- Introt ---------- */
+html #qr-splash{background:radial-gradient(70% 45% at 50% 40%,var(--p-acc-glow),transparent 70%),var(--p-bg);color:var(--p-text)}
+html #qr-splash .qs-marke{width:84px;height:84px;border-radius:22px;background:url(ikon.svg) center/cover no-repeat;box-shadow:0 18px 48px var(--p-acc-glow-hi);font-size:0}
+html #qr-splash .qs-marke>*{display:none!important}
+html #qr-splash .qs-namn{font-size:clamp(2.2rem,11vw,3.2rem);letter-spacing:-.035em}
+html #qr-splash .qs-namn span:last-child{color:var(--p-acc)}
+html #qr-splash .qs-rad{color:var(--p-text2);font-size:15px;font-weight:500}
+html #qr-splash .qs-bana{height:4px;background:var(--p-s3)}
+html #qr-splash .qs-bana i{background:var(--p-acc)}
+html #qr-splash #qs-start{min-height:52px;padding:0 30px;border-radius:var(--p-r);background:var(--p-acc);color:var(--p-acc-ink);font:700 15px 'Be Vietnam Pro',sans-serif;letter-spacing:.05em;box-shadow:0 10px 30px var(--p-acc-glow-hi)}
+html #qr-splash #qs-hoppa{min-height:44px;border-radius:var(--p-r);border:1px solid var(--p-line2);background:transparent;color:var(--p-text2);font:600 13px 'Be Vietnam Pro',sans-serif;letter-spacing:.05em}
+html #qr-splash #qs-hoppa:hover{color:var(--p-text)}
+html #qr-splash #qs-start:focus-visible{outline:2px solid var(--p-acc-line)!important;outline-offset:4px}
+
+@media (prefers-reduced-motion:reduce){.big-btn,.diff-btn,.amne-btn,.nav-item,.nav-item .nav-icon,.qn-rad button{transition:none}}
+
+/* Dator: flikraden samlas i mitten i stället för att spridas över hela bredden. */
+@media (min-width:720px){.bottom-nav{justify-content:center;gap:28px}.nav-item{flex:0 1 120px}}

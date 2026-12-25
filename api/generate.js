@@ -16,17 +16,15 @@
  * och resonemang, insane = expertnivå med detaljer, undantag och negationer.
  */
 
-const MODEL = process.env.GEMINI_MODEL || 'gemini-flash-latest';
-// Aliaset "flash-latest" svarade 503 "high demand" vid bygget (2026-09-05) — därför en
-// kedja: samma nyckel, nästa modell. Alla är gratisnivå-modeller för text.
-// Mätt 2026-11-24: gemini-flash-latest tog 8,7 s för ett enda ord och hann inte skriva ett quiz inom tidsgränsen (då byggdes frågorna tyst av
-// meningsklipparen); gemini-3.5-flash svarade på 1,2 s och skrev bra frågor. gemini-2.5-flash finns inte längre (404). Därför: 3.5-flash först,
-// om inte GEMINI_MODEL uttryckligen satts till något annat än standardaliaset.
-const MODEL_CHAIN = [...new Set([...(process.env.GEMINI_MODEL ? [MODEL] : []), 'gemini-3.5-flash', 'gemini-3.8-flash', 'gemini-flash-latest', 'gemini-flash-lite-latest'])];
+const MODEL = process.env.GEMINI_MODEL || 'gemini-flash-lite-latest';
+// Aliaset "flash-latest" och tyngre flash-modeller svarade 503 "high demand" eller tog 21+ s vid mätning 2026-12-25.
+// gemini-flash-lite-latest (2,6 s) och gemini-3.5-flash-lite (3,2 s) skriver fullgoda frågor 6–8× snabbare och utan kö.
+// Därför snabbaste lite-modellerna först, med tyngre flash som reserv i kedjan.
+const MODEL_CHAIN = [...new Set([...(process.env.GEMINI_MODEL ? [MODEL] : []), 'gemini-flash-lite-latest', 'gemini-3.5-flash-lite', 'gemini-3.5-flash', 'gemini-flash-latest'])];
 const MAX_TEXT = 32000;      // tecken per anrop — klienten delar upp större material
 const MAX_COUNT = 30;        // frågor per anrop
 const TIMEOUT_MS = 50000;    // under Vercels 60 s
-const MODEL_TIMEOUT_MS = Number(process.env.QR_MODEL_TIMEOUT_MS) || 24000; // per modell: en som hänger får inte äta hela tiden, då hinner nästa i kedjan (Marc 2026-11-24)
+const MODEL_TIMEOUT_MS = Number(process.env.QR_MODEL_TIMEOUT_MS) || 15000; // per modell: en som hänger får inte äta hela tiden, då hinner nästa i kedjan (Marc 2026-12-25)
 
 const LEVELS = {
   beginner: `BEGINNER: pure recall of the most important facts and definitions. Every question must be answerable from a single sentence in the material. Make the wrong options clearly wrong. Keep questions short and friendly.`,
@@ -212,7 +210,7 @@ function grounded(option, nums) {
 }
 const ALL_ABOVE = /\b(?:alla|inget|inga|ingen|båda) (?:av )?(?:de )?ovanstående\b|\bsamtliga (?:alternativ|ovanstående|påståenden)\b|\b(?:all|none|both|neither) of the (?:above|options|answers)\b|\b(?:alle|keine) der (?:oben|obigen)\b|\btoutes les réponses\b|\btodas las anteriores\b|\bninguna de las anteriores\b/i;
 
-async function callGemini(key, prompt, { withThinking = true, model = MODEL } = {}) {
+async function callGemini(key, prompt, { withThinking = false, model = MODEL } = {}) {
   const generationConfig = { maxOutputTokens: 8192, temperature: 0.7, responseMimeType: 'application/json' };
   if (withThinking) generationConfig.thinkingConfig = { thinkingLevel: 'low' };
   const controller = new AbortController();

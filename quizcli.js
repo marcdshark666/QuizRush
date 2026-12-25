@@ -742,7 +742,11 @@ function vercelEnv() {
   const har = (rot) => rot && finns(path.join(rot, 'com.vercel.cli', 'auth.json'));
   if (har(env.XDG_DATA_HOME)) return env;
   const appdata = process.env.APPDATA || path.join(os.homedir(), 'AppData', 'Roaming');
-  const funnen = [path.join(appdata, 'xdg.data'), path.join(os.homedir(), '.local', 'share'), appdata].find(har);
+  // CLI:ts egen standardplats på Windows. Finns inloggningen där ska XDG_DATA_HOME INTE sättas: 2026-11-25 pekade
+  // sökningen nedan ut en gammal auth.json direkt under com.vercel.cli (från 2026-09-14), och deployen föll med
+  // "Missing authentication token" trots att `vercel whoami` utan variabeln svarade med kontot.
+  if (finns(path.join(appdata, 'com.vercel.cli', 'Data', 'auth.json'))) return env;
+  const funnen =[path.join(appdata, 'xdg.data'), path.join(os.homedir(), '.local', 'share'), appdata].find(har);
   if (funnen) env.XDG_DATA_HOME = funnen;
   else console.log(gul('  Hittar ingen vercel-auth.json — deployen kommer be om inloggning.'));
   return env;

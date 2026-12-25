@@ -4,6 +4,11 @@
   "installCommand": null,
   "outputDirectory": null,
   "functions": {
-    "api/generate.js": { "maxDuration": 60 }
+    "api/generate.js": {
+      "maxDuration": 60
+    },
+    "api/fetch.js": {
+      "maxDuration": 30
+    }
   }
 }

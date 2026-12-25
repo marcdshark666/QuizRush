@@ -21,6 +21,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="js-gltfloader.js"></script><!-- three r128 GLTFLoader (local copy) -->
+  <script src="egna-ikoner.js" defer></script><!-- egna animerade ikoner i stallet for telefonens emojis -->
   <!-- pdf.js is only needed when a PDF is uploaded — defer it off the critical path -->
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <style>
@@ -673,9 +674,181 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .amne-btn.active{border-color:#ffc83c;background:rgba(255,200,60,.16)}
 .amne-btn:focus-visible{outline:3px solid #26e6ff;outline-offset:2px}
 .amne-status{min-height:1.2em;margin-top:8px;font-size:13px;font-weight:700;opacity:.85}
+
+/* ===== QUIZ RUSH REFINE 2026-11-27: enhetligt spelutseende. Bara utseende, ingen logik.
+   Ta bort hela blocket för att få tillbaka den gamla stilen. ===== */
+:root{--edge:rgba(255,255,255,.08);--lyft:0 10px 28px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.07);--text-dim:#93a3b5;--fjader:cubic-bezier(.34,1.56,.64,1)}
+button,input,select,textarea{font-family:'Be Vietnam Pro',sans-serif}
+:focus-visible{outline:3px solid var(--oasis-glow);outline-offset:2px}
+#upload-screen,#shop-screen,#ranks-screen,#hero-screen,#results-screen{background:radial-gradient(120% 55% at 50% -8%,rgba(253,144,0,.13),transparent 70%),radial-gradient(90% 40% at 100% 100%,rgba(38,230,255,.07),transparent 70%),var(--bg)}
+.upload-scroll>*,.shop-scroll>*{max-width:560px;margin-left:auto;margin-right:auto}
+.app-header{padding:12px 20px;border-bottom:1px solid rgba(255,255,255,.05)}
+.logo-icon{width:40px;height:40px;border-radius:13px;box-shadow:0 4px 0 #6b3800,0 10px 22px rgba(253,144,0,.32),inset 0 2px 0 rgba(255,255,255,.35)}
+.upload-card,.costume-card,.world-card{background:linear-gradient(180deg,#1b222d,#141a23);border:1px solid var(--edge);border-radius:24px;box-shadow:var(--lyft)}
+.upload-card{padding:20px}
+.upload-card .card-icon{width:44px;height:44px;border-radius:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 4px 0 rgba(0,0,0,.28)}
+.upload-card .card-desc,.costume-desc{line-height:1.55}
+.pill-badge{padding:6px 12px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+.text-field{border:1px solid var(--edge);border-radius:14px;min-height:48px;font-size:16px;box-shadow:inset 0 2px 6px rgba(0,0,0,.35)}
+.drop-zone{border-radius:18px}
+/* Knappar med nederkant som trycks in */
+.big-btn{min-height:60px;padding:17px 20px;border-radius:22px;font-size:18px;letter-spacing:1.2px;line-height:1.25;transition:transform .12s var(--fjader),box-shadow .12s,filter .15s}
+.big-btn.primary{background:linear-gradient(180deg,#ffb02e 0%,#fd9000 45%,#e57600 100%);box-shadow:0 6px 0 #8f4700,0 16px 30px rgba(253,144,0,.3),inset 0 2px 0 rgba(255,255,255,.4)}
+.big-btn.secondary{background:linear-gradient(180deg,#273142,#1c2430);border:1px solid var(--edge);box-shadow:0 5px 0 #080b10,0 12px 24px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.1)}
+.big-btn:hover:not(:disabled){filter:brightness(1.06)}
+.big-btn:active:not(:disabled){transform:translateY(4px)}
+.big-btn.primary:active:not(:disabled){box-shadow:0 2px 0 #8f4700,0 6px 14px rgba(253,144,0,.3)}
+.big-btn.secondary:active:not(:disabled){box-shadow:0 1px 0 #080b10}
+#start-btn{margin-bottom:6px}
+.diff-btn,.costume-card button,.qr-installera,.qr-sprak-topp{transition:transform .12s var(--fjader),border-color .2s,background-color .2s}
+.diff-btn:active,.costume-card button:active,.qr-installera:active,.qr-sprak-topp:active{transform:scale(.96)}
+.world-card:active{transform:scale(.98)}
+/* Ranking och hjälte */
+.ranks-scroll>*,.hero-scroll>*{max-width:560px;margin-left:auto;margin-right:auto}
+.rank-card,.hero-costume-thumb{background:linear-gradient(180deg,#1b222d,#141a23);box-shadow:var(--lyft)}
+.rank-card{border:1px solid var(--edge);border-radius:22px;padding:18px}
+.rank-card.current{border-color:rgba(38,230,255,.4)}
+.rank-icon{box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 4px 0 rgba(0,0,0,.28)}
+.hero-3d-preview{border:1px solid var(--edge);border-radius:26px;background:radial-gradient(70% 55% at 50% 62%,rgba(253,144,0,.16),transparent 70%),#0b0f16;box-shadow:var(--lyft)}
+/* Flikraden: vald flik får en tydlig bricka */
+.bottom-nav{padding:8px 12px calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--edge);background:rgba(13,17,23,.94);box-shadow:0 -10px 28px rgba(0,0,0,.3);gap:6px}
+.nav-item{flex:1;max-width:140px;min-height:52px;justify-content:center;border-radius:16px;font-size:10.5px;letter-spacing:1.2px;border:1px solid transparent}
+.nav-item .nav-icon{font-size:21px;transition:transform .2s var(--fjader)}
+.nav-item.active{background:linear-gradient(180deg,rgba(38,230,255,.17),rgba(38,230,255,.05));border-color:rgba(38,230,255,.3)}
+.nav-item.active .nav-icon{transform:translateY(-2px) scale(1.12)}
+/* Resultat: mörk panel i stället för den kritvita rutan */
+.result-hero{margin-bottom:26px;border-radius:28px}
+.result-hero h1{font-size:clamp(2.4rem,11vw,4.2rem)}
+.xp-card{background:linear-gradient(180deg,#242d3b,#171e28);border:1px solid rgba(255,176,46,.32);border-radius:28px;width:min(100%,540px);margin:-18px auto 20px;padding:26px 22px}
+.xp-label,.xp-rank{color:#a9b8c9}
+.xp-value{color:#ffb02e;text-shadow:0 0 28px rgba(253,144,0,.35)}
+.xp-bar{background:rgba(0,0,0,.45)}
+.stat-cards{gap:12px;margin-bottom:22px}
+.stat-card{border-radius:24px;padding:22px 12px;box-shadow:0 6px 0 rgba(0,0,0,.3),inset 0 2px 0 rgba(255,255,255,.35)}
+.stat-card .sc-value{font-size:clamp(2rem,10vw,3.3rem)}
+.journal-item{border:1px solid var(--edge);border-radius:18px}
+@media (max-width:360px){.upload-hero h1{font-size:2rem}.big-btn{font-size:16px;letter-spacing:.8px}.nav-item{letter-spacing:.6px}}
+@media (prefers-reduced-motion:no-preference){
+  .screen.active .upload-scroll>*,.screen.active .shop-scroll>*,.screen.active .results-scroll>*{animation:qrUpp .45s cubic-bezier(.22,1,.36,1) backwards}
+  .screen.active .upload-scroll>*:nth-child(2),.screen.active .results-scroll>*:nth-child(2),.screen.active .shop-scroll>*:nth-child(2){animation-delay:.05s}
+  .screen.active .upload-scroll>*:nth-child(n+3),.screen.active .results-scroll>*:nth-child(n+3),.screen.active .shop-scroll>*:nth-child(n+3){animation-delay:.1s}
+}
+@keyframes qrUpp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.moai-hover{animation:none}.big-btn,.nav-item,.nav-item .nav-icon{transition:none}}
+
+/* ===== QUIZ RUSH NAV 2026-11-30 ===== */
+.qn-rad{display:flex;gap:6px;padding:6px;border-radius:20px;background:rgba(10,14,20,.94);border:1px solid var(--edge);box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.qn-rad button{transition:none;flex:1;min-width:0;min-height:46px;padding:0 6px;border:1px solid transparent;border-radius:15px;background:transparent;color:var(--text-dim);font-weight:800;font-size:13px;cursor:pointer}
+.qn-rad button[aria-selected=true]{background:linear-gradient(180deg,#ffb02e,#e57600);color:#2b1700;box-shadow:0 3px 0 #8f4700}
+#qn-flikar{position:sticky;top:6px;z-index:8;margin-top:10px;margin-bottom:14px}
+#qn-kallor{margin-bottom:12px}
+#qn-kallor button[aria-selected=true]{background:rgba(38,230,255,.14);border-color:rgba(38,230,255,.4);color:var(--oasis-glow);box-shadow:none}
+#qn-kallor button.fylld::after{content:' ●';color:#75fd00}
+.upload-scroll[data-aktiv=skapa]>[data-flik]:not([data-flik~=skapa]),
+.upload-scroll[data-aktiv=spela]>[data-flik]:not([data-flik~=spela]),
+.upload-scroll[data-aktiv=inst]>[data-flik]:not([data-flik~=inst]){display:none!important}
+.upload-scroll[data-aktiv=skapa][data-kalla=fil]>[data-kalla-kort]:not([data-kalla-kort=fil]),
+.upload-scroll[data-aktiv=skapa][data-kalla=lank]>[data-kalla-kort]:not([data-kalla-kort=lank]),
+.upload-scroll[data-aktiv=skapa][data-kalla=text]>[data-kalla-kort]:not([data-kalla-kort=text]){display:none!important}
+.upload-scroll[data-anpassa="0"]>[data-extra]{display:none!important}
+#qn-anpassa{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;margin-bottom:14px;padding:12px 16px;border-radius:18px;border:1px solid var(--edge);background:#161c26;color:var(--text);text-align:left;cursor:pointer}
+#qn-anpassa b{display:block;font-size:14px}
+#qn-anpassa small{display:block;font-size:12px;color:var(--text-dim);margin-top:2px;line-height:1.4}
+#qn-anpassa .qn-pil{margin-left:auto;font-size:18px;transition:transform .2s}
+#qn-anpassa[aria-expanded=true] .qn-pil{transform:rotate(180deg)}
+#qn-val{display:flex;align-items:center;gap:8px;margin:0 auto 10px;font-size:13px;color:var(--text-dim);justify-content:center;flex-wrap:wrap;text-align:center}
+#qn-val b{color:var(--text);word-break:break-all}
+#qn-rensa{min-height:36px;padding:0 12px;border-radius:99px;border:1px solid rgba(255,255,255,.16);background:transparent;color:var(--text);font-weight:700;cursor:pointer}
+.upload-scroll[data-aktiv=skapa]>#start-btn{flex-shrink:0;min-height:56px;padding:12px 16px;font-size:15px;letter-spacing:.8px}
+.upload-scroll[data-aktiv=skapa]>#start-btn.qn-redo{position:sticky;bottom:8px;z-index:7}
+.upload-scroll[data-aktiv=skapa]>.upload-hero .moai-hover,.upload-scroll[data-aktiv=skapa]>.upload-hero p{display:none}
+#qn-flikar button{white-space:nowrap;font-size:12.5px;display:flex;align-items:center;justify-content:center;gap:4px}
+@media (max-width:370px){#qn-flikar button>span:first-child{display:none}}
+#qr-hem{display:flex;flex-direction:column}
+#qr-hem:not(:has(.qr-bib-rad))>.qr-bib{order:2}
+.upload-scroll:not([data-aktiv=skapa])>.upload-hero{display:none}
+.upload-hero{margin:12px 0 16px}
+.upload-hero .moai-hover{font-size:40px;margin-bottom:6px}
+.upload-hero h1{font-size:1.4rem}
+.upload-hero h1 br{display:none}
+.upload-scroll .upload-hero h1 span{margin-left:.28em}
+.upload-hero p{margin-top:6px}
+#qr-inst-kort{margin-top:0!important}
+#qr-stad{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;padding:10px 12px;border-radius:14px;background:rgba(117,253,0,.09);border:1px solid rgba(117,253,0,.28);font-size:13px;line-height:1.45}
+#qr-stad[hidden]{display:none}
+#qr-stad span{flex:1;min-width:180px}
+#qr-stad button{min-height:40px;padding:0 14px;border-radius:99px;border:1px solid rgba(255,255,255,.18);background:transparent;color:var(--text);font-weight:700;cursor:pointer}
 </style>
 </head>
 <body>
+<!-- ===== QUIZ RUSH REFINE: appintro (2026-11-27). Visas vid varje sidladdning; START låser upp ljudet (2026-11-28). ===== -->
+<div id="qr-splash" role="dialog" aria-modal="true" aria-label="Quiz Rush intro" hidden>
+  <style>
+  #qr-splash{position:fixed;inset:0;z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center;cursor:pointer;overflow:hidden;color:#e8ecf0;background:radial-gradient(90% 60% at 50% 42%,#33220c 0%,#0d1117 70%);transition:opacity .35s,transform .35s}
+  #qr-splash[hidden]{display:none}
+  #qr-splash.ut{opacity:0;transform:scale(1.04);pointer-events:none}
+  .qs-marke{width:104px;height:104px;border-radius:32px;display:flex;align-items:center;justify-content:center;font-size:56px;background:linear-gradient(180deg,#ffb02e,#e57600);box-shadow:0 8px 0 #8f4700,0 24px 50px rgba(253,144,0,.4),inset 0 3px 0 rgba(255,255,255,.4)}
+  .qs-namn{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(2.4rem,13vw,4rem);line-height:1;letter-spacing:-.02em;display:flex;gap:.28em;flex-wrap:wrap;justify-content:center}
+  .qs-namn span{display:inline-block}.qs-namn span:last-child{color:#ffb02e}
+  .qs-rad{font-size:14px;font-weight:600;color:#a9b8c9;max-width:30ch;line-height:1.5}
+  #qs-start{min-height:54px;padding:0 34px;border-radius:99px;border:0;background:linear-gradient(135deg,#ff9e16,#ff6a00);color:#1a0d00;font:900 16px 'Be Vietnam Pro',sans-serif;letter-spacing:1px;cursor:pointer;box-shadow:0 6px 0 #8f4700}
+  #qs-start:focus-visible{outline:3px solid #26e6ff;outline-offset:3px}
+  .qs-bana{width:min(240px,64vw);height:10px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}
+  .qs-bana i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#ffb02e,#75fd00);transform-origin:left}
+  #qs-hoppa{position:absolute;bottom:calc(24px + env(safe-area-inset-bottom,0px));min-height:48px;padding:0 28px;border-radius:99px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);color:#e8ecf0;font:800 13px 'Be Vietnam Pro',sans-serif;letter-spacing:1px;cursor:pointer}
+  #qs-hoppa:focus-visible{outline:3px solid #26e6ff;outline-offset:2px}
+  @media (prefers-reduced-motion:no-preference){
+    .qs-marke{animation:qsStuds .7s cubic-bezier(.34,1.56,.64,1) .1s backwards}
+    .qs-namn span{animation:qsIn .55s cubic-bezier(.34,1.56,.64,1) .45s backwards}
+    .qs-namn span:last-child{animation-delay:.65s}
+    .qs-rad{animation:qsTona .5s 1.1s backwards}
+    .qs-bana i{animation:qsFyll 2.6s cubic-bezier(.45,0,.25,1) .2s backwards}
+  }
+  @media (prefers-reduced-motion:reduce){#qr-splash{transition:none}#qr-splash.ut{transform:none}.qs-bana{display:none}}
+  @keyframes qsStuds{from{opacity:0;transform:translateY(-70px) scale(.5) rotate(-14deg)}to{opacity:1;transform:none}}
+  @keyframes qsIn{from{opacity:0;transform:translateY(24px) scale(.8)}to{opacity:1;transform:none}}
+  @keyframes qsTona{from{opacity:0}to{opacity:1}}
+  @keyframes qsFyll{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  </style>
+  <div class="qs-marke" aria-hidden="true">🌴</div>
+  <div class="qs-namn qr-egen"><span>QUIZ</span><span>RUSH</span></div>
+  <div class="qs-rad qr-egen" id="qs-rad">Turn what you study into a run for your life.</div>
+  <div class="qs-bana" aria-hidden="true"><i></i></div>
+  <button type="button" id="qs-start" class="qr-egen">▶ TAP TO START</button>
+  <button type="button" id="qs-hoppa" class="qr-egen">START WITHOUT MUSIC ›</button>
+</div>
+<script>
+(function(){
+  var el=document.getElementById('qr-splash');if(!el)return;
+  try{
+    var p=new URLSearchParams(location.search);
+    // Delningar, demolänkar och mätningar ska rakt in utan intro.
+    if(['demo','selftest','bench','text','url','title','figurprov','nointro'].some(function(k){return p.has(k)})||(location.hash.length>1&&!p.has('intro'))){el.remove();return}
+  }catch(e){}
+  var sv=false;try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('quizrush_sprak')||navigator.language||'';sv=/^sv/i.test(l)}catch(e){}
+  var knapp=document.getElementById('qs-hoppa'),start=document.getElementById('qs-start');
+  if(sv){document.getElementById('qs-rad').textContent='Gör det du pluggar till en flykt för livet.';knapp.textContent='STARTA UTAN MUSIK ›';start.textContent='▶ TRYCK FÖR ATT STARTA'}
+  var lugn=false;try{lugn=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+  var klar=false;
+  function stang(medMusik){
+    if(klar)return;klar=true;document.removeEventListener('keydown',tangent,true);
+    window.QR_UTAN_MENYMUSIK=!medMusik;
+    // Måste ske synkront i tryckets händelse.
+    if(medMusik)try{var AC=window.AudioContext||window.webkitAudioContext;if(AC){if(!window._sharedAudioCtx)window._sharedAudioCtx=new AC();window._sharedAudioCtx.resume().catch(function(){})}}catch(e){}
+    try{if(window.QRMeny)window.QRMeny.start()}catch(e){}
+    el.classList.add('ut');setTimeout(function(){el.remove()},lugn?0:360);
+  }
+  function tangent(e){
+    if(e.key==='Tab')return;e.preventDefault();e.stopPropagation();
+    if(e.key==='Escape')stang(false);else if(e.key==='Enter'||e.key===' ')stang(document.activeElement!==knapp);
+  }
+  el.hidden=false;
+  el.addEventListener('click',function(e){stang(!knapp.contains(e.target))});
+  document.addEventListener('keydown',tangent,true);
+  try{start.focus({preventScroll:true})}catch(e){}
+})();
+</script>
+
 
 <!-- ========== UPLOAD SCREEN ========== -->
 <div id="upload-screen" class="screen active">
@@ -715,7 +888,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
     <div class="upload-card jungle">
       <div class="card-header"><div class="card-icon jungle">📝</div><span class="pill-badge green">Quick Scribe</span></div>
       <h3>PASTE YOUR NOTES</h3>
-      <textarea id="text-input" class="text-field" rows="5" placeholder="Paste your study material, lecture notes, article text here... The more detail, the better the quiz!"></textarea>
+      <textarea id="text-input" class="text-field" rows="5" placeholder="Paste anything, even a whole web page (Ctrl+A, Ctrl+C, Ctrl+V). Lecture notes, article text... The more detail, the better the quiz!"></textarea>
     </div>
 
     <div class="upload-card" style="background:var(--bg-card)">
@@ -1101,23 +1274,107 @@ async function extractPDF(file,onProgress){
   if(!pdfjsLib.GlobalWorkerOptions.workerSrc)
     pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
   const data=await file.arrayBuffer();
+  if(!data.byteLength)throw new Error('This PDF file is empty. Try another file or paste the text instead.');
   // isEvalSupported:false härdar mot CVE-2024-4367 (elak PDF kör kod) — granskning 2026-10-17.
-  const pdf=await pdfjsLib.getDocument({data,isEvalSupported:false}).promise;
+  let pdf;
+  try{pdf=await pdfjsLib.getDocument({data,isEvalSupported:false}).promise}
+  catch(e){
+    // pdf.js egna feltexter ("Invalid PDF structure.") säger inget till den som pluggar.
+    if(e&&e.name==='PasswordException')throw new Error('This PDF is password protected. Remove the password or paste the text instead.');
+    throw new Error('This file could not be read as a PDF. It may be damaged. Try another file or paste the text instead.');
+  }
   const total=pdf.numPages;
-  let t='';
+  const sidor=[];
   // Process in batches of 10 pages to avoid memory issues on large PDFs
   const batchSize=10;
   for(let start=1;start<=total;start+=batchSize){
     const end=Math.min(start+batchSize-1,total);
     const promises=[];
     for(let i=start;i<=end;i++){
-      promises.push(pdf.getPage(i).then(p=>p.getTextContent()).then(c=>c.items.map(x=>x.str).join(' ')));
+      // En trasig sida ska inte fälla hela dokumentet.
+      promises.push(pdf.getPage(i).then(async p=>{const v=p.view||[0,0,595,842];const c=await p.getTextContent();return pdfRader(c.items,Math.abs(v[3]-v[1])||842,Math.min(v[1],v[3])||0)}).catch(()=>[]));
     }
-    const results=await Promise.all(promises);
-    t+=results.join('\n')+'\n';
+    sidor.push(...await Promise.all(promises));
     if(onProgress)onProgress(Math.min(end,total),total);
   }
-  return t;
+  return pdfTillStudietext(sidor);
+}
+// PDF -> studietext med STRUKTUREN kvar (2026-12-25, provet med 2000 scenarier). Förut klistrades varje sida ihop till en enda
+// rad: sidhuvud och "Sida 3 av 12" hamnade mitt i meningar, avstavade ord förblev delade ("behand- ling") och rubriker gick inte
+// att skilja från löptext. Nu byggs rader av textbitarnas läge, rader blir stycken, och det som upprepas i sidans kant tas bort.
+/** En sidas textbitar -> rader i läsordning: {t:text, x, y, x2:radens högerkant, h:teckenstorlek, rel:höjd på sidan 0–1}. */
+function pdfRader(items,sidhojd,botten){
+  const rader=[];let rad=null;
+  for(const it of items||[]){
+    const s=it.str;if(typeof s!=='string')continue;
+    const tr=it.transform||[1,0,0,1,0,0],x=tr[4],y=tr[5],h=it.height||Math.abs(tr[3])||10,w=it.width||0;
+    if(!s.trim()){if(rad){if(it.hasEOL)rad.slut=true;else if(s)rad.blank=true}continue} // tom bit: radslut eller mellanrum
+    const m=rad?Math.max(h,rad.h):h;
+    if(rad&&!rad.slut&&Math.abs(y-rad.y)<=m*0.55&&x>=rad.x2-m*0.6){
+      const glapp=x-rad.x2;
+      // Stort glapp på samma rad = nästa cell i en tabell. Litet glapp = samma ord (upphöjt tecken, byte av stil).
+      rad.t+=(glapp>m*2.5?' | ':((glapp>m*0.12||rad.blank)&&!/\s$/.test(rad.t)&&!/^\s/.test(s)?' ':''))+s;
+      rad.x2=x+w;rad.h=m;rad.blank=false;
+    }else{rad={t:s,x,y,x2:x+w,h,slut:false,blank:false};rader.push(rad)}
+    if(it.hasEOL)rad.slut=true;
+  }
+  for(const r of rader){r.t=r.t.replace(/\s+/g,' ').trim();r.rel=sidhojd?(r.y-(botten||0))/sidhojd:0.5}
+  return rader.filter(r=>r.t);
+}
+/** Alla sidors rader -> text med "# rubrik", stycken på var sin rad och "- punkt" för listor. */
+function pdfTillStudietext(sidor){
+  const N=sidor.length;
+  const nyckel=t=>t.toLowerCase().replace(/\d+/g,'#').replace(/\s+/g,' ').trim();
+  const kant=r=>r.rel>0.9||r.rel<0.1;
+  const SIDNR=/^(?:[-–—·•\s]*\d{1,4}[-–—·•\s]*|(?:sida|sidan|sid\.?|page|pg\.?|p\.|s\.)\s*\d{1,4}(?:\s*(?:av|of|\/|\()\s*\d{1,4}\)?)?|\d{1,4}\s*(?:\/|\(|av|of)\s*\d{1,4}\)?)$/i;
+  // Sidhuvud och sidfot: en rad i sidans kant som återkommer på minst hälften av sidorna (siffror räknas som lika).
+  const antal=new Map();
+  if(N>=3)for(const s of sidor){const sedda=new Set();for(const r of s){if(!kant(r)||r.t.length>140)continue;const k=nyckel(r.t);if(!sedda.has(k)){sedda.add(k);antal.set(k,(antal.get(k)||0)+1)}}}
+  const upprepad=t=>N>=3&&(antal.get(nyckel(t))||0)>=Math.max(3,Math.ceil(N*0.5));
+  // Brödtextens storlek = den storlek som flest tecken har.
+  const stl=new Map();for(const s of sidor)for(const r of s){const k=Math.round(r.h*2)/2;stl.set(k,(stl.get(k)||0)+r.t.length)}
+  let brod=10,mest=0;for(const [k,v] of stl)if(v>mest){mest=v;brod=k}
+  // Radavståndet i brödtexten = det vanligaste avståndet mellan två rader under varandra. Ett glest satt dokument
+  // (dubbelt radavstånd) ska inte bli ett stycke per rad.
+  const avst=new Map();
+  for(const s of sidor)for(let i=1;i<s.length;i++){const a=s[i-1],b=s[i],d=a.y-b.y;if(d>0&&d<brod*4&&Math.abs(a.h-brod)<brod*0.15&&Math.abs(b.h-brod)<brod*0.15){const k=Math.round(d*2)/2;avst.set(k,(avst.get(k)||0)+1)}}
+  let radavst=brod*1.2,flest=0;for(const [k,v] of avst)if(v>flest){flest=v;radavst=k}
+  const styckeglapp=Math.max(radavst*1.45,brod*1.3);
+  const PUNKT=/^(?:[•●○▪■◦‣·–—-]|\*)\s+(?=\S)/,NUMMER=/^(?:\d{1,2}[.)]|[a-z]\))\s+\S/;
+  const BINDEORD=/^(?:och|eller|samt|resp|respektive|and|or|und|oder|et|ou|y|o)\b/i;
+  const MENINGSSLUT=/[.!?:]["”’)\]]?$/;
+  const ut=[];let st=null,forra=null;
+  const avsluta=()=>{if(st){ut.push(st.t);st=null}};
+  for(const sida of sidor){
+    let forst=true;
+    for(const r of sida){
+      if(kant(r)&&(upprepad(r.t)||SIDNR.test(r.t)))continue;
+      if(/(?:\.\s?){5,}\s*\d{1,4}\s*$/.test(r.t))continue; // innehållsförteckningens rader: "Kapitel 2 ........ 14"
+      const rubrik=r.h>=brod*1.15&&r.t.length<=140&&!/[.,;]$/.test(r.t);
+      const punkt=PUNKT.test(r.t),nummer=!punkt&&NUMMER.test(r.t),tabell=r.t.includes(' | ');
+      if(rubrik){
+        // En rubrik som fortsätter på nästa rad hör ihop med raden före.
+        if(st&&st.typ==='h'&&Math.abs(st.h-r.h)<0.6&&forra&&!forst&&forra.y-r.y<r.h*1.7&&forra.y>r.y)st.t+=' '+r.t;
+        else{avsluta();ut.push('');st={typ:'h',h:r.h,x:r.x,t:(r.h>=brod*1.45?'# ':'## ')+r.t}}
+        forra=r;forst=false;continue;
+      }
+      let ny=!st||st.typ==='h'||st.typ==='rad'||punkt||nummer||tabell;
+      if(!ny&&forra){
+        if(forst||r.y>forra.y+forra.h*0.5)ny=MENINGSSLUT.test(st.t)&&!/-$/.test(st.t); // ny sida eller ny spalt: stycket fortsätter om meningen inte är slut
+        else ny=forra.y-r.y>styckeglapp||Math.abs(r.h-forra.h)>forra.h*0.2
+          ||(st.typ==='li'&&r.x<=st.x+1&&MENINGSSLUT.test(st.t)); // löptext efter en lista börjar vid marginalen igen
+      }
+      if(ny){
+        const efterRubrik=st&&st.typ==='h';
+        avsluta();if(efterRubrik)ut.push('');
+        st={typ:tabell?'rad':punkt?'li':'p',h:r.h,x:r.x,t:punkt?'- '+r.t.replace(PUNKT,''):tabell?'- '+r.t.replace(/ \| /g,' ; '):r.t};
+      }else if(/\p{Ll}-$/u.test(st.t)&&/^\p{Ll}/u.test(r.t)&&!BINDEORD.test(r.t))st.t=st.t.slice(0,-1)+r.t; // avstavat ord i radslutet lagas
+      else st.t+=' '+r.t;
+      forra=r;forst=false;
+    }
+  }
+  avsluta();
+  return ut.join('\n').replace(/\n{3,}/g,'\n\n').trim();
 }
 
 // Word (.docx) och PowerPoint (.pptx) — 2026-11-24. Filerna är zip-arkiv med XML. Arkivet
@@ -1155,7 +1412,7 @@ async function extractOffice(file){
   };
   const nr=(n)=>parseInt((/(\d+)\.xml$/.exec(n)||[0,0])[1],10);
   const dok=poster.find(x=>x.namn==='word/document.xml');
-  if(dok)return xmlText(await lasPost(dok),'w');
+  if(dok)return QRSida.stada(xmlText(await lasPost(dok),'w'),{varsam:true}).text;
   const bilder=poster.filter(x=>/^ppt\/slides\/slide\d+\.xml$/.test(x.namn)).sort((a,b)=>nr(a.namn)-nr(b.namn));
   if(!bilder.length)throw new Error('No text found — only Word (.docx) and PowerPoint (.pptx) files are supported.');
   const anteckn=new Map(poster.filter(x=>/^ppt\/notesSlides\/notesSlide\d+\.xml$/.test(x.namn)).map(x=>[nr(x.namn),x]));
@@ -1172,48 +1429,187 @@ async function extractOffice(file){
     if(a){const t=xmlText(await lasPost(a),'a').split('\n').filter(r=>!/^\d+$/.test(r.trim())).join('\n');if(t.trim())ut+=t+'\n'}
     ut+='\n';
   }
-  return ut;
+  return QRSida.stada(ut,{varsam:true}).text;
 }
 
 // Extract text from a URL via CORS proxy
 async function extractURL(url){
-  // Try multiple free CORS proxies
+  /*urlhamt*/
+  // Egen serverfunktion först (api/fetch.js): ingen CORS, ingen tredje part. De två gratisproxytjänsterna som
+  // användes ensamma svarade 2026-12-02 med 520 och 403, så varje länk gav tom text. De är kvar som reserv.
+  let html='',serverFel=null;
+  try{
+    const r=await fetch(FETCH_ENDPOINT+'?url='+encodeURIComponent(url),{signal:AbortSignal.timeout(25000)});
+    const d=await r.json().catch(()=>({}));
+    if(r.ok&&typeof d.html==='string'&&d.html)html=d.html;
+    else if(r.status===404&&!d.error){/* statisk kopia utan serverfunktion: prova reserven */}
+    else serverFel=FETCH_FEL[d.error]||'The page could not be fetched.';
+  }catch(e){/* nät eller tidsgräns: prova reserven */}
   const proxies=[
     'https://api.allorigins.win/raw?url=',
     'https://corsproxy.io/?',
   ];
-  let html='';
-  for(const proxy of proxies){
+  if(!html&&!serverFel)for(const proxy of proxies){
     try{
       const resp=await fetch(proxy+encodeURIComponent(url),{signal:AbortSignal.timeout(15000)});
       if(resp.ok){html=await resp.text();break}
     }catch(e){continue}
   }
+  if(!html&&serverFel)throw new Error(serverFel+' Try pasting the text directly instead.');
   if(!html)throw new Error('Could not fetch URL. Try pasting the text directly instead.');
   // Parse HTML and extract text content
   const parser=new DOMParser();
   const doc=parser.parseFromString(html,'text/html');
-  const text=htmlTillStudietext(doc,url);
-  if(text.length<50)throw new Error('Could not extract enough text from this URL. Try pasting the content instead.');
+  // Menyrader, kakrutor och sidfot som blev kvar tas bort rad för rad (samma regler som vid inklistring, men varsamt:
+  // sidans egna listor och rubriker rörs inte).
+  const text=QRSida.stada(htmlTillStudietext(doc,url),{varsam:true}).text;
+  // Raderna ÄMNE/KÄLLA och rubriker räknas inte: en tom sida (app som kräver JavaScript, kakvägg, inloggning) har bara dem.
+  const kropp=text.replace(/^(?:ÄMNE|KÄLLA): .*$/gm,'').replace(/^#+ .*$/gm,'').replace(/\s+/g,' ').trim();
+  if(kropp.length<120)throw new Error('Could not extract enough text from this URL. The page may be a list of links, or need a login or JavaScript. Try pasting the content instead.');
   return text;
+}
+// LaTeX ur formler -> vanlig text. Råa snedstreck blir obegripliga på mobilen och kan förstöra AI-svaret.
+function latexTillText(s){
+  let t=String(s||'');
+  const G={alpha:'α',beta:'β',gamma:'γ',delta:'δ',Delta:'Δ',epsilon:'ε',varepsilon:'ε',theta:'θ',lambda:'λ',mu:'μ',pi:'π',rho:'ρ',sigma:'σ',Sigma:'Σ',tau:'τ',phi:'φ',varphi:'φ',omega:'ω',Omega:'Ω',eta:'η',nu:'ν',kappa:'κ',cdot:'·',times:'×',pm:'±',approx:'≈',neq:'≠',leq:'≤',le:'≤',geq:'≥',ge:'≥',infty:'∞',rightarrow:'→',to:'→',leftarrow:'←',partial:'∂',nabla:'∇',sum:'Σ',int:'∫',propto:'∝',equiv:'≡'};
+  t=t.replace(/\\(?:mbox|text|textrm|mathrm|mathbf|mathit|mathcal|operatorname|boldsymbol|vec|hat|bar|overline)\s*(?=\{)/g,'');
+  for(let i=0;i<8;i++){const f=t.replace(/\\[dt]?frac\s*\{((?:[^{}]|\{[^{}]*\})*)\}\s*\{((?:[^{}]|\{[^{}]*\})*)\}/g,'($1)/($2)').replace(/\\sqrt\s*\{([^{}]*)\}/g,'sqrt($1)');if(f===t)break;t=f}
+  t=t.replace(/\\([A-Za-z]+)/g,(m,n)=>G[n]!==undefined?G[n]:/^(?:sin|cos|tan|ln|log|exp|lim|max|min)$/.test(n)?n:' ');
+  return t.replace(/\\[\\,;:! {}]/g,' ').replace(/\\/g,' ').replace(/\{([^{}]{0,2})\}/g,'$1').replace(/\{/g,'(').replace(/\}/g,')').replace(/\(([A-Za-z0-9α-ωΔΣ])\)/g,'$1').replace(/\s+/g,' ').replace(/([A-Za-z0-9)])\s*·\s*([A-Za-z0-9(])/g,'$1·$2').trim();
+}
+// Rensning FÖRE textutvinningen (2026-12-25, provet med 2000 scenarier). Sidor utan <article>/<main> gav hela sidan som
+// studietext: menyer, kakrutor, sidospalt, nyhetsbrev, kommentarsfält och sidfot, och AI:n kunde fråga om dem.
+// Reglerna är provade mot 162 riktiga sidor så att riktigt innehåll inte tas bort. Skydden:
+// (1) blocket där mest brödtext ligger ("kärnan") och allt som omsluter det rörs aldrig, (2) ett block med sidans h1 eller
+// <article>/<main> i sig rörs aldrig, (3) ett block med över 30 % av sidans text rörs aldrig på grund av sitt namn,
+// (4) ett block med riktig löptext tas inte bort på grund av sitt namn (utom kakrutor och kommentarsfält),
+// (5) länklistor i artikelns eget flöde är innehåll («Differentialdiagnoser») om inte rubriken säger något annat.
+// Namn som betyder sidans ram. Hela ord mellan bindestreck räknas: «sv-skip-spacer» och id:t «mwAdY» är INTE träffar
+// (båda tog bort riktig text på riktiga sidor när regeln var lösare).
+const HTML_SKRAPORD=new Set('nav navbar navigation menu menubar megamenu breadcrumb breadcrumbs footer sitefooter newsletter advert advertisement advertising ad ads adslot adsbygoogle sponsor sponsored catlinks navbox printfooter toc ambox hatnote sidebar sidenav share sharing sharethis social socials related promo popup modal toolbar pagination pager feedback rating byline skiplink skiplinks skipnav search searchbox subscribe'.split(' '));
+// Kakrutor och kommentarsfält har egen löptext och tas bort ändå.
+const HTML_SKRAPORD_TEXT=new Set('cookie cookies cookiebanner consent gdpr comments comment disqus'.split(' '));
+const HTML_INNEHALL='article,main,[role="main"]';
+// Rubriker över länklistor som leder bort från ämnet.
+const HTML_LANKRUBRIK=/^(?:se även|see also|relatera\S*(?: \S+)?|related(?: \S+)?|läs (?:mer|också|vidare)(?: .{0,30})?|read (?:more|also|next)(?: .{0,30})?|mer (?:om|från|på) .{0,40}|more (?:on|from|about) .{0,40}|mest (?:lästa|läst|delade|populära).{0,30}|most (?:read|popular|shared).{0,30}|populär\S*(?: .{0,30})?|popular(?: .{0,30})?|senaste(?: .{0,30})?|latest(?: .{0,30})?|externa länkar|external links|länkar|links|kategorier|categories|taggar|tags|dela(?: .{0,30})?|share(?: .{0,30})?|meny|menu|innehåll(?:sförteckning)?|contents|table of contents|på (?:den här|denna) sidan|on this page|genvägar|shortcuts|snabblänkar|quick links|följ oss.{0,30}|follow us.{0,30}|vidare läsning|further reading|rekommendera\S*(?: .{0,30})?|recommended.{0,30}|du kanske också.{0,40}|you (?:may|might) also.{0,40})$/i;
+const htmlLangd=e=>e.textContent.replace(/\s+/g,' ').trim().length;
+/** Blocket där mest brödtext ligger: föräldern vars egna <p>-stycken tillsammans är längst. */
+function htmlKarna(doc){
+  const summa=new Map();
+  doc.querySelectorAll('p').forEach(p=>{const n=htmlLangd(p);if(n<60)return;const f=p.parentElement;if(f)summa.set(f,(summa.get(f)||0)+n)});
+  let bast=null,mest=0;for(const [e,n] of summa)if(n>mest){mest=n;bast=e}
+  return mest>=300?bast:null;
+}
+/** Tar bort sidans ram ur dokumentet och svarar med elementet som studietexten ska läsas ur. */
+function htmlRensa(doc){
+  const body=doc.body;if(!body)return null;
+  // Aldrig text: kod, knappar och fält. Även Wikipedias fotnotssiffror [2], redigeringslänkar och källistor.
+  doc.querySelectorAll('script,style,noscript,template,iframe,object,embed,svg,canvas,button,select,textarea,input,dialog,[aria-hidden="true"],sup.reference,.mw-editsection,.reflist,.references,.navbox,.noprint,.mw-jump-link').forEach(e=>e.remove());
+  doc.querySelectorAll('sup').forEach(s=>{if(/^\s*\[[^\]]{1,40}\]\s*$/.test(s.textContent))s.remove()}); // upphöjt inom hakparentes är alltid en anmärkning: [3], [a], [källa behövs], [note 2]
+  const helt=Math.max(1,htmlLangd(body));
+  const karna=htmlKarna(doc);
+  const skyddad=e=>e===body||(karna&&e.contains(karna))||e.matches(HTML_INNEHALL)||!!e.querySelector(HTML_INNEHALL);
+  const loptext=e=>{let n=0;e.querySelectorAll('p').forEach(p=>{const l=htmlLangd(p);if(l>=150)n+=l});return n};
+  // Formulär: sökrutor och nyhetsbrev tas bort, men äldre sidor lägger HELA sidan i ett formulär.
+  doc.querySelectorAll('form').forEach(f=>{if(!f.isConnected)return;if(skyddad(f)||htmlLangd(f)>helt*0.5)f.replaceWith(...f.childNodes);else f.remove()});
+  // Sidans ram enligt taggar och roller.
+  doc.querySelectorAll('nav,footer,[role="navigation"],[role="banner"],[role="contentinfo"],[role="search"],[role="menu"],[role="menubar"],[role="dialog"],[role="alertdialog"]').forEach(e=>{if(e.isConnected&&!skyddad(e))e.remove()});
+  // <aside> är sidospalt eller inskjuten ruta. På riktiga sidor (internetmedicin) är rutorna i artikeln läkemedelsannonser: bort.
+  doc.querySelectorAll('aside,[role="complementary"]').forEach(e=>{if(e.isConnected&&!skyddad(e))e.remove()});
+  // Block som heter som sidans ram (class eller id).
+  const RADTAGG=/^(?:SPAN|A|CODE|EM|STRONG|B|I|U|SMALL|LABEL|TD|TH|TR|TBODY|THEAD|MARK|ABBR|TIME)$/;
+  doc.querySelectorAll('[class],[id]').forEach(e=>{
+    if(!e.isConnected||RADTAGG.test(e.tagName)||e.closest('pre,code'))return;
+    const namn=(typeof e.className==='string'?e.className:'')+' '+(e.id||'');
+    if(namn.length>400)return;
+    const ord=namn.toLowerCase().split(/[^a-z0-9]+/);
+    const medText=ord.some(o=>HTML_SKRAPORD_TEXT.has(o));
+    if(!medText&&!ord.some(o=>HTML_SKRAPORD.has(o)))return;
+    if(skyddad(e)||e.querySelector('h1')||htmlLangd(e)>=helt*0.3)return;
+    if(!medText&&loptext(e)>=600)return; // riktig löptext: troligen innehåll trots namnet («c-chapter-container--is-nav» på 1177)
+    e.remove();
+  });
+  // <header>: sidhuvudet tas bort. I en artikel behålls ingressen och underrubrikerna, resten (författare, datum, knappar) tas bort.
+  doc.querySelectorAll('header').forEach(h=>{
+    if(!h.isConnected||skyddad(h))return;
+    if(h.closest(HTML_INNEHALL)){
+      const kvar=[...h.querySelectorAll('h2,h3,h4,h5,h6,p')].filter(x=>(x.tagName!=='P'||htmlLangd(x)>=80)&&!x.querySelector('p'));
+      if(kvar.length){h.replaceWith(...kvar);return}
+    }
+    h.remove();
+  });
+  const rot=htmlRot(doc,karna);
+  // Länklistor (menyer, «Mest lästa», «Relaterade artiklar»): nästan bara länkar och lite text per länk.
+  // Rubriken precis före en sådan lista hör till den och tas också bort.
+  const iFlodet=e=>(rot!==body&&rot.contains(e))||(karna&&karna.contains(e));
+  const forstaStycke=[...rot.querySelectorAll('p')].find(p=>htmlLangd(p)>=150)||null;
+  doc.querySelectorAll('ul,ol,div,section,table,p').forEach(e=>{
+    if(!e.isConnected||skyddad(e))return;
+    const lankar=e.querySelectorAll('a');if(lankar.length<3)return;
+    const allt=htmlLangd(e);if(!allt)return;
+    let ltext=0,ankare=0;lankar.forEach(a=>{ltext+=htmlLangd(a);if((a.getAttribute('href')||'').charAt(0)==='#')ankare++});
+    const andel=ltext/allt,snitt=allt/lankar.length;
+    if(!((lankar.length>=5&&andel>0.75&&snitt<60)||(andel>=0.9&&snitt<40)))return;
+    // Rubriken kan ligga i en egen liten ruta (Wikipedia: <div class="mw-heading"><h2>Se även</h2></div>).
+    let fore=e.previousElementSibling;
+    while(fore&&!fore.textContent.trim())fore=fore.previousElementSibling; // <link> och tomma rutor mellan rubrik och lista
+    const rub=fore&&!skyddad(fore)&&(/^H[2-6]$/.test(fore.tagName)||(fore.children.length===1&&/^H[2-6]$/.test(fore.children[0].tagName)&&htmlLangd(fore)<120))?fore:null;
+    // I artikelns eget flöde är en lista med länkade begrepp oftast innehåll («Differentialdiagnoser: …»). Där tas bara
+    // listor bort som står under en rubrik som leder bort från ämnet, och innehållsförteckningar (länkar inom sidan).
+    // En länkruta FÖRE artikelns första textstycke är en meny eller en «del i serien»-ruta, inte innehåll.
+    if(iFlodet(e)&&!(rub&&HTML_LANKRUBRIK.test(rub.textContent.replace(/\s+/g,' ').trim()))&&ankare<lankar.length*0.6&&!(forstaStycke&&lankar.length>=5&&(e.compareDocumentPosition(forstaStycke)&4)))return;
+    if(rub)rub.remove();
+    e.remove();
+  });
+  return rot;
+}
+/** Elementet som texten läses ur: artikeln om sidan har en, annars sidans huvuddel, annars hela den rensade sidan. */
+function htmlRot(doc,karna){
+  const body=doc.body;if(!body)return null;
+  const helt=Math.max(1,htmlLangd(body));
+  const kand=[...doc.querySelectorAll(HTML_INNEHALL)];
+  let M=0;for(const k of kand)M=Math.max(M,htmlLangd(k));
+  let rot=null;
+  if(kand.length&&M>=Math.max(200,helt*0.25)){
+    // Flera <article> på samma sida (puffar, kommentarer): välj det minsta element som rymmer alla stora.
+    const stora=kand.filter(k=>htmlLangd(k)>=M*0.7);
+    const kedja=stora.every(a=>stora.every(b=>a.contains(b)||b.contains(a)));
+    if(kedja)rot=stora.reduce((a,b)=>a.contains(b)?b:a);
+    else rot=kand.filter(k=>stora.every(s=>k.contains(s))).reduce((a,b)=>!a?b:(a.contains(b)?b:a),null);
+  }
+  if(!rot){
+    // Vanliga namn på huvuddelen, om den rymmer det mesta av sidans text.
+    const namngivna=[...doc.querySelectorAll('#content,.content,#main-content,.main-content,#main,.main,.post-content,.entry-content,.article-body,.article-content')].filter(e=>htmlLangd(e)>=helt*0.6);
+    if(namngivna.length)rot=namngivna.reduce((a,b)=>a.contains(b)?b:a);
+  }
+  if(rot&&karna&&!rot.contains(karna)&&htmlLangd(rot)<helt*0.5)rot=null; // artikel-taggen höll inte brödtexten
+  return rot||body;
 }
 // Webbsida -> studietext med STRUKTUREN kvar (Marc 2026-11-24). Förut klistrades hela sidan ihop till en enda rad
 // ("DefinitionMetabolisk acidos", tabeller som "K <4 mmol/lK=4-5 mmol/l1:a tim.1 liter"), så AI:n kunde inte veta
 // vilken dos som hörde till vilket läge och skrev frågor utan sammanhang. Nu: rubriker som "## Rubrik", listpunkter
 // som "- punkt", tabellrader som "Kolumnrubrik: värde ; Kolumnrubrik: värde", och sidans ämne överst.
 function htmlTillStudietext(doc,url){
-  doc.querySelectorAll('script,style,nav,footer,header,aside,iframe,noscript,form,button,svg,select,[aria-hidden="true"],[role="navigation"],[role="banner"],[role="contentinfo"],sup.reference,.mw-editsection,.reflist,.references,.navbox,.noprint,.mw-jump-link').forEach(el=>el.remove()); // även Wikipedias fotnotssiffror [2], redigeringslänkar och källistor
+  // Rubriken läses FÖRE rensningen: på många sidor (Wikipedia) ligger h1 i ett <header> som tas bort här.
+  // Väljare och rutor kan också vara h1 (1177: «Välj region:»): de räknas inte som sidans ämne.
+  const forstaH1=[...doc.querySelectorAll('h1')].find(e=>{const t=e.textContent.trim();return t&&!/:$|^(?:välj|choose|select|cookies?|kakor|meny|menu|sök|search|logga in|log in)\b/i.test(t)});const rubrik1=forstaH1?forstaH1.cloneNode(true):null;
+  if(rubrik1)rubrik1.querySelectorAll('.mw-editsection,sup,button,svg').forEach(e=>e.remove());
+  const rot=htmlRensa(doc); // menyer, sidfot, kakrutor, sidospalt, kod och fotnotssiffror bort; svarar med sidans huvuddel
   // Formler (Wikipedia med flera): MathML-elementets alttext är formeln i klartext; utan detta blir formeln upprepade lösa tecken.
   doc.querySelectorAll('math').forEach(m=>{
-    let a=(m.getAttribute('alttext')||'').replace(/^\{\\displaystyle\s*/,'').replace(/\}\s*$/,'').replace(/\\(?:displaystyle|textstyle|scriptstyle|left|right|,|;|!|quad|qquad)\b ?/g,' ').replace(/\s+/g,' ').trim();
+    // Svenska Wikipedia (Parsoid) saknar alttext: LaTeX-källan ligger i data-mw.
+    let kall=m.getAttribute('alttext')||'';
+    if(!kall){try{const d=JSON.parse((m.closest('[data-mw]')||m).getAttribute('data-mw')||'{}');kall=String((d.body&&d.body.extsrc)||'').replace(/\\(?:mbox|text|mathrm|operatorname)\s*/g,'')}catch(e){}}
+    let a=kall.replace(/^\{\\displaystyle\s*/,'').replace(/\}\s*$/,'').replace(/\\(?:displaystyle|textstyle|scriptstyle|left|right|,|;|!|quad|qquad)\b ?/g,' ').replace(/\s+/g,' ').trim();
     const hallare=m.closest('.mwe-math-element')||m;
+    a=latexTillText(a);
     hallare.replaceWith(doc.createTextNode(a?' '+a+' ':' '));
   });
-  doc.querySelectorAll('img.mwe-math-fallback-image-inline,img.mwe-math-fallback-image-display,img.tex,img[class*="math"]').forEach(el=>{const alt=(el.getAttribute('alt')||'').replace(/\\(?:displaystyle|textstyle)\b ?/g,'').replace(/\s+/g,' ').trim();el.replaceWith(doc.createTextNode(alt&&alt.length<200?' '+alt+' ':' '))}); // formelbilder: alt-texten är formeln
-  const rot=doc.querySelector('article')||doc.querySelector('main')||doc.querySelector('[role="main"]')||doc.querySelector('.content')||doc.body;
+  doc.querySelectorAll('img.mwe-math-fallback-image-inline,img.mwe-math-fallback-image-display,img.tex,img[class*="math"]').forEach(el=>{const alt=(el.getAttribute('alt')||'').replace(/\\(?:displaystyle|textstyle)\b ?/g,'').replace(/\s+/g,' ').trim();el.replaceWith(doc.createTextNode(alt&&alt.length<200?' '+latexTillText(alt)+' ':' '))}); // formelbilder: alt-texten är formeln
+  // (huvuddelen väljs i htmlRensa, efter att sidans ram tagits bort)
   if(!rot)return '';
   const ren=s=>String(s||'').replace(/[\u00ad\u200b]/g,'').replace(/\s+/g,' ').trim();
-  const h1=doc.querySelector('h1');
+  const h1=rubrik1;
   const titel=ren(h1?h1.textContent:'')||ren((doc.title||'').split(/\s[|\u2013\u2014-]\s/)[0]);
   const BLOCK=new Set(['P','DIV','SECTION','ARTICLE','MAIN','UL','OL','DL','DT','DD','BLOCKQUOTE','FIGURE','FIGCAPTION','DETAILS','SUMMARY','PRE','HR','ADDRESS','TBODY','THEAD','TFOOT']);
   const cellText=c=>ren(c.textContent);
@@ -1263,10 +1659,173 @@ function htmlTillStudietext(doc,url){
     if(BLOCK.has(tag))return '\n'+inre+'\n';
     return inre;
   }
-  let text=ga(rot).replace(/[\u00ad\u200b]/g,'').replace(/[ \t]+/g,' ').replace(/ *\n */g,'\n').replace(/\n{3,}/g,'\n\n').trim();
+  let text=ga(rot).replace(/[\u00ad\u200b]/g,'').replace(/[ \t]+/g,' ').replace(/ +([.,])(?=\s|$)/g,'$1').replace(/ *\n */g,'\n').replace(/\n{3,}/g,'\n\n').trim();
   const huvudrad=(titel?'ÄMNE: '+titel+'\n':'')+(url?'KÄLLA: '+url+'\n':'');
   return (huvudrad?huvudrad+'\n':'')+text;
 }
+
+/*<qr-sida>*/
+// ===== QUIZ RUSH INKLISTRING 2026-11-30: hela webbsidor (Ctrl+A, Ctrl+C, Ctrl+V) =====
+// Rensar bort det som följer med när man markerar en hel sida: menyer, cookierutor, delningsknappar,
+// sidfot och källistor. Regeln är försiktig mitt i texten (korta rader där är ofta viktiga listor och
+// tabellvärden) och hård bara före första och efter sista riktiga textstycket.
+const QRSida=(function(){
+  // Rader som aldrig är studiestoff. Hela raden måste matcha.
+  const SKRAP=new RegExp('^(?:'+[
+    'meny','menu','huvudmeny','main menu','navigering','navigation','sök','search','sök på .{0,40}','search wikipedia','logga in','log ?in','sign ?in','sign ?up','skapa konto','create account','mina sidor',
+    'hoppa till (?:huvud)?(?:innehåll(?:et)?|navigering(?:en)?|sök(?:ningen)?)','gå (?:direkt )?till (?:huvud)?innehåll(?:et)?','till (?:sidans )?(?:huvud)?innehåll','skip to (?:main )?content','jump to (?:content|navigation|search)','till toppen','tillbaka till toppen','back to top',
+    'dela(?: sidan| artikeln)?','share(?: this(?: page| article)?)?','skriv ut(?: sidan)?','print(?: this page)?','facebook','twitter','linked ?in','instagram','you ?tube','whats ?app','e-?post','e-?mail','kopiera länk(?:en)?','copy link',
+    'lyssna','listen','teckenförklaring','anpassa','translate','other languages(?: .{0,20})?','på andra språk','språk','languages?','svenska','english',
+    'annons(?:er)?','advertisement','sponsrat','sponsored','prenumerera(?: .{0,30})?','subscribe(?: .{0,30})?','nyhetsbrev','newsletter','följ oss(?: .{0,30})?','follow us(?: .{0,30})?',
+    'kontakta oss','kontakt','contact','press','jobb','jobba hos oss','karriär','careers','donate','stöd wikipedia','hämtad från\\s.*','retrieved from\\s.*','contact us','om oss','about us','om webbplatsen','om cookies','cookie ?(?:policy|settings|preferences)?','cookie-?inställningar','hantera (?:cookies|kakor)','integritetspolicy','privacy(?: policy)?','personuppgifter','tillgänglighet(?:sredogörelse)?','accessibility','terms(?: of (?:use|service))?','användarvillkor','disclaimer',
+    'godkänn(?: alla)?(?: cookies| kakor)?','acceptera(?: alla)?(?: cookies| kakor)?','accept(?: all)?(?: cookies)?','avvisa(?: alla)?','reject(?: all)?','neka(?: alla)?','spara (?:val|inställningar)','stäng','close','ok(?:ej)?',
+    'läs mer','read more','visa (?:mer|mindre|alla)','show (?:more|less|all)','expandera','fäll ihop','dölj','visa','hide','toggle .{0,40}','nästa(?: sida| artikel)?','föregående(?: sida| artikel)?','next(?: page| article)?','previous(?: page| article)?','hem','home','startsida(?:n)?','start',
+    'redigera(?: wikitext)?','edit(?: source)?','visa historik','view history','verktyg','tools','källtext','diskussion','talk','läsa','read','article','artikel','innehåll','contents','dölj innehållsförteckningen','ladda (?:ner|ned)(?: .{0,30})?','download(?: pdf)?',
+    'hjälpte (?:informationen|sidan|innehållet) dig\\??','was this (?:page|article) helpful\\??','tyck till(?: om .{0,40})?','lämna (?:en )?(?:synpunkt|kommentar)(?:er)?','\\d* ?(?:kommentarer|comments)',
+    'dela (?:sidan |artikeln )?(?:via|på) .{0,60}','tack för ditt svar!?','din kommentar gick inte att skicka.{0,80}','vid frågor\\?.{0,120}','learn how to contribute','this page was last modified.{0,120}','view this page on github.{0,120}','return to screen reader navigation','partner links','adding us as a preferred source.{0,200}','(?:var|was) (?:den här|denna|this) (?:sidan|informationen|page|article) (?:till hjälp|helpful)\\??','artiklar .{0,40}','vart kan jag vända mig\\?',
+    '(?:copyright|©).{0,120}','alla rättigheter förbehållna\\.?','all rights reserved\\.?',
+    'search (?:this |the )?(?:web)?site','sök på (?:webbplatsen|sidan|sajten)','(?:annons|advertisement|sponsrat|sponsored)\\s*[:–-]\\s?.{0,140}','share (?:this |the )?(?:page |article |post )?(?:on|via|with) .{0,60}','leave a (?:comment|reply)','(?:most|mest) (?:read|popular|lästa|läst|delade|shared)(?: .{0,30})?','you need to enable javascript.{0,80}','du måste aktivera javascript.{0,80}','logga in (?:på|till|med) .{0,40}','(?:sign|log) ?in (?:to|with) .{0,40}',
+    '(?:senast )?(?:uppdaterad|granskad|publicerad|ändrad|reviderad)\\s*:?\\s*\\d.{0,40}','(?:last )?(?:updated|reviewed|published|modified)\\s*(?:on)?\\s*:?\\s*\\w*\\s*\\d.{0,40}',
+  ].join('|')+')$','i');
+  // Meningar som hör till cookierutor och liknande, även när de är långa.
+  const BANNER=/(?:(?:cookies|kakor).{0,160}(?:godkänn|acceptera|samtyck|accept|consent|agree|förbättra (?:din )?upplevelse|improve your experience)|(?:godkänn|acceptera|samtyck|accept|consent|vi använder|we use|webbplatsen använder|this (?:web)?site uses).{0,120}(?:cookies|kakor)|prenumerera på (?:vårt )?nyhetsbrev|sign up (?:for|to) our newsletter|direkt i din inkorg|(?:straight |directly )?(?:in|to) your inbox|aktivera javascript|enable javascript|(?:den här|denna) (?:artikeln|sektionen|avsnittet) (?:behöver|saknar|har flera|kan behöva|är för)|this (?:article|section) (?:needs|does not cite|may need|has multiple|relies))/i;
+  // Rubriker där artikeln är slut. Räknas bara i den senare halvan av textstyckena.
+  const SLUT=/^(?:#+\s*)?(?:referenser|references|källor|källförteckning|sources|noter|fotnoter|notes|footnotes|litteratur(?:lista)?|vidare läsning|further reading|externa länkar|external links|se även|see also|relaterade (?:artiklar|sidor|länkar)|related (?:articles|pages|links|posts|topics)|mer (?:om ämnet|att läsa)|more (?:from|on) .{0,40}|rekommenderad läsning|kommentarer|comments|kontakta (?:oss|redaktionen)|mer på andra webbplatser|mer på 1177(?:\.se)?|tipsa (?:och|&) dela(?: artikeln)?|läs också|relaterat(?: innehåll)?|icd-?(?:10)?-?koder|om innehållet|om (?:den här )?(?:artikeln|sidan|texten)|about this (?:article|page)|you may also like|recommended for you)\s*(?:\[.*\])?:?$/i;
+  // Rader ur en källförteckning är aldrig studiestoff: doi, PMID, ISBN, «tidskrift år;volym:sidor» och «Hämtad 3 maj 2021».
+  const KALLRAD=/(?:\bdoi:\s*10\.|\bPMID:?\s*\d+|\bISBN(?:-1[03])?:?\s*[\d-]{9,}|\b(?:19|20)\d{2}(?: [A-Z][a-z]{2}(?: \d{1,2})?)?;\s*\d+(?:\s*\(\d+\))?\s*:\s*[A-Za-z]?\d+|\bArchived from the original\b|\bRetrieved (?:on )?\d{1,2} [A-Z][a-z]+ \d{4}|\bHämtad (?:den )?\d{4}-\d{2}-\d{2}|\bLäst (?:den )?\d{1,2} [a-zåäö]+ \d{4})/;
+  // «et al.» och ett årtal räcker bara när raden BÖRJAR som en författarlista. Annars försvinner löptext som hänvisar till en studie.
+  const KALLRAD2=/^(?:[-•*]\s*)?(?:[↑^]\s*)?(?:\[?\d{1,3}[\].)]?\s+)?(?:\p{Lu}[\p{L}'’-]+,? (?:\p{Lu}\.? ?){1,3}[,.;]|\p{Lu}[\p{L}'’-]+(?: \p{Lu}{1,3})?,? et al\b|\p{Lu}[\p{L}'’-]+, \p{Lu}[\p{L}.'’ -]{0,40}\((?:19|20)\d{2}[a-z]?\)).*\b(?:19|20)\d{2}\b/u;
+  const arProsa=r=>r.length>=90||(r.length>=45&&/[.!?]["”)\]]?$/.test(r)&&r.split(/\s+/).length>=7);
+
+  /** val.varsam = texten kommer ur sidans egen uppbyggnad (länk eller HTML-urklipp): menyer är redan borttagna där,
+   *  så listor och rubriker är sidans egna. Då klipps inget i början och slutet, och korta listpunkter får vara kvar. */
+  function stada(rå,val){
+    const varsam=!!(val&&val.varsam);
+    const fore=String(rå||'').replace(/\r/g,'').replace(/[\u00ad\u200b\ufeff]/g,'');
+    let rader=fore.split('\n').map(r=>r.replace(/\u00a0/g,' ').replace(/[ \t]+/g,' ').trim());
+    const antalFore=rader.filter(Boolean).length;
+    const MARKE=/\[\s*(?:redigera(?: \| redigera wikitext)?|edit(?: source)?|källa behövs|citation needed)\s*\]/gi;
+    rader=rader.map(r=>{
+      r=r.replace(MARKE,'');
+      // Fotnotssiffror: «risken.[3]». I varsamt läge bara efter skiljetecken eller blanksteg, så att «lista[0]» i kod står kvar.
+      // (Kod rörs aldrig: «a = [1]» och «lista[0]» ska stå kvar.)
+      if(varsam)r=r.replace(/([.,;:!?"”’])\[\s*\d{1,3}\s*\]/g,'$1').replace(/(\p{L})\[\s*\d{1,3}\s*\]([.,;:!?])/gu,'$1$2');
+      else if(!/[=;{}]|\(\)|^\s*(?:>>>|\$ |#include|def |function |var |let |const |import )/.test(r))r=r.replace(/\[\s*(?:\d{1,3}|[a-z])\s*\]/gi,'');
+      return r.trim();
+    }).filter(r=>{
+      if(!r)return true;
+      if(r.length<600&&(KALLRAD.test(r)||KALLRAD2.test(r)))return false;
+      const k=r.replace(/^(?:[-•*·»›>|]|#{1,6})\s*/,'').replace(/\s*[›»>|▼▾]+$/,'');
+      // En listpunkt eller rubrik med ett enda ord är i varsamt läge oftast innehåll («- Svenska», «## Verktyg»).
+      if(SKRAP.test(k)&&!(varsam&&/^(?:- |#)/.test(r)&&!/\s/.test(k)))return false;
+      return !(r.length<600&&BANNER.test(r));
+    });
+    // Artikelns slut: första slutrubriken efter en fjärdedel av löptexten.
+    const prosa=[];rader.forEach((r,i)=>{if(arProsa(r))prosa.push(i)});
+    if(prosa.length>=3){
+      // En lång källista räknas själv som löptext, därför räcker en fjärdedel av styckena före rubriken.
+      const halva=prosa[Math.min(prosa.length-1,Math.max(2,Math.floor(prosa.length/4)))];
+      const allt=prosa.reduce((a,j)=>a+rader[j].length,0);
+      for(let i=halva;i<rader.length;i++){
+        if(!SLUT.test(rader[i]))continue;
+        // Klipp bara om det som följer verkligen är en svans (högst 40 % av löptexten). Annars är «Noter», «Referenser»
+        // eller «Om innehållet» bara slutet på ett av flera inklistrade kapitel och resten av materialet ska vara kvar.
+        const kvar=prosa.filter(j=>j>i).reduce((a,j)=>a+rader[j].length,0);
+        if(kvar>allt*0.4||(allt>25000&&kvar>6000))continue;
+        if(varsam){
+          // «Litteratur» eller «Noter» kan vara ett vanligt avsnitt mitt i en artikel. Slutet är det bara om ingen senare rubrik på
+          // samma eller högre nivå handlar om något annat.
+          const niva=r=>{const m=/^(#+)\s/.exec(r);return m?m[1].length:7};
+          const n0=niva(rader[i]);
+          if(rader.slice(i+1).some(r=>/^#+\s/.test(r)&&niva(r)<=n0&&!SLUT.test(r)))continue;
+        }
+        rader=rader.slice(0,i);break;
+      }
+    }
+    if(!varsam){
+      // Samma slutrubriker står också i innehållsförteckningen överst (Wikipedia): där är de bara menyrader.
+      const kort=j=>j>=0&&j<rader.length&&!!rader[j]&&rader[j].length<45&&!arProsa(rader[j]);
+      rader=rader.filter((r,i)=>!(SLUT.test(r)&&(kort(i-1)||kort(i+1))));
+      // Före första och efter sista textstycket: långa svansar av korta rader är menyer och sidfot.
+      const p=[];rader.forEach((r,i)=>{if(arProsa(r))p.push(i)});
+      if(p.length>=3){
+        const forsta=p[0],sista=p[p.length-1];
+        const huvud=rader.slice(0,forsta).filter(Boolean);
+        // Behåll de två raderna närmast texten: oftast rubriken och eventuell underrubrik.
+        const borjan=huvud.length>6?huvud.slice(-2):huvud;
+        const svans=rader.slice(sista+1).filter(Boolean);
+        const slut=svans.length>8?svans.slice(0,0):svans;
+        rader=[...borjan,...rader.slice(forsta,sista+1),...slut];
+      }
+    }
+    // En rubrik utan något under sig (avsnittet var en källista eller länklista som togs bort) säger ingenting.
+    if(varsam){
+      const niva=r=>/^(#+)\s/.exec(r)[1].length;
+      for(let i=rader.length-1;i>=0;i--){
+        if(!/^#+\s/.test(rader[i])||/^# /.test(rader[i])&&i<3)continue;
+        let j=i+1;while(j<rader.length&&!rader[j])j++;
+        if(j>=rader.length||(/^#+\s/.test(rader[j])&&niva(rader[j])<=niva(rader[i])))rader.splice(i,1);
+      }
+    }
+    // Samma korta rad många gånger (menyer som kopierats två gånger): behåll de två första. Sidans egna listor rörs inte.
+    const sedda=new Map();
+    rader=rader.filter(r=>{if(!r||r.length>60||/\d/.test(r)||(varsam&&/^(?:- |#)/.test(r)))return true;const k=r.toLowerCase();const n=(sedda.get(k)||0)+1;sedda.set(k,n);return n<=2});
+    const text=rader.join('\n').replace(/\n{3,}/g,'\n\n').trim();
+    return {text,bort:Math.max(0,antalFore-text.split('\n').filter(Boolean).length)};
+  }
+
+  // Ctrl+C från en webbsida ger oftast också HTML. Då finns rubriker, listor och tabeller kvar,
+  // och menyer går att känna igen på sin uppbyggnad (många länkar, lite text).
+  function franHtml(html){
+    const doc=new DOMParser().parseFromString(String(html).slice(0,4000000),'text/html');
+    doc.querySelectorAll('[role="menu"],[role="dialog"],[role="alertdialog"],[role="search"],[hidden],[class*="cookie" i],[id*="cookie" i],[class*="breadcrumb" i]').forEach(e=>{if(e!==doc.body&&e.textContent.length<4000)e.remove()});
+    doc.querySelectorAll('ul,ol,div,table').forEach(e=>{
+      if(!e.isConnected)return;
+      const lankar=e.querySelectorAll('a');if(lankar.length<5)return;
+      const allt=e.textContent.replace(/\s+/g,' ').trim().length;if(!allt)return;
+      let ltext=0;lankar.forEach(a=>ltext+=a.textContent.replace(/\s+/g,' ').trim().length);
+      if(ltext/allt>0.75&&allt/lankar.length<60)e.remove();
+    });
+    // Kopian har ofta inga <article>/<main> kvar; htmlTillStudietext väljer då hela innehållet.
+    const flera=doc.querySelectorAll('article').length>1;
+    if(flera)doc.querySelectorAll('article').forEach(a=>{const d=doc.createElement('div');while(a.firstChild)d.appendChild(a.firstChild);a.replaceWith(d)});
+    return htmlTillStudietext(doc,'');
+  }
+
+  /** Bästa studietexten ur ett urklipp: HTML-versionen om den håller, annars den rena texten. */
+  function urUrklipp(ren,html){
+    const a=stada(ren);
+    if(html&&/<(?:p|h[1-6]|li|table)[\s>]/i.test(html)){
+      try{
+        const b=stada(franHtml(html),{varsam:true});
+        // HTML-vägen får inte tappa innehåll: minst hälften av textstyckenas längd måste finnas kvar.
+        const mangd=t=>t.split('\n').filter(arProsa).join('').length;
+        if(b.text.length>=300&&mangd(b.text)>=mangd(a.text)*0.6){
+          b.bort=Math.max(0,String(ren||'').split('\n').filter(r=>r.trim()).length-b.text.split('\n').filter(Boolean).length);
+          return b;
+        }
+      }catch(e){console.warn('HTML-urklipp kunde inte läsas',e)}
+    }
+    return a;
+  }
+
+  // Frågor som handlar om webbsidan eller dokumentet i stället för om ämnet är värdelösa för den som pluggar.
+  const VARDELOS=[
+    /\b(?:den här|denna|på) (?:webb(?:sidan|platsen)|hemsidan|sajten)\b/i,/\bthis (?:web ?(?:page|site)|site)\b/i,
+    /\b(?:webbplatsens?|hemsidans?|sidans) (?:cookies|kakor|meny|sidfot|navigering|upphovsrätt)\b/i,
+    /\b(?:godkänn[a-zåäö]*|accepter[a-zåäö]*|accept[a-z]*) (?:man )?(?:alla |all )?(?:cookies|kakor)\b/i,/\b(?:nyhetsbrev(?:et)?|newsletter)\b/i,
+    /\bnär (?:uppdaterades|publicerades|granskades|ändrades) (?:sidan|artikeln|texten|dokumentet|informationen)\b/i,/\b(?:sidan|artikeln|texten|dokumentet) (?:senast )?(?:uppdaterad|publicerad|granskad)\b/i,
+    /\bwhen was (?:this|the) (?:page|article|text|document) (?:last )?(?:updated|published|reviewed|edited)\b/i,
+    /\b(?:vem|vilka) (?:har )?(?:skrivit|skrev|författat|granskat|granskade) (?:artikeln|texten|sidan|dokumentet)\b/i,/\bwho (?:wrote|authored|reviewed) (?:this|the) (?:page|article|text|document)\b/i,
+    /\b(?:enligt|i) (?:innehållsförteckningen|menyn|sidfoten|länklistan|referenslistan|källistan)\b/i,/\b(?:table of contents|reference list|navigation menu)\b/i,
+    /\bvilken (?:rubrik|länk|flik|knapp)\b/i,/\bwhich (?:heading|link|tab|button) (?:is|appears|can)\b/i,
+    /\b(?:isbn|issn|doi)\b/i,
+  ];
+  const vardefull=q=>!!q&&!VARDELOS.some(re=>re.test(String(q.question||'')));
+
+  return {stada,franHtml,urUrklipp,vardefull};
+})();
+/*</qr-sida>*/
 
 // ========================================================
 // DIFFICULTY SYSTEM
@@ -1304,29 +1863,41 @@ function setDifficulty(d){
 // ========================================================
 // LANGUAGE DETECTION
 // ========================================================
+// Språket avgörs av vanliga småord i början av materialet. Svaret är '' när det inte går att avgöra: då skriver AI:n på
+// materialets eget språk. Förut blev norska och danska «svenska» och allt okänt (finska, italienska, polska) «engelska»,
+// så AI:n ombads skriva frågorna på fel språk (2026-12-25, provet med 2000 scenarier).
+const SPRAK_SKAND=' som en i på det kan med den de har om eller under man var';
+const SPRAK_NO='mye etter mellom uten hva noe å seg hadde bare gjennom ble enn noen finnes av blir',SPRAK_DA='af meget mellem uden hvad noget havde kun bliver blev gennem mere nogle nogen findes efter sig';
+const SPRAKORD=Object.entries({
+  sv:'och att är inte för från även också mycket när mellan över hade utan vid ett till denna dessa deras finns genom samt vilket vilka där här något några endast både så än hur vad varje måste av efter sig blir'+SPRAK_SKAND,
+  en:'the and of to is was that with are this have from they been has their which will about than these would other into could by be or not but were its also when there who what it an if can on a in for as at',
+  no:'og ikke er fra til også ved et dette disse når flere andre være hvor fordi hvordan '+SPRAK_NO+SPRAK_SKAND,
+  da:'og ikke er fra til også ved et dette disse når flere andre være hvor fordi hvordan '+SPRAK_DA+SPRAK_SKAND,
+  fi:'ja on ei että oli hän tai kun mutta myös ovat joka sekä kuin niin tämä ole voi vain jos olla mukaan vuonna jossa hänen se',
+  de:'und der die das ist nicht mit sich auf für auch ein eine dem als noch werden wird bei oder nach wie durch zum zur sind einer von zu im in den an es sie er des',
+  nl:'het een van dat op zijn voor niet aan ook bij naar door maar uit deze wordt worden heeft meer nog zich dit met te die als de en in is of',
+  fr:'les des est une dans pour avec sur pas sont cette aux aussi après depuis et du qui par ce elle au être ont le plus leur ces comme été ne ainsi dont où très peut ses de la en un à que il se',
+  es:'los las una del con pero sus cuando también el y es lo al son fue hay muy más este su según donde puede porque están cada de la en que se un por para',
+  it:'di che è il per sono non della dei delle nel nella anche più gli dal questo questa essere tra ed si ma cui degli dello può viene sulla dalla e la in un a le i del con una da al',
+  pt:'não uma dos em com são também pelo pela até isso muito já seu sua foi ao os você à às nos na ser mas de que e o a do da para por se um as'
+}).map(([k,v])=>[k,new Set(v.split(' '))]);
 function detectLanguage(text){
-  const sample=text.substring(0,2000).toLowerCase();
-  // Swedish indicators
-  const sv=['och','att','det','som','för','med','är','den','har','kan','inte','till','var','från','alla','hade','eller','ska','denna','även','efter','under','mycket','också','vid','sitt','andra','utan','när','mellan','över'];
-  // English indicators
-  const en=['the','and','was','that','for','with','are','this','have','from','they','been','has','their','which','will','each','about','how','than','them','these','would','other','into','more','some','could','after'];
-  let svCount=0,enCount=0;
-  const words=sample.split(/\s+/);
-  words.forEach(w=>{if(sv.includes(w))svCount++;if(en.includes(w))enCount++});
-  if(svCount>enCount*1.2)return'sv';
-  // French
-  const fr=['les','des','est','une','que','dans','pour','avec','sur','pas','sont','cette','mais','ses','aux','tout','aussi','entre','après','depuis'];
-  let frCount=0;words.forEach(w=>{if(fr.includes(w))frCount++});
-  if(frCount>enCount*1.2)return'fr';
-  // Spanish
-  const es=['los','las','una','del','que','por','con','para','esta','como','más','pero','sus','entre','cuando','sobre','todo','desde','también'];
-  let esCount=0;words.forEach(w=>{if(es.includes(w))esCount++});
-  if(esCount>enCount*1.2)return'es';
-  // German
-  const de=['und','der','die','das','ist','von','den','mit','sich','des','auf','für','nicht','auch','ein','dem','eine','als','noch','werden'];
-  let deCount=0;words.forEach(w=>{if(de.includes(w))deCount++});
-  if(deCount>enCount*1.2)return'de';
-  return'en';
+  // Källistor på engelska under en kort svensk text får inte avgöra språket: rader med doi, årtal i parentes och liknande hoppas över.
+  const ren=String(text||'').replace(/^(?:ÄMNE|KÄLLA): .*$/gm,' ').split('\n').filter(r=>!/\bdoi\b|\bISBN\b|\bPMID\b|https?:\/\/|\((?:19|20)\d{2}\)|\b(?:19|20)\d{2};/.test(r)).join('\n');
+  const ord=ren.slice(0,8000).toLowerCase().match(/\p{L}+/gu)||[];
+  if(ord.length<4)return '';
+  const tal=SPRAKORD.map(([k,lista])=>{let n=0;for(const o of ord)if(lista.has(o))n++;return [k,n]}).sort((a,b)=>b[1]-a[1]);
+  const [bast,n1]=tal[0],[tvaa,n2]=tal[1];
+  if(n1<2)return '';
+  if(n1>=n2*1.3)return bast;
+  // Norska och danska delar nästan alla småord: där avgör orden som bara finns i det ena språket.
+  if((bast==='no'&&tvaa==='da')||(bast==='da'&&tvaa==='no')){
+    const egna=s=>{const l=new Set(s.split(' '));let n=0;for(const o of ord)if(l.has(o))n++;return n};
+    const no=egna(SPRAK_NO),da=egna(SPRAK_DA);
+    if(no>=2&&no>=da*2)return 'no';
+    if(da>=2&&da>=no*2)return 'da';
+  }
+  return '';
 }
 
 // Language-specific question templates
@@ -2043,7 +2614,9 @@ function generateMCQs(text){
     // Pedagogical explanation — full source sentence, cut at word boundary
     let explanation=r.src.length>200?r.src.substring(0,200).replace(/\s+\S*$/,'')+'…':r.src;
 
-    qs.push({question:r.q,options:opts,correct:ci,explanation});
+    const cand={question:r.q,options:opts,correct:ci,explanation};
+    if(!qrFragaOk(cand))continue;
+    qs.push(cand);
     used.add(x.i);
     usedQuestions.add(qKey);
     usedAnswers.add(aKey);
@@ -2097,6 +2670,8 @@ function demoFragor(w){return w==='hospital'?DEMO_QUESTIONS_SJUKHUS:DEMO_QUESTIO
 // lånar Vercels, som släpper in just den domänen (api/generate.js, ALLOWED_ORIGINS).
 const AI_HOST=/\.github\.io$/i.test(location.hostname)?'https://quiz-rush-game.vercel.app':'';
 const AI_ENDPOINT=AI_HOST?AI_HOST+'/api/generate':'api/generate';
+const FETCH_ENDPOINT=AI_HOST?AI_HOST+'/api/fetch':'api/fetch';
+const FETCH_FEL={bad_url:'That web address is not valid.',blocked:'That address cannot be fetched.',dns:'The website was not found.',network:'Could not reach the website.',timeout:'The website answered too slowly.',upstream:'The website refused or returned an error.',not_html:'That link is not a web page with text.',too_big:'The page is too large (over 3 MB).',redirects:'Too many redirects.',rate:'Too many fetches. Wait a few minutes.'};
 const AI_CHUNK=24000;    // characters per request (well inside the model's window)
 const AI_MAX_PARTS=6;    // parallel requests at most
 function splitForAI(text,count){
@@ -2126,8 +2701,8 @@ const AMNESORD={
   physics:/\b(kraft\w*|force|energi\w*|energy|hastighet\w*|velocity|acceleration\w*|massa|momentum|rörelsemängd|newton\w*|joule|elektr\w*|electric\w*|magnet\w*|kvant\w*|quantum|foton\w*|photon\w*|våglängd|wavelength|termodynam\w*|thermodynam\w*|entropi|entropy|relativitet\w*|relativity|gravitation\w*|frekvens|frequency)\b/gi,
   math:/\b(sats\w*|theorem\w*|bevis\w*|proof\w*|lemma|derivat\w*|derivative\w*|integral\w*|matris\w*|matrix|matrices|vektor\w*|vector\w*|funktion\w*|ekvation\w*|equation\w*|polynom\w*|polynomial\w*|gränsvärde\w*|limit|konverge\w*|converge\w*|primtal|prime number\w*|mängd\w*|topolog\w*|egenvärde\w*|eigenvalue\w*)\b/gi,
   engineering:/\b(konstruktion\w*|hållfast\w*|spänning\w*|stress|strain|töjning|balk\w*|beam\w*|reglerteknik|control system\w*|krets\w*|circuit\w*|transistor\w*|motor\w*|engine\w*|turbin\w*|turbine\w*|verkningsgrad|efficiency|material\w*|tolerans\w*|tillverkning\w*|manufacturing|signalbehandling|sensor\w*|ventil\w*|pump\w*)\b/gi,
-  computer:/\b(algoritm\w*|algorithm\w*|datastruktur\w*|data structure\w*|komplexitet|complexity|kompilator\w*|compiler\w*|programmering\w*|programming|kod\w*|code|databas\w*|database\w*|nätverk\w*|protocol\w*|protokoll\w*|operativsystem\w*|operating system\w*|rekursi\w*|recursi\w*|maskininlärning|machine learning|neural\w*|kryptering|encryption|python|java|javascript)\b/gi,
-  chemistry:/\b(molekyl\w*|molecule\w*|atom\w*|reaktion\w*|reaction\w*|syra|syror|acid\w*|bas(?:er)?|jon\w*|ion\w*|oxidation\w*|reduktion\w*|katalys\w*|catalys\w*|bindning\w*|bond\w*|organisk\w*|organic|polymer\w*|grundämne\w*|element\w*|mol|stökiometri|stoichiometry|ph-värde|elektrolyt\w*)\b/gi,
+  computer:/\b(algoritm\w*|algorithm\w*|array\w*|binary|binär\w*|iteration\w*|hash\w*|pointer\w*|pekare|sorter\w*|sorting|sorted|datastruktur\w*|data structure\w*|komplexitet|complexity|kompilator\w*|compiler\w*|programmering\w*|programming|kod\w*|code|databas\w*|database\w*|nätverk\w*|protocol\w*|protokoll\w*|operativsystem\w*|operating system\w*|rekursi\w*|recursi\w*|maskininlärning|machine learning|neural\w*|kryptering|encryption|python|java|javascript)\b/gi,
+  chemistry:/\b(molekyl\w*|molecule\w*|atom\w*|reaktion\w*|reaction\w*|syra|syror|acid\w*|bas(?:er)?|jon\w*|ion\w*|oxidation\w*|reduktion\w*|katalys\w*|catalys\w*|bindning\w*|bond\w*|organisk\w*|organic|polymer\w*|grundämne\w*|mol|stökiometri|stoichiometry|ph-värde|elektrolyt\w*)\b/gi,
   biology:/\b(cell\w*|protein\w*|dna|rna|gen(?:er|en)?|gene\w*|evolution\w*|art(?:er|en)?|species|ekosystem\w*|ecosystem\w*|fotosyntes\w*|photosynthes\w*|enzym\w*|enzyme\w*|organism\w*|bakterie\w*|bacteria\w*|mitokondri\w*|mitochondri\w*|cellandning\w*|glykolys\w*|glycolysis|atp|metabol\w*|membran\w*|citronsyracykel\w*|andningskedja\w*|ribosom\w*|ribosome\w*|vävnad\w*|tissue\w*|kromosom\w*|chromosome\w*|population\w*|habitat\w*)\b/gi,
   economics:/\b(efterfrågan|utbud\w*|demand|supply|marknad\w*|market\w*|pris\w*|price\w*|inflation\w*|ränta\w*|interest rate\w*|bnp|gdp|konjunktur\w*|elasticitet|elasticity|monopol\w*|monopoly|redovisning\w*|accounting|balansräkning|resultaträkning|kassaflöde|cash flow|investering\w*|investment\w*|aktie\w*|penningpolitik|finanspolitik|nationalekonomi|företagsekonomi|marginalkostnad|arbetslöshet)\b/gi,
   law:/\b(lag(?:en|ar)?|balk\w*|paragraf\w*|rätts\w*|domstol\w*|court\w*|avtal\w*|contract\w*|skadestånd\w*|brott\w*|straff\w*|åklagar\w*|tingsrätt\w*|hovrätt\w*|högsta domstolen|rekvisit\w*|förvaltnings\w*|statute\w*|liability|plaintiff|defendant|juridisk\w*)\b/gi
@@ -2154,6 +2729,23 @@ function aktivtAmne(text){
   return a||'';
 }
 
+// Sista kontrollen i webbläsaren innan en AI-fråga får komma in i spelet: fyra olika alternativ med text och en svarsnyckel 0–3.
+// Servern kontrollerar samma sak, men en gammal cachad sida eller en annan server får aldrig ge ett spel med fel facit.
+function qrFragaOk(q){
+  if(!q||typeof q.question!=='string'||q.question.trim().length<8)return false;
+  if(!Array.isArray(q.options)||q.options.length!==4)return false;
+  const alt=q.options.map(o=>typeof o==='string'||typeof o==='number'?String(o).replace(/^[A-D]\)\s*/,'').replace(/\s+/g,' ').trim().toLowerCase():'');
+  if(alt.some(o=>!o)||new Set(alt).size!==4)return false;
+  return Number.isInteger(q.correct)&&q.correct>=0&&q.correct<=3;
+}
+// Länken som användaren skrev: «www.exempel.se/sida», «HTTPS://…» och blanksteg runt om ska också fungera. '' = ingen länk.
+function qrLank(s,strang){
+  const u=String(s||'').trim();if(!u||/\s/.test(u))return '';
+  if(/^https?:\/\//i.test(u))return u.replace(/^https?/i,m=>m.toLowerCase());
+  if(/^[a-z][a-z0-9+.-]*:(?!\d)/i.test(u))return '';   // annat schema (ftp:, file:, javascript:, mailto:)
+  if(strang&&!/^www\./i.test(u))return '';             // strängt läge (textfältet): bara http(s):// eller www.
+  return /^(?:[a-z0-9\u00a1-\uffff](?:[a-z0-9\u00a1-\uffff-]*[a-z0-9\u00a1-\uffff])?\.)+[a-z\u00a1-\uffff]{2,}(?:[:\/?#].*)?$/i.test(u)?'https://'+u:'';
+}
 async function aiGenerate(seg,count,difficulty,lang,part,parts){
   let r;
   try{r=await fetch(AI_ENDPOINT,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({text:seg,count,difficulty,lang,part,parts,subject:window._qrAmne||''}),signal:AbortSignal.timeout(70000)})}
@@ -2186,7 +2778,7 @@ async function buildQuiz(text,onProgress){
     let any=false;
     for(const l of lists){
       if(i<l.length){any=true;const q=l[i];const k=norm(q.question);
-        if(!k||seen.has(k)||!Array.isArray(q.options)||q.options.length!==4)continue;
+        if(!k||seen.has(k)||!qrFragaOk(q)||!QRSida.vardefull(q))continue;
         seen.add(k);out.push(q);if(out.length>=count)break}
     }
     if(!any)break;
@@ -2213,7 +2805,7 @@ startBtn.addEventListener('click',async()=>{
   errorBanner.style.display='none';
   // Unlock AudioContext synchronously on click (before any await breaks user gesture chain)
   try{const AC=window.AudioContext||window.webkitAudioContext;if(AC&&!window._sharedAudioCtx){window._sharedAudioCtx=new AC();window._sharedAudioCtx.resume().catch(()=>{})}}catch(e){}
-  let text='';
+  let text='',urlFel='';
   startBtn.disabled=true;
   try{
     // 1. Try PDF/file
@@ -2237,8 +2829,12 @@ startBtn.addEventListener('click',async()=>{
     const filTyp=selectedFile?selectedFile.name.split('.').pop().toLowerCase():'';
     // 2. Try URL
     if(!text||text.trim().length<30){
-      const url=document.getElementById('url-input').value.trim();
-      if(url&&(url.startsWith('http://')||url.startsWith('https://'))){
+      // Länken kan stå i länkfältet eller ensam i textfältet (vanligt misstag). «www.exempel.se» och «HTTPS://…» duger också.
+      const faltet=document.getElementById('url-input').value.trim(),iText=document.getElementById('text-input').value.trim();
+      const skrivet=faltet||(qrLank(iText,true)?iText:'');
+      const url=qrLank(skrivet);
+      if(skrivet&&!url)urlFel='That web address is not valid. It should look like https://example.com/page';
+      if(url){
         setLoading('Fetching webpage...');
         const urlStatus=document.getElementById('url-status');
         try{
@@ -2246,6 +2842,7 @@ startBtn.addEventListener('click',async()=>{
           urlStatus.textContent='✅ Text extracted from URL';
           urlStatus.classList.add('show');
         }catch(e){
+          urlFel=e.message;
           urlStatus.textContent='❌ '+e.message;
           urlStatus.classList.add('show');
           urlStatus.style.background='var(--danger-bg)';urlStatus.style.color='var(--danger)';
@@ -2255,17 +2852,24 @@ startBtn.addEventListener('click',async()=>{
     // 3. Try pasted text
     if(!text||text.trim().length<30){
       text=document.getElementById('text-input').value.trim();
+      if(qrLank(text,true))text=''; // en ensam länk i textfältet är ingen studietext
     }
+    // Styrtecken, mjuka bindestreck och osynliga blanksteg ska varken räknas eller skickas till AI:n.
+    text=String(text||'').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f\u00ad\u200b\u2060\ufeff]/g,'');
     if((!text||text.length<50)&&filTom){showError(filTyp==='pdf'?'This PDF has no selectable text — it is probably scanned images. Use a text PDF or paste the text instead.':'No text could be read from the file. Try another format or paste the text instead.');startBtn.disabled=false;loadingMsg.style.display='none';return}
+    if((!text||text.length<50)&&urlFel&&!selectedFile){showError(urlFel);startBtn.disabled=false;loadingMsg.style.display='none';return}
     if(!text||text.length<50){showError('Please provide at least 50 characters of content! Upload a PDF, paste a URL, or type/paste text.');startBtn.disabled=false;loadingMsg.style.display='none';return}
     // AI first: the model reads the material and writes real questions at the chosen
     // difficulty. The old sentence-chopper stays as an offline fallback only.
-    let q=null,aiNote='';
+    let q=null,aiNote='',aiKod='';
     try{q=await buildQuiz(text,msg=>setLoading(msg))}
     catch(e){
       console.warn('AI quiz failed',e);
+      aiKod=String(e.code||'');
       aiNote=e.code==='no_server'?'The study copy could not reach the AI server':e.code==='network'?'No connection to the AI server':e.code==='no_key'?'AI is not configured on the server':e.code==='quota'?'AI quota reached for now':e.code==='rate'?'Too many AI requests — wait a few minutes':e.code==='too_short'?'Too little text for the AI':'AI unavailable right now';
     }
+    // För lite material är inget AI-fel: säg det rakt i stället för att föreslå reservfrågor ur två meningar.
+    if((!q||q.length<1)&&(aiKod==='too_short'||(text.length<400&&(!aiKod||aiKod==='empty')))){loadingMsg.style.display='none';showError('Too little text to write questions from. Add more material — at least a few sentences.');return}
     if(!q||q.length<1){
       // Marc 2026-11-24: den enkla generatorn klipper meningar och ger frågor utan sammanhang ("Vilket av följande stämmer om 0,5 ml?").
       // Den får därför aldrig ta över tyst: användaren väljer själv, och standard är att försöka med AI:n igen senare.
@@ -2274,7 +2878,8 @@ startBtn.addEventListener('click',async()=>{
       if(!vill){loadingMsg.style.display='none';startBtn.disabled=false;showError(sv?'AI:n svarade inte. Inga frågor skapades. Försök igen om en stund.':'The AI did not answer. No questions were created. Try again in a moment.');return}
       setLoading(aiNote+' — building a basic quiz instead...');
       await new Promise(r=>setTimeout(r,100)); // let the UI paint before heavy processing
-      q=generateMCQs(text);
+      // Reservgeneratorn kastar själv när texten inte räcker; beskedet ska då vara på gränssnittets språk.
+      try{q=generateMCQs(text)}catch(e){q=null}
       if(!q||q.length<1)throw new Error('Could not extract any questions — please provide more detailed content.');
       showError(aiNote+' — questions were built by the simple generator.');
     }
@@ -2284,7 +2889,7 @@ startBtn.addEventListener('click',async()=>{
     try{
       const u=document.getElementById('url-input').value.trim();
       if(selectedFile)titel=selectedFile.name.replace(/\.[a-z0-9]+$/i,'');
-      else if(u&&/^https?:/.test(u)&&document.getElementById('url-status').textContent.startsWith('✅')){const U=new URL(u);titel=decodeURIComponent((U.pathname.split('/').filter(Boolean).pop()||U.hostname)).replace(/[_-]+/g,' ')}
+      else if(qrLank(u)&&document.getElementById('url-status').textContent.startsWith('✅')){const U=new URL(qrLank(u));titel=decodeURIComponent((U.pathname.split('/').filter(Boolean).pop()||U.hostname)).replace(/[_-]+/g,' ')}
       else titel=text.replace(/\s+/g,' ').trim().split(' ').slice(0,7).join(' ');
     }catch(e){}
     launchGame(q,{kalla:'ny',titel,enkel:!q[0]||!q[0].ai});
@@ -5423,7 +6028,10 @@ class JungleEngine{
     const bobRate=isWater?5:isArctic?8:this.stumbling?4:this.speedBoost?18:12;
     this.bob+=dt*bobRate;
     if(this.player){
+      if(this._ledFor!==this.player)this._ledRigg();
       if(isWater){
+        const spark=this.bob*2.8,tag=this.bob*1.9;
+        this._boj(.25+.22*Math.sin(spark-1),.25-.22*Math.sin(spark-1),-.35-.3*Math.max(0,Math.sin(tag)),-.35-.3*Math.max(0,-Math.sin(tag)));
         // ── SWIMMING ─────────────────────────────────────────────────────
         const swimFloat=1.5+Math.sin(t*.9)*.22+this.jumpHeight;
         this.player.position.y=this.stumbling?swimFloat+Math.sin(t*14)*.12:swimFloat;
@@ -5442,6 +6050,7 @@ class JungleEngine{
         if(this.leftLeg){ this.leftLeg.rotation.x= Math.sin(this.bob*2.8)*.38}
         if(this.rightLeg){this.rightLeg.rotation.x=-Math.sin(this.bob*2.8)*.38}
       }else if(isArctic&&isSnowboard){
+        this._boj(0,0,-.4,-.4);
         // ── SNOWBOARD SLALOM ─────────────────────────────────────────────
         const baseY=Math.abs(Math.sin(this.bob))*(this.stumbling?.04:.1);
         this.player.position.y=baseY+this.jumpHeight;
@@ -5454,6 +6063,7 @@ class JungleEngine{
         if(this.leftLeg){ this.leftLeg.rotation.x= Math.sin(this.bob*.55)*.15}
         if(this.rightLeg){this.rightLeg.rotation.x=-Math.sin(this.bob*.55)*.15}
       }else if(isArctic&&!isSnowboard){
+        this._boj(0,0,-.7+Math.sin(this.bob)*.3,-.7-Math.sin(this.bob)*.3);
         // ── SKI POLE PUMPING ──────────────────────────────────────────────
         const baseY=Math.abs(Math.sin(this.bob))*(this.stumbling?.04:.14);
         this.player.position.y=baseY+this.jumpHeight;
@@ -5474,9 +6084,13 @@ class JungleEngine{
           this.player.rotation.z=Math.sin(t*12)*.2;
         }else{
           this.player.position.y=baseY+this.jumpHeight;
-          this.player.rotation.x=this.jumping?-.35:0;
-          this.player.rotation.z=0;
+          this.player.rotation.x=this.jumping?-.35:.1;
+          this.player.rotation.z=Math.sin(this.bob)*.025;
         }
+        this.player.rotation.y=this.stumbling?0:Math.sin(this.bob)*.08;
+        const s=Math.sin(this.bob),c=Math.cos(this.bob),kraft=this.stumbling?.45:1;
+        if(this.jumping)this._boj(1.25,.9,-1.3,-1.3);
+        else this._boj((.18+1.35*Math.max(0,-c))*kraft,(.18+1.35*Math.max(0,c))*kraft,-1.15+.3*s,-1.15-.3*s);
         if(this.leftLeg){ this.leftLeg.rotation.x= Math.sin(this.bob)*(this.stumbling?.3:.8)}
         if(this.rightLeg){this.rightLeg.rotation.x=-Math.sin(this.bob)*(this.stumbling?.3:.8)}
         if(this.leftArm){ this.leftArm.rotation.x= -Math.sin(this.bob)*(this.stumbling?.2:.6)}
@@ -7472,6 +8086,35 @@ JungleEngine.prototype._humanoidBase=function(o){
     if(s===-1)this.leftArm=upper;else this.rightArm=upper;
   }
   return {g,skinMat,topMat,botMat,bootMat,hairMat};
+};
+
+// Flyttar varje lems vridpunkt från cylinderns mitt till dess övre ände (höft, axel, knä,
+// armbåge). Körs efter att figuren och all utrustning byggts, så att allt som sitter på lemmen följer med.
+JungleEngine.prototype._ledRigg=function(){
+  const flytta=m=>{
+    const p=m&&m.geometry&&m.geometry.parameters;if(!p||!p.height||m.userData.led)return;
+    const d=p.height/2;
+    m.geometry=m.geometry.clone();m.geometry.translate(0,-d,0);
+    for(const barn of m.children)barn.position.y-=d;
+    m.position.add(new THREE.Vector3(0,d,0).applyEuler(m.rotation));
+    m.userData.led=true;
+  };
+  const led={};
+  for(const n of ['leftLeg','rightLeg','leftArm','rightArm']){
+    const lem=this[n];if(!lem)continue;
+    // Nedre lemmen = barnet som är en cylinder (underben/underarm). Geckon saknar sådan.
+    const nedre=lem.children.find(b=>b.geometry&&b.geometry.type==='CylinderGeometry'&&b.position.y<-.25);
+    flytta(lem);if(nedre)flytta(nedre);
+    led[n]=nedre||null;
+  }
+  this._leder=led;this._ledFor=this.player;
+};
+// Böjer knän och armbågar. Positivt x-värde för foten bakåt, negativt för handen framåt.
+JungleEngine.prototype._boj=function(vk,hk,va,ha){
+  if(this._ledFor!==this.player)this._ledRigg();
+  const l=this._leder;
+  if(l.leftLeg)l.leftLeg.rotation.x=vk;if(l.rightLeg)l.rightLeg.rotation.x=hk;
+  if(l.leftArm)l.leftArm.rotation.x=va;if(l.rightArm)l.rightArm.rotation.x=ha;
 };
 
 // ========================================================
@@ -9702,7 +10345,7 @@ refreshWorldSelector();
   // Frågan och alternativen läses upp med webbläsarens egen röst, på frågans språk.
   // Av som standard; slås på i inställningarna. Tystnar när man svarar, pausar eller stänger av ljudet.
   const kanTala=('speechSynthesis' in window)&&typeof SpeechSynthesisUtterance!=='undefined';
-  const LANGKOD={sv:'sv-SE',en:'en-US',fr:'fr-FR',es:'es-ES',de:'de-DE',no:'nb-NO',da:'da-DK',fi:'fi-FI'};
+  const LANGKOD={sv:'sv-SE',en:'en-US',fr:'fr-FR',es:'es-ES',de:'de-DE',no:'nb-NO',da:'da-DK',fi:'fi-FI',it:'it-IT',nl:'nl-NL',pt:'pt-PT'};
   const tysta=()=>{try{if(kanTala)speechSynthesis.cancel()}catch(e){}};
   function tala(text,lang){
     if(!kanTala)return;
@@ -9718,12 +10361,12 @@ refreshWorldSelector();
       speechSynthesis.speak(u);
     }catch(e){}
   }
-  const sprakFor=(q)=>{try{return detectLanguage(q.question+' '+q.options.join(' '))}catch(e){return 'en'}};
+  const sprakFor=(q,alla)=>{try{return detectLanguage(q.question+' '+q.options.join(' '))||(alla?detectLanguage(alla.slice(0,40).map((x)=>x.question+' '+(x.options||[]).join(' ')).join(' ')):'')||(/^sv/i.test(document.documentElement.lang||'')?'sv':'en')}catch(e){return 'en'}};
   try{
     const _visaL=QuizGame.prototype._showQ;
     QuizGame.prototype._showQ=function(){
       const ut=_visaL.apply(this,arguments);
-      try{const q=this.qs[this.cur];if(q&&this.answering)tala(q.question+'. '+q.options.map((o,i)=>'ABCD'[i]+': '+ren(o)).join('. '),sprakFor(q))}catch(e){}
+      try{const q=this.qs[this.cur];if(q&&this.answering)tala(q.question+'. '+q.options.map((o,i)=>'ABCD'[i]+': '+ren(o)).join('. '),sprakFor(q,this.qs))}catch(e){}
       return ut;
     };
     const _svarL=QuizGame.prototype._answer;
@@ -9738,7 +10381,7 @@ refreshWorldSelector();
     const forklarFore=window.QRForklarExtra;
     window.QRForklarExtra=function(kort,q,g){
       try{if(forklarFore)forklarFore(kort,q,g)}catch(e){}
-      try{tala(ren(q.options[q.correct])+'. '+(q.explanation||''),sprakFor(q))}catch(e){}
+      try{tala(ren(q.options[q.correct])+'. '+(q.explanation||''),sprakFor(q,this.qs))}catch(e){}
     };
     const lk=document.getElementById('qr-las-knapp');
     if(lk){
@@ -9786,6 +10429,22 @@ refreshWorldSelector();
     set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}
   };
   const SV={
+    'Try pasting the text directly instead.':'Prova att klistra in texten direkt i stället.',
+    'Could not fetch URL.':'Sidan gick inte att hämta.','Could not extract enough text from this URL.':'Det gick inte att få ut tillräckligt med text ur sidan.',
+    'The page may be a list of links, or need a login or JavaScript.':'Sidan kan vara en lista med länkar, eller kräva inloggning eller JavaScript.','Try pasting the content instead.':'Prova att klistra in innehållet i stället.',
+    'It should look like https://example.com/page':'Den ska se ut som https://exempel.se/sida',
+    'Too little text to write questions from.':'Det är för lite text att skriva frågor ur.','Add more material — at least a few sentences.':'Lägg till mer material, minst några meningar.',
+    'This PDF file is empty.':'PDF-filen är tom.','Try another file or paste the text instead.':'Prova en annan fil eller klistra in texten.',
+    'This PDF is password protected.':'PDF:en är lösenordsskyddad.','Remove the password or paste the text instead.':'Ta bort lösenordet eller klistra in texten.',
+    'This file could not be read as a PDF.':'Filen gick inte att läsa som PDF.','It may be damaged.':'Den kan vara skadad.',
+    'PDF engine still loading — try again in a second.':'PDF-läsaren laddas fortfarande. Försök igen om en sekund.',
+    'This browser cannot read Word or PowerPoint files — save the file as PDF instead.':'Den här webbläsaren kan inte läsa Word- eller PowerPoint-filer. Spara filen som PDF i stället.',
+    'The file is too large (over 120 MB) — save it as PDF or paste the text.':'Filen är för stor (över 120 MB). Spara den som PDF eller klistra in texten.',
+    'This does not look like a Word or PowerPoint file.':'Det här ser inte ut som en Word- eller PowerPoint-fil.',
+    'No text found — only Word (.docx) and PowerPoint (.pptx) files are supported.':'Ingen text hittades. Bara Word (.docx) och PowerPoint (.pptx) stöds.',
+    'Could not extract any questions — please provide more detailed content.':'Det gick inte att få fram några frågor. Lägg till mer utförligt material.',
+    'Something went wrong.':'Något gick fel.','Try different content.':'Prova med annat material.','Too many fetches.':'För många hämtningar.','Wait a few minutes.':'Vänta några minuter.','That web address is not valid.':'Webbadressen är ogiltig.','That address cannot be fetched.':'Den adressen går inte att hämta.','The website was not found.':'Webbplatsen hittades inte.','Could not reach the website.':'Det gick inte att nå webbplatsen.','The website answered too slowly.':'Webbplatsen svarade för långsamt.','The website refused or returned an error.':'Webbplatsen svarade med ett fel eller vägrade.','That link is not a web page with text.':'Länken är inte en webbsida med text.','The page is too large (over 3 MB).':'Sidan är för stor (över 3 MB).','Too many redirects.':'För många omdirigeringar.','Too many fetches. Wait a few minutes.':'För många hämtningar. Vänta några minuter.','The page could not be fetched.':'Sidan kunde inte hämtas.',
+    'Create':'Skapa','Settings':'Inställningar','Play now':'Spela nu','File':'Fil','Link':'Länk','Customize':'Anpassa','Will use:':'Använder:','Remove file':'Ta bort filen',
     // hemskärmen
     'FEED ME YOUR':'MATA MIG MED','KNOWLEDGE!':'KUNSKAP!',
     'Drop a PDF, paste text, or enter notes.':'Släpp en PDF, klistra in text eller skriv anteckningar.',
@@ -9804,6 +10463,10 @@ refreshWorldSelector();
     'QUIZ':'QUIZ','QUESTIONS':'FRÅGOR','How many questions to generate?':'Hur många frågor ska skapas?',
     'Quick':'Snabb','Standard':'Standard','Marathon':'Maraton',
     'Doctor':'Läkare','Engineer':'Ingenjör','Physicist':'Fysiker','Economist':'Ekonom',
+    'Junior doctor on call. White coat, scrubs and a stethoscope.':'AT-läkare på jour. Vit rock, blåställ och stetoskop.',
+    'Site engineer. Hard hat, hi-vis vest and a plan for everything.':'Platsingenjör. Skyddshjälm, varselväst och en plan för allt.',
+    'Theoretical physicist. Wild white hair, round glasses, big ideas.':'Teoretisk fysiker. Vilt vitt hår, runda glasögon och stora idéer.',
+    'Sharp-suited economist. Navy suit, red tie, always watching the curve.':'Skarp ekonom. Marinblå kostym, röd slips och alltid koll på kurvan.',
     'SUBJECT':'ÄMNE','SUBJECT / PROGRAMME':'ÄMNE / UTBILDNING','Pick what you study and the AI writes questions the way that subject is examined. Auto reads your material and decides.':'Välj vad du läser, så skriver AI:n frågor på det sätt ämnet brukar tentas. Auto läser ditt material och avgör själv.',
     'Medicine':'Medicin','Physics':'Fysik','Mathematics':'Matematik','Engineering':'Teknik / ingenjör','Computer science':'Datateknik','Chemistry':'Kemi','Biology':'Biologi','Economics':'Ekonomi','Law':'Juridik',
     'WORLD':'VÄRLD','CHOOSE WORLD':'VÄLJ VÄRLD',
@@ -9946,8 +10609,8 @@ refreshWorldSelector();
     [/^([\d\s,.]+) XP needed$/,'$1 poäng krävs'],
     [/^AI is reading your material — writing (\d+) (\w+) questions \((\d+) parts?\)\.\.\.$/,'AI:n läser ditt material och skriver $1 frågor ($3 delar)...'],
     [/^AI writing questions — part (\d+)\/(\d+) done\.\.\.$/,'AI:n skriver frågor, del $1/$2 klar...'],
-    [/^(.+) — building a basic quiz instead\.\.\.$/,'$1. Bygger ett enklare quiz i stället...'],
-    [/^⚠️ (.+) — questions were built by the simple generator\.$/,'⚠️ $1. Frågorna byggdes av den enkla generatorn.'],
+    [/^(.+) — building a basic quiz instead\.\.\.$/,(m,a)=>(SV[a]||a)+'. Bygger ett enklare quiz i stället...'],
+    [/^⚠️ (.+) — questions were built by the simple generator\.$/,(m,a)=>'⚠️ '+(SV[a]||a)+'. Frågorna byggdes av den enkla generatorn.'],
     // Textnoden jämförs med blanksteg hopslagna till ett — därför ett mellanslag kring punkten.
     [/^Rank: (.+?) · NEW BEST \(was ([\d\s,.]+)\)$/,(m,a,b)=>'Nivå: '+rang(a)+'  ·  NYTT REKORD (förut '+b+')'],
     [/^Rank: (.+?) · Best ([\d\s,.]+)$/,(m,a,b)=>'Nivå: '+rang(a)+'  ·  Bäst '+b],
@@ -9978,6 +10641,13 @@ refreshWorldSelector();
   function oversatt(t){
     if(Object.prototype.hasOwnProperty.call(SV,t))return SV[t];
     for(const [re,ut] of MONSTER){if(re.test(t)){let r=t.replace(re,ut);const m=/^🎮 SPELA DEMOT — (.+)$/.exec(r);if(m&&VARLD_VERSAL[m[1]])r='🎮 SPELA DEMOT — '+VARLD_VERSAL[m[1]];return r}}
+    // Sammansatta besked («⚠️ Mening ett. Mening två.»): varje mening för sig. Alla meningar måste finnas, annars lämnas texten orörd.
+    const b=/^((?:⚠️|⚠|❌|✅)\s*)?([\s\S]+)$/u.exec(t);
+    if(b){
+      const har=(k)=>Object.prototype.hasOwnProperty.call(SV,k);
+      const delar=b[2].replace(/([.!?])\s+(?=\p{Lu})/gu,'$1\u0001').split('\u0001').map((d)=>d.trim()).filter(Boolean);
+      if(delar.length&&(delar.length>1||b[1])&&delar.every(har))return (b[1]||'')+delar.map((d)=>SV[d]).join(' ');
+    }
     return null;
   }
   function nod(n){
@@ -10047,5 +10717,221 @@ refreshWorldSelector();
 })();
 </script>
 <pre id="qr-selftest" hidden></pre>
+<script>
+// ===== MENYMUSIK (2026-11-28): valt temas låt på introt och menyerna, utan filer och utan kostnad. =====
+(function(){
+  var P=new URLSearchParams(location.search);
+  if(['demo','selftest','bench','figurprov'].some(function(k){return P.has(k)}))return;
+  var m=null,startad=false;
+  function iSpel(){var g=document.getElementById('game-screen');return !!(g&&g.classList.contains('active'))}
+  function stoppa(){
+    if(!m)return;var gammal=m;m=null;
+    try{var nu=gammal.audioCtx.currentTime,v=gammal._seq.music.gain;v.cancelScheduledValues(nu);v.setTargetAtTime(0,nu,.06);setTimeout(function(){try{gammal._seq.music.disconnect();gammal.comp.disconnect()}catch(e){}},500)}catch(e){}
+  }
+  function skapa(ctx,varld){
+    var P2=JungleEngine.prototype,S=P2._song(varld);
+    var comp=ctx.createDynamicsCompressor();comp.connect(ctx.destination);
+    var ut=comp;if(S.lowpass){ut=ctx.createBiquadFilter();ut.type='lowpass';ut.frequency.value=S.lowpass;ut.connect(comp)}
+    var music=ctx.createGain();music.gain.value=0;music.connect(ut);
+    var delay=ctx.createDelay(1.5),fb=ctx.createGain(),vat=ctx.createGain();delay.delayTime.value=S.delayTime;fb.gain.value=S.delayFb;vat.gain.value=S.delayWet;
+    delay.connect(fb);fb.connect(delay);delay.connect(vat);vat.connect(music);
+    var lead=ctx.createGain();lead.connect(music);lead.connect(delay);
+    // Långt avstånd till jagaren = lugnaste arrangemanget.
+    return {varld:varld,audioCtx:ctx,comp:comp,boulderDist:999,minBoulder:0,speedBoost:false,_playStep:P2._playStep,
+      _seq:{S:S,step:0,bar:0,next:ctx.currentTime+.08,stepDur:60/S.bpm/4,music:music,leadBus:lead}};
+  }
+  function tick(){
+    try{
+      if(!startad)return;
+      var ctx=window._sharedAudioCtx;if(!ctx)return;
+      var vol=.22*QRLjud.musik();
+      if(iSpel()||document.hidden||!vol){stoppa();return}
+      if(ctx.state==='suspended'){ctx.resume().catch(function(){});return}
+      if(m&&m.varld!==selectedWorld)stoppa();
+      if(!m)m=skapa(ctx,selectedWorld);
+      m._seq.music.gain.setTargetAtTime(vol,ctx.currentTime,.15);
+      var q=m._seq;if(q.next<ctx.currentTime-.3)q.next=ctx.currentTime+.05;
+      while(q.next<ctx.currentTime+.25){m._playStep(q.step,q.next,q.stepDur);q.next+=q.stepDur;q.step++;if(q.step>=64){q.step=0;q.bar++}}
+    }catch(e){startad=false;console.warn('Menymusik:',e&&e.message||e)}
+  }
+  window.QRMeny={start:function(){if(window.QR_UTAN_MENYMUSIK)return;startad=true;tick()},stoppa:function(){startad=false;stoppa()},spelar:function(){return m?m.varld:''}};
+  setInterval(tick,80);
+  document.addEventListener('visibilitychange',tick);
+})();
+</script>
+
+<!-- ===== QUIZ RUSH NAV 2026-11-30: enklare navigering. Flyttar inga funktioner, visar dem i flikar. ===== -->
+<script>
+(function(){
+  var S=document.querySelector('#upload-screen .upload-scroll');if(!S||document.getElementById('qn-flikar'))return;
+  var q=function(s){return S.querySelector(s)};
+  var barn=function(el){while(el&&el.parentNode!==S)el=el.parentNode;return el};
+  var kort=function(id){return barn(document.getElementById(id))};
+  function flik(el,namn){if(el)el.setAttribute('data-flik',namn)}
+  function las(k,std){try{return localStorage.getItem(k)||std}catch(e){return std}}
+  function spara(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function el(tag,id,html,klass){var e=document.createElement(tag);if(id)e.id=id;if(klass)e.className=klass;if(html)e.innerHTML=html;return e}
+  function rad(id,knappar,etikett){var r=el('div',id,'','qn-rad');r.setAttribute('role','tablist');r.setAttribute('aria-label',etikett);
+    knappar.forEach(function(k){var b=el('button','',k[1]);b.type='button';b.setAttribute('role','tab');b.setAttribute('data-v',k[0]);r.appendChild(b)});return r}
+
+  var flikar=rad('qn-flikar',[['skapa','<span>✨</span> <span>Create</span>'],['spela','<span>⚡</span> <span>Play now</span>'],['inst','<span>⚙️</span> <span>Settings</span>']],'Start');
+  var kallor=rad('qn-kallor',[['fil','<span>📤</span> <span>File</span>'],['lank','<span>🔗</span> <span>Link</span>'],['text','<span>📝</span> <span>Text</span>']],'Source');
+  var kFil=kort('drop-zone'),kLank=kort('url-input'),kText=kort('text-input');
+  S.insertBefore(flikar,S.firstChild);
+  S.insertBefore(kallor,kFil);
+  flik(kallor,'skapa');
+  [[kFil,'fil'],[kLank,'lank'],[kText,'text']].forEach(function(p){flik(p[0],'skapa');p[0].setAttribute('data-kalla-kort',p[1])});
+  flik(S.querySelector('.upload-hero'),'skapa');
+  flik(q('#qr-install'),'inst');
+  flik(q('#qr-hem'),'spela');
+  flik(q('.demo-divider'),'spela');flik(q('#demo-btn'),'spela');
+  flik(q('#qr-inst-kort'),'inst');
+
+  var anpassa=el('button','qn-anpassa','<span aria-hidden="true">🎛️</span><span><b>Customize</b><small id="qn-summa" class="qr-egen"></small></span><span class="qn-pil" aria-hidden="true">⌄</span>');
+  anpassa.type='button';flik(anpassa,'skapa');
+  var extra=[kort('diff-selector'),kort('amne-selector'),kort('qcount-selector'),kort('world-selector')];
+  S.insertBefore(anpassa,extra[0]);
+  extra.forEach(function(e,i){if(!e)return;e.setAttribute('data-extra','1');flik(e,i===3?'skapa spela':'skapa')});
+  S.setAttribute('data-anpassa','0');
+  var val=el('div','qn-val','<span>Will use:</span> <b id="qn-valtext" class="qr-egen"></b><button type="button" id="qn-rensa" hidden>✕ <span>Remove file</span></button>');
+  flik(val,'skapa');
+  var fel=q('#error-banner'),start=q('#start-btn'),laddar=q('#loading-msg');
+  S.insertBefore(val,fel);
+  flik(fel,'skapa');flik(start,'skapa');flik(laddar,'skapa');
+
+  function engelska(){return !/^sv/i.test(document.documentElement.lang||'')&&!/Skapa/.test(flikar.textContent)}
+  function vald(sel){var a=document.querySelector(sel);return a?(a.querySelector('.diff-name')||a).textContent.trim().replace(/\s+/g,' '):''}
+  function summa(){
+    var varld=vald('#world-selector .active');var v=document.querySelector('#world-selector .active .diff-name');if(v)varld=v.textContent.trim();
+    var t=[vald('#diff-selector .active'),vald('#amne-selector .active'),vald('#qcount-selector .active'),varld].filter(Boolean).join(' · ');
+    var m=document.getElementById('qn-summa');if(m.textContent!==t)m.textContent=t;
+  }
+  function kalla(){
+    var u=document.getElementById('url-input').value.trim(),t=document.getElementById('text-input').value.trim();
+    var harFil=typeof selectedFile!=='undefined'&&!!selectedFile,harLank=!!qrLank(u),harText=t.length>=30&&!qrLank(t,true);
+    // Samma ordning som startknappen använder: fil, länk, text.
+    var en=engelska();
+    var s=harFil?'📤 '+selectedFile.name:harLank?'🔗 '+u.replace(/^https?:\/\//i,'').slice(0,44):harText?'📝 '+t.length+(en?' characters of text':' tecken text'):(en?'nothing yet. Add a file, link or text.':'inget än. Lägg till fil, länk eller text.');
+    var m=document.getElementById('qn-valtext');if(m.textContent!==s)m.textContent=s;
+    document.getElementById('qn-rensa').hidden=!harFil;
+    document.getElementById('start-btn').classList.toggle('qn-redo',harFil||harLank||harText);
+    [harFil,harLank,harText].forEach(function(f,i){kallor.children[i].classList.toggle('fylld',f)});
+  }
+  function markera(r,v){[].forEach.call(r.children,function(b){var pa=b.getAttribute('data-v')===v;b.setAttribute('aria-selected',pa?'true':'false');b.tabIndex=pa?0:-1})}
+  function visaFlik(v,behall){S.setAttribute('data-aktiv',v);markera(flikar,v);if(v!=='skapa'){S.setAttribute('data-anpassa',v==='spela'?'1':'0');anpassa.setAttribute('aria-expanded','false')}else{S.setAttribute('data-anpassa',anpassa.getAttribute('aria-expanded')==='true'?'1':'0')}
+    if(!behall){spara('quizrush_flik',v);S.scrollTop=0}summa();kalla()}
+  function visaKalla(v){S.setAttribute('data-kalla',v);markera(kallor,v);spara('quizrush_kalla',v)}
+  function pilar(r,fn){r.addEventListener('click',function(e){var b=e.target.closest('button');if(b)fn(b.getAttribute('data-v'))});
+    r.addEventListener('keydown',function(e){if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;var l=[].slice.call(r.children),i=l.indexOf(document.activeElement);if(i<0)return;e.preventDefault();var n=l[(i+(e.key==='ArrowRight'?1:l.length-1))%l.length];n.focus();n.click()})}
+  pilar(flikar,visaFlik);pilar(kallor,visaKalla);
+  anpassa.setAttribute('aria-expanded','false');
+  anpassa.addEventListener('click',function(){var o=anpassa.getAttribute('aria-expanded')!=='true';anpassa.setAttribute('aria-expanded',o?'true':'false');S.setAttribute('data-anpassa',o?'1':'0')});
+  document.getElementById('qn-rensa').addEventListener('click',function(){selectedFile=null;document.getElementById('file-input').value='';document.getElementById('file-selected').classList.remove('show');kalla()});
+  S.addEventListener('click',function(){setTimeout(function(){summa();kalla()},0)});
+  S.addEventListener('input',kalla);S.addEventListener('change',function(){setTimeout(kalla,0)});S.addEventListener('drop',function(){setTimeout(kalla,0)});
+  // Språkbyte och inklistring ändrar texten utan klick i listan.
+  document.addEventListener('click',function(e){if(e.target.closest('#qr-sprak-topp,#qr-sprak-knapp'))setTimeout(function(){summa();kalla()},120)});
+  // Fel- och laddningsrutan ska synas även när man startar långt upp på sidan.
+  [fel,laddar].forEach(function(m){if(m)new MutationObserver(function(){if(m.style.display!=='none'&&m.offsetParent)m.scrollIntoView({block:'center'})}).observe(m,{attributes:true,attributeFilter:['style']})});
+
+  var harDelat=!!document.getElementById('url-input').value||!!document.getElementById('text-input').value;
+  var startKalla=document.getElementById('url-input').value?'lank':document.getElementById('text-input').value?'text':las('quizrush_kalla','fil');
+  visaKalla(startKalla);
+  visaFlik(harDelat?'skapa':las('quizrush_flik','skapa'),true);
+  window.QRNav={flik:visaFlik,kalla:visaKalla,uppdatera:function(){summa();kalla()}};
+  setTimeout(window.QRNav.uppdatera,400);
+
+  document.getElementById('new-btn').addEventListener('click',function(){visaFlik('skapa')});
+
+  // Flikraden längst ned: går att nå med tangentbord, och ett tryck på vald flik går till toppen.
+  document.querySelectorAll('.bottom-nav .nav-item').forEach(function(n){
+    n.setAttribute('role','button');n.tabIndex=0;if(n.classList.contains('active'))n.setAttribute('aria-current','page');
+    n.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();n.click()}});
+    n.addEventListener('click',function(){if(!n.classList.contains('active'))return;var r=n.closest('.screen').querySelector('[class$="-scroll"]');if(r)r.scrollTo({top:0,behavior:'smooth'})});
+  });
+
+  // Telefonens bakåtknapp: undersida → start, pågående spel → paus.
+  var forra=showScreen,bakar=false;
+  showScreen=function(namn){var ut=forra.apply(this,arguments);
+    if(!bakar){try{var nu=history.state&&history.state.qr;if(namn==='upload'){if(nu)history.replaceState(null,'')}else if(namn==='shop'||namn==='ranks'||namn==='hero'){history[nu?'replaceState':'pushState']({qr:namn},'')}}catch(e){}}
+    return ut};
+  window.showScreen=showScreen;
+  window.addEventListener('popstate',function(){
+    var aktiv=(document.querySelector('.screen.active')||{}).id;
+    if(aktiv==='game-screen'){var p=document.getElementById('qr-paus-knapp');if(p&&!document.getElementById('qr-paus'))p.click();try{history.pushState({qr:'spel'},'')}catch(e){}return}
+    if(aktiv!=='upload-screen'){bakar=true;try{showScreen('upload')}finally{bakar=false}}
+  });
+})();
+</script>
+<script>
+/*<qr-sida-ui>*/
+// ===== QUIZ RUSH INKLISTRING: gränssnittet (Ctrl+V var som helst, besked och ångra) =====
+(function(){
+  var ta=document.getElementById('text-input');if(!ta||typeof QRSida==='undefined'||document.getElementById('qr-stad'))return;
+  var STOR=600; // kortare inklistringar rörs inte
+  var original=null,stadad=null;
+  var ruta=document.createElement('div');ruta.id='qr-stad';ruta.className='qr-egen';ruta.hidden=true;ruta.setAttribute('role','status');
+  var text=document.createElement('span'),knapp=document.createElement('button');knapp.type='button';
+  ruta.appendChild(text);ruta.appendChild(knapp);ta.insertAdjacentElement('afterend',ruta);
+  function sv(){try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('quizrush_sprak')||navigator.language||'';return /^sv/i.test(l)}catch(e){return false}}
+  var visarOriginal=false;
+  function besked(bort){
+    var s=sv(),ord=(ta.value.match(/\S+/g)||[]).length;
+    text.textContent=visarOriginal?(s?'Visar hela inklistringen, '+ord+' ord.':'Showing everything you pasted, '+ord+' words.')
+      :(s?'Hela sidan inklistrad: '+ord+' ord studietext. '+bort+' rader meny och sidfot togs bort.':'Whole page pasted: '+ord+' words of study text. '+bort+' lines of menus and footer removed.');
+    knapp.textContent=visarOriginal?(s?'Städa igen':'Clean again'):(s?'Ångra städningen':'Undo cleanup');
+    ruta.hidden=false;
+  }
+  var bortSenast=0;
+  knapp.addEventListener('click',function(){visarOriginal=!visarOriginal;ta.value=visarOriginal?original:stadad;ta.dispatchEvent(new Event('input',{bubbles:true}));besked(bortSenast)});
+  /** Lägger en stor inklistring i textfältet, städad. Returnerar false om den är för liten för att röras. */
+  function ta_emot(ren,html){
+    if(!ren||ren.length<STOR||ren.split('\n').length<8)return false;
+    var r=QRSida.urUrklipp(ren.slice(0,600000),html);
+    if(r.text.length<200)return false;
+    var finns=ta.value.trim();
+    // En ny hel sida ersätter den förra: annars blandas två sidors frågor utan att det syns.
+    original=ren.slice(0,600000);stadad=r.text.slice(0,200000);bortSenast=r.bort;visarOriginal=false;
+    ta.value=stadad;
+    if(finns&&finns.length<STOR)ta.value=stadad=finns+'\n\n'+stadad;
+    ta.dispatchEvent(new Event('input',{bubbles:true}));
+    // Länk och fil går före text vid start; en nyss inklistrad sida ska vara det som används.
+    var u=document.getElementById('url-input');if(u)u.value='';
+    if(typeof selectedFile!=='undefined'&&selectedFile){selectedFile=null;var f=document.getElementById('file-input');if(f)f.value='';var v=document.getElementById('file-selected');if(v)v.classList.remove('show')}
+    if(window.QRNav){window.QRNav.flik('skapa');window.QRNav.kalla('text');window.QRNav.uppdatera()}
+    besked(r.bort);ta.scrollTop=0;
+    return true;
+  }
+  document.addEventListener('paste',function(e){
+    var start=document.getElementById('upload-screen');if(!start||!start.classList.contains('active'))return;
+    if(document.getElementById('qr-splash'))return;
+    var m=e.target,ifalt=m&&(m.tagName==='INPUT'||m.tagName==='TEXTAREA'||m.isContentEditable);
+    if(ifalt&&m!==ta&&m.id!=='url-input')return;
+    var d=e.clipboardData;if(!d)return;
+    var ren=d.getData('text/plain')||'';
+    if(ta_emot(ren,d.getData('text/html'))){e.preventDefault();return}
+    if(ifalt)return;
+    // Kort inklistring utanför fälten: en länk till länkfältet, annars text till textfältet.
+    var t=ren.trim();if(!t)return;
+    e.preventDefault();
+    if(qrLank(t,true)){var u=document.getElementById('url-input');u.value=t;u.dispatchEvent(new Event('input',{bubbles:true}));if(window.QRNav){window.QRNav.flik('skapa');window.QRNav.kalla('lank');window.QRNav.uppdatera()}}
+    else{ta.value=(ta.value?ta.value+'\n\n':'')+t;ta.dispatchEvent(new Event('input',{bubbles:true}));if(window.QRNav){window.QRNav.flik('skapa');window.QRNav.kalla('text');window.QRNav.uppdatera()}}
+  });
+  // «Klistra in från urklipp» (telefon): samma städning, med HTML-versionen när webbläsaren ger den.
+  document.addEventListener('click',function(e){
+    var k=e.target.closest&&e.target.closest('#qr-klistra');if(!k||!navigator.clipboard||!navigator.clipboard.read)return;
+    e.stopImmediatePropagation();e.preventDefault();
+    (async function(){
+      var ren='',html='';
+      try{var bitar=await navigator.clipboard.read();for(var b of bitar){if(b.types.indexOf('text/plain')>=0)ren=await(await b.getType('text/plain')).text();if(b.types.indexOf('text/html')>=0)html=await(await b.getType('text/html')).text()}}
+      catch(err){try{ren=await navigator.clipboard.readText()}catch(e2){showError(sv()?'Webbläsaren tillät inte att urklippet lästes. Håll fingret i textrutan och välj Klistra in.':'The browser did not allow reading the clipboard. Long-press the text box and choose Paste.');return}}
+      if(!ren.trim()){showError(sv()?'Urklippet är tomt.':'The clipboard is empty.');return}
+      if(!ta_emot(ren,html)){ta.value=(ta.value?ta.value+'\n\n':'')+ren.slice(0,200000);ta.dispatchEvent(new Event('input',{bubbles:true}))}
+    })();
+  },true);
+  window.QRInklistra=ta_emot;
+})();
+/*</qr-sida-ui>*/
+</script>
 </body>
 </html>

@@ -12,12 +12,17 @@
  * Höj CACHE när något av det som ligger i SKAL byts ut — gamla cachar städas
  * bort vid activate.
  */
-const CACHE = 'quizrush-v13'; // v13: snabbare AI-generering + 5 valbara teman 2026-12-25
+const CACHE = 'quizrush-v15'; // v15: säljsidor (om, integritet, villkor) 2026-12-26 (v14: Miljonärsläget)
 const SKAL = [
   './',
   './index.html',
   './js-gltfloader.js',
   './egna-ikoner.js',
+  './miljonar.js',
+  './om.html',
+  './integritet.html',
+  './villkor.html',
+  './info.css',
   './proffs.css',
   './ikon.svg',
   './manifest.webmanifest',

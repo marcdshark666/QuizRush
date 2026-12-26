@@ -118,6 +118,121 @@
     ul: ['bob', p('M12 29h8V16h6L16 3 6 16h6z', '#58c4ff')]
   };
 
+  /* ===== PROFFS 2026-12-25: egen linjeikonuppsättning (Marc: "inte se vibe-kodad ut", inga telefonemojis).
+   * Samma 89 namn som figurerna ovan, ritade i en och samma stil: 24x24, streck 1.8, runda ändar,
+   * ärver textfärgen (currentColor). Används i hela gränssnittet; de färgade figurerna ovan används
+   * bara inne i spelet (#game-screen) där de hör hemma. ?design=gammal ger figurerna överallt igen. */
+  var PROFFS = !/[?&]design=gammal\b/.test(location.search);
+  function lp(d, x) { return '<path d="' + d + '"' + (x || '') + '/>'; }
+  function lc(cx, cy, r, x) { return '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '"' + (x || '') + '/>'; }
+  function lr(x, y, w, h, rx, e) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="' + rx + '"' + (e || '') + '/>'; }
+  var FYLL = ' fill="currentColor" stroke="none"';
+  function prick(cx, cy) { return lc(cx, cy, 1.1, FYLL); }
+  // Kugghjul räknas fram (8 kuggar) i stället för en handskriven bana.
+  var KUGG = (function () {
+    var n = 8, ro = 9.6, ri = 7.2, d = '', i, a, pt = function (r, v) { return (12 + r * Math.cos(v)).toFixed(2) + ' ' + (12 + r * Math.sin(v)).toFixed(2); };
+    for (i = 0; i < n; i++) {
+      a = i * 2 * Math.PI / n;
+      d += (i ? 'L' : 'M') + pt(ri, a - 0.36) + 'L' + pt(ro, a - 0.2) + 'L' + pt(ro, a + 0.2) + 'L' + pt(ri, a + 0.36);
+      d += 'A' + ri + ' ' + ri + ' 0 0 1 ' + pt(ri, a + 2 * Math.PI / n - 0.36);
+    }
+    return lp(d + 'z') + lc(12, 12, 3);
+  })();
+  var AXLAR = ' d="M3 21.5a9 7 0 0 1 18 0"';
+  var LIN = {
+    bolt: lp('M13 2.5 4.5 13.5h6.5l-1 8 8.5-11h-6.5z'),
+    coin: lc(12, 12, 9) + lp('M12 7.5v9M9.5 10h5M9.5 14h5'),
+    check: lc(12, 12, 9) + lp('M8 12.5l2.8 2.8L16 9.5'),
+    cross: lc(12, 12, 9) + lp('M9 9l6 6M15 9l-6 6'),
+    lock: lr(5, 11, 14, 10, 2.5) + lp('M8 11V8a4 4 0 0 1 8 0v3') + prick(12, 16),
+    key: lc(8, 12, 4) + lp('M12 12h9M18 12v3M21 12v2.5'),
+    warn: lp('M12 3.8 21.2 19.8H2.8z') + lp('M12 10v4.2') + prick(12, 17),
+    up: lp('M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15') + lp('M12 15V4M7.5 8.5 12 4l4.5 4.5'),
+    down: lp('M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15') + lp('M12 4v11M7.5 10.5 12 15l4.5-4.5'),
+    link: lp('M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1') + lp('M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1'),
+    target: lc(12, 12, 9) + lc(12, 12, 5.5) + lc(12, 12, 1.8, FYLL),
+    heart: lp('M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z'),
+    snow: lp('M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 6l2.5-1.5M9.5 19.5 12 18l2.5 1.5'),
+    compass: lc(12, 12, 9) + lp('M15.5 8.5l-2 5-5 2 2-5z'),
+    star: lp('M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z'),
+    trophy: lp('M7 4h10v5a5 5 0 0 1-10 0z') + lp('M7 6H4.5a2.5 2.5 0 0 0 2.6 3.5M17 6h2.5a2.5 2.5 0 0 1-2.6 3.5') + lp('M12 14v4M8 20.5h8'),
+    crown: lp('M4 17.5 3 7.5l5 4 4-6 4 6 5-4-1 10z') + lp('M5 20.5h14'),
+    party: lp('M4 20.5l4-11 7 7z') + lp('M13 6.5l1-2.5M18 10l2.5-1M16.5 3.5l.5-1M19.5 14.5l1.5.5M9 13.5l2 2'),
+    runner: lc(15, 4.5, 2) + lp('M14 8 11 13l3.5 2.5-1.5 5M11 13l-2 3.5H5.5M14 8l3.5 3.5 2.5-.5M13.5 8.5 9.5 9l-2 2.5'),
+    person: lc(12, 8, 4) + '<path' + AXLAR + '/>',
+    explorer: lc(12, 10.5, 3.5) + lp('M5 7.5h14M8 7.5c0-3 1.8-4.5 4-4.5s4 1.5 4 4.5') + '<path' + AXLAR + '/>',
+    karate: lc(12, 8.5, 3.5) + lp('M8.6 7.5h6.8M15.4 7.5l3 1.5M15.4 7.5l2.5-2') + '<path' + AXLAR + '/>' + lp('M9.5 15.5l2.5 3 2.5-3'),
+    hardhat: lc(12, 11, 3.5) + lp('M6 8.5h12M8 8.5a4 4 0 0 1 8 0') + '<path' + AXLAR + '/>',
+    diver: lc(12, 10, 5) + lr(8.5, 8, 7, 4, 2) + lp('M17.5 9V3.5h2') + lp('M5 21.5a7 5.5 0 0 1 14 0'),
+    gorilla: lp('M6 11a6 6 0 0 1 12 0v3a6 6 0 0 1-12 0z') + lp('M8.5 10h7M10.5 15.5h3') + prick(10, 12.3) + prick(14, 12.3),
+    creature: lp('M12 4c1.7 0 2.5 1.5 2.5 3v8c0 2-1 3-2.5 3s-2.5-1-2.5-3V7c0-1.5.8-3 2.5-3z') + lp('M12 18c0 2 1 3 3 3.5M9.5 8 6.5 6.5M14.5 8l3-1.5M9.5 14l-3 2M14.5 14l3 2'),
+    snake: lp('M4 19.5h7.5a3 3 0 0 0 0-6h-3a3 3 0 0 1 0-6H15') + lc(17, 7.5, 2) + lp('M19 7.5h2.5'),
+    dragon: lp('M3 19c2-7 6-12 13-14-1.5 2.5-2 4.5-1.5 6.5 2-1.5 4-2 6-1.5-2 1.5-3.5 3.5-4 6 1.5.3 2.5 1 3 2-4 1-10 1.5-16.5 1z'),
+    whale: lp('M3 12h12.5c1.5 0 2.5-1 3-2.5L20 6l1.5 3.5-1.5 1C20 16 16 19 11 19 6.5 19 3 16 3 12z') + prick(7, 14.5) + lp('M9 8.5c0-2 1-3 2-3M9 8.5c0-2-1-3-2-3'),
+    leaf: lp('M5 19C5 10 10 5 19 5c0 9-5 14-14 14z') + lp('M5 19 13 11'),
+    globe: lc(12, 12, 9) + lp('M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18'),
+    chart: lp('M4 20.5h16') + lp('M7 16.5v-4M12 16.5V8M17 16.5V4.5', ' stroke-width="2.4"'),
+    pad: lp('M7 8h10a4 4 0 0 1 4 4.5l-.6 3.5a2.5 2.5 0 0 1-4.3 1.2L14.5 16h-5l-1.6 1.2a2.5 2.5 0 0 1-4.3-1.2L3 12.5A4 4 0 0 1 7 8z') + lp('M8 10.5v3M6.5 12h3') + prick(15.5, 11) + prick(17.5, 13),
+    book: lp('M12 6.5c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5v14'),
+    page: lp('M6 3h8l4 4v14H6z') + lp('M14 3v4h4M9 12h6M9 16h6'),
+    pen: lp('M4 20l1-4L16 5l3 3L8 19z') + lp('M14 7l3 3'),
+    speaker: lp('M4 9.5h3.5L12 5.5v13l-4.5-4H4z') + lp('M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11'),
+    mute: lp('M4 9.5h3.5L12 5.5v13l-4.5-4H4z') + lp('M16 9.5l5 5M21 9.5l-5 5'),
+    note: lp('M9 18V5.5l11-2V16') + lc(6.5, 18, 2.5) + lc(17.5, 16, 2.5),
+    bell: lp('M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z') + lp('M10 20.5a2 2 0 0 0 4 0'),
+    skull: lp('M12 3a8 8 0 0 0-8 8c0 2.5 1 4 2.5 5v3.5h11V16c1.5-1 2.5-2.5 2.5-5a8 8 0 0 0-8-8z') + lc(9, 11, 1.6) + lc(15, 11, 1.6) + lp('M10.5 19.5v-2M13.5 19.5v-2'),
+    flask: lp('M9.5 3h5M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3') + lp('M7 15h10'),
+    atom: lc(12, 12, 1.4, FYLL) + '<ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/>',
+    gear: KUGG,
+    bulb: lp('M9 18h6M10 21h4') + lp('M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2v.1h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z'),
+    medic: lr(3.5, 3.5, 17, 17, 4) + lp('M12 8v8M8 12h8'),
+    cap: lp('M2.5 9.5 12 5l9.5 4.5L12 14z') + lp('M6.5 11.5V16c1.5 1.5 3.5 2 5.5 2s4-.5 5.5-2v-4.5M21.5 9.5V15'),
+    brain: lp('M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 3 3 3 0 0 0 3-3V7a3 3 0 0 0-3-3z') + lp('M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 3 3 3 0 0 1-3-3'),
+    disk: lp('M5 4.5A1.5 1.5 0 0 1 6.5 3H16l3.5 3.5v12a1.5 1.5 0 0 1-1.5 1.5H6.5A1.5 1.5 0 0 1 5 18.5z') + lp('M8.5 3v4.5h6V3M8.5 20v-5.5h7V20'),
+    ask: lc(12, 12, 9) + lp('M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6') + prick(12, 17),
+    refresh: lp('M20 11a8 8 0 0 0-14.5-4.5L4 8.5M4 4v4.5h4.5') + lp('M4 13a8 8 0 0 0 14.5 4.5L20 15.5M20 20v-4.5h-4.5'),
+    shuffle: lp('M3 7h3.5c5 0 6 10 11 10H21M3 17h3.5c2 0 3.3-1.5 4.3-3.3M13.2 10.3C14.2 8.5 15.5 7 17.5 7H21M18 4l3 3-3 3M18 14l3 3-3 3'),
+    wave: lp('M3 9.5c2 0 2-2 4.5-2s2.5 2 4.5 2 2-2 4.5-2S19 9.5 21 9.5M3 15.5c2 0 2-2 4.5-2s2.5 2 4.5 2 2-2 4.5-2 2.5 2 4.5 2'),
+    city: lp('M3 21h18M5 21V10h5v11M10 21V4h7v17M17 21v-9h3v9') + lp('M13 8h1M13 12h1M13 16h1M7 13.5h1M7 17h1'),
+    temple: lp('M3 9.5 12 4l9 5.5z') + lp('M5.5 9.5v8M9.8 9.5v8M14.2 9.5v8M18.5 9.5v8M3.5 20.5h17M4.5 17.5h15'),
+    sun: lc(12, 12, 4) + lp('M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4'),
+    flame: lp('M12 21c-3.9 0-6.5-2.6-6.5-6 0-3.5 2.5-5.5 3.5-8.5 1.5 1.5 2 3 2 4.5 1-1 1.5-2.5 1.5-4.5 3 2 6 5.5 6 9 0 3-2.6 5.5-6.5 5.5z'),
+    rocket: lp('M12 3c3 2 5 5.5 5 9.5l-2 3.5H9l-2-3.5C7 8.5 9 5 12 3z') + lc(12, 10, 1.8) + lp('M7.5 13 5 15.5V19l3.5-2.5M16.5 13l2.5 2.5V19l-3.5-2.5M10.5 19.5 12 22l1.5-2.5'),
+    gem: lp('M6.5 4h11L21 9l-9 11L3 9z') + lp('M3 9h18M9.5 4 8 9l4 11 4-11-1.5-5'),
+    sword: lp('M20 4h-4L7.5 12.5M20 4v4l-8.5 8.5M5.5 11.5l7 7M8 16l-4 4'),
+    trash: lp('M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13M10 11v6M14 11v6'),
+    search: lc(10.5, 10.5, 6.5) + lp('M15.5 15.5 20.5 20.5'),
+    scales: lp('M12 4v16M7 20h10M5 7h14') + lp('M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z') + lc(12, 4, 1),
+    bag: lp('M5 8h14l-1 12.5H6z') + lp('M9 10.5V7a3 3 0 0 1 6 0v3.5'),
+    scissors: lc(6, 6, 2.8) + lc(6, 18, 2.8) + lp('M8.3 7.7 20 18M8.3 16.3 20 6'),
+    laptop: lr(4.5, 5, 15, 10, 1.5) + lp('M2.5 19h19'),
+    phone: lr(6.5, 2.5, 11, 19, 2.5) + lp('M11 18.5h2'),
+    folder: lp('M3 7.5A1.5 1.5 0 0 1 4.5 6H9l2 2h8.5A1.5 1.5 0 0 1 21 9.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z'),
+    letters: lp('M3 18l4.5-12L12 18M4.7 14h5.6M14 18l3-8 3 8M15 15.5h4'),
+    rest: lc(12, 5, 2) + lp('M12 8v5M6.5 10.5 12 9l5.5 1.5M5 18c3-2.5 5-3 7-3s4 .5 7 3M7.5 20.5h9'),
+    ski: lc(15, 4, 1.8) + lp('M14 7l-3 4 3 2.5-2 4M14 7l3 2.5M11 11 8 10M3 18.5l17 3.5'),
+    boot: lp('M7 3.5h6V12l5.5 2.5c1 .5 1.5 1.3 1.5 2.3v2.7H5v-16z') + lp('M5 16.5h15'),
+    lifebuoy: lc(12, 12, 9) + lc(12, 12, 4) + lp('M5.6 5.6l3.6 3.6M18.4 5.6l-3.6 3.6M5.6 18.4l3.6-3.6M18.4 18.4l-3.6-3.6'),
+    plaster: lr(2, 8.5, 20, 7, 3.5, ' transform="rotate(-45 12 12)"') + lr(9.5, 9.5, 5, 5, 1, ' transform="rotate(-45 12 12)"'),
+    stone: lp('M8 21V8c0-3 1.8-5 4-5s4 2 4 5v13') + lp('M9.5 9.5h5M12 11v4l1.5.5M10.5 18h3'),
+    guitar: lp('M13.5 10.5c-2-1.5-5-1-6.5 1-1.5-.3-3 .5-3.5 2-1 3 2 7 5 6.5 1.5-.3 2.5-1.5 2.5-3 2-1.5 3-4.5 2.5-6.5z') + lp('M13.5 10.5 20 4M18.5 2.5l3 3') + lc(9.5, 14.5, 1.3),
+    knob: lp('M6 4v16M12 4v16M18 4v16') + lc(6, 14, 2.2, ' fill="var(--qri-bg,#12151c)"') + lc(12, 8, 2.2, ' fill="var(--qri-bg,#12151c)"') + lc(18, 16, 2.2, ' fill="var(--qri-bg,#12151c)"'),
+    sparkle: lp('M12 3l1.8 5.7 5.7 1.8-5.7 1.8L12 18l-1.8-5.7-5.7-1.8 5.7-1.8z') + lp('M19 3v3M17.5 4.5h3M5 17v3M3.5 18.5h3'),
+    hundred: lp('M4 8l2-1.5V17') + '<ellipse cx="11.5" cy="12" rx="2.5" ry="5"/><ellipse cx="18" cy="12" rx="2.5" ry="5"/>' + lp('M3.5 20.5h17'),
+    dot: lc(12, 12, 5, FYLL),
+    play: lp('M8 5.5v13l10.5-6.5z', ' fill="currentColor"'),
+    playL: lp('M16 5.5v13L5.5 12z', ' fill="currentColor"'),
+    pause: lp('M8.5 5v14M15.5 5v14', ' stroke-width="2.6"'),
+    timer: lc(12, 13.5, 7.5) + lp('M12 13.5V9.5M9.5 2.5h5M12 2.5V6M18.5 7l1.5-1.5'),
+    ruler: lp('M4 4v16h16z') + lp('M8 12v4h4zM4 8h2M4 12h2M4 16h2'),
+    back: lp('M19 12H5M11 6l-6 6 6 6'),
+    fwd: lp('M5 12h14M13 6l6 6-6 6'),
+    dl: lp('M12 4v15M6 13l6 6 6-6'),
+    ul: lp('M12 20V5M6 11l6-6 6 6')
+  };
+  // Inne i spelet behålls de färgade figurerna (HUD, förklaringsrutan); allt annat får linjeikoner.
+  var FARGZON = '#game-screen,.qri-farg';
+
   // Emoji (utan variationsväljare) -> [figur, ev. färg]
   var M = {
     '⚡': 'bolt', '🪙': 'coin', '✓': 'check', '✅': 'check', '✔': 'check',
@@ -161,6 +276,22 @@
 
   // Varaktighet per animation (s) – används för att synka fasen när en figur byggs om.
   var DUR = { spin: 2.4, spin2: 6, spinslow: 14, bob: 2.2, bobd: 2.2, beat: 1.3, flick: 1.1, wig: 3.2, tw: 2.6, pulse: 2, sway: 3, flip: 2.8, grow: 1.6, run: 0.7, glide: 2.4, nl: 1.8, nr: 1.8, bub: 1.6, none: 6, pop: 3 };
+
+  // Rörelse för linjeikonerna: samma karaktär som figurerna, men bara vid hovring/fokus (och ett plopp när något väljs).
+  var LINJE_CSS = (function () {
+    var KF = { spin: 'qrSpin 1.6s ease-in-out', spin2: 'qrSpin2 2.4s linear', spinslow: 'qrSpin2 4s linear', bob: 'qrBob 1s ease-in-out', bobd: 'qrBobD 1s ease-in-out',
+      nl: 'qrNL 1s ease-in-out', nr: 'qrNR 1s ease-in-out', glide: 'qrGlide 1.6s ease-in-out', beat: 'qrBeat 1s ease-in-out', flick: 'qrFlick .9s ease-in-out',
+      wig: 'qrWig 1.4s ease-in-out', tw: 'qrTw 1.4s ease-in-out', pulse: 'qrPulse 1.2s ease-in-out', sway: 'qrSway 1.6s ease-in-out', flip: 'qrFlip 1.6s ease-in-out',
+      pop: 'qrPulse 1.2s ease-in-out', run: 'qrBob .6s ease-in-out', grow: 'qrPulse 1.2s ease-in-out', bub: 'qrBob 1s ease-in-out', none: 'qrPulse 1.2s ease-in-out' };
+    var VALD = ':is(button,[role=button],[role=tab],.nav-item):is(.active,[aria-selected=true],[aria-pressed=true],[aria-current=page])';
+    var PEK = ':is(button,a,summary,label,[role=button],[role=tab],.nav-item,.upload-card,.rank-card,.costume-card,.world-card,.qr-marke)';
+    var ut = [VALD + ' .qri-l .qb{animation:qrPop .42s cubic-bezier(.3,1.6,.5,1) both}'];
+    Object.keys(KF).forEach(function (k) {
+      ut.push('@media (hover:hover){' + PEK + ':hover .qri-l .qb-' + k + '{animation:' + KF[k] + ' infinite}}');
+      ut.push(PEK + ':focus-visible .qri-l .qb-' + k + '{animation:' + KF[k] + ' infinite}');
+    });
+    return ut.join('');
+  })();
 
   var css = [
     '.qri{display:inline-block;width:1.15em;height:1.15em;margin:-.3em 0;vertical-align:middle;line-height:0;position:relative;pointer-events:none;flex:none;font-style:normal}',
@@ -220,6 +351,11 @@
     '.qri .qa-nal{animation:qrNal 2.4s ease-in-out var(--qd,0s) infinite}',
     '.qri .qa-vag{animation:qrVag 1s ease-in-out var(--qd,0s) infinite}',
     '.qri .qa-bubbla{animation:qrBub 1.6s ease-in var(--qd,0s) infinite}',
+    // Linjeikoner (PROFFS): stilla i vila; rör sig när man pekar på dem eller väljer dem.
+    '.qri-l .qb{transform-box:fill-box;transform-origin:center}',
+    '.qri-l.qri-coin,.qri-l.qri-star,.qri-l.qri-trophy,.qri-l.qri-crown,.qri-l.qri-warn{color:#f5b400}',
+    '.qri-l.qri-heart,.qri-l.qri-cross{color:#f05252}.qri-l.qri-check{color:#22c55e}.qri-l.qri-flame{color:#ff8a1f}',
+    LINJE_CSS,
     '@media (prefers-reduced-motion:reduce){.qri,.qri *{animation:none!important}}',
     // CSS-innehåll kan inte bytas med skript: blixten i #boost-badge::before ritas som bild.
     '#boost-badge::before{content:\'\'!important;display:inline-block;width:1.1em;height:1.1em;vertical-align:-.2em;background:url("data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 32 32\'><path d=\'M18 2 6 18h8l-2 12 14-17h-8l3-11z\' fill=\'%23ffd21f\' stroke=\'%2318261c\' stroke-width=\'2\' stroke-linejoin=\'round\'/></svg>") center/contain no-repeat}'
@@ -228,20 +364,23 @@
   var nr = 0;
   var mall = {}; // en färdig figur per namn, klonas vid behov (snabbare än att tolka SVG varje gång)
   function hash(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 9973; return h; }
-  function figur(tecken) {
+  function figur(tecken, linje) {
     var m = M[tecken];
     if (!m) return null;
     var namn = typeof m === 'string' ? m : m[0];
     var f = F[namn];
     if (!f) return null;
-    var nyckel = typeof m === 'string' ? m : m[0] + m[1];
+    var lin = linje && LIN[namn];
+    var nyckel = (lin ? 'L:' : '') + (typeof m === 'string' ? m : m[0] + m[1]);
     var span = mall[nyckel];
     if (!span) {
       span = document.createElement('q-ik'); // eget elementnamn: sidans CSS-regler som '.x span{...}' ska inte träffa figurerna
-      span.className = 'qri qri-' + namn;
+      span.className = 'qri qri-' + namn + (lin ? ' qri-l' : '');
       span.setAttribute('data-qri', '1');
       if (typeof m !== 'string') span.style.color = m[1];
-      span.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="qa qa-' + f[0] + '">' + f[1] + '</g></svg><q-it class="qri-t"></q-it>';
+      span.innerHTML = lin
+        ? '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g class="qb qb-' + f[0] + '">' + lin + '</g></svg><q-it class="qri-t"></q-it>'
+        : '<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="qa qa-' + f[0] + '">' + f[1] + '</g></svg><q-it class="qri-t"></q-it>';
       mall[nyckel] = span;
     }
     var ny = span.cloneNode(true);
@@ -275,11 +414,12 @@
     if (hoppa(foralder)) return;
     RE_TEST.lastIndex = 0;
     if (!RE_TEST.test(txt) && !RE_REST_TEST.test(txt)) return;
+    var linje = PROFFS && !foralder.closest(FARGZON);
     var frag = document.createDocumentFragment(), sist = 0, m;
     RE.lastIndex = 0;
     while ((m = RE.exec(txt))) {
       if (m.index > sist) frag.appendChild(document.createTextNode(txt.slice(sist, m.index).replace(RE_REST, '')));
-      var el = figur(m[1]);
+      var el = figur(m[1], linje);
       if (el) { frag.appendChild(el); nya.push(el); } else frag.appendChild(document.createTextNode(m[0]));
       sist = m.index + m[0].length;
     }
@@ -337,11 +477,30 @@
     if (nya.length) luft(nya);
   }
 
+  // PROFFS: flikradens etiketter står i versaler («SPELA»). Textnoden flyttas in i ett eget span så att
+  // proffs.css kan visa «Spela». Samma textnod flyttas (ingen ny), så språkmodulen översätter den som förut.
+  function etiketter() {
+    if (!PROFFS) return;
+    var lista = document.querySelectorAll('.bottom-nav .nav-item');
+    for (var i = 0; i < lista.length; i++) {
+      var barn = Array.prototype.slice.call(lista[i].childNodes);
+      for (var j = 0; j < barn.length; j++) {
+        var t = barn[j];
+        if (t.nodeType !== 3 || !t.nodeValue.trim()) continue;
+        var s = document.createElement('span');
+        s.className = 'qr-etikett';
+        lista[i].insertBefore(s, t);
+        s.appendChild(t);
+      }
+    }
+  }
+
   function start() {
     var st = document.createElement('style');
     st.id = 'qr-egna-ikoner';
     st.textContent = css;
     document.head.appendChild(st);
+    try { etiketter(); } catch (e) { console.warn('egna-ikoner: etiketterna kunde inte formas', e); } // bara utseende: får aldrig stoppa ikonerna
     var nya0 = [];
     gaIgenom(document.body, nya0);
     if (nya0.length) luft(nya0);
@@ -360,7 +519,7 @@
     }).observe(document.body, { childList: true, subtree: true, characterData: true });
     var tecken = {};
     Object.keys(M).forEach(function (k) { var m = M[k], n = typeof m === 'string' ? m : m[0]; if (!tecken[n]) tecken[n] = k; });
-    window.QREgnaIkoner = { antal: function () { return nr; }, figurer: Object.keys(F), tecken: tecken, tom: function () { return ko.size === 0; } };
+    window.QREgnaIkoner = { antal: function () { return nr; }, figurer: Object.keys(F), linjeikoner: Object.keys(LIN), proffs: PROFFS, tecken: tecken, tom: function () { return ko.size === 0; } };
   }
   if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
 })();

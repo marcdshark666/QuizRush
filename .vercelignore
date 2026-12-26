@@ -27,3 +27,12 @@ FABLE-GRANSKNING.md
 
 # Säkerhetskopior ska inte publiceras (2026-11-25)
 *.bak-*
+
+# Miljonärsläget: råfiler och byggskript publiceras inte, bara miljonar/d/*.json (2026-12-26)
+miljonar/raw
+miljonar/bygg.mjs
+miljonar/problem.txt
+miljonar/granska
+
+# Internt prisutkast publiceras inte (2026-12-26)
+PRISFORSLAG.md

@@ -951,6 +951,9 @@ button,input,select,textarea{font-family:'Be Vietnam Pro',sans-serif}
         <button class="diff-btn" data-qcount="50" onclick="setQCount(50)">
           <span class="diff-icon">🏆</span><span class="diff-name">50</span><span class="diff-hearts">Marathon</span>
         </button>
+        <button class="diff-btn" data-qcount="999" onclick="setQCount(999)" title="Covers the whole text, top to bottom">
+          <span class="diff-icon">📖</span><span class="diff-name">ALL</span><span class="diff-hearts">Whole text</span>
+        </button>
       </div>
     </div>
 
@@ -1852,6 +1855,7 @@ const QRSida=(function(){
 // ========================================================
 let selectedDifficulty='easy';
 let selectedQCount=10;
+const QR_ALLA=999;   // «Hela texten»: frågor över hela materialet, uppifrån och ned, inget hoppas över
 function setQCount(n){
   selectedQCount=n;
   document.querySelectorAll('#qcount-selector .diff-btn').forEach(b=>{b.classList.toggle('active',parseInt(b.dataset.qcount)===n)});
@@ -2789,7 +2793,47 @@ async function aiGenerate(seg,count,difficulty,lang,part,parts){
   if(!r.ok){const e=new Error(d.message||('AI '+r.status));e.code=d.error||r.status;throw e}
   return Array.isArray(d.questions)?d.questions:[];
 }
+// Hela texten (Marc 2026-12-26): delar materialet i följd utan att klippa bort något, ca 1 fråga per 600 tecken,
+// anropen körs fyra i taget och frågorna behålls i dokumentets ordning (första sidan → sista sidan).
+function splitHela(text){
+  const clean=text.replace(/\r/g,'').replace(/[ \t]+/g,' ').replace(/\n{3,}/g,'\n\n').trim();
+  const maxDelar=80,bit=Math.min(AI_CHUNK/4,Math.max(5000,Math.ceil(clean.length/maxDelar)));
+  const out=[];let i=0;
+  while(i<clean.length){
+    let end=Math.min(clean.length,i+bit);
+    if(end<clean.length){const nl=clean.lastIndexOf('\n',end);if(nl>i+bit*0.6)end=nl;else{const pt=clean.lastIndexOf('. ',end);if(pt>i+bit*0.6)end=pt+1}}
+    const seg=clean.slice(i,end).trim();if(seg.length>=80)out.push(seg);else if(out.length)out[out.length-1]+='\n'+seg;
+    i=end;
+  }
+  return out.length?out:[clean];
+}
+async function buildQuizHela(text,onProgress){
+  const difficulty=selectedDifficulty||'easy',lang=detectLanguage(text);
+  window._qrAmne=aktivtAmne(text);
+  const segs=splitHela(text),n=segs.length;
+  const per=segs.map(s=>Math.max(3,Math.min(30,Math.round(s.length/600))));
+  let done=0,luckor=0;
+  if(onProgress)onProgress(`AI reads the whole text — ${n} part${n>1?'s':''}, top to bottom...`);
+  const res=new Array(n).fill(null);let nasta=0;
+  const arbeta=async()=>{while(nasta<n){const i=nasta++;
+    for(let f=0;f<3&&!res[i];f++){
+      try{res[i]=await aiGenerate(segs[i],per[i],difficulty,lang,i+1,n)}
+      catch(e){if(['no_key','no_server','quota','rate','too_short','bad_request'].includes(String(e.code))){nasta=n;throw e}
+        await new Promise(r=>setTimeout(r,700*(f+1)))}
+    }
+    if(!res[i])luckor++;
+    done++;if(onProgress)onProgress(`AI writing questions — part ${done}/${n} done...`)}};
+  await Promise.all([arbeta(),arbeta(),arbeta(),arbeta()]);
+  const seen=new Set(),out=[];
+  const norm=s=>String(s).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  for(const l of res){if(!l)continue;for(const q of l){const k=norm(q.question);
+    if(!k||seen.has(k)||!qrFragaOk(q)||!QRSida.vardefull(q))continue;seen.add(k);out.push(q)}}
+  if(!out.length)throw new Error('AI returned nothing');
+  window._qrLuckor=luckor?{luckor,n}:null;
+  return out.map(q=>({question:q.question,options:q.options.map((o,i)=>'ABCD'[i]+') '+String(o).replace(/^[A-D]\)\s*/,'')),correct:q.correct,explanation:q.explanation||'',topic:q.topic||'',ai:true}));
+}
 async function buildQuiz(text,onProgress){
+  if(selectedQCount===QR_ALLA)return buildQuizHela(text,onProgress);
   const count=selectedQCount||10,difficulty=selectedDifficulty||'easy',lang=detectLanguage(text);
   window._qrAmne=aktivtAmne(text); // ämnet styr AI:ns frågeprofil
   const segs=splitForAI(text,count);
@@ -2923,7 +2967,8 @@ startBtn.addEventListener('click',async()=>{
       else if(qrLank(u)&&document.getElementById('url-status').textContent.startsWith('✅')){const U=new URL(qrLank(u));titel=decodeURIComponent((U.pathname.split('/').filter(Boolean).pop()||U.hostname)).replace(/[_-]+/g,' ')}
       else titel=text.replace(/\s+/g,' ').trim().split(' ').slice(0,7).join(' ');
     }catch(e){}
-    launchGame(q,{kalla:'ny',titel,enkel:!q[0]||!q[0].ai});
+    if(window._qrLuckor&&selectedQCount===QR_ALLA){const L=window._qrLuckor,sv=(document.documentElement.lang||navigator.language||'').toLowerCase().startsWith('sv');showError(sv?(L.luckor+' av '+L.n+' delar kunde inte läsas av AI:n just nu, så de saknas. Kör igen för att få med allt.'):(L.luckor+' of '+L.n+' parts could not be read by the AI just now and are missing. Run again to include everything.'))}
+    launchGame(q,{kalla:'ny',titel,enkel:!q[0]||!q[0].ai,ordning:selectedQCount===QR_ALLA&&!!q[0]&&!!q[0].ai});
   }catch(e){
     showError(e.message||'Something went wrong. Try different content.');
     loadingMsg.style.display='none';
@@ -9585,6 +9630,7 @@ refreshWorldSelector();
   function spelaBib(id){
     const post=bibLas().find((x)=>x.id===id);if(!post)return;
     lasUppLjud();
+    if(selectedQCount===QR_ALLA)return launchGame(post.fragor.filter(giltig),{kalla:'bib',id,ordning:!!post.fragor[0]&&!!post.fragor[0].ai});   // hela quizet i sparad ordning
     launchGame(valjFragor(post,(typeof selectedQCount==='number'&&selectedQCount)||10),{kalla:'bib',id});
   }
   function exportera(post){
@@ -9660,8 +9706,8 @@ refreshWorldSelector();
       const nu=(typeof selectedQCount==='number'&&selectedQCount)||10;
       const val=el('div','qr-bib-val');
       val.appendChild(el('span',null,T('Questions per run')));
-      for(const n of [10,25,50]){
-        const b=el('button',null,String(n));b.type='button';b.setAttribute('aria-pressed',String(n===nu));
+      for(const n of [10,25,50,QR_ALLA]){
+        const b=el('button',null,n===QR_ALLA?T('All'):String(n));b.type='button';b.setAttribute('aria-pressed',String(n===nu));
         b.addEventListener('click',()=>{setQCount(n);try{const v=LS.get('quizrush_val',{})||{};v.antal=n;LS.set('quizrush_val',v)}catch(e){}malaHem()});
         val.appendChild(b);
       }
@@ -9690,7 +9736,7 @@ refreshWorldSelector();
         rad.appendChild(txt);
         const spela=el('button','qr-bib-spela','▶');spela.type='button';
         spela.setAttribute('aria-label',T('Play')+': '+post.titel);
-        spela.title=n>antal?(T('Plays')+' '+antal+' — '+T('weakest and new questions first')):T('Play');
+        spela.title=antal===QR_ALLA?T('Plays all questions'):n>antal?(T('Plays')+' '+antal+' — '+T('weakest and new questions first')):T('Play');
         spela.addEventListener('click',()=>spelaBib(post.id));rad.appendChild(spela);
         const st=el('div','qr-bib-stapel');const fyll=el('i');fyll.style.width=m+'%';st.appendChild(fyll);
         st.title=T('Mastered')+' '+m+'%';st.setAttribute('role','img');st.setAttribute('aria-label',T('Mastered')+' '+m+'%');rad.appendChild(st);
@@ -10477,7 +10523,7 @@ refreshWorldSelector();
     const v=LS.get(VAL,{})||{};
     if(!P.get('demo')&&!P.get('aitest')&&!PROV){
       if(v.svar&&DIFFICULTY[v.svar])setDifficulty(v.svar);
-      if([10,25,50].includes(v.antal))setQCount(v.antal);
+      if([10,25,50,QR_ALLA].includes(v.antal))setQCount(v.antal);
       if(v.varld&&WORLDS[v.varld])setWorld(v.varld);
     }
     let studie=!!v.studie&&!P.get('demo')&&!PROV;
@@ -10540,7 +10586,7 @@ refreshWorldSelector();
     'Harder = fewer lives and tougher questions: recall → understanding → application → expert traps. The AI writes them from your material.':'Svårare = färre liv och tuffare frågor: fakta → förståelse → tillämpning → expertfällor. AI:n skriver dem ur ditt material.',
     'Beginner':'Nybörjare','Easy':'Lätt','Medium':'Medel','Hard':'Svår','Insane':'Galen',
     'QUIZ':'QUIZ','QUESTIONS':'FRÅGOR','How many questions to generate?':'Hur många frågor ska skapas?',
-    'Quick':'Snabb','Standard':'Standard','Marathon':'Maraton',
+    'Quick':'Snabb','Standard':'Standard','Marathon':'Maraton','ALL':'ALLA','Whole text':'Hela texten','All':'Alla','Plays all questions':'Spelar alla frågor',
     'Doctor':'Läkare','Engineer':'Ingenjör','Physicist':'Fysiker','Economist':'Ekonom',
     'Junior doctor on call. White coat, scrubs and a stethoscope.':'AT-läkare på jour. Vit rock, blåställ och stetoskop.',
     'Site engineer. Hard hat, hi-vis vest and a plan for everything.':'Platsingenjör. Skyddshjälm, varselväst och en plan för allt.',

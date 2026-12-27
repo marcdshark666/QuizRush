@@ -36,3 +36,9 @@ miljonar/granska
 
 # Internt prisutkast publiceras inte (2026-12-26)
 PRISFORSLAG.md
+
+# Världen: byggskript, cache och loggar publiceras inte (bara varld/d)
+varld/cache
+varld/bygg.mjs
+varld/*.log
+varld/stickprov.txt

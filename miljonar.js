@@ -53,13 +53,16 @@
     var forsok = function (i, omstart) {
       if (i >= ordning.length) {
         if (omstart) return Promise.reject(new Error('inga frågor på nivå ' + n));
-        sedda[n] = []; seddaSpara(sedda); set = {};     // allt sett: börja om på nivån
+        sedda[n] = (sedda[n] || []).slice(-60); seddaSpara(sedda); set = {}; (sedda[n]).forEach(function (h) { set[h] = 1; });     // allt sett: börja om, men de 60 senaste kommer inte direkt igen
         return forsok(0, true);
       }
       return hamta(BAS + 'L' + pad(n) + '-' + ordning[i] + '.json').then(function (lista) {
         var kandidater = lista.filter(function (q) { var h = hash(q[0]); return !set[h] && !utom[h]; });
         if (!kandidater.length) return forsok(i + 1, omstart);
-        return kandidater[slump(kandidater.length)];
+        var val = kandidater[slump(kandidater.length)];
+        var s2 = seddaLas(), l2 = s2[n] || (s2[n] = []), h2 = hash(val[0]);
+        if (l2.indexOf(h2) < 0) { l2.push(h2); seddaSpara(s2); }     // sedd redan när den dras: även avbrutna rundor räknas, ingen repris förrän nivån är genomgången
+        return val;
       });
     };
     return forsok(0, false);

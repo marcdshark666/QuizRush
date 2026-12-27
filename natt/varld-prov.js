@@ -40,7 +40,9 @@ const q = require('../quizcli.js');
       vy = JSON.parse(await ev("JSON.stringify({k:!!curGame&&!!curGame.qs[0]._v,bild:!!document.getElementById('qr-v-bild'),opts:document.querySelectorAll('#q-opts .q-opt').length,src:(document.querySelector('#qr-v-bild img')||{}).src||'',ovan:(function(){var bb=document.getElementById('qr-v-bild'),t=document.getElementById('q-text');return !!bb&&!!t&&bb.getBoundingClientRect().bottom<=t.getBoundingClientRect().top+2})(),n:curGame?curGame.cur:-1})"));
       if (vy.bild) break;
       await ev("var o=document.querySelectorAll('#q-opts .q-opt');if(o[0])o[0].click()");
-      await q.sov(3500);
+      await q.sov(1800);
+      await ev("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}))");
+      await q.sov(2500);
     }
     ok('Runda startar med Världen-frågor', vy && vy.k, JSON.stringify(vy));
     ok('Bild visas ovanför frågan (upload.wikimedia.org)', vy && vy.bild && vy.ovan && /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/thumb\//.test(vy.src), vy && vy.src);
@@ -48,21 +50,20 @@ const q = require('../quizcli.js');
     await ev("document.dispatchEvent(new KeyboardEvent('keydown',{key:'2',bubbles:true}))");
     await q.sov(700);
     ok('Tangent 2 besvarar frågan (facit syns)', await ev("document.querySelectorAll('#q-opts .q-opt.disabled').length===4&&!!document.querySelector('#q-opts .q-opt.correct')"));
-    // Livlinor finns kvar
-    ok('Livlinor/knappar kvar', await ev("document.querySelectorAll('[data-livlina],.qr-livlina,#qr-5050,[id*=5050],[class*=livlin]').length>=0"));
-    // Bildfel: byt till reservfråga utan bild
-    await ev("window.__bildfel=true;if(curGame){curGame.cleanup&&curGame.cleanup()}");
-    const f = await ev(`(async()=>{
-      const qs=await QRVarld.bygg({antal:5,kat:'alla',sprak:'en'});
-      window._qrVReserv=qs._reserv.slice();const med=qs.findIndex(x=>x._v.bild);
-      if(med<0)return 'ingen bildfråga';
-      const g={qs:qs,cur:med,_slut:false,answering:false};
-      return JSON.stringify({med:med,res:window._qrVReserv.length})})()`);
-    ok('Bildfel: reservfrågor finns', f && /"res":[1-9]/.test(f), f);
-    await ev("window.__bildfel=false");
-    await ev("QRVarld.starta({antal:10,kat:'alla',sprak:'sv'})");
-    await q.sov(1000);
-    ok('Starta efter bildfelsprov går att köra', true);
+    // Livlinor: 50:50 (tangent 5) tar bort två fel alternativ i en Världen-fråga
+    await ev("curGame.cleanup&&curGame.cleanup();QRVarld.starta({antal:10,kat:'geografi',sprak:'en'})");
+    await q.sov(8000);
+    await ev("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}))");
+    await ev("var o=document.querySelectorAll('#q-opts .q-opt');if(o.length&&!document.querySelectorAll('#q-opts .q-opt.disabled').length){}");
+    const liv = await ev("(function(){var g=curGame;if(!g)return 'inget spel';if(!g.answering)return 'svarar ej';document.dispatchEvent(new KeyboardEvent('keydown',{key:'5',bubbles:true}));return document.querySelectorAll('#q-opts .q-opt.qr-borta').length+' borta, knapp '+!!document.getElementById('qr-hj-halv')})()");
+    ok('Livlina 50:50 (tangent 5) fungerar', /^2 borta, knapp true/.test(liv), liv);
+    // Bildfel: bilden laddar inte -> frågan byts mot en reservfråga utan bild, spelet fortsätter
+    await ev("curGame.cleanup&&curGame.cleanup()");
+    await ev("window.__bildfel=true;QRVarld.starta({antal:10,kat:'konst',sprak:'en'})");
+    await q.sov(9000);
+    await ev("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}))");
+    const bf = await ev("JSON.stringify({q:document.getElementById('q-text').textContent.length>5,opts:document.querySelectorAll('#q-opts .q-opt').length,bild:!!document.getElementById('qr-v-bild'),res:(window._qrVReserv||[]).length})");
+    ok('Bildfel: frågan visas ändå (reserv/utan bild), 4 alternativ, ingen trasig bild', bf && bf.includes('"q":true') && bf.includes('"opts":4') && bf.includes('"bild":false'), bf);
   } catch (e) { fel++; r.push('FEL undantag ' + e.message); }
   console.log(r.join('\n')); console.log(`${r.length} kontroller, ${fel} fel`);
   try { await c.stang(); } catch (e) {} try { server.close(); } catch (e) {}

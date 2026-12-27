@@ -21,7 +21,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="js-gltfloader.js"></script><!-- three r128 GLTFLoader (local copy) -->
-  <script src="miljonar.js"></script><!-- Miljonärsläget: stor frågebank i miljonärsstil (2026-12-26) -->
+  <script src="miljonar.js"></script><script src="varld.js"></script><!-- Världen: Trivial Pursuit-aktigt läge med bildfrågor ur Wikidata/Commons (2026-12-27) -->
+  <!-- Miljonärsläget: stor frågebank i miljonärsstil (2026-12-26) -->
   <script src="egna-ikoner.js" defer></script><!-- egna animerade ikoner i stallet for telefonens emojis -->
   <!-- pdf.js is only needed when a PDF is uploaded — defer it off the critical path -->
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
@@ -1057,6 +1058,7 @@ button,input,select,textarea{font-family:'Be Vietnam Pro',sans-serif}
           The dragon, the hospital and its runaway bed are made in code for this game.
           Full list: <a href="models/CREDITS.md" target="_blank" rel="noopener">models/CREDITS.md</a>.
           Music and sound effects are synthesized live in your browser.</p>
+          <p class="qr-egen">World mode: questions are generated from <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0) and Wikipedia. Pictures are shown straight from <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> and are free-licensed (CC BY, CC BY-SA, public domain and similar); the author and licence of each file are on its Commons page. Photo: Wikimedia Commons.</p>
         </details>
         <p class="qr-kred" style="margin:8px 0 0"><a href="om.html" target="_blank" rel="noopener">About</a> · <a href="integritet.html" target="_blank" rel="noopener">Privacy</a> · <a href="villkor.html" target="_blank" rel="noopener">Terms</a></p>
       </div>
@@ -10302,6 +10304,7 @@ refreshWorldSelector();
       rad.appendChild(b);
     }
     try{if(window.QRMiljonar)window.QRMiljonar.knappar(rad,sv)}catch(e){varna('miljonar',e)}   // Miljonärsstegen + slumpad övning
+    try{if(window.QRVarld)window.QRVarld.knappar(rad,sv)}catch(e){varna('varld',e)}   // Världen: bildfrågor från hela världen
     kort.appendChild(rad);rot.appendChild(kort);
   }
 
@@ -10496,7 +10499,7 @@ refreshWorldSelector();
   // Frågan och alternativen läses upp med webbläsarens egen röst, på frågans språk.
   // Av som standard; slås på i inställningarna. Tystnar när man svarar, pausar eller stänger av ljudet.
   const kanTala=('speechSynthesis' in window)&&typeof SpeechSynthesisUtterance!=='undefined';
-  const LANGKOD={sv:'sv-SE',en:'en-US',fr:'fr-FR',es:'es-ES',de:'de-DE',no:'nb-NO',da:'da-DK',fi:'fi-FI',it:'it-IT',nl:'nl-NL',pt:'pt-PT'};
+  const LANGKOD={sv:'sv-SE',en:'en-US',fr:'fr-FR',es:'es-ES',de:'de-DE',no:'nb-NO',da:'da-DK',fi:'fi-FI',it:'it-IT',nl:'nl-NL',pt:'pt-PT',pl:'pl-PL',ja:'ja-JP',zh:'zh-CN',ar:'ar-SA',hi:'hi-IN'};
   const tysta=()=>{try{if(kanTala)speechSynthesis.cancel()}catch(e){}};
   function tala(text,lang,tvinga){
     if(!kanTala)return;
@@ -10514,7 +10517,7 @@ refreshWorldSelector();
       speechSynthesis.speak(u);
     }catch(e){}
   }
-  const sprakFor=(q,alla)=>{try{return detectLanguage(q.question+' '+q.options.join(' '))||(alla?detectLanguage(alla.slice(0,40).map((x)=>x.question+' '+(x.options||[]).join(' ')).join(' ')):'')||(/^sv/i.test(document.documentElement.lang||'')?'sv':'en')}catch(e){return 'en'}};
+  const sprakFor=(q,alla)=>{try{if(q&&q._sprak)return q._sprak;return detectLanguage(q.question+' '+q.options.join(' '))||(alla?detectLanguage(alla.slice(0,40).map((x)=>x.question+' '+(x.options||[]).join(' ')).join(' ')):'')||(/^sv/i.test(document.documentElement.lang||'')?'sv':'en')}catch(e){return 'en'}};
   // Gemensam högtalarknapp: läser upp texten som funktionen ger, alltid (oberoende av den automatiska inställningen). Andra trycket tystar.
   window.QRLasKnapp=function(hamtaText,hamtaSprak){
     const b=document.createElement('button');b.type='button';b.className='qr-hogt';b.textContent='🔈';
@@ -10968,7 +10971,7 @@ refreshWorldSelector();
         .then((t)=>{clearTimeout(tid);pend.delete(k);return t});
       pend.set(k,p);return p;
     }
-    const svensk=(q)=>{try{return detectLanguage(q.question+' '+(q.options||[]).join(' '))==='sv'}catch(e){return false}};
+    const svensk=(q)=>{if(q&&q._ingenTrans)return true;try{return detectLanguage(q.question+' '+(q.options||[]).join(' '))==='sv'}catch(e){return false}};
     const auto=()=>{const v=lasLS(VY,{})||{};if(typeof v.tr==='boolean')return v.tr;try{return window.QRSprak?window.QRSprak.nu()==='sv':/^sv/i.test(navigator.language||'')}catch(e){return false}};
     window.QRTrans={hamta,auto,nyckel,cacheLas};
 

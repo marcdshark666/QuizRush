@@ -10,3 +10,6 @@
 !.env.example
 !.env.sample
 !.env.template
+varld/cache/
+varld/*.log
+varld/stickprov.txt

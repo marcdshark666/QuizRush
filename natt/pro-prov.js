@@ -75,7 +75,7 @@ const q = require('../quizcli.js');
     ok('Sviten bryts av en överhoppad dag', await ev("(()=>{const t=new Date();t.setDate(t.getDate()-2);const k=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');const d={d:{}};d.d[k]=[5,5];return QRPro.svitNu(d)===0})()"));
     // --- omgång 2: färdiga quiz, kort, dålig fråga, veckan, delning
     ok('Färdiga quiz: alla frågor giltiga på båda språken', (await ev("(()=>{let fel=[];for(const d of QRPro.FARDIGA)for(const s of ['sv','en']){const l=d.fragor[s];if(!l||l.length<8)fel.push(d.id+s+' få');for(const q of l){if(q.options.length!==4||new Set(q.options).size!==4||q.correct!==0||!q.explanation||!q.topic)fel.push(d.id+s+': '+q.question)}if(d.fragor.sv.length!==d.fragor.en.length)fel.push(d.id+' olika antal')}return fel.join(' | ')||true})()")) === true);
-    ok('Snabbspel ritas på hemskärmen', await ev("document.querySelectorAll('.qr-fardiga-rad button:not([data-miljonar])').length===QRPro.FARDIGA.length"));
+    ok('Snabbspel ritas på hemskärmen', await ev("document.querySelectorAll('.qr-fardiga-rad button:not([data-miljonar]):not([data-varld])').length===QRPro.FARDIGA.length"));
     ok('Veckodiagrammet ritas', await ev("document.querySelectorAll('.qr-vecka .kol').length===7"));
     await ev("QRPro.visaKort(QRPro.bibLas().find(x=>x.fragor.length===3).id)"); await q.sov(200);
     ok('Kortvyn öppnas med tre kort', await ev("document.querySelectorAll('#qr-lasa .qr-lk').length===3"));

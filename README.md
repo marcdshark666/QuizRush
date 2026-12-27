@@ -72,3 +72,6 @@ Kör Chrome-proven ett i taget — datorn har ont om minne.
 `?lang=sv|en` väljer språk · `?noshuffle=1` blandar inte alternativen · `?demo=<värld>&dist=N` autostartar demot · `&selftest=1` självtest för quizcli ·
 `&bench=1` fast kvalitet och ingen servicearbetare · `&debug=1` fiendens läge i titeln ·
 `&figurprov=1` kontrollerar figurernas geometri efter sammanslagning.
+
+## Världen (2026-12-27)
+Spelläge med bild- och textfrågor från hela världen (ca 11 000 frågor, 13 språk) ur Wikidata/Wikipedia/Commons. `node varld/bygg.mjs` bygger varld/d/ (offline, ingen AI, cache i varld/cache/ checkas inte in); klient: varld.js; prov: natt/varld-prov.js. Bilder hotlinkas från upload.wikimedia.org (fria Commons-licenser, "Foto: Wikimedia Commons").

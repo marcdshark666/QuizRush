@@ -1,0 +1,217 @@
+1|Vilken saga handlar om en flicka med röd huva som möter en varg?|Rödluvan|Snövit|Askungen|Törnrosa
+1|Hur många dvärgar bor hos Snövit?|Sju|Fem|Tre|Nio
+1|Vem blåser ner husen av halm och pinnar i sagan om de tre små grisarna?|Vargen|Björnen|Räven|Draken
+1|Hur många små grisar finns det i sagan?|Tre|Två|Fem|Sju
+1|Vem får en längre näsa när han ljuger?|Pinocchio|Peter Pan|Aladdin|Pelle Svanslös
+1|Vilken färg har Pippi Långstrumps hår?|Rött|Blont|Svart|Brunt
+1|Vilket djur är Dumbo?|Elefant|Hund|Gris|Häst
+1|Vilket djur är Pluto?|Hund|Katt|Mus|Anka
+1|Vilket djur är Musse Pigg?|Mus|Råtta|Hund|Anka
+1|Vilket djur är Kalle Anka?|Anka|Gås|Svan|Höna
+1|Vilket djur blir prinsen i sagan om Grodprinsen?|Groda|Padda|Fågel|Orm
+1|Vilket djur är Nalle Puh?|Björn|Hund|Kanin|Tiger
+1|Var bor Mumintrollet?|I Mumindalen|I Ankeborg|I Lönneberga|I Bullerbyn
+1|Vilket djur är Bamses vän Lille Skutt?|Hare|Mus|Fågel|Räv
+2|Vad heter Pettsons katt?|Findus|Mackan|Murre|Måns
+2|Vad heter Ronja Rövardotters pappa?|Mattis|Lovis|Birk|Borka
+2|Vem är Peter Pans fiende?|Kapten Krok|Kapten Haddock|Kapten Nemo|Kapten Ahab
+2|Vad heter pojken som kan flyga och aldrig blir vuxen?|Peter Pan|Pinocchio|Mowgli|Aladdin
+2|Vad heter Disneys prinsessa med långt gyllene hår som bor i ett torn?|Rapunzel|Belle|Jasmine|Ariel
+2|Vad heter Disneys lilla sjöjungfru?|Ariel|Belle|Jasmine|Mulan
+2|Vilket djur är Baloo i Djungelboken?|Björn|Panter|Orm|Tiger
+2|Vad heter pojken i Djungelboken?|Mowgli|Aladdin|Simba|Tarzan
+2|Vad heter hunden i Lady och Lufsen?|Lufsen|Pluto|Fido|Rex
+2|Vilken färg har Pippi Långstrumps strumpor?|Olika färger|Bara svarta|Bara vita|Bara röda
+2|Vilket djur är Bambi?|Hjort|Älg|Kanin|Räv
+2|Vilket djur är Nalle Puhs vän Nasse?|Gris|Hund|Åsna|Kanin
+3|Vilket djur är Sven i Frost?|Ren|Älg|Häst|Hund
+3|Vem är Woody i Toy Story?|Cowboy|Astronaut|Pirat|Soldat
+3|Vad heter rymdhjälten i Toy Story?|Buzz Lightyear|Woody|Rex|Slinky
+3|Vilken färg har Shrek?|Grön|Blå|Röd|Gul
+3|Vilken färg har Pikachu?|Gul|Röd|Blå|Grön
+3|Vad heter Svampbobs bästa vän sjöstjärnan?|Patrik|Sandy|Bläckis|Krabban
+3|Vilket djur är Stampe i Bambi?|Kanin|Hjort|Skunk|Uggla
+3|Vilket djur är Remy i filmen Råttatouille?|Råtta|Mus|Hamster|Marsvin
+3|Vilket djur är Garfield?|Katt|Hund|Kanin|Gris
+3|Vilket djur är Snobben, alltså Snoopy?|Hund|Katt|Fågel|Mus
+3|Vilken färg har fågeln Tweety?|Gul|Blå|Röd|Grön
+3|Vilken färg har Elmo i Sesam?|Röd|Blå|Grön|Gul
+3|Vilken färg har Cookie Monster?|Blå|Röd|Grön|Gul
+3|Vilket djur är Nemos pappa Marlin?|Clownfisk|Haj|Val|Delfin
+4|Vem skrev böckerna om Nalle Puh?|A.A. Milne|Astrid Lindgren|Roald Dahl|C.S. Lewis
+4|Vem skrev Charlie och chokladfabriken?|Roald Dahl|J.K. Rowling|Enid Blyton|A.A. Milne
+4|Vem skrev böckerna om Harry Potter?|J.K. Rowling|Roald Dahl|Astrid Lindgren|C.S. Lewis
+4|Vilket bolag skapade Musse Pigg?|Disney|Pixar|DreamWorks|Warner Bros
+4|Från vilket land kommer Lego?|Danmark|Sverige|Tyskland|USA
+4|Vilket företag tillverkar Barbiedockan?|Mattel|Hasbro|Lego|Fisher-Price
+4|Vilket märke har tre ränder som logotyp?|Adidas|Nike|Puma|Reebok
+4|Vilket märke har en swoosh som logotyp?|Nike|Adidas|Puma|Reebok
+4|Vilket snabbmatsställe har gula bågar som logotyp?|McDonalds|Burger King|KFC|Subway
+4|Vilka färger har Ikeas logotyp?|Blå och gul|Röd och vit|Grön och vit|Svart och gul
+4|Vilket snabbmatsställe är känt för hamburgaren Big Mac?|McDonalds|Burger King|Max|Subway
+4|Vilket märke har ett bitet äpple som logotyp?|Apple|Samsung|Nokia|Sony
+4|Vilken sorts frukt ger Snövit en häxa?|Äpple|Päron|Banan|Apelsin
+4|Vad heter Pippis hus?|Villa Villekulla|Villa Sjökulla|Hus Hoppsan|Pippis gård
+5|Vilket varumärke tillverkade Walkman?|Sony|Philips|Panasonic|Samsung
+5|Vilket varumärke tillverkar PlayStation?|Sony|Nintendo|Microsoft|Sega
+5|Vilket företag skapade figuren Super Mario?|Nintendo|Sega|Sony|Atari
+5|Vilket företag tillverkar spelkonsolen Xbox?|Microsoft|Sony|Nintendo|Sega
+5|Från vilket land kommer Nokia?|Finland|Sverige|Danmark|Norge
+5|Från vilket land kommer bilmärket Ferrari?|Italien|Frankrike|Tyskland|Spanien
+5|Från vilket land kommer bilmärket Toyota?|Japan|Kina|Sydkorea|Thailand
+5|Från vilket land kommer bilmärket Skoda?|Tjeckien|Polen|Ungern|Slovakien
+5|Från vilket land kommer Samsung?|Sydkorea|Japan|Kina|Taiwan
+5|Från vilket land kommer klädkedjan Zara?|Spanien|Italien|Frankrike|Portugal
+5|Från vilket land kommer Nutella?|Italien|Frankrike|Schweiz|Belgien
+5|Från vilket land kommer ölmärket Heineken?|Nederländerna|Belgien|Tyskland|Danmark
+5|Från vilket land kommer Nintendo?|Japan|USA|Kina|Sydkorea
+5|Vad heter kaninen med moroten i Looney Tunes?|Bugs Bunny|Roger Rabbit|Peter Kanin|Pelle Kanin
+5|Vem är kattens jagade mus i den tecknade serien med Tom?|Jerry|Mickey|Speedy|Stuart
+6|Vem skapade serien Lucky Luke?|Morris|Hergé|Uderzo|Franquin
+6|Vem tecknade Asterix tillsammans med Goscinny?|Albert Uderzo|Hergé|Morris|Peyo
+6|Vem skapade Smurfarna?|Peyo|Hergé|Franquin|Morris
+6|Vad heter Asterix store vän som bär menhirer?|Obelix|Idefix|Miraculix|Majestix
+6|Vad heter Asterix och Obelix lilla hund?|Idefix|Milou|Pluto|Snobben
+6|Vilket folk tillhör Asterix?|Galler|Romare|Greker|Vikingar
+6|Vem är Fantomens hustru?|Diana Palmer|Lois Lane|Jane|Wilma
+6|Vem är alter ego till Stålmannen?|Clark Kent|Bruce Wayne|Peter Parker|Tony Stark
+6|Vem är alter ego till Batman?|Bruce Wayne|Clark Kent|Peter Parker|Steve Rogers
+6|Vem är alter ego till Spindelmannen?|Peter Parker|Clark Kent|Bruce Wayne|Tony Stark
+6|Vem är alter ego till Iron Man?|Tony Stark|Steve Rogers|Bruce Banner|Peter Parker
+6|Vem är alter ego till Hulken?|Bruce Banner|Tony Stark|Steve Rogers|Clark Kent
+6|Vem är alter ego till Kapten Amerika?|Steve Rogers|Tony Stark|Bruce Banner|Peter Parker
+6|Vilken stad är Batmans fiktiva hemstad?|Gotham City|Metropolis|Smallville|Star City
+6|Vilket djur symboliserar DC-hjälten Batman?|Fladdermus|Uggla|Örn|Panter
+7|Vem skapade serien Hälge?|Dik Browne|Charles Schulz|Jim Davis|Bill Watterson
+7|Vem skapade serien Snobben, Peanuts?|Charles M. Schulz|Walt Disney|Jim Davis|Bill Watterson
+7|Vem skapade Garfield?|Jim Davis|Charles Schulz|Bill Watterson|Gary Larson
+7|Vem skapade serien Kalle och Hobbes?|Bill Watterson|Jim Davis|Gary Larson|Charles Schulz
+7|Vad kallas japanska serietidningar?|Manga|Anime|Haiku|Origami
+7|Vad kallas japanska tecknade filmer och tv-serier?|Anime|Manga|Kabuki|Sushi
+7|Vilken stad är Stålmannens fiktiva hemstad som vuxen?|Metropolis|Gotham City|Smallville|Central City
+7|Vad heter Mumintrollets pappa?|Muminpappan|Snusmumriken|Hemulen|Fillyjonken
+7|Vad heter Mumintrollets mamma?|Muminmamman|Mymlan|Snorkfröken|Too-ticki
+7|Vilken figur i Mumin älskar att vandra och spela munspel?|Snusmumriken|Hemulen|Fillyjonken|Lilla My
+7|Vem är Astrid Lindgrens figur som bor på Katthult?|Emil|Pippi|Ronja|Lotta
+7|Vad ger Karl-Alfred, alltså Popeye, extra styrka?|Spenat|Broccoli|Sallad|Ärtor
+7|Vilket djur är Bamses fiende Krösus Sork?|Sork|Räv|Ekorre|Mus
+8|Vilket år debuterade Musse Pigg i Steamboat Willie?|1928|1920|1937|1940
+8|I vilket år kom Disneys Snövit och de sju dvärgarna?|1937|1928|1942|1950
+8|Under vilket år hade den första Star Wars-filmen premiär?|1977|1972|1980|1983
+8|Vilket år kom första Toy Story?|1995|1991|1999|2001
+8|Vilken var den första helt datoranimerade långfilmen?|Toy Story|Shrek|Monsters Inc.|Hitta Nemo
+8|I vilket år utkom första boken om Pippi Långstrump?|1945|1935|1955|1960
+8|Under vilket år utkom första boken om Emil i Lönneberga?|1963|1950|1970|1945
+8|Vilket år utkom första delen av Sagan om ringen?|1954|1937|1969|1985
+8|I vilket år utkom Hobbiten?|1937|1954|1949|1925
+8|Under vilket år utkom Lejonet, häxan och garderoben?|1950|1938|1962|1971
+8|Vilket år utkom Alice i Underlandet?|1865|1851|1880|1902
+8|I vilket år utkom första boken om Nalle Puh?|1926|1912|1938|1945
+8|Under vilket år kom första delen av Nils Holgersson ut?|1906|1890|1920|1930
+8|Vilket år kom Askungen som Disneyfilm?|1950|1937|1959|1967
+8|I vilket år kom Disneys Lejonkungen?|1994|1989|1999|2003
+9|Under vilket år föddes Astrid Lindgren?|1907|1895|1920|1912
+9|Vilket år dog Astrid Lindgren?|2002|1995|2008|1998
+9|I vilket år föddes Selma Lagerlöf?|1858|1840|1870|1875
+9|Under vilket år föddes Tove Jansson?|1914|1905|1925|1930
+9|Vilket år föddes H.C. Andersen?|1805|1790|1820|1835
+9|I vilket år föddes Walt Disney?|1901|1890|1910|1920
+9|Under vilket år föddes Albert Einstein?|1879|1865|1890|1900
+9|Vilket år föddes Charles Darwin?|1809|1792|1820|1831
+9|I vilket år föddes Wolfgang Amadeus Mozart?|1756|1770|1685|1732
+9|Under vilket år föddes Ludwig van Beethoven?|1770|1756|1685|1800
+9|Vilket år föddes Leonardo da Vinci?|1452|1475|1400|1500
+9|I vilket år föddes Napoleon Bonaparte?|1769|1750|1789|1800
+9|Under vilket år föddes Alfred Nobel?|1833|1820|1850|1801
+9|Vilket år föddes Carl von Linné?|1707|1690|1720|1750
+9|I vilket år föddes August Strindberg?|1849|1830|1865|1875
+10|Under vilket år dog Mozart?|1791|1756|1809|1827
+10|Vilket år dog Beethoven?|1827|1791|1809|1850
+10|I vilket år dog Albert Einstein?|1955|1945|1963|1970
+10|Under vilket år dog Charles Darwin?|1882|1859|1870|1901
+10|Vilket år dog Walt Disney?|1966|1955|1971|1980
+10|I vilket år dog Tove Jansson?|2001|1995|2008|1989
+10|Under vilket år dog Selma Lagerlöf?|1940|1932|1950|1925
+10|Vilket år dog August Strindberg?|1912|1905|1920|1898
+10|I vilket år dog Alfred Nobel?|1896|1888|1900|1905
+10|Under vilket år dog Leonardo da Vinci?|1519|1500|1564|1492
+10|Vilket år dog Michelangelo?|1564|1519|1600|1520
+10|I vilket år dog William Shakespeare?|1616|1564|1600|1649
+10|Under vilket år dog Napoleon Bonaparte?|1821|1815|1799|1840
+10|Vilket år dog Carl von Linné?|1778|1750|1801|1790
+10|I vilket år dog H.C. Andersen?|1875|1860|1890|1900
+11|Under vilket år restes Berlinmuren?|1961|1949|1953|1969
+11|Vilket år upplöstes Sovjetunionen?|1991|1989|1985|1995
+11|I vilket år valdes Nelson Mandela till Sydafrikas president?|1994|1990|1989|1999
+11|Under vilket år mördades Olof Palme?|1986|1981|1990|1976
+11|Vilket år sjönk färjan Estonia?|1994|1988|1997|2001
+11|I vilket år sjönk regalskeppet Vasa?|1628|1611|1648|1700
+11|Under vilket år hölls de olympiska sommarspelen i Stockholm?|1912|1900|1920|1936
+11|Vilket år hölls olympiska sommarspelen i Berlin?|1936|1928|1948|1952
+11|I vilket år hölls fotbolls-VM i Sverige?|1958|1950|1966|1974
+11|Under vilket år hölls det första fotbolls-VM?|1930|1924|1938|1950
+11|Vilket land vann det första fotbolls-VM?|Uruguay|Brasilien|Argentina|Italien
+11|Vilket år föddes Nelson Mandela?|1918|1900|1930|1925
+11|I vilket år avrättades Karl I av England?|1649|1588|1666|1715
+11|Under vilket år brann London i den stora branden?|1666|1588|1715|1649
+11|Vilket år började franska revolutionen?|1789|1776|1799|1815
+12|I vilket år grundades BBC som bolag?|1922|1936|1910|1945
+12|Under vilket år startade nyhetskanalen CNN?|1980|1991|1975|1990
+12|Vilket år startade MTV?|1981|1976|1985|1990
+12|I vilket år lanserades Twitter?|2006|2003|2009|2010
+12|Under vilket år grundades Spotify?|2006|2003|2009|2011
+12|Vilket år kom den första Android-telefonen?|2008|2005|2010|2012
+12|I vilket år lanserades första versionen av Windows?|1985|1990|1980|1992
+12|Under vilket år lanserades första Macintosh?|1984|1977|1990|1980
+12|Vilket år lanserades första iPad?|2010|2007|2012|2008
+12|I vilket år släpptes första PlayStation i Japan?|1994|1990|1998|2000
+12|Under vilket år släpptes Famicom i Japan?|1983|1980|1985|1990
+12|Vilket år släpptes spelet Pac-Man?|1980|1975|1985|1990
+12|I vilket år släpptes Tetris?|1984|1989|1978|1992
+12|Under vilket år släpptes Super Mario Bros?|1985|1981|1990|1989
+12|Vilket år släpptes Minecraft i fullversion?|2011|2009|2014|2007
+13|I vilket år skickades det första SMS:et?|1992|1985|1998|1989
+13|Under vilket år startades ARPANET?|1969|1957|1975|1983
+13|Vilket år infördes TCP/IP på ARPANET?|1983|1974|1991|1969
+13|I vilket år grundades Intel?|1968|1957|1975|1982
+13|Under vilket år grundades Microsoft?|1975|1968|1981|1985
+13|Vilket år grundades Apple?|1976|1971|1980|1984
+13|I vilket år grundades Nintendo?|1889|1925|1950|1970
+13|Under vilket år grundades Sony?|1946|1930|1955|1960
+13|Vilket år grundades Volvo?|1927|1915|1940|1950
+13|I vilket år grundades Saab AB?|1937|1920|1945|1950
+13|Under vilket år grundades Ericsson?|1876|1860|1900|1920
+13|Vilket år grundades Electrolux?|1919|1900|1930|1945
+13|I vilket år grundades Nokia?|1865|1900|1920|1950
+13|Under vilket år delades Nobelpriset ut första gången?|1901|1896|1900|1905
+14|Vilket år grundades Lego?|1932|1949|1920|1955
+14|I vilket år skapades Coca-Cola?|1886|1900|1870|1915
+14|Under vilket år grundades Ford Motor Company?|1903|1896|1915|1925
+14|Vem fick det första Nobelpriset i litteratur 1901?|Sully Prudhomme|Rudyard Kipling|Henrik Ibsen|Leo Tolstoj
+14|Vem fick det första Nobelpriset i fysik 1901?|Wilhelm Röntgen|Marie Curie|Max Planck|Henri Becquerel
+14|Vem fick det första Nobelpriset i kemi 1901?|Jacobus van 't Hoff|Svante Arrhenius|Marie Curie|Emil Fischer
+14|Vem fick det första Nobelpriset i fysiologi eller medicin 1901?|Emil von Behring|Robert Koch|Paul Ehrlich|Ivan Pavlov
+14|Vem fick tillsammans med Frédéric Passy det första Nobels fredspris 1901?|Henry Dunant|Bertha von Suttner|Theodore Roosevelt|Woodrow Wilson
+14|Vem fick Nobels litteraturpris 1953?|Winston Churchill|Bertrand Russell|T.S. Eliot|Ernest Hemingway
+14|Vem fick Nobels litteraturpris 1969?|Samuel Beckett|Albert Camus|Pablo Neruda|Saul Bellow
+14|Vem fick Nobels litteraturpris 1982?|Gabriel García Márquez|Pablo Neruda|Octavio Paz|Mario Vargas Llosa
+14|Vem fick Nobels litteraturpris 1957?|Albert Camus|Jean-Paul Sartre|Samuel Beckett|André Gide
+14|Vem fick Nobels litteraturpris 1925?|George Bernard Shaw|W.B. Yeats|John Galsworthy|Rudyard Kipling
+14|Vem fick Nobels litteraturpris 1954?|Ernest Hemingway|William Faulkner|John Steinbeck|Winston Churchill
+14|Vem fick Nobels fysikpris 1922?|Niels Bohr|Albert Einstein|Max Planck|Erwin Schrödinger
+14|Vem fick Nobels fysikpris 1918?|Max Planck|Albert Einstein|Niels Bohr|Max Born
+15|Vem fick Nobels litteraturpris 1923?|W.B. Yeats|T.S. Eliot|James Joyce|George Bernard Shaw
+15|Vem fick Nobels litteraturpris 1948?|T.S. Eliot|W.B. Yeats|Ezra Pound|Samuel Beckett
+15|Vem fick Nobels litteraturpris 1949?|William Faulkner|Ernest Hemingway|John Steinbeck|Sinclair Lewis
+15|Vem fick Nobels litteraturpris 1962?|John Steinbeck|William Faulkner|Ernest Hemingway|Saul Bellow
+15|Vem fick Nobels litteraturpris 1958?|Boris Pasternak|Michail Sjolochov|Aleksandr Solzjenitsyn|Ivan Bunin
+15|Vem fick Nobels litteraturpris 1929?|Thomas Mann|Hermann Hesse|Sinclair Lewis|Sigrid Undset
+15|Vem fick Nobels litteraturpris 1928?|Sigrid Undset|Selma Lagerlöf|Pearl Buck|Gabriela Mistral
+15|Vem fick Nobels fysikpris 1932?|Werner Heisenberg|Max Born|Wolfgang Pauli|Paul Dirac
+15|Vem fick Nobels fysikpris 1933 tillsammans med Paul Dirac?|Erwin Schrödinger|Werner Heisenberg|Max Born|Niels Bohr
+15|Vem fick Nobels kemipris 1911?|Marie Curie|Svante Arrhenius|Ernest Rutherford|Fritz Haber
+15|Vem fick Nobels medicinpris 1945 tillsammans med Chain och Florey?|Alexander Fleming|Louis Pasteur|Robert Koch|Selman Waksman
+15|Vem fick Nobels medicinpris 1962 tillsammans med Watson och Wilkins?|Francis Crick|Linus Pauling|Rosalind Franklin|Max Perutz
+15|Vem fick Nobels kemipris 1954 och fredspris 1962?|Linus Pauling|Marie Curie|Frederick Sanger|Albert Einstein
+15|Vilken kvinna fick Nobels fredspris 1905?|Bertha von Suttner|Jane Addams|Marie Curie|Mor Teresa
+15|Vem fick Nobels fysikpris 1921?|Albert Einstein|Max Planck|Niels Bohr|Erwin Schrödinger

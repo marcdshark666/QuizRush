@@ -1,0 +1,193 @@
+1|Vad är en regnbåge gjord av?|Ljus och vattendroppar|Is och snö|Eld och rök|Sand och vind
+1|Vad kallas ett djur som har fyra ben, bär ull och säger bä?|Får|Gris|Ko|Häst
+1|Vad tar en blomma upp genom sina rötter?|Vatten|Mjölk|Läsk|Saft
+1|Vilket av dessa är ett husdjur?|Katt|Varg|Lejon|Björn
+1|Vilket av dessa djur är en insekt?|Myra|Spindel|Snigel|Mask
+1|Hur många fingrar har en hand?|Fem|Fyra|Sex|Tre
+1|Vad gör hjärtat i kroppen?|Pumpar blod|Smälter mat|Renar luft|Tänker
+1|Vad ska man ha på huden i starkt solsken för att skydda den?|Solkräm|Vantar|Stövlar|Mössa
+1|Vilket stort grått djur har ett horn på nosen?|Noshörning|Hund|Gris|Hare
+1|Vad blir vatten när det kokar?|Ånga|Is|Sand|Snö
+1|Vilket verktyg kan man använda för att mäta längd?|Linjal|Sax|Penna|Kniv
+1|Vad kallas den högsta delen av ett berg?|Toppen|Dalen|Stranden|Grottan
+1|Vilket djur har fjädrar och lägger ägg i bo?|Fågel|Hund|Katt|Mus
+1|Vad hör man med?|Öronen|Näsan|Fötterna|Händerna
+1|Vad är havsvatten på smak?|Salt|Sött|Surt|Starkt
+2|Vad kallas en vetenskapsman som studerar kemi?|Kemist|Astronom|Botaniker|Geolog
+2|Vilken kroppsdel är avgörande för att kunna andas in luft?|Lungorna|Fötterna|Tänderna|Håret
+2|Vilket djur säger vov?|Hund|Katt|Ko|Får
+2|Vad ger en glödlampa oss?|Ljus|Ljud|Kyla|Vatten
+2|Hur många dagar tar det ungefär för månen att gå ett varv runt jorden?|Cirka 28|Cirka 7|Cirka 100|Cirka 365
+2|Vilken färg har mogna tomater oftast?|Röd|Blå|Svart|Vit
+2|Vilket djur har sex ben och gör honung?|Bi|Spindel|Fladdermus|Orm
+2|Vad kallas ett fordon som flyger med rotorblad?|Helikopter|Tåg|Ubåt|Cykel
+2|Vad kallas den hårda delen utanpå ett ägg?|Skal|Skinn|Päls|Fjäder
+3|Vilken kroppsdel producerar tårar?|Ögonen|Näsan|Öronen|Munnen
+3|Vilken gas finns det mest av i luften vi andas?|Kväve|Syre|Koldioxid|Helium
+3|Vilket är jordens största djur som lever i havet?|Blåval|Delfin|Sill|Hummer
+3|Vilken färg har en mogen citron?|Gul|Blå|Rosa|Svart
+3|Hur många hjärtan har en människa?|Ett|Två|Tre|Fyra
+3|Vad kallas vätskan som kroppen producerar när man tuggar?|Saliv|Galla|Blod|Slem
+3|Vilket djur klarar sig längst utan vatten, av dessa?|Kamel|Fisk|Groda|Anka
+3|Vad kallas det där havet möter land?|Strand|Berg|Skog|Slätt
+4|Vilken sorts kraft får en magnet att dra till sig en spik?|Magnetism|Gravitation|Friktion|Tryck
+4|Vad kallas de lager som växer inuti ett träd och visar dess ålder?|Årsringar|Rötter|Löv|Knoppar
+4|Hur många dagar tar det för månen att gå igenom alla sina faser?|Cirka 29|Cirka 7|Cirka 14|Cirka 60
+4|Vilken typ av djur är en spindel?|Spindeldjur|Insekt|Kräftdjur|Däggdjur
+4|Hur många tänder har ett barn med alla mjölktänder?|20|32|28|16
+4|Vilket organ pumpar blodet och är ungefär lika stort som en knuten hand?|Hjärtat|Levern|Njuren|Lungan
+4|Hur många kilometer går det på en mil?|10|1|100|1 000
+4|Vilken enhet använder man för att mäta temperatur i Sverige?|Grader Celsius|Fahrenheit|Kelvin|Reaumur
+4|Vad kallas matens väg genom kroppen från mun till tarm?|Matsmältningssystemet|Blodomloppet|Nervsystemet|Skelettet
+4|Vilket djur är ett exempel på en rovfågel?|Havsörn|Duva|Kråka|Sparv
+4|Vilken typ av väder bringar kraftiga åskväder med blixtar?|Åskväder|Dimma|Frost|Dis
+4|Hur många dagar har februari ett vanligt år?|28|29|30|31
+4|Vilken energikälla använder ett solkraftverk?|Solljus|Vind|Kol|Uran
+4|Vad kallas det som växter bildar av koldioxid och vatten med hjälp av ljus?|Socker|Salt|Olja|Gas som brinner
+4|Vilken sorts djur är en blåvit sill?|Fisk|Däggdjur|Kräldjur|Fågel
+4|Vilket instrument används för att se stjärnor, planeter och månar?|Teleskop|Mikroskop|Kikarsikte|Periskop
+5|Vilket är det största organet inuti kroppen?|Levern|Hjärtat|Hjärnan|Njuren
+5|Vilken är den kemiska beteckningen för guld?|Au|Gu|Go|Ag
+5|Vilken är den vanligaste ädelgasen i atmosfären?|Argon|Neon|Helium|Krypton
+5|Vilken typ av kraft håller planeterna i bana runt solen?|Gravitation|Magnetism|Friktion|Elektricitet
+5|Hur många kilogram är ett ton?|1 000|100|10 000|10
+5|Vad kallas processen där växter släpper ut vattenånga genom bladen?|Transpiration|Fotosyntes|Förbränning|Jäsning
+5|Vad kallas det hårda yttre lagret hos en insekt?|Exoskelett|Endoskelett|Skal av brosk|Päls
+5|Vilken typ av ström använder USB-kontakter?|Likström|Växelström|Statisk elektricitet|Pulserande luft
+5|Vilken typ av teknik används för att skicka trådlöst internet i hemmet?|Radiovågor|Röntgenstrålar|Ljudvågor|Gammastrålar
+5|Vilken är den största planeten i solsystemet efter Jupiter?|Saturnus|Uranus|Neptunus|Jorden
+5|Vilken är den kemiska beteckningen för syre?|O|S|Sy|Y
+5|Hur många kromosomer har en människa totalt i varje vanlig cell?|46|23|44|48
+5|Vad kallas en hård sten som är kolets kristallform och glänser?|Diamant|Granit|Marmor|Kvarts
+5|Vilken enhet använder man för att mäta effekt?|Watt|Newton|Meter|Gram
+5|Vad är en galax?|En enorm samling stjärnor, gas och damm|En sorts planet|En sorts måne|En komet med svans
+6|Vilken är den kemiska beteckningen för koppar?|Cu|Co|C|Kp
+6|Vad heter vetenskapen om hur ämnen är uppbyggda och reagerar?|Kemi|Fysik|Biologi|Geologi
+6|Hur många hjärtkammare har ett människohjärta tillsammans med förmak, kammare, hur många kammare?|Två kammare och två förmak|Fyra kammare|Tre kammare|Sex kammare
+6|Vilken vitamin saknas vid sjukdomen skörbjugg?|C-vitamin|D-vitamin|A-vitamin|K-vitamin
+6|Vad kallas en vetenskaplig förklaring som testats många gånger och stöds av bevis?|Teori|Gissning|Hypotes utan test|Tro
+6|Vilken är den kemiska beteckningen för väte?|H|V|Ve|W
+6|Vilken är Sveriges högsta berg?|Kebnekaise|Sarek|Åre Skutan|Sulitelma
+6|Vilket stort djur lever på Galapagosöarna och är känt för sin långa livslängd?|Jättesköldpadda|Elefant|Isbjörn|Älg
+6|Vilket mått används för att mäta ljudets styrka?|Decibel|Hertz|Joule|Kelvin
+6|Vilken enhet använder man för att mäta arbete och energi?|Joule|Watt|Newton|Pascal
+6|Hur många hörn har en tetraeder?|Fyra|Sex|Åtta|Tre
+7|Vilken är den kemiska beteckningen för kväve?|N|K|Ne|Kv
+7|Vilken är den kemiska beteckningen för svavel?|S|Sv|Sl|Sa
+7|Vilket år startade internet i form av ARPANET?|1969|1989|1959|1979
+7|Vilken sorts program är Google Chrome?|Webbläsare|Operativsystem|Textredigerare|Spel
+7|Vad står CPU för?|Central Processing Unit|Computer Personal Unit|Central Power Unit|Control Program Utility
+7|Vad kallas datorns tillfälliga arbetsminne?|RAM|ROM|SSD|CD
+7|Vem grundade Microsoft tillsammans med Paul Allen?|Bill Gates|Steve Jobs|Elon Musk|Linus Torvalds
+7|Hur många sekunder är det i en minut?|60|100|30|120
+7|Vad kallas ett ämne som löser sig i vatten och ger lösning med pH under 7?|Syra|Bas|Salt|Legering
+7|Vad kallas celler som bildar kroppens signalsystem?|Nervceller|Blodceller|Hudceller|Muskelceller
+7|Vilken enhet är en knop?|Sjömil per timme|Meter per sekund|Kilometer per dag|Mil per år
+7|Vilken är Fahrenheit-temperaturen för fryspunkt?|32|0|100|-40
+7|Vilket tal är lika med sex fakultet?|720|120|360|5 040
+8|Vilken fysiker brukar kallas växelströmmens förespråkare och uppfann induktionsmotorn?|Nikola Tesla|Thomas Edison|Alessandro Volta|James Watt
+8|Vem uppfann glödlampan i praktisk form 1879?|Thomas Edison|Nikola Tesla|Alexander Bell|Samuel Morse
+8|Vem sände första trådlösa radiosignalerna över Atlanten 1901?|Guglielmo Marconi|Nikola Tesla|Heinrich Hertz|Alexander Bell
+8|Vilka bröder gjorde den första motordrivna flygningen 1903?|Bröderna Wright|Bröderna Montgolfier|Bröderna Grimm|Bröderna Lumière
+8|Vem uppfann tryckpressen i Europa omkring 1450?|Gutenberg|Edison|Newton|Watt
+8|Vad heter det svenska företaget som tillverkar kullager och grundades 1907?|SKF|Ericsson|Saab|Atlas Copco
+8|Vem skapade Linuxkärnan?|Linus Torvalds|Bill Gates|Steve Wozniak|Tim Berners-Lee
+8|Vilket år skickades Sputnik 1 upp?|1957|1961|1969|1949
+8|Vilken kemisk förening är huvudsakligen ansvarig för den röda färgen i rost?|Järnoxid|Kopparsulfat|Natriumklorid|Kalciumoxid
+8|Vilken planet har kortast rotationstid, alltså kortaste dygnet?|Jupiter|Merkurius|Venus|Mars
+8|Vad heter den vetenskap som studerar fossil och forntida liv?|Paleontologi|Entomologi|Ornitologi|Seismologi
+8|Vilket år hade första månlandningen med människor?|1969|1965|1972|1975
+8|Hur många sidor har en oktaeder?|Åtta|Sex|Fyra|Tolv
+8|Vad heter planeten vars atmosfär är tjockast i solsystemet bland de steniga?|Venus|Mars|Merkurius|Jorden
+9|Vem skapade den första algoritmen för en dator enligt tradition, och skrev om Analytical Engine?|Ada Lovelace|Grace Hopper|Alan Turing|Hedy Lamarr
+9|Vem skrev programmeringsspråket C tillsammans med Ken Thompson på 1970-talet?|Dennis Ritchie|Bjarne Stroustrup|Guido van Rossum|James Gosling
+9|Vem skapade programmeringsspråket Python?|Guido van Rossum|Dennis Ritchie|James Gosling|Bjarne Stroustrup
+9|Vem skapade programmeringsspråket Java?|James Gosling|Guido van Rossum|Dennis Ritchie|Larry Wall
+9|Vilken svensk uppfann säkerhetsbältet med tre fästpunkter?|Nils Bohlin|Gideon Sundback|Lars Magnus Ericsson|Alfred Nobel
+9|Vilket år slog Deep Blue schackmästaren Garri Kasparov i en match?|1997|1985|2005|1977
+9|Vem uppfann telefonen 1876?|Alexander Graham Bell|Guglielmo Marconi|Thomas Edison|Samuel Morse
+9|Vilken planet har svagast gravitation av dessa, Jupiter, Merkurius, Neptunus, Saturnus?|Merkurius|Jupiter|Neptunus|Saturnus
+9|Vilket grundämne har atomnummer 17?|Klor|Argon|Svavel|Fosfor
+9|Vilket grundämne har atomnummer 11?|Natrium|Neon|Magnesium|Kalium
+9|Vilket grundämne har atomnummer 18?|Argon|Neon|Klor|Krypton
+9|Vilket grundämne har atomnummer 2?|Helium|Väte|Litium|Neon
+9|Vilket grundämne har atomnummer 29?|Koppar|Zink|Nickel|Silver
+9|Vilket grundämne har atomnummer 47?|Silver|Tenn|Platina|Aluminium
+9|Vilket grundämne har atomnummer 80?|Kvicksilver|Guld|Bly|Tallium
+10|Vilket grundämne är uppkallat efter solen enligt grekiskan?|Helium|Neon|Krypton|Xenon
+10|Vad kallas gruppen av grundämnen: fluor, klor, brom, jod?|Halogener|Ädelgaser|Alkalimetaller|Jordartsmetaller
+10|Vilket grundämne har atomnummer 50?|Tenn|Antimon|Indium|Tellur
+10|Vilket grundämne har atomnummer 35?|Brom|Klor|Jod|Krypton
+10|Vilket grundämne är mest vanligt i jordskorpan efter syre?|Kisel|Aluminium|Järn|Kalcium
+10|Vad heter ett tal som kan delas bara med ett och sig självt, utom talet ett?|Primtal|Kvadrattal|Jämnt tal|Fibonaccital
+10|Vilken är sinus för 30 grader?|En halv|Noll|Ett|Roten ur tre halva
+10|Vilken är derivatan av e upphöjt till x?|e upphöjt till x|x gånger e upphöjt till x minus ett|ln x|1
+10|Vad är summan av vinklarna i en triangel?|180 grader|90 grader|360 grader|270 grader
+10|Vad är summan av vinklarna i en femhörning?|540 grader|360 grader|720 grader|450 grader
+10|Vad är 2 upphöjt till 8?|256|128|512|64
+10|Vilket tal anger antalet byte i ett megabyte om man räknar med tvåpotenser (MiB)?|1 048 576|1 000 000|1 024|1 073 741 824
+10|Vilket år uppfanns den första transistorn vid Bell Labs?|1947|1937|1957|1967
+10|Vad kallas en kemisk reaktion som avger värme?|Exoterm|Endoterm|Isoterm|Adiabatisk
+10|Vilken enhet mäter ljusflöde?|Lumen|Candela|Lux|Watt
+11|Vem formulerade lagen om att mängden materia bevaras i kemiska reaktioner, grundare av modern kemi?|Antoine Lavoisier|John Dalton|Robert Boyle|Dmitrij Mendelejev
+11|Vem lade fram atomteorin i början av 1800-talet med olika atomvikter?|John Dalton|Niels Bohr|Ernest Rutherford|J.J. Thomson
+11|Vilket tal anger antalet partiklar i en mol?|6,022 x 10^23|3,14 x 10^23|1,602 x 10^19|9,81 x 10^23
+11|Vilken är enheten för substansmängd?|Mol|Gram|Liter|Kandela
+11|Vilken är SI-enheten för ljusstyrka?|Candela|Lumen|Lux|Watt
+11|Vilken gas bildas när en syra reagerar med en metall?|Väte|Syre|Kväve|Klor
+11|Vad kallas en bindning mellan en positiv och en negativ jon?|Jonbindning|Kovalent bindning|Metallbindning|Vätebindning
+11|Vilken typ av reaktion är rost?|Oxidation|Reduktion|Neutralisation|Fission
+11|Vilken är pH-värdet för starkt sur lösning?|Nära 1|Nära 7|Nära 10|Nära 14
+11|Vilken partikel har ungefär samma massa som en neutron?|Proton|Elektron|Foton|Neutrino
+11|Vilken är den vanligaste isotopen av väte?|Protium|Deuterium|Tritium|Kvarium
+11|Vilket namn har atomkärnan hos väte-2?|Deuteron|Proton|Triton|Alfapartikel
+12|Vilken är enheten för ljusstyrka per kvadratmeter belyst yta?|Lux|Lumen|Candela|Watt
+12|Vem formulerade lagen om hävstång och flytkraft i antikens Grekland?|Arkimedes|Pythagoras|Euklides|Aristoteles
+12|Vilken lag säger att flytkraften är lika med tyngden av undanträngd vätska?|Arkimedes princip|Pascals princip|Bernoullis princip|Boyles lag
+12|Vem formulerade principen att tryck i en innesluten vätska fortplantas lika åt alla håll?|Blaise Pascal|Evangelista Torricelli|Daniel Bernoulli|Robert Boyle
+12|Vem uppfann kvicksilverbarometern 1643?|Evangelista Torricelli|Blaise Pascal|Galileo Galilei|Otto von Guericke
+12|Vilken typ av lins korrigerar närsynthet?|Konkav lins|Konvex lins|Cylindrisk lins|Plan lins
+12|Vad kallas det när ljus böjs vid övergång mellan två medier?|Refraktion|Reflektion|Diffraktion|Absorption
+12|Vad kallas det när en våg böjs runt ett hinder?|Diffraktion|Refraktion|Reflektion|Polarisation
+12|Vilken effekt förklarar varför ett ambulansljud låter högre när den närmar sig?|Dopplereffekten|Comptoneffekten|Hall-effekten|Zeemaneffekten
+12|Vem beskrev ljudets och ljusets frekvensförändring vid rörelse 1842?|Christian Doppler|Ernst Mach|Heinrich Hertz|Albert Michelson
+12|Vem utförde ett experiment 1887 som visade att ljushastigheten inte beror på jordens rörelse?|Michelson och Morley|Fizeau och Foucault|Hertz och Maxwell|Rutherford och Geiger
+12|Vem upptäckte elektromagnetiska vågor experimentellt 1887?|Heinrich Hertz|James Clerk Maxwell|Nikola Tesla|Guglielmo Marconi
+12|Vem visade 1820 att en elektrisk ström ger upphov till ett magnetfält?|Hans Christian Ørsted|Michael Faraday|André-Marie Ampère|Georg Ohm
+13|Vilken effekt förklarar att ljus kan frigöra elektroner från en metallyta?|Fotoelektriska effekten|Comptoneffekten|Dopplereffekten|Hall-effekten
+13|Vem upptäckte elektromagnetisk induktion 1831?|Michael Faraday|James Clerk Maxwell|Hans Christian Ørsted|André-Marie Ampère
+13|Vem uppfann batteriet i form av voltaisk stapel 1800?|Alessandro Volta|Luigi Galvani|Michael Faraday|Georg Ohm
+13|Vilken är enheten för elektrisk laddning?|Coulomb|Ampere|Volt|Farad
+13|Vilket års revolution i fysiken kallas ofta Einsteins mirakelår?|1905|1915|1895|1925
+13|Vilken är den allmänna gaslagen?|pV = nRT|E = mc i kvadrat|F = ma|V = IR
+13|Vilken är relationen mellan energi och massa enligt Einstein?|E = mc i kvadrat|E = mv|E = hf|E = pV
+13|Vilken är Plancks formel för fotonens energi?|E = hf|E = mc i kvadrat|E = kT|E = pV
+13|Vem föreslog 1900 att energi utsänds i kvanta?|Max Planck|Albert Einstein|Niels Bohr|Louis de Broglie
+13|Vilken partikel upptäcktes 1936 i kosmisk strålning och liknar en tung elektron?|Myon|Tauon|Pion|Kaon
+14|Hur många olika kvarkar (smaker) finns det?|Sex|Tre|Fyra|Åtta
+14|Vilka kvarkar utgör en proton?|Två upp och en ned|Två ned och en upp|Tre upp|Tre ned
+14|Vilka kvarkar utgör en neutron?|En upp och två ned|Två upp och en ned|Tre upp|Tre ned
+14|Vilken kraft är den svagaste av de fyra grundkrafterna?|Gravitationen|Svaga kärnkraften|Elektromagnetismen|Starka kärnkraften
+14|Vilken matematisk lag beskriver värmeledning enligt Fourier?|Fouriers lag|Newtons kylningslag|Stefan-Boltzmanns lag|Ohms lag
+14|Vilken lag säger att utstrålad effekt från en svart kropp är proportionell mot fjärde potensen av temperaturen?|Stefan-Boltzmanns lag|Wiens förskjutningslag|Plancks lag|Kirchhoffs lag
+14|Vilken lag förklarar att en svart kropps maximala våglängd är omvänt proportionell mot temperaturen?|Wiens förskjutningslag|Stefan-Boltzmanns lag|Rayleigh-Jeans lag|Kirchhoffs lag
+14|Vilken kosmologisk observation 1998 visade att universums expansion accelererar?|Avlägsna supernovor av typ Ia|Pulsarer|Gravitationsvågor|Kosmisk bakgrundsstrålning
+14|Vilken instrument upptäckte gravitationsvågor 2015?|LIGO|Hubble|CERN LHC|ALMA
+14|Vem fick Nobelpriset i fysik 1903 tillsammans med Pierre Curie och Henri Becquerel?|Marie Curie|Lise Meitner|Irène Joliot-Curie|Maria Goeppert Mayer
+14|Vilken partikel har noll massa och förmedlar den starka kraften?|Gluonen|Fotonen|Z-bosonen|W-bosonen
+14|Vilken är det vanligaste grundämnet i jordens kärna?|Järn|Nickel|Syre|Kisel
+15|Vilken är den tyngsta kända ädelgasen som förekommer naturligt?|Radon|Xenon|Krypton|Argon
+15|Vem upptäckte 1932 neutronen?|James Chadwick|Irène Joliot-Curie|Enrico Fermi|Ernest Walton
+15|Vilken forskare byggde den första kärnreaktorn, Chicago Pile-1, 1942?|Enrico Fermi|Robert Oppenheimer|Leo Szilard|Edward Teller
+15|Vilket år hölls det första kärnvapenprovet Trinity?|1945|1942|1949|1939
+15|Vilken kvinna upptäckte tillsammans med Otto Hahn protaktinium 1918?|Lise Meitner|Marie Curie|Irène Joliot-Curie|Ida Noddack
+15|Vem uppfann cyklotronen på 1930-talet?|Ernest Lawrence|Enrico Fermi|John Cockcroft|Ernest Walton
+15|Vilka två forskare genomförde 1932 den första kärnklyvningen av litium med accelererade protoner?|Cockcroft och Walton|Hahn och Strassmann|Joliot och Curie|Fermi och Segrè
+15|Vem fick Nobelpriset i kemi 1903 för teorin om elektrolytisk dissociation?|Svante Arrhenius|Jöns Jacob Berzelius|Alfred Nobel|The Svedberg
+15|Vilken svensk fick Nobelpriset i kemi 1926 för arbetet med disperserade system och ultracentrifugen?|The Svedberg|Arne Tiselius|Hans von Euler-Chelpin|Svante Arrhenius
+15|Vem fick Nobelpriset i fysik 1912 för uppfinningen av automatiska regulatorer för fyrar, svensk uppfinnare?|Gustaf Dalén|Manne Siegbahn|Alfred Nobel|Hannes Alfvén
+15|Vilken svensk fysiker fick Nobelpriset i fysik 1924 för röntgenspektroskopi?|Manne Siegbahn|Hannes Alfvén|Anders Ångström|Svante Arrhenius
+15|Vilket grundämne upptäckte svensken Carl Gustaf Mosander 1839 och som namngavs efter ett grekiskt ord för dolt?|Lantan|Cerium|Yttrium|Erbium
+15|Vilket grundämne upptäckte Carl Wilhelm Scheele 1774 och Johan Gahn isolerade som metall?|Mangan|Krom|Molybden|Volfram
+15|Vilken svensk kemist upptäckte selen 1817?|Jöns Jacob Berzelius|Carl Wilhelm Scheele|Axel Cronstedt|Johan Gadolin
+6|Vilken är den kemiska formeln för kolmonoxid?|CO|CO2|C2O|O2C

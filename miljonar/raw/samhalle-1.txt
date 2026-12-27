@@ -1,0 +1,71 @@
+1|Vad heter Sveriges huvudstad?|Stockholm|Göteborg|Malmö|Uppsala
+1|Vad heter Sveriges valuta?|Krona|Euro|Mark|Dollar
+1|Vilken färg har den svenska flaggans kors?|Gul|Vit|Röd|Grön
+1|Vilken färg har den svenska flaggans bakgrund?|Blå|Gul|Röd|Vit
+1|Vad kallas Sveriges kung?|Carl XVI Gustaf|Gustav Vasa|Karl XII|Oscar II
+1|Vilken högtid firar man den 24 december?|Julafton|Midsommar|Påsk|Lucia
+1|Vilken helgdag firas med ägg och påskharar?|Påsk|Jul|Midsommar|Valborg
+1|Vad firar man på Luciadagen den 13 december?|Ljuset|Våren|Skördetiden|Nyåret
+1|Vilket land är Sveriges västra granne?|Norge|Finland|Danmark|Tyskland
+1|Vilket land är Sveriges östra granne?|Finland|Norge|Estland|Ryssland
+1|Vad kallas pengarna i USA?|Dollar|Euro|Pund|Krona
+1|Vilken valuta används i Tyskland?|Euro|Mark|Krona|Pund
+1|Vilket land är känt för Eiffeltornet?|Frankrike|Italien|Spanien|Tyskland
+1|Vad heter USA:s huvudstad?|Washington D.C.|New York|Los Angeles|Chicago
+1|Vilken religion har sin heliga bok i Bibeln?|Kristendomen|Islam|Buddhismen|Hinduismen
+1|Vilken helig bok tillhör islam?|Koranen|Bibeln|Toran|Vedaböckerna
+1|Vilken är muslimernas gudshus?|Moské|Kyrka|Synagoga|Tempel
+1|Vilken är judarnas gudshus?|Synagoga|Moské|Kyrka|Pagod
+1|Vad kallas kristnas gudshus?|Kyrka|Moské|Synagoga|Stupa
+1|Vilken månad firas jul i?|December|November|Januari|Oktober
+1|Vad heter Sveriges nationaldag?|Sveriges nationaldag firas 6 juni|Midsommardagen|Kungens födelsedag|Valborgsmässoafton
+1|Vilket datum är Sveriges nationaldag?|6 juni|1 maj|24 december|31 oktober
+1|Vilken dag firar arbetarrörelsen den 1 maj?|Första maj|Nyårsdagen|Midsommar|Alla helgons dag
+1|Vad heter Sveriges nationalsång?|Du gamla, du fria|Ja, vi elsker|Vårt land|Internationalen
+1|Vem är Sveriges kronprinsessa?|Victoria|Madeleine|Sofia|Estelle
+1|Vad kallas en man som är gift med en drottning?|Prinsgemål|Hertig|Greve|Baron
+1|Vad heter Sveriges största stad?|Stockholm|Göteborg|Malmö|Västerås
+1|Vilken är Sveriges andra största stad?|Göteborg|Malmö|Uppsala|Linköping
+1|Vad heter Danmarks huvudstad?|Köpenhamn|Oslo|Helsingfors|Reykjavik
+1|Vad heter Norges huvudstad?|Oslo|Bergen|Stockholm|Trondheim
+1|Vad heter Finlands huvudstad?|Helsingfors|Tammerfors|Åbo|Oulu
+1|Vad heter Englands huvudstad?|London|Manchester|Liverpool|Birmingham
+1|Vilken stad är Frankrikes huvudstad?|Paris|Lyon|Marseille|Nice
+1|Vilken stad är Italiens huvudstad?|Rom|Milano|Neapel|Venedig
+1|Vilken stad är Spaniens huvudstad?|Madrid|Barcelona|Sevilla|Valencia
+1|Vad kallas den som dömer i en domstol?|Domare|Läkare|Präst|Polis
+1|Vad kallas den som arbetar med att släcka bränder?|Brandman|Polis|Sjuksköterska|Lärare
+1|Vad kallas de pengar man får som lön för sitt arbete?|Lön|Skatt|Lån|Hyra
+1|Vad kallas pengar man betalar till staten av sin inkomst?|Skatt|Lön|Pension|Bidrag
+1|Vad kallas pengarna man får efter att ha slutat arbeta på grund av ålder?|Pension|Lön|Skatt|Hyra
+1|Vad heter den svenska kungafamiljens bostad i Stockholm vid Gamla stan?|Kungliga slottet|Drottningholm|Rosenbad|Riksdagshuset
+1|Vilken byggnad sitter Sveriges riksdag i?|Riksdagshuset|Stadshuset|Operan|Slottet
+1|Vilket djur är symbol för Världsnaturfonden WWF?|Panda|Tiger|Elefant|Isbjörn
+1|Hur många ringar har den olympiska symbolen?|Fem|Tre|Sex|Sju
+1|Vilken färg har en stoppskylt i trafiken?|Röd|Grön|Blå|Gul
+1|Vad betyder rött ljus i ett trafikljus?|Stanna|Kör|Sakta in|Vänta på grönt
+1|Vad heter den kristna högtiden då Jesus enligt tron uppstod?|Påsk|Pingst|Advent|Trettondagen
+1|Hur många dagar har ett vanligt år?|365|360|364|366
+1|Hur många månader har ett år?|12|10|11|13
+1|Vad kallas det när man röstar i ett val?|Rösta|Betala|Resa|Köpa
+1|Vad kallas Sveriges parlament?|Riksdagen|Folketinget|Stortinget|Bundestag
+1|Vad kallas Sveriges regeringschef?|Statsminister|President|Kansler|Kung
+1|Vad kallas ledaren i en republik ofta?|President|Kung|Drottning|Kejsare
+1|Vilket land ligger i Afrika och är känt för pyramiderna?|Egypten|Marocko|Kenya|Nigeria
+1|Vilket land är känt för kängurur?|Australien|Brasilien|Kanada|Indien
+1|Vilket land ligger längst i norr av dessa?|Island|Italien|Grekland|Spanien
+1|Vilket språk talas i Danmark?|Danska|Svenska|Tyska|Norska
+1|Vilket språk talas i Frankrike?|Franska|Italienska|Spanska|Tyska
+1|Vad står förkortningen FN för?|Förenta nationerna|Finlands nationer|Fria nationer|Första nationen
+1|Vad heter jordens största hav?|Stilla havet|Atlanten|Indiska oceanen|Norra ishavet
+1|Vilket fordon rör sig på räls?|Tåg|Buss|Lastbil|Cykel
+1|Vilken månad firas midsommar i Sverige?|Juni|April|Augusti|Oktober
+1|Vilken religion firar Ramadan?|Islam|Kristendom|Buddhism|Judendom
+1|Vilken högtid firar judarna med ljusstaken hanukkia?|Hanukka|Påsk|Ramadan|Diwali
+1|Vem skrev sagorna om Pippi Långstrump?|Astrid Lindgren|Selma Lagerlöf|Elsa Beskow|Tove Jansson
+1|Vad heter Pippi Långstrumps häst?|Lilla Gubben|Blixten|Silver|Stjärnan
+1|Vem skapade Mumintrollen?|Tove Jansson|Astrid Lindgren|Maria Gripe|Åsa Lind
+1|Vilken sorts bil tillverkar företaget Volvo?|Bilar|Flygplan|Cyklar|Tåg
+1|Vilket svenskt företag tillverkar möbler och har blågula varuhus?|IKEA|H&M|Volvo|Saab
+1|Vilket svenskt företag är känt för kläder och förkortas H&M?|Hennes & Mauritz|Hansson & Månsson|Hjalmar & Max|Hugo & Marie
+1|Vad kallas en kvinna som regerar ett kungarike?|Drottning|Prinsessa|Hertiginna|Grevinna

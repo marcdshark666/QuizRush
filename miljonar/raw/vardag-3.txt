@@ -1,0 +1,174 @@
+4|Vilket redskap använder en bagare för att kavla ut degen?|Kavel|Visp|Såg|Hammare
+4|Vad används en traktor mest till?|Jordbruk|Flygning|Sjöfart|Tågtrafik
+4|Vilken sorts sko använder man i skidbacken?|Pjäxor|Sandaler|Balettskor|Gummistövlar
+4|Vilken stad har gett namn åt falukorven?|Falun|Karlstad|Örebro|Sundsvall
+4|Vilken krydda kokas kräftor traditionellt med?|Dill|Kanel|Vanilj|Saffran
+4|Vad kallas den som syr kläder efter mått?|Skräddare|Skomakare|Bagare|Smed
+4|Vad kallas den som lagar och tillverkar skor?|Skomakare|Skräddare|Frisör|Murare
+4|Vad arbetar en smed med?|Metall|Trä|Glas|Textil
+4|Vilken veckodag äts ärtsoppa och pannkakor traditionellt?|Torsdag|Måndag|Lördag|Söndag
+4|Vad är ketchup huvudsakligen gjord av?|Tomat|Paprika|Chili|Morot
+4|Vilken färg har marsipanlocket på en klassisk prinsesstårta?|Grön|Rosa|Vit|Blå
+5|Vilken stad är känd för sina kanaler och gondoler?|Venedig|Florens|Neapel|Milano
+5|Vilket land är känt för sin tradition med te-ceremoni?|Japan|Spanien|Mexiko|Brasilien
+5|Vad är en croissant gjord av?|Smördeg|Pizzadeg|Pannkakssmet|Kakdeg
+5|Vilket land är naanbröd typiskt för?|Indien|Mexiko|Italien|Norge
+5|Vad är katrinplommon?|Torkade plommon|Torkade aprikoser|Torkade fikon|Torkade päron
+5|Vad är senap gjord av?|Senapsfrön|Pepparrot|Majs|Mandel
+5|Vilken del av växten är pepparrot?|Roten|Bladet|Blomman|Fröet
+5|Vad är couscous gjord av?|Vete|Ris|Majs|Havre
+5|Vad är polenta gjord på?|Majsmjöl|Vetemjöl|Risgryn|Potatismjöl
+5|Vad är kimchi gjord på?|Fermenterade grönsaker som kål|Rå fisk|Ris|Bönor
+5|Vad är gnocchi oftast gjord på?|Potatis och mjöl|Ris|Fisk|Ost
+5|Vad är kokosmjölk gjord av?|Kokosnötens fruktkött|Kokosnötens skal|Kokospalmens blad|Sojabönor
+5|Vad är tiramisu uppbyggd av?|Mascarpone och kaffedränkta kex|Fisk och ris|Pasta och ost|Tomater och mozzarella
+5|Vad är en quiche?|Salt paj med äggstanning|Sötsak av frukt|Kall soppa|Grönsakssallad
+5|Vad är pyttipanna?|Stekta tärningar av potatis, kött och lök|Fiskgryta|Pannkaka|Grönsakssoppa
+5|Vilket lands skyddshelgon är Sankt Patrick?|Irland|Skottland|Wales|Spanien
+5|Vilket land firar Bastilledagen den 14 juli?|Frankrike|Spanien|Belgien|Italien
+5|Vilket land hålls tjurrusningen i Pamplona?|Spanien|Portugal|Mexiko|Italien
+5|Vilken judisk högtid firas med ljusstaken hanukkia i december?|Hanukka|Pessach|Yom Kippur|Purim
+6|Vad är focaccia?|Italienskt plattbröd med olivolja|Franskt smörbakelse|Svenskt knäcke|Tyskt rågbröd
+6|Vad är en macaron huvudsakligen gjord av?|Mandelmjöl|Vetemjöl|Havre|Potatismjöl
+6|Från vilken växtdel görs lakrits?|Roten|Bladet|Fröet|Blomman
+6|Vad är tahini gjord av?|Sesamfrön|Solrosfrön|Kikärtor|Mandel
+6|Vad är bulgur gjord av?|Krossat vete|Ris|Majs|Bovete
+6|Från vilken region kommer quinoa ursprungligen?|Anderna|Alperna|Himalaya|Pyrenéerna
+6|Vilket lands kök hör ratatouille hemma i?|Frankrike|Italien|Grekland|Spanien
+6|Vad är lassi?|Indisk yoghurtdryck|Japanskt te|Spanskt kaffe|Brittisk läsk
+6|Vad är matcha?|Japanskt te i pulverform|Kinesisk soppa|Indisk krydda|Koreansk sås
+6|Vad är gazpacho?|Spansk kall grönsakssoppa|Italiensk pastasås|Fransk paj|Grekisk sallad
+6|Vad har en crème brûlée ovanpå?|Karamelliserat socker|Choklad|Grädde|Jordgubbar
+6|Vilken fisk ingår i Janssons frestelse?|Ansjovis|Torsk|Lax|Makrill
+6|Vad är raggmunk?|Stekt pannkaka av riven potatis|Fiskbulle|Kålrotsgratäng|Havrekaka
+6|Vad är kroppkakor?|Potatisbullar med fyllning|Fiskbullar|Köttsoppa|Bröd
+6|Vilken del av Sverige förknippas surströmming med?|Norrland|Skåne|Gotland|Småland
+6|Vilken tid på julafton visas Kalle Anka i SVT?|15.00|12.00|18.00|21.00
+6|Vad kallades dagen då Sverige gick över till högertrafik 1967?|Dagen H|Dagen D|Dagen V|Dagen T
+6|Vilken dag firas Sankt Nikolaus i Tyskland?|6 december|24 december|1 januari|13 december
+6|Vilket land firar Cinco de Mayo?|Mexiko|Spanien|Chile|Kuba
+6|Vilket land firar färgfestivalen Holi?|Indien|Kina|Japan|Egypten
+6|Vilken månad fastar muslimer under dagtid?|Ramadan|Muharram|Safar|Rajab
+6|I vilket land hålls tomatkastningsfesten La Tomatina?|Spanien|Italien|Mexiko|Portugal
+6|Vilken veckodag infaller Kristi himmelsfärdsdag alltid på?|Torsdag|Fredag|Söndag|Måndag
+6|Vilken veckodag infaller pingstdagen på?|Söndag|Lördag|Måndag|Torsdag
+6|Vilket land hör kök-rätten pierogi hemma i?|Polen|Ryssland|Tjeckien|Ungern
+6|Vilket lands kök hör nasi goreng hemma i?|Indonesien|Filippinerna|Vietnam|Kambodja
+6|Vilket lands kök hör tom yum-soppa hemma i?|Thailand|Vietnam|Kambodja|Malaysia
+6|Vilken stad har gett namn åt Eau de Cologne?|Köln|Paris|Rom|Wien
+6|Vilket land kommer Black Forest-tårtan ursprungligen från?|Tyskland|Österrike|Schweiz|Polen
+6|Vilket lands kök hör souvlaki hemma i?|Grekland|Turkiet|Italien|Cypern
+7|Vilket år infördes högertrafik i Sverige?|1967|1955|1971|1960
+7|Vilket datum firas Mårtensafton i Sverige?|10 november|24 december|1 november|25 mars
+7|Vilket datum dansar man ut julen i Sverige?|13 januari|6 januari|1 februari|20 december
+7|Vilken veckodag infaller Alla helgons dag på i Sverige?|Lördag|Söndag|Fredag|Måndag
+7|Vilket land firar nyår med Hogmanay?|Skottland|Irland|Wales|England
+7|Vilket land firar körsbärsblomningen med hanami?|Japan|Kina|Thailand|Indien
+7|Vem grundade telefonföretaget Ericsson?|Lars Magnus Ericsson|Alfred Nobel|Gustaf de Laval|Ruben Rausing
+7|Vilket år grundades Apple?|1976|1984|1969|1991
+7|IKEA grundades vilket år?|1943|1953|1963|1933
+7|När grundades biltillverkaren Volvo?|1927|1907|1947|1937
+7|Vem grundade varuhuskedjan Walmart?|Sam Walton|Bill Gates|Henry Ford|Ray Kroc
+7|I vilket land tillverkades bilen Trabant?|Östtyskland|Polen|Ungern|Rumänien
+7|Vilken växt inspirerade uppfinnaren av kardborrebandet?|Kardborre|Nässla|Maskros|Ormbunke
+7|Vilket svenskt ord används internationellt om en person som granskar myndigheters agerande?|Ombudsman|Statsminister|Landshövding|Kammarherre
+7|Vad betyder det danska ordet hygge?|Mysig trivsel|Hård träning|Mat|Ensamhet
+7|Vad är namaste?|En hälsningsfras i Indien|Ett tack|En rätt|En dans
+7|Vad betyder det japanska ordet sayonara?|Farväl|God natt|Tack|Välkommen
+7|Vad betyder det japanska ordet arigato?|Tack|Hej|Förlåt|Välkommen
+7|Vilket bilmärke tillverkar modellen Defender?|Land Rover|Jeep|Toyota|Suzuki
+7|Modellen Cayenne tillhör vilket bilmärke?|Porsche|Audi|Volkswagen|BMW
+7|Vilket märke bygger bilen Ibiza?|Seat|Skoda|Fiat|Opel
+7|Twingo är en bilmodell från vilket märke?|Renault|Peugeot|Citroën|Fiat
+7|Vilket bilmärke tillverkar modellen Camaro?|Chevrolet|Ford|Dodge|Chrysler
+7|Modellen Qashqai tillhör vilket bilmärke?|Nissan|Toyota|Honda|Kia
+7|Vilket märke bygger bilen Swift?|Suzuki|Honda|Mazda|Subaru
+7|Sportage är en bilmodell från vilket märke?|Kia|Hyundai|Mazda|Nissan
+7|Vilket företag tillverkar flygplanet 787 Dreamliner?|Boeing|Airbus|Lockheed|Bombardier
+7|Vilken stad ligger stationen Gare du Nord i?|Paris|Bryssel|Lyon|Genève
+7|Vilken stad ligger Grand Central Terminal i?|New York|Chicago|Boston|Washington
+7|Vem uppfann blixtlåset i dess moderna form?|Gideon Sundbäck|Alfred Nobel|Frans Lindqvist|Nils Bohlin
+7|Vad kallas hobbyn att dekorera album med foton och klistermärken?|Scrapbooking|Origami|Decoupage|Bonsai
+7|Vad är ett quilt?|Täcke sytt i lager, ofta lapptäcke|Stickad kofta|Vävd matta|Sydd regnrock
+7|Vad är tweed?|Grovt ylletyg|Siden|Plast|Bomullstrikå
+7|Vad är Gore-Tex?|Vattentätt andningsbart material|Ullgarn|Skinn|Fjäder
+7|Vad kallas det mönster som liknar små hundtänder på svenska?|Hundtandsmönster|Randigt|Rutigt|Prickigt
+7|Vilket djur ger ullen angora?|Angorakanin|Alpacka|Kamel|Lama
+7|Vilken stad har gett namn åt tyget denim?|Nîmes|Lyon|Paris|Marseille
+7|Vilken engelsk by har gett namn åt en känd ost?|Cheddar|Brie|Gouda|Edam
+7|Vilken italiensk pasta betyder fjärilar?|Farfalle|Penne|Fusilli|Rigatoni
+7|Vad betyder det italienska ordet penne?|Pennor|Rör|Maskar|Skal
+7|Vad betyder det italienska uttrycket al forno?|Ugnsbakad|Kokt|Stekt|Rå
+7|Vad är mezze?|Små rätter i Mellanöstern|Kryddblandning|Dryck|Bröd
+7|Vad är dim sum?|Små kinesiska tuggbitar|Kryddig soppa|Friterad fisk|Risdryck
+7|Vad är en empanada?|Fylld pastej|Soppa|Sås|Bröd utan fyllning
+7|Vad är tajine?|Nordafrikansk gryta|Spansk soppa|Japansk dryck|Fransk paj
+7|Vad är Sachertorte?|Wiensk chokladtårta|Svensk prinsesstårta|Tysk fruktpaj|Fransk mille-feuille
+7|Från vilket land härstammar bakverket pastel de nata?|Portugal|Spanien|Italien|Frankrike
+7|I vilket land har stroopwafel sitt ursprung?|Nederländerna|Belgien|Tyskland|Danmark
+7|Yorkshire pudding kommer ursprungligen från vilket land?|England|Irland|Wales|USA
+7|Vilket land räknas som ursprungsland för bacalhau?|Portugal|Spanien|Italien|Grekland
+7|Vilket land kommer raclette från?|Schweiz|Frankrike|Italien|Tyskland
+7|Från vilket land härstammar rösti?|Schweiz|Österrike|Tyskland|Frankrike
+7|I vilket land har börek sitt ursprung?|Turkiet|Grekland|Iran|Egypten
+7|bibimbap kommer ursprungligen från vilket land?|Korea|Japan|Kina|Thailand
+7|Vilket land räknas som ursprungsland för tabbouleh?|Libanon|Marocko|Spanien|Italien
+7|Vilket land är asado traditionellt en nationalrätt i?|Argentina|Mexiko|Spanien|Peru
+7|Vilken amerikansk delstat är gumbo mest förknippad med?|Louisiana|Texas|Kalifornien|Maine
+7|Vilket land är jerk chicken typiskt för?|Jamaica|Kuba|Mexiko|Kanada
+7|Vad kallas mozzarellans originalmjölk från vilket djur?|Vattenbuffel|Ko|Get|Får
+7|Vilket djurs mjölk görs feta traditionellt av?|Får och get|Ko|Häst|Kamel
+7|Vad heter Italiens äkta hårdost från Parma i fullt namn?|Parmigiano-Reggiano|Pecorino Romano|Grana Padano|Asiago
+8|Vem grundade klädkedjan H&M?|Erling Persson|Ingvar Kamprad|Stefan Persson|Hans Rausing
+8|Vad hette företaget H&M först?|Hennes|Mauritz|Hennes & Co|Persson & Söner
+8|Under vilket år bildades Spotify?|2006|2001|1999|2010
+8|Vilket år började Coca-Cola säljas?|1886|1906|1866|1926
+8|Vilket år grundades Lego?|1932|1900|1950|1970
+8|Vem grundade Adidas?|Adolf Dassler|Rudolf Dassler|Phil Knight|Bill Bowerman
+8|Vem grundade bilföretaget Honda?|Soichiro Honda|Kiichiro Toyoda|Akio Morita|Masaru Ibuka
+8|Vem grundade livsmedelsföretaget Nestlé?|Henri Nestlé|Julius Maggi|Milton Hershey|Rodolphe Lindt
+8|Vem grundade Kelloggs flingföretag?|Will Keith Kellogg|Charles Post|Henry Heinz|John Pemberton
+8|Vilket bilmärke tillverkar modellen Duster?|Dacia|Renault|Skoda|Seat
+8|Modellen i30 tillhör vilket bilmärke?|Hyundai|Kia|Honda|Toyota
+8|Vilket märke bygger bilen Picanto?|Kia|Hyundai|Suzuki|Daewoo
+8|Jimny är en bilmodell från vilket märke?|Suzuki|Toyota|Daihatsu|Subaru
+8|Vilken bil kallas "Ankan" i Frankrike?|Citroën 2CV|Renault 4|Peugeot 205|Simca 1000
+8|Vem uppfann separatorn för mjölk?|Gustaf de Laval|Alfred Nobel|Lars Magnus Ericsson|Anders Celsius
+8|Vem uppfann skiftnyckeln?|Johan Petter Johansson|Alfred Nobel|Gustaf Dalén|Sven Wingquist
+8|Vad är makramé?|Konsten att knyta mönster av garn|Konsten att brodera|Konsten att väva|Konsten att sticka
+8|Vad är batik?|Tyg färgat med vax som skydd|Stickat ylletyg|Handvävd matta|Tryckt siden
+8|Vad kallas konsten att stoppa upp djur?|Taxidermi|Kalligrafi|Origami|Skulptur
+8|Vad kallas japanska träsandaler med upphöjda klossar?|Geta|Pjäxor|Espadriller|Mockasiner
+8|Vilket land firar vattenfestivalen Songkran i april?|Thailand|Japan|Kambodja|Indien
+8|Vilket lands skald hyllas på Burns Night den 25 januari?|Skottland|Irland|Wales|England
+8|Vad kallas den muslimska högtiden efter Ramadans slut?|Eid al-Fitr|Eid al-Adha|Mawlid|Ashura
+8|Vilken judisk högtid minns uttåget ur Egypten?|Pessach|Hanukka|Purim|Sukkot
+8|Vad hette Sveriges nationaldag före 1983?|Svenska flaggans dag|Gustav Vasas dag|Riksdagens dag|Konungens dag
+8|Vilket år blev 6 juni en röd dag i Sverige?|2005|1983|1995|2015
+8|Hur många dagar efter påskdagen infaller pingstdagen?|49|40|39|50
+8|Vad betyder finska sisu?|Mod och uthållighet|Mysighet|Tystnad|Frihet
+8|Vad säger man på tyska när någon nyser?|Gesundheit|Danke|Bitte|Prost
+8|Vad betyder det italienska uttrycket pronto vid telefonsvar?|Hallå|Ring igen|Tack|Hej då
+8|Vad betyder finska kiitos?|Tack|Hej|Ursäkta|Skål
+8|Vilket land kommer rooibos-te från?|Sydafrika|Kenya|Indien|Egypten
+8|Vad betyder ordet chai på hindi?|Te|Kaffe|Mjölk|Krydda
+8|Vilket drycksland är mate särskilt förknippat med?|Argentina|Spanien|Japan|Irland
+8|Vilken smakgivare ger Earl Grey-te dess smak?|Bergamott|Vanilj|Kanel|Citrongräs
+8|I vilket land sägs kaffet ha upptäckts enligt legenden om Kaldi?|Etiopien|Brasilien|Jemen|Colombia
+8|Vad kallas den italienska pastan som betyder små öron?|Orecchiette|Farfalle|Tortellini|Pappardelle
+8|Vad betyder italienska ordet spaghetti?|Små snören|Små rör|Små öron|Små skal
+8|Vad är en banh mi?|Vietnamesisk baguettemacka|Japansk nudelsoppa|Kinesisk dumpling|Koreansk risbowl
+8|Vad är blini?|Små ryska pannkakor|Fiskrom|Rödbetssoppa|Kålrulle
+8|Vad är dolma?|Fyllda vinblad eller grönsaker|Friterade bollar|Kryddig soppa|Surt bröd
+8|Vad är poutine?|Pommes med ostbitar och sås|Fiskbullar|Sötad pannkaka|Soppa
+8|Vad är Vegemite?|Australiskt jästextraktspålägg|Spanskt nötsmör|Brittisk marmelad|Nyzeeländsk ost
+8|Från vilket land härstammar ostsorten halloumi?|Cypern|Grekland|Libanon|Egypten
+8|I vilket land har lefse sitt ursprung?|Norge|Island|Danmark|Finland
+8|biltong kommer ursprungligen från vilket land?|Sydafrika|Australien|Kenya|Argentina
+8|Vilken sorts rätt är en Cornish pasty?|Fylld pastej från Cornwall|Sötad paj|Fiskgryta|Ostgratäng
+8|Vilket land räknas som ursprungsland för sauerbraten?|Tyskland|Polen|Ryssland|Österrike
+8|Vilket lands kök hör rätten mole hemma i?|Mexiko|Peru|Spanien|Chile
+8|Vilket land kommer såsen chimichurri från?|Argentina|Mexiko|Brasilien|Spanien
+8|Vilken stad har gett namn åt en engelsk sås med ansjovis och vinäger?|Worcester|Birmingham|Bristol|Liverpool
+8|Vilket landets traditionella dräkt kallas hanbok?|Korea|Japan|Kina|Vietnam
+8|Vilket lands kök hör tarte Tatin hemma i?|Frankrike|Italien|Belgien|Spanien

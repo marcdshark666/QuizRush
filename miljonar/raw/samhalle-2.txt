@@ -1,0 +1,58 @@
+2|Vilket land har huvudstaden Berlin?|Tyskland|Österrike|Polen|Schweiz
+2|Vilket land har huvudstaden Rom?|Italien|Grekland|Spanien|Portugal
+2|Vilket land har huvudstaden Madrid?|Spanien|Portugal|Italien|Mexiko
+2|Vilket land har huvudstaden Tokyo?|Japan|Kina|Sydkorea|Thailand
+2|Vilket land har huvudstaden Peking?|Kina|Japan|Vietnam|Mongoliet
+2|Vilket land har huvudstaden Moskva?|Ryssland|Ukraina|Polen|Belarus
+2|Vilken svensk stad ligger vid Öresund och är känd för Turning Torso?|Malmö|Lund|Helsingborg|Kristianstad
+2|Vilken svensk stad är känd för sitt universitet och domkyrka norr om Stockholm?|Uppsala|Västerås|Örebro|Norrköping
+2|Vilken svensk stad är känd för Liseberg?|Göteborg|Malmö|Stockholm|Borås
+2|Vad heter Sveriges största sjö?|Vänern|Vättern|Mälaren|Siljan
+2|Vad heter Sveriges högsta berg?|Kebnekaise|Sarek|Åreskutan|Hallandsåsen
+2|Vilken färg har Dannebrog, Danmarks flagga?|Röd med vitt kors|Blå med gult kors|Vit med rött kors|Grön med vitt kors
+2|Vilken dag firas Valborgsmässoafton?|30 april|1 januari|31 oktober|6 januari
+2|Vilken dag firas nyår?|31 december|24 december|1 maj|6 juni
+2|Vad firar man den 6 januari i Sverige?|Trettondedag jul|Nyår|Påsk|Alla helgons dag
+2|Vad heter månaden efter september?|Oktober|November|Augusti|December
+2|Vad kallas personen som leder ett land i en republik?|President|Hertig|Greve|Tsar
+2|Vad kallas Frankrikes statschef?|President|Kung|Kejsare|Hertig
+2|Vad kallas en röstsedel som lämnas i ett val?|Valsedel|Biljett|Kvitto|Pass
+2|Hur gammal måste man vara för att få rösta i svenska riksdagsval?|18 år|16 år|20 år|21 år
+2|Vilken valuta används i Storbritannien?|Pund|Euro|Dollar|Franc
+2|Vilken valuta används i Japan?|Yen|Yuan|Won|Rupie
+2|Vilken valuta används i Norge?|Krona|Euro|Mark|Pund
+2|Vilken valuta används i Danmark?|Krona|Euro|Mark|Gulden
+2|Vilken valuta används i Schweiz?|Franc|Euro|Krona|Lira
+2|Vilken valuta används i Ryssland?|Rubel|Zloty|Dinar|Lira
+2|Vilken stad är känd som Den eviga staden?|Rom|Paris|Aten|London
+2|Vilket land är känt för Colosseum?|Italien|Grekland|Egypten|Turkiet
+2|Vilket land är känt för Kinesiska muren?|Kina|Japan|Indien|Mongoliet
+2|Vilket land är känt för Frihetsgudinnan?|USA|Frankrike|Storbritannien|Kanada
+2|Vilket land är känt för Taj Mahal?|Indien|Pakistan|Egypten|Iran
+2|Vilken religions anhängare kallas muslimer?|Islam|Judendom|Kristendom|Hinduism
+2|Vilken religions anhängare kallas judar?|Judendom|Islam|Buddhism|Kristendom
+2|Vad kallas en kristen präst som leder katolska kyrkan i Rom?|Påven|Biskopen|Rabbinen|Imamen
+2|Vilken stad är katolska kyrkans centrum?|Vatikanstaten|Paris|Madrid|Wien
+2|Vad kallas en muslimsk bönledare?|Imam|Rabbin|Biskop|Munk
+2|Vem är kristendomens grundare enligt tron?|Jesus|Muhammed|Buddha|Moses
+2|Vad heter den helgdag då man firar Jesu födelse?|Jul|Påsk|Pingst|Midsommar
+2|Vem upptäckte enligt traditionen Amerika år 1492?|Christofer Columbus|Vasco da Gama|Marco Polo|James Cook
+2|Vem uppfann dynamiten?|Alfred Nobel|Thomas Edison|Gustaf Dalén|Anders Celsius
+2|Efter vem är Nobelpriset uppkallat?|Alfred Nobel|Carl von Linné|Sven Hedin|Oscar II
+2|I vilken svensk stad delas Nobelpriserna ut?|Stockholm|Göteborg|Uppsala|Lund
+2|Vilket svenskt företag är känt för kylskåp och dammsugare?|Electrolux|Ericsson|Nokia|Philips
+2|Vilket bilmärke kommer från Trollhättan?|Saab|Volvo|Scania|Audi
+2|Vilket svenskt lastbilsmärke har en grip som symbol?|Scania|Volvo|Saab|MAN
+2|Vad heter dansken som skrev sagan om Den lilla sjöjungfrun?|H.C. Andersen|Astrid Lindgren|Karl Marx|Søren Kierkegaard
+2|Vem skrev Nils Holgerssons underbara resa?|Selma Lagerlöf|Astrid Lindgren|Elsa Beskow|Karin Boye
+2|Vilket land har flaggan Stars and Stripes?|USA|Kanada|Australien|Storbritannien
+2|Vilket land har ett lönnlöv på sin flagga?|Kanada|Australien|Nya Zeeland|Irland
+2|Vilket land har en röd cirkel mot vit bakgrund som flagga?|Japan|Kina|Sydkorea|Bangladesh
+2|Hur många kontinenter brukar man räkna med?|Sju|Fem|Nio|Tre
+2|Vilken kontinent ligger Egypten på?|Afrika|Asien|Europa|Sydamerika
+2|Vilken kontinent är Sverige en del av?|Europa|Asien|Afrika|Nordamerika
+2|Vilken typ av styre har Sverige?|Konstitutionell monarki|Diktatur|Republik|Kejsardöme
+2|Vilket landskap ligger Stockholm i?|Uppland|Skåne|Småland|Dalarna
+2|Vilket landskap är Malmö huvudort i?|Skåne|Halland|Blekinge|Småland
+2|Vad kallas en person som röstar på sitt parti i valet?|Väljare|Domare|Tolk|Åklagare
+2|Hur många kronor är hundra ören?|En krona|Tio kronor|Fem kronor|Hundra kronor

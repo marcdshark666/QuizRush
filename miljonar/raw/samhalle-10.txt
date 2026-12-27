@@ -1,0 +1,69 @@
+10|Vilken svensk uppfinnare skapade kullagret SKF 1907?|Sven Wingquist|Gustaf Dalén|Carl Edvard Johansson|Frans Lindqvist
+10|Vem uppfann Primuskoket 1892?|Frans Wilhelm Lindqvist|Gustaf de Laval|Carl Richard Nyberg|Jonas Wenström
+10|Vem uppfann blåslampan i Sverige 1880-talet?|Carl Richard Nyberg|Frans Wilhelm Lindqvist|Gustaf Dalén|Jonas Wenström
+10|Vem uppfann skiftnyckeln i Sverige, Bahco-nyckeln?|Johan Petter Johansson|Carl Edvard Johansson|Lars Magnus Ericsson|Gustaf Dalén
+10|Vem uppfann blixtlåset i användbar form?|Gideon Sundback|Whitcomb Judson|Elias Howe|Walter Hunt
+10|Vem uppfann säkerhetständstickan 1844?|Gustaf Erik Pasch|Johan Edvard Lundström|Alfred Nobel|Carl Frans Lundström
+10|Vem grundade Ericsson 1876?|Lars Magnus Ericsson|Alfred Nobel|Gustaf de Laval|Marcus Wallenberg
+10|Vem grundade Alfa Laval-föregångaren AB Separator?|Gustaf de Laval|Carl Edvard Johansson|Sven Wingquist|Gustaf Dalén
+10|Vem fick Nobelpriset i fysik 1912 för solventiler till fyrar?|Gustaf Dalén|Svante Arrhenius|Manne Siegbahn|Hannes Alfvén
+10|Vem fick Nobelpriset i kemi 1903 för teorin om elektrolytisk dissociation?|Svante Arrhenius|The Svedberg|Arne Tiselius|Hans von Euler-Chelpin
+10|Vem fick Nobelpriset i kemi 1926 för arbete med kolloider och ultracentrifug?|The Svedberg|Svante Arrhenius|Arne Tiselius|Ulf von Euler
+10|Vem fick Nobelpriset i fysik 1970 för magnetohydrodynamik?|Hannes Alfvén|Manne Siegbahn|Kai Siegbahn|Bengt Edlén
+10|Vem fick Nobelpriset i fysik 1924 för röntgenspektroskopi?|Manne Siegbahn|Hannes Alfvén|Gustaf Dalén|Svante Arrhenius
+10|Vem fick Nobelpriset i fysiologi eller medicin 1982 för prostaglandiner tillsammans med Bergström?|Bengt Samuelsson|Ulf von Euler|Arvid Carlsson|Torsten Wiesel
+10|Vem fick Nobelpriset i medicin 2000 för dopaminforskning, svensk farmakolog?|Arvid Carlsson|Bengt Samuelsson|Ulf von Euler|Torsten Wiesel
+10|Vem fick Nobelpriset i litteratur 1916 och var svensk lyriker och romanförfattare?|Verner von Heidenstam|Erik Axel Karlfeldt|Pär Lagerkvist|Hjalmar Gullberg
+10|Vem fick Nobelpriset i litteratur 1951 för romanen Barabbas?|Pär Lagerkvist|Eyvind Johnson|Harry Martinson|Erik Axel Karlfeldt
+10|Vem fick Nobelpriset i litteratur 1931 postumt?|Erik Axel Karlfeldt|Verner von Heidenstam|Pär Lagerkvist|Selma Lagerlöf
+10|Vem fick Nobels fredspris 1961 postumt, svensk generalsekreterare?|Dag Hammarskjöld|Folke Bernadotte|Gunnar Jarring|Alva Myrdal
+10|Vem fick Nobels fredspris 1921 tillsammans med Christian Lange?|Hjalmar Branting|Nathan Söderblom|Dag Hammarskjöld|Karl Staaff
+10|Vem fick Nobels fredspris 1930, ärkebiskop i Uppsala?|Nathan Söderblom|Hjalmar Branting|Folke Bernadotte|Dag Hammarskjöld
+10|Vilken organisation fick Nobels fredspris 1963 och igen 1944 och 1917?|Internationella Röda korset|FN|UNICEF|Amnesty
+10|Vilken organisation fick Nobels fredspris 1965?|UNICEF|Röda korset|Amnesty International|FN
+10|Vilken organisation fick Nobels fredspris 1977?|Amnesty International|Röda korset|UNICEF|Läkare utan gränser
+10|Vem fick Nobels fredspris 1992 för arbete med ursprungsfolk i Guatemala?|Rigoberta Menchú|Aung San Suu Kyi|Wangari Maathai|Shirin Ebadi
+10|Vem fick Nobels fredspris 2004 och var kenyansk miljöaktivist?|Wangari Maathai|Shirin Ebadi|Rigoberta Menchú|Malala Yousafzai
+10|Vem blev yngste mottagare av Nobels fredspris 2014?|Malala Yousafzai|Greta Thunberg|Wangari Maathai|Nadia Murad
+10|Vilken amerikansk president fick Nobels fredspris 1919?|Woodrow Wilson|Theodore Roosevelt|Franklin D. Roosevelt|William Taft
+10|Vilken amerikansk president fick Nobels fredspris 1906?|Theodore Roosevelt|Woodrow Wilson|Jimmy Carter|Barack Obama
+10|Vilken amerikansk president fick Nobels fredspris 2002 efter sin tid i ämbetet?|Jimmy Carter|Bill Clinton|George Bush|Gerald Ford
+10|Vem delade Nobels fredspris 2007 med FN:s klimatpanel?|Al Gore|Barack Obama|Rajendra Pachauri|Kofi Annan
+10|Vilken ekonom och bankir fick Nobels fredspris 2006 för mikrokrediter?|Muhammad Yunus|Amartya Sen|Joseph Stiglitz|Jeffrey Sachs
+10|Vem fick Nobelpriset i ekonomi 1998 för arbete om hungersnöd och välfärd?|Amartya Sen|Muhammad Yunus|Joseph Stiglitz|Paul Krugman
+10|Vem fick Nobelpriset i ekonomi 1976 och var chicagoekonom?|Milton Friedman|Friedrich Hayek|Paul Samuelson|Gary Becker
+10|Vem blev första kvinna att få Nobelpriset i ekonomi 2009?|Elinor Ostrom|Esther Duflo|Claudia Goldin|Janet Yellen
+10|Vilken kvinna fick Nobelpriset två gånger, 1903 och 1911?|Marie Curie|Irène Joliot-Curie|Lise Meitner|Dorothy Hodgkin
+10|Vem var första kvinnliga nobelpristagare i litteratur 1909?|Selma Lagerlöf|Grazia Deledda|Sigrid Undset|Gabriela Mistral
+10|Vilken norsk författare fick Nobelpriset 1928 för Kristin Lavransdotter?|Sigrid Undset|Knut Hamsun|Bjørnstjerne Bjørnson|Jon Fosse
+10|Vilken norsk författare fick Nobelpriset i litteratur 1920?|Knut Hamsun|Sigrid Undset|Henrik Ibsen|Bjørnstjerne Bjørnson
+10|Vilken norsk dramatiker fick Nobelpriset i litteratur 2023?|Jon Fosse|Knut Hamsun|Henrik Ibsen|Karl Ove Knausgård
+10|Vilken dansk författare fick Nobelpriset i litteratur 1917 tillsammans med Henrik Pontoppidan?|Karl Gjellerup|Johannes V. Jensen|Hans Christian Andersen|Martin Andersen Nexø
+10|Vilken isländsk författare fick Nobelpriset i litteratur 1955?|Halldór Laxness|Gunnar Gunnarsson|Snorri Sturluson|Einar Már Guðmundsson
+10|Vilken finländsk författare fick Nobelpriset i litteratur 1939?|Frans Eemil Sillanpää|Väinö Linna|Elias Lönnrot|Mika Waltari
+10|Vilken fransk författare avböjde Nobelpriset 1964?|Jean-Paul Sartre|Albert Camus|André Gide|Marcel Proust
+10|Vilken rysk författare avböjde Nobelpriset 1958 efter hot?|Boris Pasternak|Michail Sjolochov|Aleksandr Solzjenitsyn|Ivan Bunin
+10|Vilken irländsk författare fick Nobelpriset 1925?|George Bernard Shaw|W.B. Yeats|James Joyce|Samuel Beckett
+10|Vilken brittisk premiärminister fick Nobelpriset i litteratur 1953?|Winston Churchill|Clement Attlee|Harold Wilson|Margaret Thatcher
+10|Vilken fransk statsvetare skrev Om demokratin i Amerika?|Alexis de Tocqueville|Montesquieu|Raymond Aron|Jean Bodin
+10|Vilken amerikansk president skrev kommentarer till Federalist Papers tillsammans med Hamilton och Jay?|James Madison|Thomas Jefferson|George Washington|John Adams
+10|Vilken amerikansk president skrev självständighetsförklaringen mestadels?|Thomas Jefferson|George Washington|Benjamin Franklin|John Adams
+10|Vilket år undertecknades USA:s självständighetsförklaring?|1776|1783|1789|1791
+10|Vilket år trädde USA:s konstitution i kraft?|1789|1776|1791|1787
+10|Hur många ändringar innehåller den amerikanska Bill of Rights?|Tio|Sju|Tolv|Femton
+10|Vilket tillägg i USA:s konstitution garanterar yttrandefrihet?|Det första tillägget|Det andra tillägget|Det femte tillägget|Det tionde tillägget
+10|Vilket tillägg i USA:s konstitution skyddar rätten att bära vapen?|Det andra tillägget|Det första tillägget|Det fjärde tillägget|Det sjätte tillägget
+10|Vilket tillägg i USA:s konstitution gav kvinnor rösträtt 1920?|Det nittonde tillägget|Det trettonde tillägget|Det femtonde tillägget|Det tjugosjätte tillägget
+10|Vilket tillägg i USA:s konstitution avskaffade slaveriet?|Det trettonde tillägget|Det nittonde tillägget|Det första tillägget|Det tionde tillägget
+10|Vilken domstol är USA:s högsta?|Högsta domstolen|Kongressdomstolen|Federala domstolen|Konstitutionsdomstolen
+10|Hur många domare sitter i USA:s högsta domstol?|Nio|Sju|Tolv|Femton
+10|Hur många elektorer krävs för att vinna presidentvalet i USA?|270|251|300|435
+10|Hur många ledamöter har USA:s representanthus?|435|100|538|270
+10|Hur många senatorer finns det i USA:s senat?|100|50|435|200
+10|Vilken stat i USA är störst till ytan?|Alaska|Texas|Kalifornien|Montana
+10|Vilken är den folkrikaste delstaten i USA?|Kalifornien|Texas|Florida|New York
+10|Vilken delstat blev USA:s 50:e år 1959?|Hawaii|Alaska|Arizona|New Mexico
+10|Vilken stad är Kaliforniens huvudstad?|Sacramento|Los Angeles|San Francisco|San Diego
+10|Vilken stad är Texas huvudstad?|Austin|Houston|Dallas|San Antonio
+10|Vilken stad är delstaten New Yorks huvudstad?|Albany|New York City|Buffalo|Rochester
+10|Vilken stad är Australiens delstat Victorias huvudstad?|Melbourne|Sydney|Adelaide|Brisbane

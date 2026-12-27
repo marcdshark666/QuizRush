@@ -1,0 +1,72 @@
+8|Vilken svensk drottning gifte sig med Gustav III?|Sofia Magdalena|Lovisa Ulrika|Desideria|Hedvig Elisabeth Charlotta
+8|Vilken svensk drottning var gift med Karl XIV Johan?|Desideria|Josefina|Eugénie|Sofia
+8|Vilken svensk kung gifte sig med Josefina av Leuchtenberg?|Oscar I|Karl XV|Oscar II|Gustav V
+8|Vilken svensk kung var gift med Victoria av Baden?|Gustaf V|Oscar II|Gustaf VI Adolf|Karl XV
+8|Vilken svensk rikskansler ledde Sverige under drottning Kristinas minderårighet?|Axel Oxenstierna|Per Brahe|Magnus De la Gardie|Johan Skytte
+8|Vilken svensk-tysk stad hade Sverige som ägare efter Westfaliska freden, vid Östersjön?|Wismar|Hamburg|Lübeck|Danzig
+8|Vilken svensk koloni i Nordamerika hette Nya Sverige?|Delaware|Maine|Virginia|Massachusetts
+8|Vilken karibisk ö var svensk koloni 1784-1878?|Saint-Barthélemy|Jamaica|Kuba|Barbados
+8|Vilken svensk ostindiska skepp förliste utanför Göteborg 1745?|Götheborg|Vasa|Kronan|Mars
+8|Vilket svenskt skepp sjönk på sin jungfruresa 1628?|Vasa|Kronan|Mars|Svärdet
+8|Vilket år hittades regalskeppet Vasa och bärgades?|1961|1628|1945|1980
+8|Vilket år avskaffades det svenska slaveriet i Saint-Barthélemy?|1847|1784|1900|1809
+8|Vilket år infördes allmän folkskola i Sverige?|1842|1809|1900|1866
+8|Vilket år infördes åtta timmars arbetsdag i Sverige?|1919|1900|1938|1950
+8|Vilket år slöts Saltsjöbadsavtalet?|1938|1909|1945|1920
+8|Vilket år hölls storstrejken i Sverige?|1909|1938|1920|1905
+8|Vilken svensk massrörelse växte på 1800-talet och arbetade mot alkohol?|Nykterhetsrörelsen|Folkbildningsrörelsen|Frälsningsarmén|Studentrörelsen
+8|Vilket år infördes systemet med Systembolaget i Sverige?|1955|1917|1938|1970
+8|Vilket år infördes motbokssystemet i Sverige?|1919|1955|1930|1945
+8|Vilket år infördes svensk allmän pension ATP?|1960|1913|1946|1980
+8|Vilket år fick Sverige sin första allmänna folkpension?|1913|1946|1960|1935
+8|Vilket år infördes barnbidraget i Sverige?|1948|1913|1960|1938
+8|Vilket år började Sverige ha sjukförsäkring i modern allmän form?|1955|1913|1930|1970
+8|Vilken svensk skattereform genomfördes 1990-1991?|Århundradets skattereform|Lex Sarah|ATP-reformen|Rehnbergavtalet
+8|Vilket år införde Sverige flytande växelkurs för kronan?|1992|1971|1985|2003
+8|Vilken svensk bank räddades i krisen 1992 med statligt stöd?|Nordbanken|Handelsbanken|SEB|Swedbank
+8|Vilken svensk finansminister var det i över 20 år fram till 1976?|Gunnar Sträng|Ernst Wigforss|Gösta Bohman|Rune Johansson
+8|Vilken svensk ekonom fick Nobelpriset i ekonomi 1974 tillsammans med Hayek?|Gunnar Myrdal|Bertil Ohlin|Knut Wicksell|Gustav Cassel
+8|Vilken svensk ekonom fick Nobelpriset i ekonomi 1977 för handelsteori?|Bertil Ohlin|Gunnar Myrdal|Ragnar Frisch|Lars Svensson
+8|Vilken ekonom skrev Den allmänna teorin om sysselsättning, ränta och pengar?|John Maynard Keynes|Milton Friedman|Joseph Schumpeter|Adam Smith
+8|Vilken ekonom myntade begreppet kreativ förstörelse?|Joseph Schumpeter|John Maynard Keynes|Karl Marx|Thorstein Veblen
+8|Vilken amerikansk ekonom skrev Kapitalismen och friheten 1962?|Milton Friedman|John Kenneth Galbraith|Paul Samuelson|Alan Greenspan
+8|Vilken tysk sociolog skrev Den protestantiska etiken och kapitalismens anda?|Max Weber|Karl Marx|Émile Durkheim|Georg Simmel
+8|Vilken fransk sociolog skrev Självmordet 1897?|Émile Durkheim|Max Weber|Auguste Comte|Pierre Bourdieu
+8|Vilken fransk sociolog myntade begreppet kulturellt kapital?|Pierre Bourdieu|Émile Durkheim|Michel Foucault|Auguste Comte
+8|Vilken fransk filosof skrev Övervakning och straff?|Michel Foucault|Jacques Derrida|Gilles Deleuze|Jean-Paul Sartre
+8|Vilken tysk-judisk filosof skrev Ondskans banalitet?|Hannah Arendt|Simone Weil|Rosa Luxemburg|Edith Stein
+8|Vilken dansk filosof anses vara existentialismens fader?|Søren Kierkegaard|Hans Christian Ørsted|Niels Bohr|N.F.S. Grundtvig
+8|Vilken svensk filosof och naturforskare skrev Opera Philosophica?|Emanuel Swedenborg|Carl von Linné|Olof Rudbeck|Anders Celsius
+8|Vilken svensk filosof utvecklade Uppsalaskolan i början av 1900-talet?|Axel Hägerström|Hans Larsson|Ingemar Hedenius|Alf Ahlberg
+8|Vilken svensk filosof skrev Tro och vetande 1949?|Ingemar Hedenius|Axel Hägerström|Hans Larsson|Georg Henrik von Wright
+8|Vilken amerikansk psykolog förknippas med behaviorism och Skinnerlådan?|B.F. Skinner|John Watson|Albert Bandura|Carl Rogers
+8|Vilken psykolog är känd för Bobodocka-experimentet?|Albert Bandura|Stanley Milgram|Philip Zimbardo|Harry Harlow
+8|Vilken psykolog utförde lydnadsexperimentet med elchocker på 1960-talet?|Stanley Milgram|Philip Zimbardo|Solomon Asch|Albert Bandura
+8|Vilken psykolog ledde Stanford-fängelseexperimentet 1971?|Philip Zimbardo|Stanley Milgram|Solomon Asch|Muzafer Sherif
+8|Vilken psykolog är känd för experiment om grupptryck med linjer?|Solomon Asch|Stanley Milgram|Philip Zimbardo|Leon Festinger
+8|Vilken psykolog introducerade begreppet kognitiv dissonans?|Leon Festinger|Solomon Asch|Albert Bandura|Daniel Kahneman
+8|Vilken psykolog fick Nobelpriset i ekonomi 2002 för prospektteorin?|Daniel Kahneman|Amos Tversky|Richard Thaler|Herbert Simon
+8|Vilken psykolog skapade den klientcentrerade terapin?|Carl Rogers|Sigmund Freud|Aaron Beck|Albert Ellis
+8|Vilken psykolog utvecklade den kognitiva terapin?|Aaron Beck|Carl Rogers|Sigmund Freud|Fritz Perls
+8|Vilken österrikisk psykiater skrev Livet har ändå en mening efter att ha överlevt koncentrationsläger?|Viktor Frankl|Sigmund Freud|Alfred Adler|Wilhelm Reich
+8|Vilken tysk psykiater beskrev dementia praecox, föregångaren till schizofrenibegreppet?|Emil Kraepelin|Eugen Bleuler|Sigmund Freud|Alois Alzheimer
+8|Vilken man gav sitt namn åt Alzheimers sjukdom?|Alois Alzheimer|Emil Kraepelin|Eugen Bleuler|Hans Asperger
+8|Vilken FN-stadga undertecknades i San Francisco 1945?|FN-stadgan|Atlantstadgan|Genèvekonventionen|Helsingforsavtalet
+8|Vilket avtal 1975 ledde till Helsingforskonferensen om säkerhet och samarbete i Europa?|Helsingforsslutakten|Parisavtalet|Camp David-avtalet|Osloavtalet
+8|Vilka två ledare undertecknade Osloavtalen 1993 med handslag på Vita huset?|Rabin och Arafat|Sadat och Begin|Carter och Brezjnev|Reagan och Gorbatjov
+8|Vilken egyptisk president mördades 1981?|Anwar Sadat|Gamal Abdel Nasser|Hosni Mubarak|Mohamed Morsi
+8|Vilket krig 1967 varade i sex dagar mellan Israel och grannländerna?|Sexdagarskriget|Yom Kippur-kriget|Suezkriget|Frihetskriget
+8|Vilket år utropades staten Israel?|1948|1967|1917|1956
+8|Vilken brittisk deklaration från 1917 stödde ett judiskt nationellt hem i Palestina?|Balfourdeklarationen|Sykes-Picot|Atlantstadgan|Versailles
+8|Vilket år slöts Versaillesfreden?|1919|1918|1923|1945
+8|Vilket år gjorde Tyskland Anschluss med Österrike?|1938|1933|1939|1941
+8|Vilket år invaderade Tyskland Polen?|1939|1938|1941|1936
+8|Vilken svensk kvinnlig frivilligorganisation bildades 1924 för försvaret?|Lottorna|Hemvärnet|Röda korset|Frälsningsarmén
+8|Vilken svensk institution grundades 1739 av bland annat Linné?|Kungliga Vetenskapsakademien|Svenska Akademien|Uppsala universitet|Karolinska institutet
+8|Vilket år grundades Svenska Akademien?|1786|1739|1811|1901
+8|Vem grundade Svenska Akademien?|Gustav III|Gustav II Adolf|Karl XII|Oscar II
+8|Hur många stolar har Svenska Akademien?|Arton|Tolv|Femton|Tjugofyra
+8|Vem var Svenska Akademiens ständige sekreterare 1999-2009?|Horace Engdahl|Sara Danius|Peter Englund|Sture Allén
+8|Vilket år grundades Uppsala universitet?|1477|1666|1878|1595
+8|Vilket år grundades Lunds universitet?|1666|1477|1878|1869
+8|Vilken svensk institution delar ut Nobelpriset i medicin?|Karolinska institutet|Kungliga Vetenskapsakademien|Svenska Akademien|Uppsala universitet

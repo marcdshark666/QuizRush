@@ -1,0 +1,54 @@
+2|Vad kallas det när ett land styrs av en kung eller drottning?|Monarki|Republik|Diktatur|Anarki
+2|Vad kallas det när folket får rösta fram sina ledare?|Demokrati|Monarki|Envälde|Adelsvälde
+2|Vilken stad är Sveriges tredje största?|Malmö|Uppsala|Västerås|Örebro
+2|Hur många dagar har februari under ett skottår?|29|28|30|31
+2|Vad kallas en person från Norge?|Norrman|Dansk|Finländare|Isländare
+2|Vad kallas en person från Finland?|Finländare|Norrman|Dansk|Svensk
+2|Vilka färger har Norges flagga?|Röd, vit och blå|Blå och gul|Röd och vit|Grön, vit och röd
+2|Vad firas på juldagen den 25 december?|Jesu födelse|Nyårsdagen|Påsken|Midsommar
+2|Vilken månad kommer efter juli?|Augusti|Juni|September|Oktober
+2|Vad kallas pengar man sätter in på ett bankkonto för framtiden?|Sparande|Skatt|Lån|Hyra
+2|Vad kallas den som äger och driver ett eget företag?|Företagare|Domare|Lärare|Läkare
+5|Vad heter Tysklands parlament?|Bundestag|Folketinget|Stortinget|Duman
+5|Vad heter Norges parlament?|Stortinget|Folketinget|Eduskunta|Alltinget
+5|Vad heter Danmarks parlament?|Folketinget|Stortinget|Riksdagen|Bundestag
+5|Vad heter Israels parlament?|Knesset|Duman|Majlis|Diet
+5|Vad heter Rysslands lägre parlamentskammare?|Statsduman|Knesset|Bundestag|Majlis
+9|Vad heter Japans parlament?|Dieten|Knesset|Duman|Majlis
+9|Vad heter Frankrikes underhus?|Nationalförsamlingen|Senaten|Bundestag|Cortes
+9|Vad heter Spaniens parlament?|Cortes Generales|Bundestag|Duman|Sejm
+9|Vad heter Polens underhus?|Sejm|Duman|Bundestag|Majlis
+9|Vad heter Islands parlament, ett av världens äldsta?|Alltinget|Stortinget|Folketinget|Eduskunta
+9|Vad heter Finlands parlament?|Eduskunta|Stortinget|Alltinget|Folketinget
+9|Vad heter Storbritanniens underhus?|House of Commons|House of Lords|Senate|Parliament Hall
+9|Vad heter USA:s lagstiftande församling som helhet?|Kongressen|Senaten|Capitolium|Representanthuset
+9|Vad kallas en regering som saknar egen majoritet i parlamentet?|Minoritetsregering|Koalitionsregering|Expeditionsregering|Enpartiregering
+9|Vad kallas en folkomröstning på engelska?|Referendum|Impeachment|Veto|Mandat
+9|Vad kallas rättsprocessen för att avsätta en president i USA?|Impeachment|Referendum|Veto|Filibuster
+9|Vad kallas det när en minoritet blockerar beslut genom att tala länge i den amerikanska senaten?|Filibuster|Veto|Impeachment|Lobbying
+9|Vilken sorts statsskick är det där en enda person har obegränsad makt?|Autokrati|Demokrati|Federation|Konfederation
+9|Vad kallas det nordiska systemet där alla får ta del av myndigheters handlingar?|Offentlighetsprincipen|Allemansrätten|Folkhemmet|Tryckfriheten
+9|Vilken svensk ombudsman granskar myndigheters tillämpning av lagar och förkortas JO?|Justitieombudsmannen|Jämställdhetsombudsmannen|Juridiska ombudet|Justitiekanslern
+9|Vad står förkortningen LO för i Sverige?|Landsorganisationen|Lärarorganisationen|Lagorganisationen|Läkarorganisationen
+9|Vad står förkortningen TCO för i Sverige?|Tjänstemännens centralorganisation|Tekniska centralorganisationen|Tillsynsmyndighetens centrala organ|Tullens centrala organisation
+9|Vad står förkortningen SÄPO för?|Säkerhetspolisen|Säkerhetsstyrelsen|Särskilda polisen|Svenska polisens organisation
+9|Vad står förkortningen ÖB för i försvaret?|Överbefälhavare|Överbefäl|Överstebefäl|Ledamot av byrån
+9|Vad står förkortningen EFTA för?|Europeiska frihandelssammanslutningen|Europeiska finansunionen|Europeiska fiskeriavtalet|Europeiska fredsalliansen
+9|Vilka fyra länder ingår i förkortningen BRIC?|Brasilien, Ryssland, Indien och Kina|Belgien, Rumänien, Island och Chile|Bolivia, Rwanda, Irland och Kuba|Bulgarien, Rumänien, Iran och Colombia
+9|Hur många länder ingår i G7?|Sju|Fem|Åtta|Tio
+9|Hur många gula stjärnor finns på EU:s flagga?|Tolv|Femton|Tjugosju|Tio
+9|Vilket verk av Beethoven är EU:s hymn?|Ode till glädjen|Eroica|Månskenssonaten|Elise
+9|Vilken dag firas Europadagen?|9 maj|1 januari|25 mars|5 juni
+9|Vilken dag firas FN-dagen?|24 oktober|1 januari|8 mars|10 december
+9|Vilken dag firas internationella kvinnodagen?|8 mars|14 februari|1 maj|6 juni
+9|Vilken dag firas människorättsdagen och Nobelpriset delas ut?|10 december|24 oktober|8 mars|1 maj
+9|Vilken veckodag är midsommarafton alltid i Sverige?|Fredag|Lördag|Torsdag|Söndag
+9|Vem var Sveriges första kvinnliga statsminister?|Magdalena Andersson|Anna Lindh|Mona Sahlin|Margot Wallström
+9|Vem grundade Röda korset?|Henry Dunant|Florence Nightingale|Clara Barton|Albert Schweitzer
+9|Vilken svensk författare skrev Röda rummet 1879?|August Strindberg|Hjalmar Söderberg|Selma Lagerlöf|Pär Lagerkvist
+9|Vilken svensk författare skrev Doktor Glas?|Hjalmar Söderberg|August Strindberg|Verner von Heidenstam|Gustaf Fröding
+9|Vilken svensk skrev Gösta Berlings saga?|Selma Lagerlöf|Astrid Lindgren|Karin Boye|Sigfrid Siwertz
+9|Vilken svensk författare skrev Kallocain?|Karin Boye|Selma Lagerlöf|Moa Martinson|Vilhelm Moberg
+10|Vem skrev dikten Den blomstertid nu kommer?|Israel Kolmodin|Carl Michael Bellman|Esaias Tegnér|Erik Gustaf Geijer
+10|Vilken svensk diktare skrev Fredmans epistlar?|Carl Michael Bellman|Esaias Tegnér|Gustaf Fröding|Erik Axel Karlfeldt
+11|Vilken svensk skrev nationalepos Frithiofs saga 1825?|Esaias Tegnér|Erik Gustaf Geijer|Johan Ludvig Runeberg|Carl Michael Bellman

@@ -1,0 +1,83 @@
+6|Vilken boxare kallade sig själv The Greatest?|Muhammad Ali|Mike Tyson|Joe Frazier|George Foreman
+6|Vilken fotbollstränare kallar sig The Special One?|José Mourinho|Pep Guardiola|Carlo Ancelotti|Arsène Wenger
+6|Vilken tysk fotbollsspelare kallades Kejsaren?|Franz Beckenbauer|Gerd Müller|Lothar Matthäus|Uwe Seeler
+6|Vilken ishockeyspelare kallas The Great One?|Wayne Gretzky|Mario Lemieux|Bobby Orr|Mark Messier
+6|Vilken svensk ishockeyspelare har smeknamnet Foppa?|Peter Forsberg|Mats Sundin|Markus Näslund|Nicklas Bäckström
+6|Vilken basketspelare kallades His Airness?|Michael Jordan|LeBron James|Magic Johnson|Larry Bird
+6|Vilken fotbollsspelare kallas Svarta pärlan?|Pelé|Eusébio|Garrincha|Ronaldinho
+6|Vilken fotbollsspelare kallas La Pulga?|Lionel Messi|Diego Maradona|Neymar|Kaká
+7|Vilket land har vunnit flest OS-guld i herrishockey?|Kanada|Sverige|USA|Finland
+7|Vilket land vann OS-guld i herrfotboll 2016 i Rio?|Brasilien|Tyskland|Nigeria|Argentina
+7|Vilket land vann OS-guld i damfotboll 2016 i Rio?|Tyskland|Sverige|Kanada|USA
+7|Vilket land vann damernas fotbolls-VM 2019?|USA|Nederländerna|Sverige|England
+7|Vilket land vann damernas fotbolls-VM 2023?|Spanien|England|Sverige|Australien
+7|Vilket land vann damernas fotbolls-VM 2011 efter straffar mot USA?|Japan|Tyskland|Sverige|Brasilien
+7|Vilket land vann damernas fotbolls-EM 2022 efter förlängning mot Tyskland?|England|Nederländerna|Sverige|Frankrike
+7|Vilket land vann damernas fotbolls-EM 1984, det första officiella?|Sverige|England|Tyskland|Norge
+7|Vilken svensk vann Australian Open 2002 genom att slå Marat Safin i finalen?|Thomas Johansson|Magnus Norman|Thomas Enqvist|Jonas Björkman
+7|Hur många Grand Slam-titlar vann Roger Federer?|20|18|22|24
+7|Vilken tennisspelare vann OS-guld i singel i Peking 2008?|Rafael Nadal|Roger Federer|Novak Djokovic|Andy Murray
+7|Vad kallas trofén som delas ut till rugby-VM-vinnarna?|Webb Ellis Cup|Calcutta Cup|Bledisloe Cup|Heineken Cup
+7|Vilken dans framför All Blacks före matcher?|Haka|Sirtaki|Polka|Samba
+7|Vilka två länder spelar om Ashes i cricket?|England och Australien|England och Indien|Australien och Nya Zeeland|England och Sydafrika
+7|Vilken snowboardåkare kallades The Flying Tomato?|Shaun White|Travis Rice|Torah Bright|Terje Håkonsen
+7|Vilken stad spelas World Series of Poker i?|Las Vegas|Atlantic City|Monte Carlo|Reno
+7|Vilken kung öppnade Stockholmsolympiaden 1912?|Gustaf V|Karl XIV Johan|Oscar II|Gustaf VI Adolf
+7|Vilket spelföretag skapade Half-Life och Counter-Strike-motorn?|Valve|Blizzard|Epic Games|Ubisoft
+7|Vilket företag skapade World of Warcraft?|Blizzard|Valve|Riot Games|Bethesda
+7|Vilket företag står bakom spelet League of Legends?|Riot Games|Valve|Blizzard|Epic Games
+7|Vilken spelkonsol från Nintendo kom 1996 med Super Mario 64?|Nintendo 64|Super Nintendo|Game Cube|Wii
+7|Vilket företag tillverkade spelkonsolen Dreamcast?|Sega|Nintendo|Sony|Atari
+7|Hur många poäng ger en trippel 20 i dart?|60|40|120|80
+7|Hur många bollar finns det totalt i snooker, inklusive vita?|22|21|24|18
+7|Hur många poäng krävs för att vinna ett set i bordtennis (utan förlängning)?|11|15|21|7
+7|Hur många poäng krävs för att vinna ett set i volleyboll (utan förlängning, fyra första set)?|25|21|15|30
+7|Hur många poäng krävs för att vinna ett parti i badminton (utan förlängning)?|21|11|15|25
+7|Hur många stenar kastar varje lag per omgång (end) i curling?|Åtta|Fyra|Sex|Tio
+7|Hur lång är en handbollsplan?|40 meter|30 meter|50 meter|60 meter
+7|Hur långt ifrån målet tas ett straffkast i handboll?|Sju meter|Sex meter|Nio meter|Elva meter
+7|Hur många simsätt ingår i individuell medley?|Fyra|Tre|Fem|Sex
+7|Hur många hinder finns på 110 meter häck?|Tio|Åtta|Tolv|Sju
+7|Vilken legend sägs ha löpt från Marathon till Aten med ett segerbud?|Feidippides|Herkules|Odysseus|Achilles
+7|Hur många etapper har Tour de France normalt?|21|10|30|15
+7|Vilken stad var värd för friidrotts-VM 1995 där Jonathan Edwards satte rekord i tresteg?|Göteborg|Stockholm|Helsingfors|Oslo
+7|Vilken svensk höjdhoppare vann OS-guld i Aten 2004?|Stefan Holm|Patrik Sjöberg|Staffan Strand|Linus Thörnblad
+7|Vilken svensk vann guld på 3 000 meter hinder i OS i Montréal 1976 med världsrekord?|Anders Gärderud|Gunder Hägg|Arne Andersson|Bo Grandin
+7|Vilken svensk golfspelare vann The Open 2016?|Henrik Stenson|Jesper Parnevik|Robert Karlsson|Alex Norén
+7|Vilken svensk kvinnlig golfare spelade 2003 på den manliga PGA-touren?|Annika Sörenstam|Liselotte Neumann|Sophie Gustafson|Anna Nordqvist
+7|Vilken boxare var Muhammad Alis rival i Thrilla in Manila 1975?|Joe Frazier|George Foreman|Sonny Liston|Ken Norton
+7|Vilken boxare mötte Muhammad Ali i Rumble in the Jungle 1974?|George Foreman|Joe Frazier|Ken Norton|Larry Holmes
+7|Vilken stad hölls Rumble in the Jungle 1974 i?|Kinshasa|Lagos|Nairobi|Accra
+7|Vilken amerikansk boxare vann 50 av 50 matcher som proffs?|Floyd Mayweather|Mike Tyson|Rocky Marciano|Sugar Ray Leonard
+7|Hur många matcher vann Rocky Marciano utan att förlora som proffs?|49|45|55|60
+5|Vilken stad ligger Frölunda HC i?|Göteborg|Malmö|Stockholm|Karlstad
+5|Vilken stad är Färjestad BK från?|Karlstad|Västerås|Örebro|Linköping
+5|Vilken stad kommer Luleå Hockey från?|Luleå|Piteå|Umeå|Skellefteå
+8|Vilket år spelades de första vinter-OS i Chamonix?|1924|1908|1936|1948
+8|Hur många Wimbledon-titlar vann Pete Sampras?|Sju|Fem|Åtta|Tio
+8|Vilket land vann OS-guld i herrfotboll 2020 (spelat 2021) i Tokyo?|Brasilien|Spanien|Mexiko|Japan
+8|Vilket land vann det första fotbolls-EM 1960?|Sovjetunionen|Jugoslavien|Frankrike|Tjeckoslovakien
+8|Hur många Ballon d'Or har Cristiano Ronaldo vunnit?|Fem|Tre|Sju|Fyra
+8|Hur många Ballon d'Or har Lionel Messi vunnit?|Åtta|Sex|Sju|Nio
+8|Vilket land vann OS-guld i fotboll 1992 i Barcelona?|Spanien|Polen|Ghana|Brasilien
+8|Vilken spelare var Brasiliens stora stjärna i VM 1970 tillsammans med Jairzinho?|Pelé|Zico|Romário|Garrincha
+8|Vilken spelare gjorde Tysklands mål i VM-finalen 2014?|Mario Götze|Thomas Müller|Miroslav Klose|André Schürrle
+8|Vilken spelare gjorde Spaniens mål i VM-finalen 2010?|Andrés Iniesta|David Villa|Xavi|Fernando Torres
+8|Vilket lag vann Champions League 2005 efter 3–3 mot Milan i Istanbul?|Liverpool|Chelsea|Manchester United|Arsenal
+8|Vilken tränare ledde Manchester United i många år fram till 2013?|Alex Ferguson|Arsène Wenger|José Mourinho|Kenny Dalglish
+8|Vilken tränare ledde Arsenal i över 20 år?|Arsène Wenger|Alex Ferguson|Pep Guardiola|Claudio Ranieri
+8|Vilket lag är känt som Invincibles efter en hel obesegrad Premier League-säsong 2003/04?|Arsenal|Chelsea|Manchester United|Liverpool
+8|Vilket lag vann Premier League 2015/16 som stor outsider?|Leicester City|Tottenham|Everton|Southampton
+8|Vilken stad har fotbollslagen Boca Juniors och River Plate?|Buenos Aires|Montevideo|Rosario|Santiago
+8|Vilken klubb mötte Boca Juniors i det klassiska derbyt Superclásico?|River Plate|Independiente|Racing|San Lorenzo
+8|Vilket fotbollsderby kallas El Clásico?|Real Madrid mot Barcelona|Inter mot Milan|Boca mot River|Celtic mot Rangers
+8|Vilket derby kallas Old Firm?|Celtic mot Rangers|Liverpool mot Everton|Real mot Atlético|Ajax mot Feyenoord
+8|Vilket derby kallas Der Klassiker i Tyskland?|Bayern München mot Borussia Dortmund|Hamburg mot Bremen|Schalke mot Dortmund|Köln mot Leverkusen
+8|Vilken stad är Fenerbahçe och Galatasaray från?|Istanbul|Ankara|Izmir|Bursa
+8|Vilket land är Celtic och Rangers från?|Skottland|Irland|England|Wales
+8|Hur många set vinner man för att vinna en damtennismatch i Grand Slam?|Två|Tre|Fyra|Fem
+8|Hur många rundor tävlar man i golfturneringar vanligtvis (stora tävlingar)?|Fyra|Två|Tre|Fem
+8|Vad kallas det i golf när man gör ett hål på tre slag under par?|Albatross|Eagle|Condor|Birdie
+8|Hur många Grand Slam-singeltitlar vann Rafael Nadal?|22|20|18|24
+8|Vilken kvinnlig tennisspelare vann 24 Grand Slam-singeltitlar?|Margaret Court|Serena Williams|Steffi Graf|Martina Navrátilová
+8|Vilken tysk spelare vann alla fyra Grand Slam och OS-guld 1988?|Steffi Graf|Boris Becker|Anke Huber|Sabine Lisicki

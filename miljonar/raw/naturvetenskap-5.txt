@@ -1,0 +1,196 @@
+1|Vilket stort randigt kattdjur är orange med svarta ränder?|Tiger|Lejon|Gepard|Panter
+1|Vad kallas en hästs unge?|Föl|Kalv|Valp|Lamm
+1|Vad kallas en kos unge?|Kalv|Föl|Lamm|Kid
+1|Vad kallas ett fårs unge?|Lamm|Kalv|Föl|Kyckling
+1|Vilken färg har snö?|Vit|Svart|Grön|Röd
+1|Hur många ben har en katt?|Fyra|Två|Sex|Åtta
+1|Hur många vingar har en fågel?|Två|Fyra|Sex|Ett
+1|Vad äter en ko?|Gräs|Kött|Fisk|Sand
+1|Vad producerar en höna?|Ägg|Mjölk|Honung|Ull
+1|Vilken kroppsdel använder man främst för att gå?|Benen|Armarna|Öronen|Händerna
+1|Vad är motsatsen till dag?|Natt|Sommar|Vinter|Höst
+1|Vilket svartvitt djur bor i Kina och äter bambu?|Panda|Isbjörn|Zebra|Ko
+1|Vilket vitt djur lever vid Nordpolen?|Isbjörn|Panda|Zebra|Kamel
+1|Vad kallas det vita pulvret man strör på maten som smakar salt?|Salt|Socker|Mjöl|Kanel
+1|Vad använder man för att mäta hur mycket något väger?|Våg|Klocka|Linjal|Termometer
+2|Vilket ben skyddar hjärnan?|Skallen|Revbenen|Ryggraden|Bäckenet
+2|Vilka ben skyddar hjärtat och lungorna?|Revbenen|Skallen|Lårbenen|Fotbenen
+2|Vad är solen för sorts himlakropp?|En stjärna|En planet|En måne|En komet
+2|Vad kallas fruset vatten?|Is|Sand|Glas|Rök
+2|Vad sprutar en vulkan ut under ett utbrott?|Lava|Is|Sand|Havsvatten
+2|Vad kallas en grodas unge?|Grodyngel|Kalv|Kid|Valp
+2|Vad kallas träd som har barr?|Barrträd|Lövträd|Palmer|Buskar
+2|Vilken del av ett träd bär upp grenarna?|Stammen|Roten|Löven|Blomman
+2|Vilket djur har åtta armar och bor i havet?|Bläckfisk|Sjöstjärna|Krabba|Delfin
+2|Vilken sorts djur är en fladdermus?|Däggdjur|Fågel|Insekt|Fisk
+2|Vilka djur andas med gälar?|Fiskar|Fåglar|Hundar|Kor
+2|Vad kallas det när det snöar mycket och blåser kraftigt?|Snöstorm|Dimma|Åska|Torka
+2|Vad växer ur ett frö?|En planta|En sten|Ett moln|En fisk
+2|Vad kallas en fågels hem av pinnar och gräs?|Bo|Hage|Stall|Kupa
+2|Hur många timmar har ett dygn?|24|12|60|48
+2|Vilken sorts djur är en ekorre?|Däggdjur|Fågel|Insekt|Reptil
+3|Vad kallas det när vatten bildar droppar på kalla ytor av luftens fukt?|Kondens|Förbränning|Smältning|Förgasning
+3|Vilken kroppsdel binder samman hjärnan med resten av kroppen via nerver?|Ryggmärgen|Revbenen|Skallen|Bäckenet
+3|Vilket djur har en snabel och stora betar av elfenben?|Elefant|Noshörning|Flodhäst|Valross
+3|Vilket djur är ett exempel på en insektsätare?|Igelkott|Ko|Häst|Får
+3|Hur många kroppsdelar har en insekt?|Tre|Två|Fyra|Sex
+3|Vilket djur gör ullgarn av sin päls och bor i Anderna?|Lama|Kamel|Älg|Ren
+3|Vilket är jordens största hav?|Stilla havet|Atlanten|Medelhavet|Nordsjön
+3|Vilken sorts djur är ett bi?|Insekt|Fågel|Spindeldjur|Däggdjur
+3|Vilken sorts djur är en krokodil?|Kräldjur|Däggdjur|Groddjur|Fisk
+3|Vad heter fenomenet när månen skymmer solen?|Solförmörkelse|Månförmörkelse|Skottår|Solstånd
+3|Vad heter jordens kontinent som ligger runt Sydpolen?|Antarktis|Australien|Afrika|Europa
+4|Vad kallas processen där en larv blir en fjäril?|Metamorfos|Fotosyntes|Jäsning|Smältning
+4|Vilken typ av ljud är ett eko?|Reflekterat ljud|Skapat av vinden|Mycket högt ljud|Ultraljud
+4|Vad kallas den vätska i blodet som är gulaktig och bär blodkroppar?|Plasma|Galla|Saliv|Lymfa
+4|Vilket ämne är nödvändigt för att bilda hemoglobin i blodet?|Järn|Kalcium|Fluor|Jod
+4|Hur många planeter har vi som kallas jordlika (stenplaneter)?|Fyra|Tre|Fem|Åtta
+4|Vilken sorts blodkärl för tillbaka blod till hjärtat?|Vener|Artärer|Nerver|Senor
+4|Vilken typ av rörelse gör jorden när den snurrar runt sig själv?|Rotation|Revolution|Vibration|Oscillation
+4|Hur lång tid tar jordens rotation ett varv?|Ett dygn|En månad|Ett år|En vecka
+4|Vilken typ av djur är en pingvin?|Fågel|Däggdjur|Fisk|Kräldjur
+4|Vilket av dessa är en kemisk reaktion?|Rostning av järn|Is som smälter|Vatten som förångas|Socker som löses i vatten
+4|Vilken typ av ström levererar solceller?|Likström|Växelström|Statisk elektricitet|Ingen ström
+4|Vilken typ av väder kallas högtryck?|Oftast klart väder|Alltid storm|Alltid regn|Alltid dimma
+4|Vilken himlakropp är störst i solsystemet?|Solen|Jupiter|Jorden|Månen
+5|Vilken är den kemiska formeln för bordssalt?|NaCl|KCl|CaCl|NaOH
+5|Hur många ben har en fullvuxen hummer?|Tio|Sex|Åtta|Tolv
+5|Vilket vitamin hjälper blodet att levra sig?|K-vitamin|C-vitamin|A-vitamin|B12
+5|Vilken typ av ljuskälla förbrukar minst el av dessa?|LED-lampa|Glödlampa|Halogenlampa|Stearinljus
+5|Vilket är namnet på fenomenet när ljuset delas i färger i en regnbåge?|Brytning av ljus|Radioaktivitet|Magnetism|Friktion
+5|Vilken bergart är kalksten?|Sedimentär bergart|Magmatisk bergart|Metamorf bergart|Vulkanisk bergart
+5|Vilket av dessa träd är lövfällande?|Björk|Gran|Tall|Idegran
+5|Vad kallas ett djur som äter döda djur?|Asätare|Växtätare|Rovdjur|Parasit
+5|Vad kallas det när is blir till vatten?|Smältning|Frysning|Kondensation|Sublimering
+5|Vilket organ producerar urin?|Njurarna|Levern|Magen|Hjärtat
+5|Vilka två grundämnen består sand i huvudsak av?|Kisel och syre|Kol och väte|Järn och kol|Natrium och klor
+5|Vilken gas bildas när man blandar bakpulver med syra?|Koldioxid|Syre|Helium|Väte
+6|Vilken är den kemiska beteckningen för magnesium?|Mg|Ma|M|Mn
+6|Vilken är den kemiska beteckningen för aluminium?|Al|A|Au|Am
+6|Vilken är den kemiska beteckningen för fosfor?|P|F|Ph|Fo
+6|Vilken är den kemiska beteckningen för klor?|Cl|K|Kl|C
+6|Vilken typ av celler saknar cellkärna och är mycket små organismer?|Bakterier|Växtceller|Djurceller|Svampceller
+6|Hur lång tid tar det ungefär för ljus att färdas från månen till jorden?|Cirka 1,3 sekunder|Cirka 1,3 minuter|Cirka 8 minuter|Cirka 13 sekunder
+6|Vilken är den nuvarande tidsåldern efter istiden i geologisk tid, epok?|Holocen|Pleistocen|Miocen|Eocen
+6|Vilken är den kemiska formeln för vätgas?|H2|H|H3|HH2
+6|Vad kallas ett ämne med pH över 7?|Bas|Syra|Neutralt|Salt
+6|Vilken enhet mäter hur många svängningar per sekund en ljudvåg har?|Hertz|Decibel|Watt|Joule
+6|Hur många hörn har en femhörning?|Fem|Sex|Fyra|Sju
+6|Hur många grader är en rät vinkel?|90|45|180|60
+6|Hur många grader är ett helt varv?|360|180|90|270
+7|Vilken är den kemiska beteckningen för bor?|B|Bo|Br|Bi
+7|Vilken är den kemiska beteckningen för nickel?|Ni|N|Nk|Nc
+7|Vilket organ producerar hormonet adrenalin?|Binjurarna|Sköldkörteln|Levern|Hjärtat
+7|Vad kallas en enhet som är lika med en miljondels meter?|Mikrometer|Millimeter|Nanometer|Kilometer
+7|Vad kallas den största delen av hjärnan?|Storhjärnan|Lillhjärnan|Hjärnstammen|Hypotalamus
+7|Vilken är Sveriges största sjö?|Vänern|Vättern|Mälaren|Storsjön
+7|Vilken planet är känd för sina vindar och blå färg, och är längst bort från solen?|Neptunus|Uranus|Saturnus|Mars
+7|Vad står förkortningen DNA för?|Deoxiribonukleinsyra|Dioxinnukleinacid|Dubbel nukleär aminosyra|Dynamisk nukleär atom
+7|Vilket tal är kvadratroten ur 81?|9|8|7|11
+7|Vilket tal är 3 upphöjt till 4?|81|64|27|243
+7|Hur många kvadratmillimeter går det på en kvadratcentimeter?|100|10|1 000|10 000
+8|Vilket organ är kroppens kemiska fabrik och lagrar glykogen?|Levern|Njuren|Mjälten|Bukspottkörteln
+8|Vilken typ av celler bildar kroppens försvar mot infektioner?|Vita blodkroppar|Röda blodkroppar|Blodplättar|Fettceller
+8|Vilken är den kemiska formeln för ammoniumjon?|NH4+|NH3|NO3-|N2
+8|Vilken är den kemiska formeln för saltsyra?|HCl|H2SO4|HNO3|NaOH
+8|Vilken enhet mäter radioaktiv stråldos i kroppen, uppkallad efter en svensk?|Sievert|Gray|Becquerel|Curie
+8|Vilken är ljusets hastighet i vakuum ungefärligt i meter per sekund?|300 miljoner|3 miljoner|30 miljoner|3 miljarder
+8|Hur många sidor har en dodekaeder?|Tolv|Åtta|Tjugo|Sex
+8|Hur många sidor har en ikosaeder?|Tjugo|Tolv|Åtta|Sex
+8|Vad kallas det när en atomkärna sönderfaller och sänder ut strålning?|Radioaktivt sönderfall|Fotosyntes|Förbränning|Jäsning
+8|Vem fick Nobelpriset i fysik 1921 för sin förklaring av den fotoelektriska effekten?|Albert Einstein|Marie Curie|Niels Bohr|Max Planck
+8|Vilken planet har en dag som är längre än sitt år?|Venus|Merkurius|Mars|Jupiter
+8|Vilken typ av kraft håller samman en atomkärna?|Starka kärnkraften|Gravitationen|Magnetismen|Friktionen
+8|Vilket märkbart fenomen orsakas av jordens snurr och gör att cyklonerna roterar olika på norra och södra halvklotet?|Corioliseffekten|Dopplereffekten|Magnuseffekten|Växthuseffekten
+9|Vilken molekyl bär ärftlig information hos de flesta organismer?|DNA|Insulin|ATP|Hemoglobin
+9|Vilka fyra baser finns i DNA?|Adenin, tymin, guanin och cytosin|Adenin, uracil, guanin och cytosin|Alanin, tymin, glycin och cystein|Adenin, tymin, glycin och cytosin
+9|Vilken bas finns i RNA men inte i DNA?|Uracil|Tymin|Cytosin|Guanin
+9|Vilket namn har den process där celler delar sig till två identiska dotterceller?|Mitos|Meios|Fotosyntes|Jäsning
+9|Vad kallas organellen som producerar mest energi i cellen?|Mitokondrie|Ribosom|Golgiapparat|Lysosom
+9|Vad kallas gröna organeller i växtceller där fotosyntesen sker?|Kloroplaster|Mitokondrier|Ribosomer|Vakuoler
+9|Vad heter enzymet i saliven som börjar bryta ned stärkelse?|Amylas|Pepsin|Lipas|Trypsin
+9|Vilket är det vanligaste blodgruppssystemet, utöver Rh?|ABO|MNS|Kell|Duffy
+9|Vilken typ av celler bär de ärftliga anlagen från föräldrarna till barnet?|Könsceller|Hudceller|Nervceller|Muskelceller
+9|Vilken sorts kemisk bindning håller samman de två strängarna i DNA?|Vätebindningar|Jonbindningar|Metallbindningar|Dipolbindningar med salt
+9|Vilket europeiskt forskningscenter ligger vid gränsen mellan Schweiz och Frankrike och har LHC?|CERN|ESA|DESY|ITER
+9|Vilken är jordens näst största kontinent i yta?|Afrika|Nordamerika|Sydamerika|Europa
+10|Vilken är den vanligaste bergarten i jordens havsbotten?|Basalt|Granit|Kalksten|Sandsten
+10|Vad kallas den vulkaniska bergart som bildas av snabbt kallnande lava och är glasig?|Obsidian|Granit|Marmor|Skiffer
+10|Vilken typ av bergart är skiffer?|Metamorf|Magmatisk|Sedimentär|Vulkanisk
+10|Vilken bergart bildas när sandsten utsätts för hög värme och tryck?|Kvartsit|Marmor|Gnejs|Skiffer
+10|Vilket mineral kallas ofta för bergskristall?|Kvarts|Topas|Fluorit|Kalcit
+10|Vad heter mineralet med kemisk formel NaCl?|Stensalt|Gips|Kalcit|Fluorit
+10|Vilken är jordens kärnas yttre del bestående av?|Flytande järn och nickel|Fast sten|Flytande vatten|Gas
+10|Vilken kontinentalplatta ligger Sverige på?|Eurasiska plattan|Nordamerikanska plattan|Afrikanska plattan|Antarktiska plattan
+10|Vilket stort hav bildades när Pangea splittrades och ligger mellan Amerika och Europa-Afrika?|Atlanten|Stilla havet|Indiska oceanen|Norra ishavet
+10|Vilken typ av plattgräns är Mid-Atlantiska ryggen?|Divergent|Konvergent|Transform|Subduktion
+10|Vilken typ av plattgräns är San Andreas-förkastningen?|Transform|Divergent|Konvergent|Hot spot
+10|Vilken skala används för att klassificera orkaners styrka?|Saffir-Simpsonskalan|Fujitaskalan|Richterskalan|Beaufortskalan
+10|Vilken skala används för att klassificera tornados?|Fujitaskalan|Saffir-Simpsonskalan|Mohs skala|Richterskalan
+10|Vad kallas ett lågtryck med mycket kraftig vind över varma hav i Asien?|Tyfon|Tornado|Monsun|Bris
+11|Vilken är den geologiska perioden för istiderna, som pågår nu?|Kvartär|Neogen|Krita|Jura
+11|Vilken period kallas ofta för kolens tid då stora kolfyndigheter bildades?|Karbon|Devon|Trias|Perm
+11|Vilken är den äldsta av geologiska perioderna i Paleozoikum?|Kambrium|Silur|Perm|Devon
+11|Ungefär hur många miljoner år sedan dog dinosaurierna ut?|66|6|660|250
+11|Vilken kraterbildning vid Yucatán förknippas med dinosauriernas utdöende?|Chicxulub|Tunguska|Barringer|Vredefort
+11|Vilket mineral är vanligast i jordskorpan, fältspat eller kvarts?|Fältspat|Kvarts|Glimmer|Kalcit
+11|Vilket är det vulkaniska bältet runt Stilla havet kallat?|Eldringen|Eldbältet i Afrika|Medelhavsrännan|Himalayabältet
+11|Vilken ö bildades av en vulkan 1963 och ligger söder om Island?|Surtsey|Heimaey|Krakatau|Santorini
+11|Vilken vulkan utbröt 79 e.Kr. och begravde Pompeji?|Vesuvius|Etna|Stromboli|Santorini
+11|Vilken svensk botanist och läkare namngav och klassificerade arter med tvådelade namn?|Carl von Linné|Olof Rudbeck|Anders Celsius|Carl Peter Thunberg
+11|Vilket tal anger hur många miljoner år Kambrium började, ungefär?|539|66|252|145
+12|Vilken är den längsta geologiska tidsåldern, den äldsta, före Kambrium?|Prekambrium|Mesozoikum|Kenozoikum|Kvartär
+12|Vilken är kemiska formeln för kvarts?|SiO2|CaCO3|Al2O3|Fe2O3
+12|Vilket mineral har kemisk formel CaCO3?|Kalcit|Kvarts|Gips|Apatit
+12|Vilket mineral har Mohs hårdhet 9?|Korund|Topas|Diamant|Kvarts
+12|Vilket mineral har Mohs hårdhet 8?|Topas|Korund|Kvarts|Fältspat
+12|Vilket mineral har Mohs hårdhet 6?|Ortoklas|Apatit|Kalcit|Gips
+12|Vilket mineral har Mohs hårdhet 5?|Apatit|Fluorit|Ortoklas|Kvarts
+12|Vilket mineral har Mohs hårdhet 4?|Fluorit|Kalcit|Apatit|Gips
+12|Vilket mineral har Mohs hårdhet 3?|Kalcit|Gips|Fluorit|Talk
+12|Vilket mineral har Mohs hårdhet 2?|Gips|Talk|Kalcit|Fluorit
+12|Vad kallas ett mineral som utvinns för att man får ut en metall ur det?|Malm|Slagg|Skiffer|Grus
+12|Vilken malm är den viktigaste för aluminium?|Bauxit|Magnetit|Kopparkis|Zinkblände
+12|Vilken ort i Norrland är känd för sin järnmalmsgruva?|Kiruna|Umeå|Östersund|Sundsvall
+13|Vilket namn har den stora öknen i södra Afrika?|Kalahari|Sahara|Gobi|Thar
+13|Vilken är den kemiska formeln för hematit?|Fe2O3|Fe3O4|FeS2|FeCO3
+13|Vem föreslog teorin om kontinentaldrift 1912?|Alfred Wegener|Harry Hess|Charles Lyell|James Hutton
+13|Vilken skotsk geolog kallas ofta modern geologis fader?|James Hutton|Charles Lyell|Alfred Wegener|Louis Agassiz
+13|Vem populariserade att jordens ålder sträcker sig över stora tider med Principles of Geology 1830?|Charles Lyell|James Hutton|Georges Cuvier|Louis Agassiz
+13|Vilken forskare föreslog att Europa täcktes av istider på 1830-talet?|Louis Agassiz|Charles Lyell|Alfred Wegener|Georges Cuvier
+13|Vilken kvinna kartlade havsbottnen och bidrog till plattektoniken tillsammans med Bruce Heezen?|Marie Tharp|Inge Lehmann|Mary Anning|Rachel Carson
+13|Vilken dansk seismolog upptäckte jordens inre fasta kärna 1936?|Inge Lehmann|Beno Gutenberg|Charles Richter|Andrija Mohorovičić
+13|Vilken kroatisk geofysiker upptäckte gränsen mellan skorpa och mantel 1909?|Andrija Mohorovičić|Inge Lehmann|Beno Gutenberg|Harold Jeffreys
+13|Vilken amerikansk seismolog skapade 1935 en skala för jordbävningars styrka?|Charles Richter|Harry Hess|Beno Gutenberg|Inge Lehmann
+13|Vilken är jordens yngsta bergskedja av dessa?|Himalaya|Appalacherna|Ural|Skanderna
+13|Vilken är jordens äldsta bergskedja bland dessa?|Appalacherna|Himalaya|Alperna|Anderna
+14|Vilken är den längsta bergskedjan på jorden, mätt på land?|Anderna|Himalaya|Klippiga bergen|Alperna
+14|Vilket geologiskt fenomen kallas ett hot spot som skapat Hawaiiöarna?|Mantelplym|Subduktionszon|Transformgräns|Divergent rygg
+14|Vilken bergart bildas av avsatta skal från marina organismer och är kolrik?|Kalksten|Granit|Basalt|Skiffer
+14|Vilken typ av vulkan är Mauna Loa?|Sköldvulkan|Stratovulkan|Kaldera|Askkon
+14|Vilken typ av vulkan är Fujiberget?|Stratovulkan|Sköldvulkan|Askkon|Kupolvulkan
+14|Vilken vulkan på Java gav ett kraftigt utbrott 1883?|Krakatau|Tambora|Pinatubo|Merapi
+14|Vilken vulkan gav 1815 ett utbrott som orsakade året utan sommar 1816?|Tambora|Krakatau|Pinatubo|Vesuvius
+14|Vilken vulkan på Filippinerna utbröt 1991 och sänkte global temperatur?|Pinatubo|Mount St. Helens|Krakatau|Etna
+14|Vilken vulkan i USA utbröt 1980 i delstaten Washington?|Mount St. Helens|Mount Rainier|Kilauea|Mauna Loa
+14|Vilket namn har den kända supervulkanen under Yellowstone?|Yellowstonekalderan|Toba|Campi Flegrei|Taupo
+14|Vilket år inträffade den tsunami i Indiska oceanen som följde en jordbävning i december?|2004|1999|2011|2016
+14|Vilken jordbävning 1960 är den starkaste som någonsin mätts?|Valdivia i Chile|San Francisco|Tohoku i Japan|Lissabon
+14|Vilken stad förstördes 1755 av en jordbävning och tsunami och påverkade upplysningstidens filosofi?|Lissabon|Neapel|Messina|Athen
+14|Vilken är den djupaste kända delen av havet, i Marianergraven?|Challengerdjupet|Tonga-graven|Puerto Rico-graven|Java-graven
+14|Vilka två personer nådde 1960 Challengerdjupet i batyskafen Trieste?|Jacques Piccard och Don Walsh|Jacques Cousteau och Auguste Piccard|Sylvia Earle och Don Walsh|James Cameron och Don Walsh
+15|Vilken är den ungefärliga tjockleken på jordens kontinentalskorpa?|30 till 50 kilometer|3 till 5 kilometer|300 kilometer|3 kilometer
+15|Vilken är jordens medelradie ungefär?|6 371 kilometer|637 kilometer|63 710 kilometer|3 185 kilometer
+15|Vilken är jordens omkrets vid ekvatorn ungefär?|40 075 kilometer|20 000 kilometer|4 000 kilometer|400 000 kilometer
+15|Vilken är jordens ålder enligt radiometrisk datering?|4,54 miljarder år|1 miljard år|13,8 miljarder år|6 000 år
+15|Vem bestämde jordens omkrets i antikens Alexandria med hjälp av skuggor?|Eratosthenes|Arkimedes|Ptolemaios|Aristarchos
+15|Vem föreslog i antiken att solen står i centrum, före Copernicus?|Aristarchos från Samos|Ptolemaios|Aristoteles|Hipparchos
+15|Vem skapade i antiken stjärnkatalogen och upptäckte precessionen?|Hipparchos|Ptolemaios|Eratosthenes|Aristarchos
+15|Vilken persisk forskare skrev Bok om fixstjärnor på 900-talet?|Al-Sufi|Al-Khwarizmi|Ibn Sina|Omar Khayyam
+15|Vem skrev Almagest på 100-talet e.Kr.?|Ptolemaios|Hipparchos|Aristoteles|Euklides
+15|Vem kartlade 1609 månens yta med teleskop och beskrev berg och kratrar?|Galileo Galilei|Johannes Kepler|Tycho Brahe|Christiaan Huygens
+15|Vilken dansk astronom byggde observatoriet Uraniborg på Ven?|Tycho Brahe|Ole Rømer|Niels Bohr|Hans Christian Ørsted
+15|Vilken dansk astronom uppskattade 1676 ljusets hastighet utifrån Jupiters måne Io?|Ole Rømer|Tycho Brahe|Christiaan Huygens|Giovanni Cassini
+15|Vilken fransk fysiker mätte ljusets hastighet 1849 med ett tandhjul?|Hippolyte Fizeau|Léon Foucault|Ole Rømer|Albert Michelson
+15|Vilken fysiker visade 1851 jordens rotation med en pendel i Paris?|Léon Foucault|Hippolyte Fizeau|Henri Becquerel|Louis Pasteur
+15|Vem mätte 1798 gravitationskonstanten med en vridvåg?|Henry Cavendish|Isaac Newton|Robert Hooke|Charles Coulomb

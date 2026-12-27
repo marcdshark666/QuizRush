@@ -1,0 +1,257 @@
+1|Vad heter katten som bor hos Pettson?|Findus|Pelle|Mackan|Måns
+1|Vilken saga handlar om en liten flicka som föds i en blomma?|Tummelisa|Rapunzel|Törnrosa|Snövit
+1|Vilken sagofigur tappar sin sko på slottstrappan vid midnatt?|Askungen|Törnrosa|Snövit|Rapunzel
+1|Vad heter Pippi Långstrumps bästa vänner i grannhuset?|Tommy och Annika|Kalle och Anders|Lasse och Bosse|Mia och Pia
+1|Vilken sagofigur bor i en lampa och uppfyller önskningar?|Anden|Tomten|Trollet|Haren
+1|Hur många små grisar finns det i sagan om De tre små grisarna?|Tre|Två|Fyra|Fem
+1|Vilket djur blåser ner halmhuset i sagan om De tre små grisarna?|Vargen|Björnen|Räven|Lejonet
+1|Vilket mytiskt djur har ett spiralvridet horn i pannan?|Enhörning|Drake|Grip|Fenix
+1|Vilket mytiskt djur sprutar eld?|Draken|Enhörningen|Sfinxen|Sirenen
+1|Vilket mytiskt djur är en häst med vingar?|Pegasus|Kerberos|Minotauren|Sfinxen
+1|Vad heter flickan som äter björnarnas gröt i sagan?|Guldlock|Rödluvan|Snövit|Gretel
+1|Vilket språk talas i Tyskland?|Tyska|Engelska|Nederländska|Polska
+1|Vilken färg får du om du blandar gult och blått?|Grönt|Lila|Orange|Brunt
+1|Vilken bok handlar om pojken Mowgli som växer upp bland vargar?|Djungelboken|Bambi|Pinocchio|Heidi
+1|Hur börjar många sagor?|Det var en gång|Den här gången|Så var det|I går kväll
+1|Vilken färg får du om du blandar rött och gult?|Orange|Grönt|Lila|Rosa
+1|Vilket språk talas i Italien?|Italienska|Spanska|Franska|Grekiska
+2|Vilket djur är Skalman i serien Bamse?|Sköldpadda|Hare|Räv|Uggla
+2|Vilken saga har repliken Spegel, spegel på väggen?|Snövit|Rödluvan|Askungen|Törnrosa
+2|Vad förvandlas grodan till när den blir kysst i sagan om grodprinsen?|En prins|En kung|En trollkarl|En fiskare
+2|Hur många önskningar får man traditionellt av anden i lampan?|Tre|Två|Fem|Sju
+2|Vad förvandlar Medusa människor till enligt myten?|Sten|Guld|Salt|Glas
+2|Vilket djur är Baloo i Djungelboken?|Björn|Panter|Tiger|Orm
+2|Vilket språk talas i Brasilien?|Portugisiska|Spanska|Franska|Italienska
+2|Vilket språk talas i Österrike?|Tyska|Italienska|Ungerska|Tjeckiska
+2|Vilket berömt museum i Paris visar Mona Lisa?|Louvren|Prado|Uffizierna|Rijksmuseum
+2|Vad heter Pippi Långstrumps häst?|Lilla Gubben|Black Beauty|Silver|Bamse
+2|Vilket djur har bråttom och tittar på sin klocka i Alice i Underlandet?|Den vita kaninen|Katten|Musen|Hatten
+2|Vad heter pojken som växer upp bland vargar i Djungelboken?|Mowgli|Tarzan|Peter|Oliver
+2|Vad heter Nalle Puhs bästa vän, den lilla grisen?|Nasse|Tigger|Ior|Kanin
+2|Vilket språk talas i Norge?|Norska|Svenska|Danska|Isländska
+2|Vad heter Harry Potters rödhåriga bästa vän?|Ron Weasley|Draco Malfoy|Neville Longbottom|Fred Weasley
+2|Vad heter Harry Potters värsta fiende, den mörke trollkarlen?|Lord Voldemort|Albus Dumbledore|Severus Snape|Sirius Black
+2|Vilken färg får du om du blandar blått och rött?|Lila|Grönt|Orange|Brunt
+3|Vem är Zeus hustru i grekisk mytologi?|Hera|Athena|Afrodite|Demeter
+3|Vad ger den lilla sjöjungfrun upp för att få mänskliga ben?|Sin röst|Sitt hår|Sin syster|Sitt hem
+3|Vilket djur är Kaa i Djungelboken?|Orm|Björn|Panter|Tiger
+3|I vilken stad bor Mary Poppins?|London|Paris|Dublin|Edinburgh
+3|Vilken färg har vägen som Dorothy följer i Trollkarlen från Oz?|Gul|Röd|Grön|Blå
+3|Vad heter Dorothys hund i Trollkarlen från Oz?|Toto|Rex|Lassie|Milou
+3|Vad kallas ord som betyder ungefär samma sak?|Synonymer|Antonymer|Homonymer|Akronymer
+3|Vad kallas ord med motsatt betydelse?|Antonymer|Synonymer|Homonymer|Palindrom
+3|Vad sticker Törnrosa sig på innan hon somnar?|En slända|En nål|En ros|En tagg
+3|Vem skriker Av med huvudet i Alice i Underlandet?|Hjärterdrottningen|Hattmakaren|Cheshirekatten|Vita kaninen
+3|Vilket djur är Shere Khan i Djungelboken?|Tiger|Lejon|Panter|Varg
+3|Vilken dyster åsna finns i Nalle Puh?|Ior|Tigger|Nasse|Kängu
+3|Vilket mytiskt väsen är hälften människa och hälften häst?|Kentaur|Minotaur|Sfinx|Sirén
+3|Vem är underjordens gud i grekisk mytologi?|Hades|Ares|Hermes|Apollon
+3|Vilken mytisk fågel återföds ur sin egen aska?|Fenix|Örn|Pelikan|Kondor
+3|Vad heter Harry Potters snövita uggla?|Hedwig|Errol|Pigwidgeon|Archimedes
+3|Hur många romaner ingår i huvudserien om Harry Potter?|Sju|Fem|Sex|Åtta
+4|Vad kallas världens undergång i nordisk mytologi?|Ragnarök|Valhall|Bifrost|Yggdrasil
+4|I vilken stad bor Pelle Svanslös?|Uppsala|Stockholm|Göteborg|Malmö
+4|Från vilket land kommer serieskaparen Hergé och hans Tintin?|Belgien|Frankrike|Schweiz|Nederländerna
+4|Vad heter Tintins lilla hund i den svenska översättningen?|Milou|Bamse|Fido|Rolf
+4|I vilken skog bor Robin Hood och hans män?|Sherwoodskogen|Svartskogen|Fangornskogen|Epping
+4|Vem skrev böckerna om Nalle Puh?|A.A. Milne|Roald Dahl|Lewis Carroll|Enid Blyton
+4|Vilken sagofigur spinner halm till guld i utbyte mot ett barn?|Rumpelstiltskin|Pinocchio|Tummelisa|Törnrosa
+4|På vilken kulle i Aten ligger Parthenon?|Akropolis|Olympen|Kapitolium|Palatinen
+4|Vad kallas en pjäs som slutar i olycka och död?|Tragedi|Komedi|Farce|Operett
+4|Vad kallas en bok där en person berättar om sitt eget liv?|Självbiografi|Roman|Novell|Sagobok
+4|Vem skrev Hungerspelen?|Suzanne Collins|Stephenie Meyer|J.K. Rowling|Veronica Roth
+4|Vem skrev och tecknade Tomtebobarnen?|Elsa Beskow|Tove Jansson|Astrid Lindgren|Inger Sandberg
+4|Hur många lärjungar hade Jesus enligt Bibeln?|Tolv|Sju|Tio|Fyra
+4|Vem delade enligt Bibeln Röda havet så att israeliterna kunde gå över?|Mose|Josua|Elia|Aron
+4|Av vad skapades enligt Bibeln Eva?|Adams revben|Lera|Vatten|Jord
+4|Vilken stad ligger Colosseum i?|Rom|Aten|Florens|Neapel
+4|Vem flög enligt myten för nära solen med vingar av vax?|Ikaros|Dädalos|Perseus|Bellerofon
+4|Vad heter Sherlock Holmes trogna medhjälpare?|Doktor Watson|Doktor Jekyll|Inspektör Lestrade|Mycroft
+5|Vem skrev Fem-böckerna för barn?|Enid Blyton|Astrid Lindgren|Roald Dahl|Agatha Christie
+5|Vem skrev Sagan om Narnia?|C.S. Lewis|J.R.R. Tolkien|J.K. Rowling|Philip Pullman
+5|Vem skapade serien om Bamse?|Rune Andréasson|Gösta Knutsson|Jan Lööf|Sven Nordqvist
+5|I vilken italiensk stad bor Romeo och Julia?|Verona|Venedig|Florens|Rom
+5|Vilket yrke hade Petrus innan han blev lärjunge?|Fiskare|Skattmasen|Snickare|Herde
+5|Vad heter Bibelns första bok?|Första Mosebok|Psaltaren|Matteusevangeliet|Uppenbarelseboken
+5|Vad kallas en kort berättelse med djur som lär ut en moral?|Fabel|Ballad|Epos|Ode
+5|Vem målade Minnets envishet med de smältande klockorna?|Salvador Dalí|Joan Miró|René Magritte|Max Ernst
+5|Vilken fransk impressionist målade serier av Näckrosor?|Claude Monet|Edgar Degas|Paul Cézanne|Pierre-Auguste Renoir
+5|Vilken konstnär skulpterade marmorstatyn David i Florens?|Michelangelo|Donatello|Leonardo da Vinci|Rafael
+5|Vem sitter i trädet och ler i Alice i Underlandet?|Cheshirekatten|Hattmakaren|Vita kaninen|Hjärterdrottningen
+5|Hur många vokaler finns det i det svenska alfabetet?|Nio|Fem|Sex|Sju
+5|Vilken son till Oden dödades av en pil av mistel?|Balder|Tor|Tyr|Frej
+5|Vilken nordisk gudinna är kärlekens och fruktbarhetens?|Freja|Idun|Sif|Gefjon
+5|Vem skrev Sofies värld?|Jostein Gaarder|Henning Mankell|Peter Høeg|Jussi Adler-Olsen
+5|Vem skapade skulpturen Tänkaren?|Auguste Rodin|Michelangelo|Constantin Brâncuși|Edgar Degas
+5|Vilken konstnär målade Den sista nattvarden i Milano?|Leonardo da Vinci|Michelangelo|Rafael|Caravaggio
+5|Vilken institution utser mottagaren av Nobelpriset i litteratur?|Svenska Akademien|Kungliga Vetenskapsakademien|Karolinska institutet|Stockholms universitet
+6|Vilken nordisk gudinna vaktar äpplena som ger gudarna evig ungdom?|Idun|Freja|Frigg|Sif
+6|Vad kallas Odens kvinnliga krigare som för stupade till Valhall?|Valkyrior|Nornor|Sirener|Furier
+6|Vad heter regnbågsbron mellan Asgård och Midgård?|Bifrost|Yggdrasil|Mjölner|Valhall
+6|Vem skrev Pinocchio?|Carlo Collodi|Hans Christian Andersen|Jules Verne|Alexandre Dumas
+6|Vem skrev böckerna om katten Pelle Svanslös?|Gösta Knutsson|Rune Andréasson|Jan Lööf|Gunnar Hellström
+6|Vilken forntida grekisk berättare tillskrivs fabler som Haren och sköldpaddan?|Aisopos|Homeros|Platon|Sokrates
+6|Vad kallas en lång berättande dikt om hjältar och gudar, som Iliaden?|Epos|Ode|Sonett|Elegi
+6|Vem skrev Trollkarlen från Oz?|L. Frank Baum|Lewis Carroll|C.S. Lewis|J.M. Barrie
+6|Vilken är Bibelns sista bok?|Uppenbarelseboken|Psaltaren|Apostlagärningarna|Romarbrevet
+6|Vilket odjur med många huvuden dödades av Herakles?|Hydran|Kerberos|Minotauren|Kimairan
+6|Vem förälskade sig enligt myten i sin egen spegelbild?|Narkissos|Orfeus|Adonis|Ikaros
+6|Vad kallas den konststil som Monet och Renoir representerar?|Impressionism|Kubism|Surrealism|Expressionism
+6|Vilken konstnär är känd för sina silkscreentryck av Campbells soppburkar?|Andy Warhol|Roy Lichtenstein|Jackson Pollock|Keith Haring
+6|Hur många genus (grammatiska kön) har svenska substantiv?|Två|Tre|Fyra|Ett
+6|Vilken ordklass tillhör ordet och?|Konjunktion|Preposition|Adverb|Interjektion
+6|Vilken arkitektonisk stil kännetecknas av spetsbågar och höga fönster?|Gotik|Barock|Renässans|Romansk
+6|Vem skrev Gruffalon?|Julia Donaldson|Astrid Lindgren|Eric Carle|Maurice Sendak
+7|Vem försökte hämta sin hustru Eurydike från underjorden?|Orfeus|Theseus|Odysseus|Aeneas
+7|Vilken konstnär målade Venus födelse?|Sandro Botticelli|Leonardo da Vinci|Tizian|Rafael
+7|Vad heter Hermes romerska motsvarighet?|Merkurius|Mars|Saturnus|Neptunus
+7|Vad heter Athenas romerska motsvarighet?|Minerva|Venus|Juno|Diana
+7|Vilken stad var känd för sitt orakel i Apollons tempel?|Delfi|Olympia|Korint|Sparta
+7|Vilken nordisk gud vaktar Bifrost och hör gräset växa?|Heimdall|Tyr|Balder|Loke
+7|Vem skrev böckerna om Mary Poppins?|P.L. Travers|Enid Blyton|Astrid Lindgren|Roald Dahl
+7|Vem skrev Katten i hatten?|Dr. Seuss|Roald Dahl|Maurice Sendak|Eric Carle
+7|Vem skrev Borta med vinden?|Margaret Mitchell|Harper Lee|Louisa May Alcott|Pearl S. Buck
+7|Vem skrev Jane Eyre?|Charlotte Brontë|Emily Brontë|Jane Austen|George Eliot
+7|Vem är piraten med träben i Skattkammarön?|Long John Silver|Kapten Krok|Svartskägg|Jack Sparrow
+7|Vad kallas en bildlig jämförelse utan ordet som?|Metafor|Liknelse|Hyperbol|Ironi
+7|Vem döpte enligt Bibeln Jesus i floden Jordan?|Johannes Döparen|Petrus|Johannes evangelisten|Paulus
+7|Vem är Odens hustru i nordisk mytologi?|Frigg|Freja|Sif|Idun
+7|Vilken kung är enligt Bibeln känd för sin visdom och byggde templet i Jerusalem?|Salomo|David|Saul|Herodes
+7|Vem är Don Quijotes trogne väpnare?|Sancho Panza|Sancho Pedro|Rocinante|Dulcinea
+7|Vad heter katten som är Pelle Svanslös stora fiende?|Måns|Findus|Mackan|Gustaf
+8|Vad åt Persefone som band henne vid underjorden?|Granatäppelkärnor|Äpplen|Vindruvor|Fikon
+8|Vilken konststil grundades av Picasso och Braque?|Kubismen|Futurismen|Dadaismen|Fauvismen
+8|Vilken gud offrade sin hand i Fenrisulvens gap?|Tyr|Tor|Balder|Höder
+8|Vilken titan åt upp sina egna barn enligt myten?|Kronos|Atlas|Prometheus|Hyperion
+8|Ur vems huvud föddes enligt myten gudinnan Athena?|Zeus|Poseidon|Hades|Kronos
+8|Vilka är Zeus två bröder i grekisk mytologi?|Poseidon och Hades|Ares och Hermes|Apollon och Hefaistos|Atlas och Prometheus
+8|Vad heter Heras romerska motsvarighet?|Juno|Venus|Vesta|Ceres
+8|Vilken romersk gud motsvarar den grekiske Dionysos?|Bacchus|Mars|Saturnus|Vulcanus
+8|Vem skrev Liftarens guide till galaxen?|Douglas Adams|Isaac Asimov|Arthur C. Clarke|Terry Pratchett
+8|Vem skrev Du sköna nya värld?|Aldous Huxley|George Orwell|Ray Bradbury|Anthony Burgess
+8|Vem skrev Räddaren i nöden?|J.D. Salinger|John Steinbeck|Jack Kerouac|Truman Capote
+8|För vem lät Shah Jahan bygga Taj Mahal?|Sin hustru Mumtaz Mahal|Sin mor|Sin dotter|Sin far
+8|Vilket folk tillhörde enligt Bibeln jätten Goliat?|Filistéerna|Egyptierna|Assyrierna|Babylonierna
+8|Vilken kung grundade Svenska Akademien 1786?|Gustav III|Gustav II Adolf|Karl XII|Oscar II
+8|Hur många nationella minoritetsspråk finns det i Sverige?|Fem|Tre|Sju|Nio
+8|Vem skrev Heidi?|Johanna Spyri|Louisa May Alcott|L.M. Montgomery|Astrid Lindgren
+8|Vem skrev Småkvinnor?|Louisa May Alcott|Jane Austen|Charlotte Brontë|Johanna Spyri
+9|Vem målade Lustgården med sina fantastiska varelser?|Hieronymus Bosch|Pieter Bruegel|Jan van Eyck|Albrecht Dürer
+9|Vem målade Las Meninas?|Diego Velázquez|Francisco Goya|El Greco|Murillo
+9|Vilken dansk arkitekt ritade Sydney Opera House?|Jørn Utzon|Arne Jacobsen|Henning Larsen|Bjarke Ingels
+9|Vilken arkitekt ritade Guggenheimmuseet i Bilbao?|Frank Gehry|Zaha Hadid|Renzo Piano|Norman Foster
+9|Vilken arkitekt ritade glaspyramiden vid Louvren?|I.M. Pei|Norman Foster|Frank Gehry|Le Corbusier
+9|Vilken arkitekt ritade Saint Paul's Cathedral i London?|Christopher Wren|Inigo Jones|Nicholas Hawksmoor|John Vanbrugh
+9|Vem målade Les Demoiselles d'Avignon?|Pablo Picasso|Henri Matisse|Georges Braque|Paul Cézanne
+9|Vem är härskarinna i dödsriket Helheim?|Hel|Frigg|Freja|Sif
+9|Vad heter Tors hustru?|Sif|Frigg|Freja|Idun
+9|Vilken blind gud kastade mistelpilen som dödade Balder?|Höder|Tyr|Heimdall|Njord
+9|Vad heter Kronos romerska motsvarighet?|Saturnus|Jupiter|Mars|Neptunus
+9|Vilken profet fördes enligt Bibeln upp till himlen i en eldig vagn?|Elia|Elisa|Jesaja|Jeremia
+9|Vad kallas ett ord bildat av initialerna i en benämning, som NATO?|Akronym|Anagram|Palindrom|Homonym
+9|Vad kallas en medveten överdrift i språket?|Hyperbol|Metonymi|Ironi|Allegori
+9|Vem skrev science fiction-romanen Dune?|Frank Herbert|Isaac Asimov|Philip K. Dick|Ursula K. Le Guin
+9|Vilken roman börjar med att alla lyckliga familjer liknar varandra?|Anna Karenina|Krig och fred|Idioten|Brott och straff
+9|Vem illustrerade de första böckerna om Pippi Långstrump?|Ingrid Vang Nyman|Ilon Wikland|Tove Jansson|Eva Eriksson
+10|Vem målade Frihet som leder folket?|Eugène Delacroix|Jacques-Louis David|Théodore Géricault|Gustave Courbet
+10|Vem skrev texten till Du gamla, du fria?|Richard Dybeck|Esaias Tegnér|Verner von Heidenstam|Carl Snoilsky
+10|Vem målade Frukost på gräset och Olympia?|Édouard Manet|Claude Monet|Edgar Degas|Gustave Courbet
+10|Vilken svensk skulptör skapade Amor och Psyche på 1700-talet?|Johan Tobias Sergel|Carl Milles|Carl Eldh|Bengt Erland Fogelberg
+10|Vem grundade konstskolan Bauhaus 1919?|Walter Gropius|Le Corbusier|Mies van der Rohe|Alvar Aalto
+10|Vilken arkitekt ritade Villa Savoye utanför Paris?|Le Corbusier|Walter Gropius|Frank Lloyd Wright|Alvar Aalto
+10|Vilken amerikansk arkitekt ritade Fallingwater?|Frank Lloyd Wright|Louis Sullivan|Philip Johnson|Eero Saarinen
+10|Vilken finsk arkitekt och formgivare skapade Savoy-vasen?|Alvar Aalto|Eliel Saarinen|Eero Aarnio|Tapio Wirkkala
+10|Vem skrev tragedin Kung Oidipus?|Sofokles|Euripides|Aiskhylos|Aristofanes
+10|Vem skrev satiren Candide?|Voltaire|Rousseau|Molière|Diderot
+10|Vem skrev Utopia?|Thomas More|Thomas Hobbes|Francis Bacon|John Milton
+10|Vem skrev Mrs Dalloway?|Virginia Woolf|Jane Austen|George Eliot|Katherine Mansfield
+10|Vem skrev Fröken Smillas känsla för snö?|Peter Høeg|Jussi Adler-Olsen|Henning Mankell|Jo Nesbø
+10|Vem skrev Rid i natt!?|Vilhelm Moberg|Ivar Lo-Johansson|Eyvind Johnson|Harry Martinson
+10|Vem skrev böckerna om Kulla-Gulla?|Martha Sandwall-Bergström|Astrid Lindgren|Maria Gripe|Edith Unnerstad
+10|Vem skrev och tecknade Skrot-Nisse?|Jan Lööf|Sven Nordqvist|Rune Andréasson|Gösta Knutsson
+10|Vad heter Frejas berömda halsband?|Brisingamen|Mjölner|Draupner|Gungner
+11|Vem var enligt myten gift med Afrodite?|Hefaistos|Ares|Apollon|Hermes
+11|Vilka tre systrar spinner enligt grekisk myt människans livstråd?|Moirorna|Gratierna|Furierna|Muserna
+11|Vem red på Pegasus och dödade Kimairan?|Bellerofon|Perseus|Theseus|Jason
+11|Vad heter Hestias romerska motsvarighet?|Vesta|Ceres|Juno|Minerva
+11|Vilka är Lokes tre barn med jättinnan Angerboda?|Fenrisulven, Midgårdsormen och Hel|Balder, Tor och Tyr|Sleipner, Hugin och Munin|Sif, Idun och Freja
+11|Vad offrade Oden vid Mimers brunn för att få visdom?|Ett öga|En hand|En arm|Sin häst
+11|Vilken gud äger det hopfällbara skeppet Skidbladner?|Frej|Tor|Oden|Njord
+11|Vem ritade Stockholms slott i dess nuvarande form?|Nicodemus Tessin d.y.|Nicodemus Tessin d.ä.|Carl Hårleman|Erik Dahlbergh
+11|Vilken arkitekt anses ha byggt Djosers trappstegspyramid?|Imhotep|Hemiunu|Ineni|Senenmut
+11|Vilken dansk arkitekt formgav Ägget-fåtöljen?|Arne Jacobsen|Hans J. Wegner|Finn Juhl|Jørn Utzon
+11|Vem målade Arnolfinis bröllop?|Jan van Eyck|Rogier van der Weyden|Hans Memling|Pieter Bruegel
+11|Vem målade Bondbröllopet från 1560-talet?|Pieter Bruegel d.ä.|Jan Steen|Rembrandt|Frans Hals
+11|Vem målade Svarta kvadraten?|Kazimir Malevitj|Wassily Kandinsky|Marc Chagall|Piet Mondrian
+11|Vem målade Dansen med fem nakna dansare i rött och blått?|Henri Matisse|Pablo Picasso|André Derain|Paul Gauguin
+11|Vem målade Strömkarlen från 1884?|Ernst Josephson|Richard Bergh|Nils Kreuger|Carl Wilhelmson
+11|Vem skrev romanen Bara en mor?|Ivar Lo-Johansson|Eyvind Johnson|Moa Martinson|Jan Fridegård
+11|Vem skrev Pelle Erobraren?|Martin Andersen Nexø|Johannes V. Jensen|Henrik Pontoppidan|Karen Blixen
+12|Vem skrev pjäsen R.U.R. där ordet robot först förekommer?|Karel Čapek|Stanisław Lem|Isaac Asimov|Franz Kafka
+12|Vem ritade Drottningholms slott?|Nicodemus Tessin d.ä.|Nicodemus Tessin d.y.|Carl Hårleman|Jean de la Vallée
+12|Vilken irakfödd arkitekt ritade Heydar Aliyev Center i Baku?|Zaha Hadid|Frank Gehry|Rem Koolhaas|Santiago Calatrava
+12|Vilken italiensk renässansarkitekt ritade Villa Rotonda?|Andrea Palladio|Filippo Brunelleschi|Donato Bramante|Leon Battista Alberti
+12|Vilka arkitekter ritade Centre Pompidou i Paris?|Renzo Piano och Richard Rogers|Norman Foster och Frank Gehry|I.M. Pei och Jørn Utzon|Alvar Aalto och Eero Saarinen
+12|Vem skrev komedin Lysistrate?|Aristofanes|Menander|Euripides|Sofokles
+12|Vem var härdens och hemmets gudinna i grekisk mytologi?|Hestia|Hera|Demeter|Artemis
+12|Vem målade Jägarna i snön?|Pieter Bruegel d.ä.|Hieronymus Bosch|Jan van Eyck|Rembrandt
+12|Vem målade Frukostdags från 1887?|Hanna Pauli|Eva Bonnier|Anna Boberg|Julia Beck
+12|Vem skapade Kristallvertikalaccent på Sergels torg?|Edvin Öhrström|Carl Milles|Carl Eldh|Liss Eriksson
+12|Vem skapade bronsstatyn David från 1440-talet?|Donatello|Michelangelo|Verrocchio|Ghiberti
+12|Vem lämnade 1917 in ett urinoar under titeln Fontän till en utställning i New York?|Marcel Duchamp|Man Ray|Max Ernst|André Breton
+12|Vem skrev Kungsgatan från 1935?|Ivar Lo-Johansson|Eyvind Johnson|Josef Kjellgren|Harry Martinson
+12|Hur många böcker har Gamla testamentet i den protestantiska bibeln?|39|27|46|66
+12|Vem övergav enligt myten Theseus på ön Naxos?|Ariadne|Medea|Fedra|Antiope
+12|Vem skapade skulpturen Den heliga Teresas extas?|Gian Lorenzo Bernini|Michelangelo|Antonio Canova|Donatello
+12|Vilken eddadikt består av Odens levnadsråd?|Håvamål|Völuspá|Lokasenna|Trymskvida
+13|Vem skapade Paradisets dörrar till dopkapellet i Florens?|Lorenzo Ghiberti|Donatello|Filippo Brunelleschi|Andrea del Verrocchio
+13|Vem ritade kyrkan San Carlo alle Quattro Fontane i Rom?|Francesco Borromini|Gian Lorenzo Bernini|Carlo Maderno|Andrea Palladio
+13|Vem målade Absinten, ett café-porträtt från 1870-talet?|Edgar Degas|Édouard Manet|Henri de Toulouse-Lautrec|Pierre-Auguste Renoir
+13|Vad heter Odens ring som varje nionde natt droppar åtta nya ringar?|Draupner|Brisingamen|Andvaranaut|Gungner
+13|Vad heter bandet som slutligen band Fenrisulven?|Gleipner|Dainsleif|Gungner|Mjölner
+13|Vad betyder namnet på Odens korp Munin?|Minne|Tanke|Mod|Syn
+13|Vilket verk av Aristoteles behandlar tragedins uppbyggnad?|Poetiken|Etiken|Politiken|Fysiken
+13|Vem var Petrarcas idealiserade älskade i hans dikter?|Laura|Beatrice|Francesca|Lucia
+13|Vad heter Sigurd Fafnesbanes svärd?|Gram|Excalibur|Durendal|Tyrfing
+13|Vilken kung styr hallen Heorot i Beowulf?|Hrothgar|Hygelac|Wiglaf|Offa
+13|Vad heter Kalevalas visa gamle sångare?|Väinämöinen|Ilmarinen|Lemminkäinen|Kullervo
+13|Vilket indiskt epos innehåller Bhagavadgita?|Mahabharata|Ramayana|Rigveda|Upanishaderna
+13|Vilken apa följer munken i det kinesiska eposet Resan till Västern?|Sun Wukong|Hanuman|Kong|Anubis
+13|Vilken portugisisk skald skrev nationaleposet Os Lusíadas?|Luís de Camões|Fernando Pessoa|José Saramago|Eça de Queirós
+13|Vem skrev novellsamlingen Ficciones?|Jorge Luis Borges|Julio Cortázar|Gabriel García Márquez|Pablo Neruda
+13|Vad heter huvudpersonen i Kafkas roman Slottet?|K.|Josef K.|Gregor|Karl
+13|Vilken sonettform har rimschemat ABAB CDCD EFEF GG?|Shakespearesonett|Petrarcasonett|Spenserstrof|Terzin
+14|Vid vilket sjöslag skadades Cervantes så att han förlorade handens användning?|Lepanto|Trafalgar|Actium|Salamis
+14|Vilken portugisisk författare skrev under många heteronymer, som Alberto Caeiro?|Fernando Pessoa|José Saramago|Luís de Camões|António Lobo Antunes
+14|Vem skrev romanen Pedro Páramo?|Juan Rulfo|Octavio Paz|Carlos Fuentes|Mario Vargas Llosa
+14|Vilken dag skildras i Joyces Ulysses?|16 juni 1904|1 januari 1900|24 december 1910|4 juli 1904
+14|Vem ritade Kungliga Operan i Stockholm?|Axel Anderberg|Ragnar Östberg|Fredrik Lilljekvist|Isak Gustaf Clason
+14|Vem ritade Nordiska museet i Stockholm?|Isak Gustaf Clason|Ragnar Östberg|Axel Anderberg|Ferdinand Boberg
+14|Vem ritade Köpenhamns rådhus?|Martin Nyrop|Arne Jacobsen|Jørn Utzon|Theophilus Hansen
+14|Vilken osmansk arkitekt byggde Süleymaniye-moskén?|Mimar Sinan|Mehmed Ağa|Davut Ağa|Kemaleddin
+14|Vem målade Isenheimaltaret?|Matthias Grünewald|Albrecht Dürer|Hans Holbein|Lucas Cranach
+14|Vem målade Stormen (La Tempesta) i Venedig?|Giorgione|Tizian|Tintoretto|Veronese
+14|Vad kallas den tolvstaviga versraden i fransk klassicism?|Alexandrin|Hexameter|Pentameter|Septenar
+14|Vilket rimmönster har Dantes terza rima?|ABA BCB CDC|AABB|ABAB|ABBA
+14|Vilken grekisk skald skrev segeroder till vinnare i Olympiska spelen?|Pindaros|Sapfo|Alkaios|Anakreon
+14|Vad heter den magiska kvarn som smids av Ilmarinen i Kalevala?|Sampo|Kantele|Pohjola|Tuonela
+14|Vem berättar om syndafloden för Gilgamesh?|Utnapishtim|Enkidu|Humbaba|Siduri
+14|Vem skrev Berättelsen om Genji?|Murasaki Shikibu|Sei Shonagon|Ono no Komachi|Lady Nijo
+14|Vilken grekisk skulptör skapade Diskuskastaren?|Myron|Phidias|Praxiteles|Polykleitos
+15|Vad heter Karl den stores svärd i de medeltida sagorna?|Joyeuse|Durendal|Excalibur|Hauteclaire
+15|Vad heter Rolands horn i Rolandssången?|Olifant|Gjallarhorn|Joyeuse|Durendal
+15|Vilket förbannat svärd smiddes av dvärgarna Dvalin och Durin?|Tyrfing|Gram|Dainsleif|Hrunting
+15|Vad heter den förbannade ringen som Loke tog från dvärgen Andvare?|Andvaranaut|Draupner|Brisingamen|Gungner
+15|Vilken kung över geaterna är Beowulfs morbror?|Hygelac|Hrothgar|Wiglaf|Ongentheow
+15|Vem skrev Drömmen om röda gemak?|Cao Xueqin|Luo Guanzhong|Wu Cheng'en|Lu Xun
+15|Vilket folks heliga bok är Popol Vuh?|Quiché-mayafolkets|Aztekernas|Inkafolkets|Olmekernas
+15|Vem skrev det persiska nationaleposet Shahnameh?|Ferdousi|Hafez|Saadi|Omar Khayyam
+15|Vilken fornengelsk skald signerade sina dikter med runor?|Cynewulf|Caedmon|Aldhelm|Beda
+15|Vilka arkitekter byggde Hagia Sofia för Justinianus?|Anthemios och Isidoros|Sinan och Vitruvius|Bramante och Alberti|Palladio och Vignola
+15|Vilken arkitekt ritade fasaden till Peterskyrkan i Rom?|Carlo Maderno|Donato Bramante|Michelangelo|Gian Lorenzo Bernini
+15|Vilka konstnärer från Rhodos tillskrivs gruppen Laokoon?|Agesander, Athenodoros och Polydoros|Phidias, Myron och Praxiteles|Skopas, Lysippos och Leochares|Apelles, Zeuxis och Parrhasios
+15|Vilken grekisk skulptör skapade Afrodite från Knidos?|Praxiteles|Phidias|Myron|Polykleitos
+15|Vilken indisk dramatiker skrev Shakuntala?|Kalidasa|Valmiki|Tulsidas|Rabindranath Tagore
+15|Vem skrev Kuddboken, en samling anteckningar från hovet i Heian?|Sei Shonagon|Murasaki Shikibu|Ono no Komachi|Lady Nijo
+15|Vilken eddadikt handlar om att Tor klär ut sig till brud för att få tillbaka sin hammare?|Trymskvida|Lokasenna|Håvamål|Völuspá
+15|Vem skrev det romerska verket Satyricon?|Petronius|Apuleius|Juvenalis|Martialis

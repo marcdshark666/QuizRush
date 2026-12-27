@@ -1,0 +1,150 @@
+12|Vem skrev Juloratoriet?|Johann Sebastian Bach|Händel|Haydn|Mendelssohn
+12|Vilket tyskt varumärke är mest känt för munspel och dragspel?|Hohner|Bösendorfer|Steinway|Zildjian
+12|Vilken gitarrmodell från 1950 designades av Leo Fender och var den första massproducerade elgitarren med solid kropp?|Telecaster|Stratocaster|Les Paul|Flying V
+13|Vem skrev Kaffekantaten?|Johann Sebastian Bach|Händel|Telemann|Vivaldi
+13|Vem skrev Die Kunst der Fuge?|Johann Sebastian Bach|Händel|Haydn|Mozart
+13|I vilken stad hölls Eurovision Song Contest 1960?|London|Cannes|Paris|Amsterdam
+13|I vilken stad hölls Eurovision Song Contest 1964?|Köpenhamn|London|Neapel|Wien
+13|I vilken stad hölls Eurovision Song Contest 1967?|Wien|Madrid|London|Amsterdam
+13|I vilken stad hölls Eurovision Song Contest 1969?|Madrid|Lissabon|Barcelona|Rom
+13|I vilken stad hölls Eurovision Song Contest 1972?|Edinburgh|London|Dublin|Glasgow
+13|I vilken stad hölls Eurovision Song Contest 1976?|Haag|Amsterdam|Rotterdam|Bryssel
+13|I vilken stad hölls Eurovision Song Contest 1982?|Harrogate|Brighton|Bournemouth|Blackpool
+13|Vilken irländsk by var värd för Eurovision 1993?|Millstreet|Dublin|Cork|Galway
+13|Hur många halvtoner innehåller en liten septim?|Tio|Nio|Elva|Åtta
+13|Hur många halvtoner innehåller en stor sext?|Nio|Åtta|Tio|Sju
+13|Vilken durtonart har fem kors?|H-dur|E-dur|A-dur|Fiss-dur
+13|I vilken stad grundades pianotillverkaren Steinway & Sons 1853?|New York|Hamburg|Wien|Boston
+13|Vilket företag grundat i Konstantinopel är världskänt för cymbaler?|Zildjian|Paiste|Sabian|Meinl
+13|Vem skrev operan Orfeo ed Euridice med Reigen seliger Geister?|Gluck|Mozart|Händel|Haydn
+14|Vem tillägnade sin nionde symfoni den käre Guden?|Anton Bruckner|Gustav Mahler|Johannes Brahms|Franz Schubert
+14|Vem skrev Gurre-Lieder?|Arnold Schönberg|Alban Berg|Gustav Mahler|Richard Strauss
+14|Vem skrev Gruppen för tre orkestrar?|Karlheinz Stockhausen|Pierre Boulez|Luciano Berio|György Ligeti
+14|Vem skrev Turangalîla-symfonin?|Olivier Messiaen|Pierre Boulez|Henri Dutilleux|Arthur Honegger
+14|Vem skrev Kvartett för tidens slut medan han satt i ett krigsfångläger?|Olivier Messiaen|Dmitrij Sjostakovitj|Bohuslav Martinů|Paul Hindemith
+14|Vem skrev Threnody for the Victims of Hiroshima?|Krzysztof Penderecki|Henryk Górecki|Witold Lutosławski|György Ligeti
+14|Vem skrev Symfoni nr 3, Sorgsna sånger?|Henryk Górecki|Arvo Pärt|Krzysztof Penderecki|Witold Lutosławski
+14|Vem skrev Atmosphères, som användes i filmen 2001: Ett rymdäventyr?|György Ligeti|Krzysztof Penderecki|Karlheinz Stockhausen|Iannis Xenakis
+14|Vem skrev Sinfonia Antartica?|Ralph Vaughan Williams|Benjamin Britten|William Walton|Edward Elgar
+14|Hur många stämmor har Thomas Tallis motett Spem in alium?|40|12|24|60
+14|Vem skrev Missa Papae Marcelli?|Palestrina|Josquin des Prez|Lassus|Byrd
+14|Vem var Igor Stravinskijs lärare i orkestrering?|Nikolaj Rimskij-Korsakov|Tjajkovskij|Glazunov|Skrjabin
+14|Vem skrev Lachrimae och är mest känd för lutmusik?|John Dowland|Henry Purcell|William Byrd|Thomas Morley
+14|Vem skrev Orgelbüchlein?|Johann Sebastian Bach|Dietrich Buxtehude|Händel|Pachelbel
+14|Vem skrev Das Musikalische Opfer?|Johann Sebastian Bach|Händel|Telemann|Buxtehude
+14|Vem skrev pianokonsert nr 2 i d-moll op. 23?|Wilhelm Stenhammar|Hugo Alfvén|Franz Berwald|Ture Rangström
+14|Vem skrev librettot till Strauss opera Rosenkavaljeren?|Hugo von Hofmannsthal|Stefan Zweig|Bertolt Brecht|Arrigo Boito
+14|Vem skrev librettot till Verdis Otello och Falstaff?|Arrigo Boito|Francesco Maria Piave|Antonio Ghislanzoni|Salvadore Cammarano
+14|Vem skrev librettot till Verdis Rigoletto?|Francesco Maria Piave|Arrigo Boito|Antonio Ghislanzoni|Luigi Illica
+14|Vilka två skrev librettot till Puccinis La Bohème?|Luigi Illica och Giuseppe Giacosa|Arrigo Boito och Francesco Piave|Lorenzo Da Ponte och Emanuel Schikaneder|Salvadore Cammarano och Arrigo Boito
+14|I vilken stad hade Bizets Carmen sin urpremiär 1875?|Paris|Wien|Milano|Madrid
+14|I vilken stad hade Verdis Rigoletto sin urpremiär 1851?|Venedig|Milano|Rom|Paris
+14|I vilken stad hade Verdis Aida sin urpremiär 1871?|Kairo|Milano|Paris|Rom
+14|I vilken stad hade Puccinis Turandot sin urpremiär 1926?|Milano|Rom|Venedig|Turin
+14|I vilken stad hade Mozarts Trollflöjten sin urpremiär 1791?|Wien|Salzburg|Prag|Milano
+14|Vilket år hade Beethovens nionde symfoni premiär i Wien?|1824|1805|1812|1830
+14|Vilket år hade Verdis La traviata sin premiär?|1853|1842|1871|1887
+14|Vilket år hade Bizets Carmen sin premiär i Paris?|1875|1859|1890|1901
+14|Vilket år hade Puccinis Tosca sin premiär i Rom?|1900|1890|1910|1925
+14|Vilket år hade Händels Messias sin premiär?|1742|1720|1759|1785
+14|Vilket år utkom Bellmans Fredmans epistlar?|1790|1750|1800|1820
+14|Vilket år invigdes den nuvarande Kungliga Operan i Stockholm?|1898|1773|1850|1925
+14|Under vilket år avled Sergej Prokofjev, samma dag som Stalin?|1953|1947|1956|1960
+14|Vem dirigerade urpremiären av Vårens rit i Paris 1913?|Pierre Monteux|Leonard Bernstein|Ernest Ansermet|Serge Koussevitzky
+14|Vem koreograferade urpremiären av Vårens rit 1913?|Vaslav Nijinskij|Michel Fokine|George Balanchine|Marius Petipa
+14|Vilket balettkompani satte upp Vårens rit 1913?|Ballets Russes|Bolsjojbaletten|Kirovbaletten|Paris Opera Ballet
+14|Vem producerade Nirvanas album Nevermind?|Butch Vig|Steve Albini|Rick Rubin|Brendan O'Brien
+14|Vem var manager för Led Zeppelin?|Peter Grant|Brian Epstein|Colonel Tom Parker|Andrew Loog Oldham
+14|Vilken pianist var musikalisk ledare för Modern Jazz Quartet?|John Lewis|Milt Jackson|Thelonious Monk|Bud Powell
+14|Vem skrev jazzstycket Goodbye Pork Pie Hat?|Charles Mingus|Thelonious Monk|Duke Ellington|Miles Davis
+14|Vem skrev sången Fly Me to the Moon?|Bart Howard|Cole Porter|Irving Berlin|Johnny Mercer
+14|Vem skrev musiken till Unchained Melody?|Alex North|Hy Zaret|Bert Berns|Phil Spector
+14|Vem orkestrerade Rhapsody in Blue för dess första framförande?|Ferde Grofé|Leonard Bernstein|Aaron Copland|Kurt Weill
+14|Vilken kyrkotonart motsvarar de vita tangenterna från D till D?|Dorisk|Frygisk|Lydisk|Mixolydisk
+14|Vilken kyrkotonart motsvarar de vita tangenterna från E till E?|Frygisk|Dorisk|Lydisk|Jonisk
+14|Vilken kyrkotonart motsvarar de vita tangenterna från F till F?|Lydisk|Mixolydisk|Dorisk|Aeolisk
+14|Vilken kyrkotonart motsvarar de vita tangenterna från G till G?|Mixolydisk|Lydisk|Frygisk|Lokrisk
+14|Vilket år släpptes Kraftwerks album Autobahn?|1974|1970|1978|1981
+14|Vilket år släpptes den första Fender Stratocaster?|1954|1946|1960|1965
+14|Hur många strängar har det japanska instrumentet koto vanligtvis?|13|7|21|5
+14|Vilken durtonart har sex b?|Ges-dur|Des-dur|Ass-dur|Ess-dur
+14|Vilken är den enharmoniska motsvarigheten till Fiss-dur?|Ges-dur|Ass-dur|Cis-dur|Des-dur
+14|Vilket land kom Lev Termen, uppfinnaren av theremin, från?|Sovjetunionen|USA|Tyskland|Frankrike
+14|I vilken stad hölls Eurovision Song Contest 1957?|Frankfurt|Hamburg|Berlin|München
+14|I vilken stad hölls Eurovision Song Contest 1962?|Luxemburg|Paris|Bryssel|Genève
+14|I vilken stad hölls Eurovision Song Contest 1965?|Neapel|Rom|Milano|Venedig
+14|I vilken stad hölls Eurovision Song Contest 1966?|Luxemburg|Wien|Paris|Genève
+14|I vilken stad hölls Eurovision Song Contest 1970?|Amsterdam|Haag|Rotterdam|Bryssel
+14|Vilken stad var värd för Eurovision Song Contest 1973?|Luxemburg|Paris|Monte Carlo|Genève
+14|Vilken stad var värd för Eurovision Song Contest 1977?|London|Brighton|Edinburgh|Dublin
+14|Vilken stad var värd för Eurovision Song Contest 1983?|München|Berlin|Hamburg|Frankfurt
+14|Var arrangerades Eurovision Song Contest 1989?|Lausanne|Genève|Zürich|Bern
+14|Var arrangerades Eurovision Song Contest 1990?|Zagreb|Belgrad|Ljubljana|Sarajevo
+14|Var arrangerades Eurovision Song Contest 1987?|Bryssel|Antwerpen|Luxemburg|Haag
+14|Var arrangerades Eurovision Song Contest 1986?|Bergen|Oslo|Trondheim|Stavanger
+14|Vilken stad stod värd för Eurovision Song Contest 2002?|Tallinn|Riga|Vilnius|Helsingfors
+14|Vilken stad stod värd för Eurovision Song Contest 2003?|Riga|Tallinn|Vilnius|Warszawa
+14|Vilken stad stod värd för Eurovision Song Contest 2004?|Istanbul|Ankara|Aten|Kiev
+15|Under vilket år föddes Claudio Monteverdi?|1567|1543|1600|1620
+15|Under vilket år föddes Henry Purcell?|1659|1620|1685|1700
+15|Vilket år föddes Hector Berlioz?|1803|1790|1820|1835
+15|Vilket år dog Felix Mendelssohn?|1847|1835|1856|1869
+15|Vilket år dog Franz Liszt?|1886|1870|1897|1901
+15|Vilket år föddes Georges Bizet?|1838|1825|1850|1862
+15|Vilket år föddes Modest Mussorgskij?|1839|1822|1850|1865
+15|Vilket år föddes Erik Satie?|1866|1850|1880|1890
+15|Vilket år föddes Béla Bartók?|1881|1865|1895|1900
+15|Vilket år dog Claude Debussy?|1918|1905|1925|1932
+15|Vem skrev librettot till Verdis Aida?|Antonio Ghislanzoni|Arrigo Boito|Francesco Maria Piave|Luigi Illica
+15|Vem skrev librettot till Purcells Dido och Aeneas?|Nahum Tate|John Dryden|Henry Fielding|Thomas Betterton
+15|Vem skrev librettot till Rossinis Barberaren i Sevilla?|Cesare Sterbini|Lorenzo Da Ponte|Felice Romani|Giuseppe Giacosa
+15|Vilka två skrev librettot till Bizets Carmen?|Henri Meilhac och Ludovic Halévy|Luigi Illica och Giuseppe Giacosa|Arrigo Boito och Francesco Piave|Jules Barbier och Michel Carré
+15|Vem skrev librettot till Brittens Peter Grimes?|Montagu Slater|W. H. Auden|E. M. Forster|Eric Crozier
+15|Vem skrev librettot till Gershwins Porgy and Bess tillsammans med Ira Gershwin?|DuBose Heyward|Langston Hughes|Oscar Hammerstein|Lorenz Hart
+15|I vilken stad hade Tjajkovskijs Svansjön sin urpremiär 1877?|Moskva|Sankt Petersburg|Wien|Paris
+15|I vilken stad hade Tjajkovskijs Nötknäpparen sin urpremiär 1892?|Sankt Petersburg|Moskva|Paris|Warszawa
+15|I vilken stad hade Puccinis Madama Butterfly sin urpremiär 1904?|Milano|Rom|Turin|Venedig
+15|I vilken stad hade Wagners Nibelungens ring sitt första kompletta uppförande 1876?|Bayreuth|München|Dresden|Wien
+15|I vilken stad hade Beethovens opera Fidelio sin första version 1805?|Wien|Prag|Berlin|Leipzig
+15|Hur många halvtoner innehåller en liten sext?|Åtta|Sju|Nio|Tio
+15|Hur många halvtoner innehåller en stor septim?|Elva|Tio|Tolv|Nio
+15|Hur många halvtoner innehåller en ren kvart?|Fem|Fyra|Sex|Sju
+15|Vilken kyrkotonart motsvarar de vita tangenterna från B till B?|Lokrisk|Aeolisk|Frygisk|Mixolydisk
+15|Vilken durtonart har sju kors?|Cis-dur|Fiss-dur|H-dur|Gis-dur
+15|Vilken durtonart har sju b?|Ces-dur|Ges-dur|Des-dur|Ass-dur
+15|Vilken katedral i Paris förknippas med tonsättarna Léonin och Pérotin?|Notre-Dame|Sainte-Chapelle|Saint-Denis|Sacré-Cœur
+15|Vem skrev Missa Pange lingua?|Josquin des Prez|Palestrina|Dufay|Ockeghem
+15|Vem skrev madrigalen The Silver Swan?|Orlando Gibbons|Thomas Morley|John Dowland|William Byrd
+15|Vilket århundrade levde Hildegard von Bingen?|1100-talet|900-talet|1300-talet|1500-talet
+15|Vem skrev Dafne, ofta ansedd som den första operan?|Jacopo Peri|Claudio Monteverdi|Giulio Caccini|Francesco Cavalli
+15|I vilken stad ligger operahuset La Fenice?|Venedig|Milano|Neapel|Florens
+15|I vilken stad ligger operahuset Semperoper?|Dresden|Leipzig|Berlin|München
+15|I vilken stad ligger Mariinskijteatern?|Sankt Petersburg|Moskva|Kiev|Warszawa
+15|I vilken stad ligger konserthuset Musikverein?|Wien|Salzburg|Berlin|Budapest
+15|I vilken stad ligger konserthuset Concertgebouw?|Amsterdam|Haag|Rotterdam|Bryssel
+15|I vilken stad ligger konserthuset Elbphilharmonie?|Hamburg|Berlin|Bremen|Köln
+15|I vilken stad ligger Troldhaugen, Edvard Griegs hem?|Bergen|Oslo|Trondheim|Stavanger
+15|Vad heter Jean Sibelius hem i Järvenpää?|Ainola|Finlandia|Villa Aino|Hvitträsk
+15|I vilken stad ligger rockklubben CBGB?|New York|Los Angeles|London|Detroit
+15|I vilken stad ligger Fillmore, känd från 1960-talets rockscen?|San Francisco|Los Angeles|Seattle|Austin
+15|Vad heter klubben i Manchester som Factory Records drev?|Hacienda|Cavern|Marquee|Roxy
+15|Vilka skrev Be My Baby tillsammans med Phil Spector?|Jeff Barry och Ellie Greenwich|Carole King och Gerry Goffin|Burt Bacharach och Hal David|Jerry Leiber och Mike Stoller
+15|Vilka grundade skivbolaget Stiff Records 1976?|Dave Robinson och Jake Riviera|Richard Branson och Nik Powell|Tony Wilson och Alan Erasmus|Daniel Miller och Rob Gretton
+15|Vilka grundade Virgin Records?|Richard Branson och Nik Powell|Dave Robinson och Jake Riviera|Chris Blackwell och Graeme Goodall|Tony Wilson och Rob Gretton
+15|Vilken rapduo släppte albumet Paid in Full 1987?|Eric B. & Rakim|Salt-N-Pepa|Gang Starr|Mobb Deep
+15|Vilket år grundades Wienfilharmonikerna?|1842|1815|1870|1900
+15|Vilket år grundades Berlinfilharmonikerna?|1882|1850|1900|1920
+15|Vilket år grundades Kungliga Hovkapellet i Stockholm?|1526|1700|1773|1800
+15|Vem dirigerade Wienfilharmonikernas första nyårskonsert 1939?|Clemens Krauss|Karl Böhm|Herbert von Karajan|Wilhelm Furtwängler
+15|Vilket år hade musikalen The Phantom of the Opera sin premiär i London?|1986|1982|1990|1978
+15|Vilket år hade musikalen Cats sin premiär i London?|1981|1978|1985|1990
+15|Vilket år hade musikalen Les Misérables sin engelska premiär i London?|1985|1980|1989|1992
+15|Vilket år hade musikalen West Side Story sin premiär på Broadway?|1957|1949|1962|1968
+15|Vilket år hade musikalen My Fair Lady sin premiär på Broadway?|1956|1948|1962|1966
+15|Vilket år hade musikalen Oklahoma! sin premiär på Broadway?|1943|1935|1950|1957
+15|Vilket år hade musikalen Hair sin premiär på Broadway?|1968|1960|1975|1972
+15|Vilket år hade musikalen Spelman på taket sin premiär på Broadway?|1964|1955|1970|1975
+15|Vilket svenskt gitarrmärke grundades i Göteborg av Herman Carlson Levin?|Levin|Hagström|Egmond|Husqvarna
+15|I vilken stad hölls Eurovision Song Contest 1958?|Hilversum|Amsterdam|Rotterdam|Haag
+15|I vilken stad hölls Eurovision Song Contest 1959?|Cannes|Nice|Paris|Monte Carlo
+15|I vilken stad hölls Eurovision Song Contest 1961?|Cannes|Nice|Paris|Genève

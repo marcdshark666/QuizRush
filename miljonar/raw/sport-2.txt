@@ -1,0 +1,67 @@
+2|Hur många spelare från ett lag står på planen i fotboll (inklusive målvakt)?|Elva|Nio|Tio|Tolv
+2|Vilket land vann herrarnas fotbolls-VM 2010?|Spanien|Nederländerna|Tyskland|Italien
+2|Vilket land vann herrarnas fotbolls-VM 2014?|Tyskland|Argentina|Brasilien|Nederländerna
+2|Vilket land vann herrarnas fotbolls-VM 2018?|Frankrike|Kroatien|Belgien|England
+2|Vilket land vann herrarnas fotbolls-VM 2022?|Argentina|Frankrike|Brasilien|Kroatien
+2|Vilket land vann herrarnas fotbolls-VM 2006?|Italien|Frankrike|Tyskland|Portugal
+2|Vilket land vann herrarnas fotbolls-VM 2002?|Brasilien|Tyskland|Turkiet|Sydkorea
+2|Vilket land vann herrarnas fotbolls-VM 1998 på hemmaplan?|Frankrike|Brasilien|Kroatien|Italien
+2|Vilken stad var värd för sommar-OS 2012?|London|Paris|Peking|Rio de Janeiro
+2|Vilken stad var värd för sommar-OS 2004?|Aten|Sydney|Barcelona|Atlanta
+2|Vilken stad var värd för sommar-OS 1996?|Atlanta|Barcelona|Los Angeles|Seoul
+2|Vilken stad var värd för sommar-OS 1988?|Seoul|Tokyo|Peking|Barcelona
+2|Vilken stad var värd för sommar-OS 1972?|München|Rom|Mexico City|Montréal
+2|Vilken stad var värd för sommar-OS 1964?|Tokyo|Rom|Melbourne|Mexico City
+2|Vilken svensk huvudstad var värd för sommar-OS 1912?|Stockholm|Göteborg|Malmö|Uppsala
+2|Vilken finsk stad var värd för sommar-OS 1952?|Helsingfors|Åbo|Tammerfors|Esbo
+2|Vilken rysk stad var värd för vinter-OS 2014?|Sotji|Moskva|Sankt Petersburg|Kazan
+2|Vilken italiensk stad var värd för vinter-OS 2006?|Turin|Rom|Milano|Neapel
+2|Vilket land vann OS-guld i ishockey 1994 efter straffläggning mot Kanada?|Sverige|Finland|Ryssland|Tjeckien
+2|Vilket underlag spelas Wimbledon på?|Gräs|Grus|Cement|Parkett
+2|Vilket underlag spelas French Open på?|Grus|Gräs|Hallgolv|Gummi
+2|Vilken av dessa är en av de fyra Grand Slam-turneringarna i tennis?|Wimbledon|Davis Cup|Ryder Cup|Laver Cup
+2|Vad heter noll poäng i tennis?|Love|Deuce|Ace|Set
+2|Vad kallas en serve som motståndaren inte får tag i alls?|Ess|Dubbelfel|Lob|Volley
+2|Hur många hål har en vanlig full golfrunda?|18|9|12|24
+2|Vad kallas det när man slår bollen i hålet på första slaget i golf?|Hole-in-one|Bogey|Par|Dubbelbogey
+2|Vilken sport spelas vid turneringen Masters i Augusta?|Golf|Tennis|Cricket|Bowling
+2|Vilken sport spelas i Davis Cup?|Tennis|Golf|Badminton|Squash
+2|Vilken sport spelas i Ryder Cup?|Golf|Tennis|Segling|Ishockey
+2|Vilken sport spelas i Super Bowl?|Amerikansk fotboll|Baseboll|Basket|Ishockey
+2|Vilken sport spelas i Stanley Cup?|Ishockey|Basket|Baseboll|Fotboll
+2|I vilken ort ligger målet för Vasaloppet?|Mora|Sälen|Falun|Rättvik
+2|Hur många perioder spelas i en ordinarie ishockeymatch?|Tre|Två|Fyra|Fem
+2|Hur många spelare från ett lag står på isen i ishockey, inklusive målvakt?|Sex|Fem|Sju|Elva
+2|Hur många spelare från ett lag står på planen i handboll, inklusive målvakt?|Sju|Sex|Fem|Elva
+2|Hur många spelare från ett lag står på planen i volleyboll?|Sex|Fem|Sju|Nio
+2|Hur många spelare från ett lag står på planen i bandy?|Elva|Nio|Sju|Femton
+2|Vilken schackpjäs måste skyddas för att man inte ska förlora partiet?|Kungen|Drottningen|Tornet|Löparen
+2|Vad kallas det när kungen hotas utan att kunna undkomma i schack?|Schackmatt|Remi|Rockad|Gardé
+2|Hur många färger finns det i en vanlig kortlek?|Fyra|Tre|Fem|Sex
+2|Hur många tärningar används i spelet Yatzy?|Fem|Tre|Fyra|Sex
+2|Vilket kortspel går ut på att komma så nära 21 som möjligt?|Black Jack|Poker|Bridge|Canasta
+2|Vilket japanskt företag skapade Mario?|Nintendo|Sega|Sony|Atari
+2|Vilket företag tillverkar spelkonsolen Playstation?|Sony|Microsoft|Nintendo|Sega
+2|Vilket företag tillverkar spelkonsolen Xbox?|Microsoft|Sony|Nintendo|Sega
+2|Hur lång är en löparbana runt en vanlig friidrottsarena?|400 meter|200 meter|500 meter|1000 meter
+2|Vilket land är ursprungsland för kampsporten judo?|Japan|Kina|Sydkorea|Thailand
+2|Vilket land är ursprungsland för kampsporten taekwondo?|Sydkorea|Japan|Kina|Vietnam
+2|Hur många gånger har Brasilien vunnit herrarnas fotbolls-VM?|Fem|Tre|Fyra|Sex
+2|Vilken stad spelar Barcelona FC sina hemmamatcher i?|Barcelona|Madrid|Valencia|Sevilla
+2|Vilken fotbollsklubb har sin hemmaarena på Old Trafford?|Manchester United|Liverpool|Arsenal|Chelsea
+2|Vilken fotbollsklubb spelar på Anfield?|Liverpool|Everton|Manchester City|Tottenham
+2|Vilken fotbollsklubb spelar på Santiago Bernabéu?|Real Madrid|Atlético Madrid|Barcelona|Sevilla
+2|Vad innebär ett gult kort i fotboll?|Varning|Utvisning|Frispark|Straffspark
+2|Vad kallas det när man sparkar en bestraffning mot målvakten från straffpunkten?|Straffspark|Hörnspark|Frispark|Inkast
+2|Vilken sport utövas på ett velodrom?|Banycykling|Simning|Löpning|Skridskoåkning
+2|Vilken sport är Henrik Larsson mest känd för?|Fotboll|Ishockey|Tennis|Golf
+2|Vilken sport är Wayne Gretzky mest känd för?|Ishockey|Basket|Baseboll|Fotboll
+2|Vilken sport är Simone Biles mest känd för?|Gymnastik|Simning|Tennis|Skidor
+2|Vilket land vann fotbolls-EM för herrar 2016?|Portugal|Frankrike|Tyskland|Italien
+2|Vilket land kommer Pelé från?|Brasilien|Argentina|Portugal|Spanien
+2|Vilket land kommer Roger Federer från?|Schweiz|Tyskland|Österrike|Frankrike
+2|Vilket land kommer Usain Bolt från?|Jamaica|USA|Kenya|Kanada
+2|Vilket land kommer Cristiano Ronaldo från?|Portugal|Spanien|Brasilien|Italien
+2|Vilket land vann fotbolls-VM för herrar 1966 på hemmaplan?|England|Västtyskland|Brasilien|Italien
+2|Vad kallas det när en spelare gör tre mål i samma match?|Hat trick|Grand slam|Eagle|Strike
+2|Vad kallas det i bowling när man fäller alla käglor på första kastet?|Strike|Spare|Split|Ränna

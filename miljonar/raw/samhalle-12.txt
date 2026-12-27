@@ -1,0 +1,70 @@
+12|Vilken fransk utrikesminister lade fram planen som ledde till kol- och stålgemenskapen 1950?|Robert Schuman|Jean Monnet|Charles de Gaulle|Georges Bidault
+12|Vilket år blev Storbritannien medlem i EEG?|1973|1957|1981|1986
+12|Vilket år blev Grekland medlem i EEG?|1981|1973|1986|1995
+12|Vilket år blev Spanien och Portugal medlemmar i EEG?|1986|1981|1995|2004
+12|Vilket år anslöt sig tio nya länder till EU, däribland Polen och Ungern?|2004|1995|2007|2013
+12|Vilket år blev Kroatien medlem i EU?|2013|2007|2004|2020
+12|Vilka två länder blev medlemmar i EU 2007?|Bulgarien och Rumänien|Kroatien och Slovenien|Polen och Ungern|Malta och Cypern
+12|Vilket år trädde Lissabonfördraget i kraft?|2009|2007|2003|1993
+12|Vilket år trädde Maastrichtfördraget i kraft?|1993|1992|1995|1999
+12|Vilket år trädde Amsterdamfördraget i kraft?|1999|1993|2003|2009
+12|Vilken stad är säte för Europeiska unionens domstol?|Luxemburg|Bryssel|Haag|Strasbourg
+12|Vilken myndighet är Europeiska unionens polisbyrå?|Europol|Interpol|Frontex|Eurojust
+12|Vilken stad är Europols säte?|Haag|Lyon|Bryssel|Wien
+12|Vilken stad har Interpol sitt huvudkontor i?|Lyon|Haag|Wien|Genève
+12|Vilken stad har Internationella brottmålsdomstolen sitt säte i?|Haag|Genève|Bryssel|Strasbourg
+12|Vilken stad har Världshälsoorganisationen sitt huvudkontor i?|Genève|Wien|New York|Paris
+12|Vilken stad har Unesco sitt huvudkontor i?|Paris|Genève|Rom|New York
+12|Vilken stad har FN:s livsmedels- och jordbruksorganisation FAO sitt huvudkontor i?|Rom|Genève|Wien|Nairobi
+12|Vilken stad har Internationella atomenergiorganet IAEA sitt säte i?|Wien|Genève|Bryssel|Haag
+12|Vilken stad har FN:s miljöprogram UNEP sitt huvudkontor i?|Nairobi|Genève|Wien|Bonn
+12|Vilket år grundades Världshandelsorganisationen WTO?|1995|1948|1989|2001
+12|Vad hette WTO:s föregångare?|GATT|NAFTA|OECD|Bretton Woods
+12|Vilket år grundades OECD?|1961|1945|1975|1989
+12|Vilken konferens 1944 skapade IMF och Världsbanken?|Bretton Woods|Jalta|Potsdam|San Francisco
+12|Vilken konferens 1945 mellan Churchill, Roosevelt och Stalin ägde rum på Krim?|Jaltakonferensen|Potsdamkonferensen|Teherankonferensen|Casablancakonferensen
+12|Vilket år slöts Parisavtalet om klimat?|2015|1997|2009|2021
+12|Vilket klimatavtal slöts i Japan 1997?|Kyotoprotokollet|Parisavtalet|Montrealprotokollet|Riodeklarationen
+12|Vilket avtal från 1987 reglerar ämnen som bryter ned ozonskiktet?|Montrealprotokollet|Kyotoprotokollet|Baselkonventionen|Ramsarkonventionen
+12|Vilken stad i Brasilien var värd för FN:s miljökonferens 1992?|Rio de Janeiro|São Paulo|Brasília|Salvador
+12|Vilken svensk stad var värd för FN:s första miljökonferens 1972?|Stockholm|Göteborg|Uppsala|Lund
+12|Vilken svensk var chef för FN:s kommission i Irak, UNSCOM, 1991-1997?|Rolf Ekéus|Hans Blix|Carl Bildt|Jan Eliasson
+12|Vilken svensk var chef för IAEA 1981-1997?|Hans Blix|Rolf Ekéus|Mohamed ElBaradei|Jan Eliasson
+12|Vem efterträdde Dag Hammarskjöld som FN:s generalsekreterare 1961?|U Thant|Kurt Waldheim|Trygve Lie|Javier Pérez de Cuéllar
+12|Vem var FN:s förste generalsekreterare?|Trygve Lie|Dag Hammarskjöld|U Thant|Kofi Annan
+12|Vem var FN:s generalsekreterare 1972-1981?|Kurt Waldheim|U Thant|Javier Pérez de Cuéllar|Boutros Boutros-Ghali
+12|Vilken romersk kejsare gjorde kristendomen tillåten genom ediktet i Milano 313?|Konstantin den store|Nero|Hadrianus|Diocletianus
+12|Vilken romersk kejsare gjorde kristendomen till statsreligion år 380 genom Tessalonikaediktet?|Theodosius I|Konstantin den store|Julianus|Justinianus
+12|Vilket kyrkomöte 325 fastställde trosbekännelsen i Nicaea?|Konciliet i Nicaea|Konciliet i Trient|Konciliet i Konstanz|Konciliet i Chalkedon
+12|Vilket kyrkomöte 1545-1563 var katolska kyrkans svar på reformationen?|Konciliet i Trient|Konciliet i Nicaea|Andra Vatikankonciliet|Konciliet i Konstanz
+12|Vilket år hölls Andra Vatikankonciliet?|1962-1965|1869-1870|1545-1563|1978-1980
+12|Vilken påve dog 2005 efter lång pontifikat, polsk?|Johannes Paulus II|Johannes XXIII|Paulus VI|Benedictus XVI
+12|Vilken påve avgick 2013 som den förste på 600 år?|Benedictus XVI|Johannes Paulus II|Franciskus|Pius XII
+12|Vilken påve sammankallade Andra Vatikankonciliet?|Johannes XXIII|Paulus VI|Pius XII|Johannes Paulus I
+12|Vilken påve hade den kortaste regeringstiden 1978, ungefär 33 dagar?|Johannes Paulus I|Johannes XXIII|Paulus VI|Pius XI
+12|Vilket land är Franciskus, påven, född i?|Argentina|Italien|Spanien|Brasilien
+12|Vilken religion grundades av Guru Nanak?|Sikhism|Hinduism|Jainism|Buddhism
+12|Vilken religion grundades av Zarathustra?|Zoroastrism|Manikeism|Bahai|Shinto
+12|Vilken religion grundades av Bahá'u'lláh?|Bahá'í|Zoroastrism|Sufism|Druzer
+12|Vilken religion har den helige boken Guru Granth Sahib?|Sikhism|Jainism|Hinduism|Buddhism
+12|Vilken är den äldsta av de stora skrifterna inom hinduismen?|Rigveda|Bhagavad Gita|Upanishaderna|Ramayana
+12|Vilken hinduisk text är en del av Mahabharata?|Bhagavad Gita|Rigveda|Upanishaderna|Manusmriti
+12|Vilket språk är de gamla hinduiska skrifterna skrivna på?|Sanskrit|Pali|Tamil|Hindi
+12|Vilket språk är de äldsta buddhistiska texterna Pali Canon skrivna på?|Pali|Sanskrit|Tibetanska|Kinesiska
+12|Vilken av dessa är de buddhistiska tre juvelerna?|Buddha, dharma och sangha|Karma, dharma och moksha|Brahma, Vishnu och Shiva|Fader, Son och Ande
+12|Hur många ädla sanningar finns i buddhismen?|Fyra|Tre|Åtta|Tolv
+12|Hur många delar har den ädla åttafaldiga vägen?|Åtta|Fyra|Tio|Tolv
+12|Vilken är de fyra Veda-skrifterna där den äldsta heter Rigveda och de övriga heter Samaveda, Yajurveda och?|Atharvaveda|Bhagavadveda|Upanishadveda|Puranaveda
+12|Vilken muslimsk riktning utgör majoriteten av världens muslimer?|Sunni|Shia|Ibadi|Ahmadiyya
+12|Vilken profet Muhammeds svärson är viktig för shiamuslimer?|Ali|Abu Bakr|Umar|Uthman
+12|Vilket år flydde Muhammed från Mecka till Medina, hijran?|622|570|632|750
+12|Vilken stad är islams näst heligaste?|Medina|Jerusalem|Kairo|Damaskus
+12|Vilken är den tredje heligaste platsen i islam i Jerusalem?|Al-Aqsa-moskén|Klippdomen|Klagomuren|Gravkyrkan
+12|Vilken kyrka i Jerusalem anses stå på Jesu grav?|Gravkyrkan|Födelsekyrkan|Hagia Sofia|Klagomuren
+12|Vilken kyrka i Betlehem markerar Jesu födelseplats?|Födelsekyrkan|Gravkyrkan|Peterskyrkan|Notre-Dame
+12|Vilken kyrka i Istanbul var tidigare kyrka, sedan moské och museum?|Hagia Sofia|Peterskyrkan|Notre-Dame|Santa Maria Maggiore
+12|Vilken svensk domkyrka är störst i landet?|Uppsala domkyrka|Lunds domkyrka|Linköpings domkyrka|Strängnäs domkyrka
+12|Vilken svensk stad har Gustav Vasas grav i domkyrkan?|Uppsala|Strängnäs|Västerås|Linköping
+12|Vilken svensk stad har Gustav II Adolfs grav i Riddarholmskyrkan?|Stockholm|Uppsala|Västerås|Strängnäs
+12|Vilken svensk kyrka på Riddarholmen är begravningskyrka för svenska monarker?|Riddarholmskyrkan|Storkyrkan|Sankt Jacobs kyrka|Maria Magdalena kyrka
+12|Vilken kyrka i Stockholm är där kungliga bröllop traditionellt hålls?|Storkyrkan|Riddarholmskyrkan|Engelbrektskyrkan|Katarina kyrka

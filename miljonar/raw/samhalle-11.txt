@@ -1,0 +1,69 @@
+11|Vilket år ägde slaget vid Lützen rum där Gustav II Adolf stupade?|1632|1630|1648|1634
+11|Vilket år hölls Stockholms blodbad?|1520|1523|1397|1611
+11|Vilket år slöts Nystadsfreden?|1721|1718|1700|1809
+11|Vilket år föll Karl XII?|1718|1709|1721|1700
+11|Vilket år mördades Gustav III?|1792|1772|1809|1789
+11|Vilket år genomförde Gustav III sin statskupp?|1772|1789|1792|1809
+11|Vilket år valdes Karl XIV Johan till svensk kronprins?|1810|1809|1814|1818
+11|Vilket år undertecknades Kielfreden?|1814|1809|1815|1905
+11|Vilket år infördes näringsfrihet i Sverige genom förordning?|1864|1846|1900|1809
+11|Vilket år fick ogifta kvinnor myndighet i Sverige vid 25 år?|1858|1920|1810|1900
+11|Vilket år fick gifta kvinnor myndighet i Sverige?|1920|1858|1945|1900
+11|Vilket år infördes Sveriges första könsneutrala äktenskapslag?|2009|2003|1995|2015
+11|Vilket år infördes sambolagen i Sverige?|1987|1973|1995|2003
+11|Vilket år infördes registrerat partnerskap i Sverige?|1995|1987|2003|2009
+11|Vilket år avskaffades tvångssteriliseringen i Sverige genom lag?|1975|1934|1960|1990
+11|Vilket år gjordes homosexualitet inte längre till sjukdom i Sverige?|1979|1944|1965|1995
+11|Vilket år avkriminaliserades homosexualitet i Sverige?|1944|1979|1965|1920
+11|Vilket år infördes förbud mot aga i Sverige i lag?|1979|1966|1990|2000
+11|Vilket land var först i världen med förbud mot barnaga i lag?|Sverige|Norge|Finland|Danmark
+11|Vilket år blev Sverige medlem av Europarådet?|1949|1995|1960|1975
+11|Vilket år undertecknade Sverige Europakonventionen?|1950|1949|1953|1970
+11|Vilket år blev Europakonventionen svensk lag?|1995|1950|1974|2000
+11|Vilket år bildades Sveriges riksbank?|1668|1809|1776|1900
+11|Vilket år utgav Stockholms Banco världens första sedlar i Europa?|1661|1668|1700|1809
+11|Vilken svensk skapade världens första sedlar i Europa vid Stockholms Banco?|Johan Palmstruch|Axel Oxenstierna|Gustaf Dalén|Eli Heckscher
+11|Vilken kyrkoledare var Sveriges förste ärkebiskop efter reformationen?|Laurentius Petri|Olaus Petri|Nathan Söderblom|Andreas Laurentii
+11|Vilken präst och reformator översatte Nya testamentet till svenska 1526?|Olaus Petri|Laurentius Petri|Laurentius Andreae|Peder Månsson
+11|Vilket år utkom Gustav Vasas bibel?|1541|1526|1618|1703
+11|Vilket år infördes konventikelplakatet i Sverige?|1726|1593|1858|1951
+11|Vilket år avskaffades konventikelplakatet?|1858|1726|1951|1809
+11|Vilket år infördes religionsfrihet i Sverige i lag?|1951|1858|1809|1995
+11|Vilket år sade Sverige ja till kvinnliga präster i kyrkan?|1958|1920|1980|1990
+11|Vilken stad är Svenska kyrkans ärkebiskopssäte?|Uppsala|Lund|Stockholm|Linköping
+11|Vilken katolsk helgon och svensk, grundade Birgittinorden?|Birgitta|Elisabet Hesselblad|Katarina av Vadstena|Ansgar
+11|Vilken munk kallas Nordens apostel och kom till Birka 829?|Ansgar|Sigfrid|Olof Skötkonung|Bernhard
+11|Vilken svensk kung döptes enligt traditionen kring 1008?|Olof Skötkonung|Erik Segersäll|Sven Tveskägg|Inge den äldre
+11|Vilken dansk kung lät resa Jellingestenen som kallas Danmarks dopattest?|Harald Blåtand|Sven Tveskägg|Knut den store|Gorm den gamle
+11|Vilken rökstenen i Östergötland tillkom på 800-talet och är känd för sin långa text?|Rökstenen|Jellingestenen|Hunnestadsstenen|Sparlösastenen
+11|Vilken stad var viktig handelsplats för vikingar vid Mälaren?|Birka|Visby|Lödöse|Sigtuna
+11|Vilken stad grundades av Sigtunas efterföljare vid Mälaren omkring 980?|Sigtuna|Birka|Stockholm|Uppsala
+11|Vilken stad grundades 1680 som svensk örlogsbas?|Karlskrona|Karlstad|Karlshamn|Kalmar
+11|Vilket medeltida stadsmuren omgärdar Gotlands huvudstad Visby?|Ringmuren|Skansen|Tullmuren|Kungsmuren
+11|Vilken hansestad var Visby en del av på medeltiden?|Hansan|Kalmarunionen|Hansalliansen|Skandinaviska handeln
+11|Vilket landskap har Sveriges äldsta stad Skara som huvudort?|Västergötland|Östergötland|Dalsland|Närke
+11|Vilket landskap är Lund beläget i?|Skåne|Småland|Halland|Blekinge
+11|Vilka landskap erhöll Sverige genom Brömsebrofreden 1645?|Jämtland och Härjedalen|Skåne och Blekinge|Bohuslän och Halland|Gotland och Ösel
+11|Vilka landskap avträddes av Danmark i Roskildefreden 1658?|Skåne, Halland och Blekinge|Jämtland och Härjedalen|Gotland och Öland|Närke och Värmland
+11|Vilken ö i Östersjön avträddes av Danmark till Sverige 1645?|Gotland|Öland|Bornholm|Ösel
+11|Vilken ö blev dansk men återgick till Sverige efter fredsslutet 1660?|Bornholm|Gotland|Öland|Ven
+11|Vilken dansk astronom byggde Uraniborg på Ven?|Tycho Brahe|Ole Rømer|Johannes Kepler|Niels Bohr
+11|Vilken dansk astronom mätte ljusets hastighet 1676?|Ole Rømer|Tycho Brahe|Niels Bohr|Christian Doppler
+11|Vilken dansk fysiker fick Nobelpriset i fysik 1922?|Niels Bohr|Ole Rømer|Hans Christian Ørsted|Aage Bohr
+11|Vilken svensk upptäcktsresande utforskade Centralasien och skrev Genom Asiens öknar?|Sven Hedin|Otto Nordenskjöld|A.E. Nordenskiöld|Salomon August Andrée
+11|Vilken svensk polarforskare seglade nordostpassagen 1878-79?|Adolf Erik Nordenskiöld|Salomon August Andrée|Sven Hedin|Otto Nordenskjöld
+11|Vilken svensk ingenjör ledde det misslyckade ballongfärden mot Nordpolen 1897?|Salomon August Andrée|Sven Hedin|Otto Nordenskjöld|Finn Malmgren
+11|Vilket år hittades Andrées expedition på Vitön?|1930|1897|1960|1912
+11|Vilket år bildades Nordiska ministerrådet?|1971|1952|1990|1962
+11|Vilket avtal 1957 införde passfrihet inom Norden?|Nordiska passunionen|Schengen|Helsingforsavtalet|Nordkalottavtalet
+11|Vilket nordiskt avtal från 1962 reglerar samarbetet mellan de nordiska länderna?|Helsingforsavtalet|Nordkalottavtalet|Osloavtalet|Köpenhamnsavtalet
+11|Vilket år slöt Sverige och Norge Karlstadsöverenskommelsen?|1905|1814|1921|1945
+11|Vilken norsk kung valdes 1905 efter unionsupplösningen?|Haakon VII|Olav V|Harald V|Oscar II
+11|Vilken prins från Danmark blev norsk kung som Haakon VII?|Carl|Christian|Valdemar|Frederik
+11|Vilket år blev Island en republik?|1944|1918|1905|1940
+11|Vilket år blev Finland självständigt?|1917|1905|1918|1809
+11|Vilket krig utkämpades mellan Sovjetunionen och Finland 1939-1940?|Vinterkriget|Fortsättningskriget|Lapplandskriget|Inbördeskriget
+11|Vilket år var inbördeskriget i Finland?|1918|1917|1939|1944
+11|Vilken finländsk marskalk var ledare under vinterkriget?|Gustaf Mannerheim|Urho Kekkonen|Kyösti Kallio|Risto Ryti
+11|Vilken finländsk president satt längst, 1956-1982?|Urho Kekkonen|Juho Paasikivi|Mauno Koivisto|Martti Ahtisaari
+11|Vilken finländsk president fick Nobels fredspris 2008?|Martti Ahtisaari|Mauno Koivisto|Tarja Halonen|Sauli Niinistö

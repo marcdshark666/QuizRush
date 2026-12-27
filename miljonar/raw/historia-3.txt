@@ -1,0 +1,68 @@
+3|Vilken svensk kung grundade staden Göteborg 1621?|Gustav II Adolf|Karl IX|Gustav Vasa|Karl X Gustav
+3|Vilket år slutade första världskriget?|1918|1914|1945|1920
+3|Vilken amerikansk president ledde USA under det mesta av andra världskriget?|Franklin D. Roosevelt|Harry Truman|Herbert Hoover|Woodrow Wilson
+3|Vilken stad i Polen blev symbolen för Förintelsen genom sitt koncentrationsläger?|Auschwitz|Warszawa|Krakow|Gdansk
+3|Vilket krig drabbade Sverige på 1700-talet och slutade med förlust mot Ryssland vid Poltava 1709?|Stora nordiska kriget|Trettioåriga kriget|Napoleonkrigen|Kalmarkriget
+3|Vilken rysk härskare grundade Sankt Petersburg 1703?|Peter den store|Ivan den förskräcklige|Katarina den stora|Nikolaj I
+3|Vilken kvinna ledde Frankrike i strid mot England under hundraåriga kriget och brändes 1431?|Jeanne d'Arc|Marie Antoinette|Katarina av Medici|Josefine
+3|Vilket land är Sveriges äldsta nuvarande monark-släkt Bernadotte från ursprungligen?|Frankrike|Tyskland|Danmark|Ryssland
+3|Vem var Napoleons första hustru och kejsarinna?|Josefine|Marie Louise|Marie Antoinette|Eugénie
+3|Vilken ö förvisades Napoleon till efter Waterloo?|Sankta Helena|Elba|Korsika|Malta
+3|Vilket årtal föll Konstantinopel för osmanerna?|1453|1066|1492|1517
+3|Vilken sultan intog Konstantinopel 1453?|Mehmed II|Süleyman den store|Selim I|Murad IV
+3|Vilket skepp seglade Charles Darwin med på sin forskningsresa?|HMS Beagle|HMS Victory|Endeavour|Bounty
+3|Vilken sovjetisk ledare införde glasnost och perestrojka?|Michail Gorbatjov|Leonid Brezjnev|Nikita Chrusjtjov|Boris Jeltsin
+3|Vilket år upplöstes Sovjetunionen?|1991|1985|1989|1999
+3|Vilket år återförenades Tyskland?|1990|1989|1991|1993
+3|Vilken världskrigsmakt hade ledaren Benito Mussolini?|Italien|Spanien|Grekland|Österrike
+3|Vilket land hade Francisco Franco som diktator?|Spanien|Portugal|Italien|Grekland
+3|Vilket land invaderade Sovjetunionen i juni 1941 i operation Barbarossa?|Tyskland|Japan|Polen|Finland
+3|Vilken slagplats i Ryssland 1942-1943 blev ett vändpunkt i kriget mot Tyskland?|Stalingrad|Moskva|Kiev|Leningrad
+3|Vilken dag landsattes de allierade i Normandie?|6 juni 1944|8 maj 1945|1 september 1939|7 december 1941
+3|Vilken amerikansk bas angrepp Japan den 7 december 1941?|Pearl Harbor|Guam|Midway|Manila
+3|Vilken svensk diplomat räddade tusentals judar i Budapest 1944?|Raoul Wallenberg|Folke Bernadotte|Dag Hammarskjöld|Carl Lutz
+3|Vilken svensk greve medlade om de vita bussarna 1945?|Folke Bernadotte|Raoul Wallenberg|Count Bonde|Gunnar Sträng
+3|Vilken svensk var FN:s generalsekreterare och omkom i flygolycka 1961?|Dag Hammarskjöld|Gunnar Myrdal|Olof Palme|Tage Erlander
+3|Vilket land var neutralt under andra världskriget men hade ändå svåra år, med huvudstad Stockholm?|Sverige|Norge|Danmark|Finland
+3|Vilket land blev ockuperat av Tyskland den 9 april 1940 tillsammans med Norge?|Danmark|Sverige|Finland|Island
+3|Vilket krig förde Finland mot Sovjetunionen 1939-1940?|Vinterkriget|Fortsättningskriget|Lapplandskriget|Krimkriget
+3|Vem var den brittiska amiral som stupade vid Trafalgar 1805?|Horatio Nelson|Francis Drake|James Cook|Walter Raleigh
+3|Vilken engelsk upptäcktsresande utforskade Stilla havet och Australiens östkust på 1770-talet?|James Cook|Francis Drake|Walter Raleigh|John Cabot
+3|Vilken portugisisk sjöfarare hittade sjövägen till Indien 1498?|Vasco da Gama|Bartolomeu Dias|Magellan|Henrik Sjöfararen
+3|Vilket kungariket lät bygga Alhambra i Granada?|Morerna|Vikingarna|Romarna|Tyskarna
+3|Vilken religion firar Passover, Pesach, som minne av uttåget ur Egypten?|Judendomen|Islam|Hinduismen|Buddhismen
+3|Vilket år brukar man säga att Romarrikets västra del föll?|476|1066|1453|800
+3|Vem blev kejsare 800 e.Kr. och räknas som Europas fader?|Karl den store|Otto den store|Napoleon|Attila
+3|Vem var hunnernas ledare som hotade Rom på 400-talet?|Attila|Alarik|Hannibal|Genghis Khan
+3|Vilket antikt folk hade filosofer som Sokrates och Platon?|Grekerna|Romarna|Egyptierna|Babylonierna
+3|Vem lärde ut filosofi till Alexander den store?|Aristoteles|Platon|Sokrates|Pythagoras
+3|Vilken grekisk läkare brukar kallas medicinens fader?|Hippokrates|Galenos|Aristoteles|Sokrates
+3|Vilket antikt sjöslag 480 f.Kr. stoppade Persiens flotta under Xerxes?|Salamis|Marathon|Aktion|Troja
+3|Vilket folk i Persien erövrade Babylon under Kyros den store?|Perserna|Egyptierna|Romarna|Hettiterna
+3|Vilket skriftsystem använde Egypten för att skriva på tempelväggar?|Hieroglyfer|Runor|Kilskrift|Latin
+3|Vilken sten hjälpte forskare tyda hieroglyferna?|Rosettastenen|Blarneystenen|Hammarby runsten|Kolonnaden
+3|Vilken fransman tydde hieroglyferna 1822?|Champollion|Napoleon|Pasteur|Voltaire
+3|Vilken blodig händelse 1520 i Stockholm kallas för?|Stockholms blodbad|Bartolomeinatten|Sicilianska vesper|Valborgsmässoafton
+3|Vilken dansk kung låg bakom Stockholms blodbad 1520?|Kristian II|Kristian IV|Fredrik III|Valdemar Atterdag
+3|Vilken svensk ledde ett uppror mot Kristian II och blev kung 1523?|Gustav Vasa|Engelbrekt|Sten Sture|Karl Knutsson
+3|Vilket lopp i Dalarna minns Gustav Vasas flykt?|Vasaloppet|Birkebeinerrennet|Lidingöloppet|Vätternrundan
+3|Vilken svensk kung gjorde statskupp 1772 och var förtjust i teater?|Gustav III|Gustav IV Adolf|Karl XIII|Adolf Fredrik
+3|Vilken svensk kung gav oss Operan och Dramaten i Stockholm?|Gustav III|Oscar I|Karl XV|Karl XI
+3|Vilket år sattes den svenska konstitutionen Regeringsformen efter riksdag i Örebro och Gustav IV Adolfs avsättning?|1809|1772|1866|1974
+3|Vilken marskalk från Frankrike blev svensk kung 1818?|Jean Baptiste Bernadotte|Napoleon|Murat|Ney
+3|Vilket svenskt kungligt slott byggdes på Lovön i Mälaren och är numera bostad för kungafamiljen?|Drottningholm|Gripsholm|Ulriksdal|Haga
+3|Vilken svensk drottning gifte sig med Gustav V?|Victoria av Baden|Silvia|Louise|Sofia
+3|Vilken tysk kansler efter kriget ledde Västtyskland till återuppbyggnad 1949-1963?|Konrad Adenauer|Willy Brandt|Helmut Kohl|Otto von Bismarck
+3|Vilken tysk kansler tog fram välfärdsreformer och enade Tyskland 1871?|Otto von Bismarck|Konrad Adenauer|Helmuth von Moltke|Angela Merkel
+3|Vilken engelsk kung undertecknade Magna Carta 1215?|Johan utan land|Rikard Lejonhjärta|Henrik VIII|Edvard I
+3|Vilken svensk upptäcktsresande utforskade Centralasien och Tibet kring år 1900?|Sven Hedin|Salomon August Andrée|Adolf Erik Nordenskiöld|Otto Nordenskjöld
+3|Vem ledde ballongexpeditionen mot Nordpolen 1897?|S. A. Andrée|Nordenskiöld|Amundsen|Nansen
+3|Vilken svensk polarforskare tog Nordostpassagen med Vega 1878-1879?|Adolf Erik Nordenskiöld|Sven Hedin|Otto Nordenskjöld|Salomon August Andrée
+3|Vilken engelsk författare och reformator skrev Utopia?|Thomas More|Francis Bacon|William Shakespeare|John Locke
+3|Vem erövrade aztekernas rike i Mexiko?|Hernán Cortés|Francisco Pizarro|Columbus|Magellan
+3|Vem erövrade inkariket i Peru?|Francisco Pizarro|Hernán Cortés|Vasco da Gama|Cabral
+3|Vilka kom med skeppet Mayflower till Amerika?|Pilgrimsfäderna|Vikingarna|Spanska conquistadorer|Franska revolutionärer
+3|Vilken amerikansk president avskaffade slaveriet i hela USA genom ett grundlagstillägg efter inbördeskriget?|Abraham Lincoln|Ulysses Grant|Andrew Johnson|Theodore Roosevelt
+3|Vilken amerikansk medborgarrättsledare höll talet I have a dream 1963?|Martin Luther King|Malcolm X|Rosa Parks|Muhammad Ali
+3|Vem vägrade lämna sin plats på bussen i Montgomery 1955?|Rosa Parks|Harriet Tubman|Angela Davis|Coretta King
+3|Vilken amerikansk börskrasch 1929 inleddes den stora depressionen?|Wall Street-kraschen|Dotcom-bubblan|Subprimekrisen|Oljekrisen

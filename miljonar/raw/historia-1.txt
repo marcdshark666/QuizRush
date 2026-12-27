@@ -1,0 +1,70 @@
+1|Vilket land var Gustav Vasa kung i?|Sverige|Danmark|Norge|Finland
+1|Vad kallas de skeppsburna nordiska krigare som härjade under vikingatiden?|Vikingar|Romare|Riddare|Pirater
+1|Vilken stad var huvudstad i det antika Romerska riket?|Rom|Aten|Paris|Kairo
+1|Vilket folk byggde pyramiderna i Giza?|Egyptierna|Romarna|Vikingarna|Grekerna
+1|Vilket land är Kleopatra mest känd från?|Egypten|Grekland|Italien|Turkiet
+1|Vad hette den första människan på månen i efternamn?|Armstrong|Aldrin|Gagarin|Collins
+1|Vilket år började det nya millenniet i folkmun?|2000|1990|2010|1999
+1|Vilken stad förstördes av en atombomb den 6 augusti 1945?|Hiroshima|Tokyo|Osaka|Berlin
+1|Vilket fartyg sjönk 1912 efter att ha kolliderat med ett isberg?|Titanic|Bismarck|Vasa|Lusitania
+1|Vilket svenskt örlogsskepp sjönk på sin jungfruresa 1628?|Vasa|Kronan|Mary Rose|Titanic
+1|Vem upptäckte Amerika 1492 enligt traditionell skolbok?|Christofer Columbus|Vasco da Gama|Marco Polo|James Cook
+1|Vilken ålder kallas tiden då människor levde med stenverktyg?|Stenåldern|Järnåldern|Bronsåldern|Rymdåldern
+1|Vilket djur dog ut för miljoner år sedan och är känt som jättelik urtidsödla?|Dinosaurie|Elefant|Krokodil|Noshörning
+1|Vilket land ledde Adolf Hitler?|Tyskland|Italien|Frankrike|Ryssland
+1|Vilket krig utkämpades 1939 till 1945?|Andra världskriget|Första världskriget|Trettioåriga kriget|Kalla kriget
+1|Vilken mur delade Berlin i två delar under kalla kriget?|Berlinmuren|Kinesiska muren|Hadrianus mur|Västmuren
+1|Vilket land bygger man associerar med Kinesiska muren?|Kina|Japan|Indien|Mongoliet
+1|Vem var USA:s president under det amerikanska inbördeskriget?|Abraham Lincoln|George Washington|John F. Kennedy|Thomas Jefferson
+1|Vilken stad i Italien förstördes av Vesuvius utbrott år 79?|Pompeji|Florens|Venedig|Neapel
+1|Vem ledde Frankrike som kejsare och förlorade vid Waterloo?|Napoleon|Ludvig XIV|De Gaulle|Robespierre
+1|Vad kallas en stor sköldbärande medeltida krigare till häst?|Riddare|Viking|Gladiator|Legionär
+1|Vilket land var Julius Caesar härskare i?|Romarriket|Egypten|Grekland|Persien
+1|Vilken sorts byggnader byggdes ofta på medeltiden för att försvara en stad eller kung?|Slott|Skyskrapor|Pyramider|Tempel
+1|Vilken drottning regerade Storbritannien i över 70 år fram till 2022?|Elizabeth II|Victoria|Anne|Elizabeth I
+1|Vilken stad är känd för det antika Colosseum?|Rom|Aten|Madrid|Istanbul
+1|Vilket land hade Mao Zedong som ledare?|Kina|Japan|Vietnam|Ryssland
+1|Vilket hav seglade Columbus över 1492?|Atlanten|Stilla havet|Indiska oceanen|Medelhavet
+1|Vilken uppfinning av Gutenberg gjorde att böcker kunde tryckas i många exemplar?|Tryckpressen|Ångmaskinen|Glödlampan|Kompassen
+1|Vilken amerikansk president mördades i Dallas 1963?|John F. Kennedy|Abraham Lincoln|Richard Nixon|Ronald Reagan
+1|Vad kallas det kungliga slott i Stockholm där Sveriges kung har sitt kontor?|Stockholms slott|Drottningholm|Gripsholm|Kalmar slott
+1|Vilket folkslag var Sveriges ursprungsbefolkning i norr?|Samerna|Vikingarna|Danskarna|Goterna
+1|Vilket land skänkte Frihetsgudinnan till USA?|Frankrike|Storbritannien|Spanien|Tyskland
+1|Vad kallas Napoleons sista slag 1815?|Slaget vid Waterloo|Slaget vid Hastings|Slaget vid Lützen|Slaget vid Narva
+1|Vilken forntida kultur byggde Parthenon i Aten?|Grekerna|Romarna|Egyptierna|Perserna
+1|Vilket land var Sverige i union med mellan 1814 och 1905?|Norge|Finland|Danmark|Island
+1|Vilken ö i Östersjön har Sveriges mest kända medeltida ringmur i Visby?|Gotland|Öland|Bornholm|Åland
+1|Vilket år blev Sverige medlem i EU?|1995|1985|2005|1975
+1|Vilken sport uppfanns i antikens Grekland och firas vart fjärde år?|Olympiska spelen|Fotbollsvm|Tour de France|Wimbledon
+1|Vad hette det skepp som pilgrimsfäderna reste till Amerika med 1620?|Mayflower|Santa Maria|Endeavour|Victory
+1|Vem skrev Kommunistiska manifestet tillsammans med Friedrich Engels?|Karl Marx|Lenin|Stalin|Trotskij
+1|Vilket land hade Josef Stalin som ledare?|Sovjetunionen|Tyskland|Kina|Polen
+1|Vilket flygplan flög bröderna Wright först 1903?|Flyer|Concorde|Spirit of St. Louis|Zeppelinaren
+1|Vilket naturfenomen utlöste översvämningen av Pompeji?|Vulkanutbrott|Jordbävning|Orkan|Tsunami
+1|Vilken ålder kom efter stenåldern?|Bronsåldern|Rymdåldern|Plaståldern|Atomåldern
+1|Vilket krig mellan Nordkorea och Sydkorea började 1950?|Koreakriget|Vietnamkriget|Falklandskriget|Golfkriget
+1|Vilket land bombade Pearl Harbor 1941?|Japan|Tyskland|Kina|Italien
+1|Vilken egyptisk kung är känd för sin guldmask och sin gravfynd 1922?|Tutankhamon|Ramses II|Cheops|Akhenaton
+1|Vem var Sveriges kung under Vasatiden, kallad den store grundläggaren?|Gustav Vasa|Karl X Gustav|Oscar I|Gustav III
+1|Vilket land styrdes av en tsar före 1917?|Ryssland|Tyskland|Spanien|Österrike
+1|Vad kallas bokstavsskriften som vikingarna använde?|Runor|Hieroglyfer|Kilskrift|Latinska bokstäver
+1|Vilket svenskt kungahus har regerat Sverige sedan 1818 med Karl XIV Johan?|Bernadotte|Vasa|Holstein|Pfalz
+1|Vem var den svenska kung som sköts i Stockholm på maskeraden 1792?|Gustav III|Karl XII|Gustav IV Adolf|Oscar II
+1|Vilket land var Genghis Khans rike centrerat till?|Mongoliet|Egypten|Japan|Spanien
+1|Vilket årtal brukar man säga att andra världskriget slutade i Europa?|1945|1939|1950|1918
+1|Vilken stad är huvudstad i Frankrike där franska revolutionen utbröt?|Paris|Lyon|Marseille|Bordeaux
+1|Vilken uppfinnare skapade glödlampan i USA på 1800-talet?|Thomas Edison|Alexander Bell|Nikola Tesla|Albert Einstein
+1|Vem uppfann telefonen?|Alexander Graham Bell|Thomas Edison|Samuel Morse|Guglielmo Marconi
+1|Vilket land fick atombomber släppta på sig 1945?|Japan|Tyskland|Italien|Korea
+1|Vad kallas människans tidigaste förfäder som levde i grottor?|Grottmänniskor|Riddare|Pirater|Gladiatorer
+1|Vilken svensk drottning abdikerade och konverterade till katolicismen och flyttade till Rom?|Kristina|Margareta|Ulrika Eleonora|Lovisa Ulrika
+1|Vilken japansk härskartitel användes före kejsarens modernisering av Japan 1868?|Shogun|Pharao|Sultan|Tsar
+1|Vilket kontinent upptäckte Columbus av misstag?|Amerika|Afrika|Australien|Asien
+1|Vilken uppfinning med hjul och lastutrymme drevs av ånga och revolutionerade transporter på 1800-talet?|Järnvägståget|Flygplanet|Bilen|Rymdraketen
+1|Vem var Nelson Mandela?|Sydafrikas första svarta president|Indiens förste premiärminister|USA:s förste svarte president|Kenyas grundare
+1|Vilken typ av fartyg använde vikingarna?|Långskepp|Galejor|Kryssare|Ångfartyg
+1|Vilket år föll Berlinmuren?|1989|1961|1975|2001
+1|Vilket land var Adolf Hitlers födelseland?|Österrike|Tyskland|Schweiz|Polen
+1|Vilket antikt folk kallade andra folk för barbarer och hade stadsstater som Aten och Sparta?|Grekerna|Hettiterna|Mayaindianerna|Inkafolket
+1|Vilken ö är känd för statyerna Moai?|Påskön|Island|Grönland|Sicilien
+1|Vilket land har haft kungar sedan vikingatiden och har Margrethe II som tidigare regent?|Danmark|Finland|Tyskland|Polen

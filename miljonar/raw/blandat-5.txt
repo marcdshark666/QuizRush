@@ -1,0 +1,233 @@
+1|Vilken färg har himlen en klar dag?|Blå|Grön|Röd|Svart
+1|Vad heter vår närmaste stjärna?|Solen|Månen|Mars|Polstjärnan
+1|Vad tuggar man med?|Tänderna|Öronen|Fingrarna|Knäna
+1|Vad äter man soppa med?|Sked|Kniv|Gaffel|Sax
+1|Vilket verktyg slår man i en spik med?|Hammare|Sax|Såg|Penna
+1|Vad tar man på huvudet när det är kallt?|Mössa|Strumpor|Handskar|Kjol
+1|Vad kallas dygnets mörka del?|Natt|Dag|Morgon|Middag
+1|Hur många färger har den svenska flaggan?|Två|Tre|Fyra|Fem
+1|Vilken bokstav börjar ordet sol på?|S|O|L|Z
+1|Vad kallas vatten som faller från himlen?|Regn|Sand|Löv|Eld
+1|Vilket djur har lång hals och bor på savannen i Afrika?|Giraff|Elefant|Lejon|Krokodil
+1|Vilket djur simmar med hjälp av fenor?|Fisk|Hund|Katt|Häst
+1|Hur mycket är 3 + 3?|Sex|Fem|Sju|Nio
+1|Vilken dag kommer efter lördag?|Söndag|Fredag|Måndag|Torsdag
+1|Vilket djur är känt för att göra honung?|Bi|Fluga|Myra|Spindel
+1|Vilken färg har en mogen jordgubbe?|Röd|Blå|Svart|Vit
+2|Vad heter Norges huvudstad?|Oslo|Bergen|Trondheim|Stavanger
+2|Vad är motsatsen till gammal?|Ung|Liten|Lång|Tung
+2|Vad är motsatsen till glad?|Ledsen|Arg|Trött|Hungrig
+2|Vad är motsatsen till öppen?|Stängd|Tom|Hård|Låg
+2|Vad är motsatsen till full när det gäller ett glas?|Tom|Hård|Stor|Kall
+2|Vilket ord betyder samma som glad?|Lycklig|Ledsen|Arg|Trött
+2|Vilket ord betyder samma som stor?|Jättelik|Liten|Smal|Kort
+2|Vad tar man på fötterna när det regnar och marken är blöt?|Gummistövlar|Sandaler|Tofflor|Rullskridskor
+2|Vilket djur gnager ner träd och bygger dammar?|Bäver|Räv|Hare|Björn
+2|Vilket havsdjur har åtta armar?|Bläckfisk|Haj|Val|Delfin
+2|Vilket djur har taggar och rullar ihop sig till en boll?|Igelkott|Hare|Mus|Ekorre
+2|Vilket djur har yvig svans och samlar nötter?|Ekorre|Räv|Hare|Älg
+2|Vad heter Islands huvudstad?|Reykjavik|Akureyri|Oslo|Helsingfors
+2|Vilken färg har blåbär?|Blå|Röd|Gul|Grön
+2|Hur många dagar är det mellan en måndag och nästa måndag?|Sju|Fem|Sex|Åtta
+2|Vilket ljud gör en gris?|Nöff|Mjau|Kvack|Muu
+3|Vad kallas ett tal som kan delas jämnt med två?|Jämnt tal|Udda tal|Primtal|Bråktal
+3|Vilken bokstav står mellan T och V i alfabetet?|U|S|W|X
+3|Vilket ord rimmar på hus?|Mus|Bil|Katt|Boll
+3|Vilket ord rimmar på katt?|Hatt|Hund|Bil|Fisk
+3|Vad heter Tysklands huvudstad?|Berlin|München|Hamburg|Bonn
+3|Vad heter Storbritanniens huvudstad?|London|Manchester|Edinburgh|Liverpool
+3|Vad heter Italiens huvudstad?|Rom|Milano|Venedig|Neapel
+3|Vilket verktyg använder man för att såga i trä?|Såg|Hammare|Skruvmejsel|Borr
+3|Hur mycket är 5 gånger 5?|25|10|20|30
+3|Vilket djur kallas ofta djurens konung?|Lejonet|Tigern|Björnen|Elefanten
+3|Vad kallas pengar man får för sitt arbete?|Lön|Gåva|Skatt|Hyra
+3|Vad kallas en stor vattensamling omgiven av land?|Sjö|Hav|Flod|Bäck
+3|Vilket fordon flyger i luften med vingar?|Flygplan|Tåg|Buss|Båt
+3|Hur många hjul har en bil?|Fyra|Två|Tre|Sex
+3|Vad kallas gemålen till en kung?|Drottning|Prinsessa|Hertiginna|Grevinna
+3|Vad heter jordens enda naturliga måne?|Månen|Fobos|Titan|Europa
+4|Vilket ord är motsatsen till framför?|Bakom|Under|Bredvid|Över
+4|Vad kallas en person som bakar bröd?|Bagare|Slaktare|Frisör|Snickare
+4|Vad kallas en person som klipper hår?|Frisör|Bagare|Läkare|Pilot
+4|Vad kallas en person som flyger flygplan?|Pilot|Lokförare|Taxichaufför|Matros
+4|Vad kallas en person som botar sjuka?|Läkare|Bagare|Lärare|Brandman
+4|Vem släcker bränder?|Brandman|Polis|Postbud|Rörmokare
+4|Vad kallas en person som skriver böcker?|Författare|Bagare|Målare|Sjuksköterska
+4|Hur många dagar har april?|30|31|28|29
+4|Hur många dagar har juli?|31|30|28|29
+4|Hur många dagar har september?|30|31|28|29
+4|Vilken månad är årets sista?|December|November|Januari|Oktober
+4|Hur många är ett dussin?|12|10|20|6
+4|Hur många år är ett decennium?|Tio|Hundra|Tusen|Tjugo
+4|Hur många år är ett sekel?|Hundra|Tio|Femtio|Tusen
+4|Vad kallas en person som undervisar i skolan?|Lärare|Frisör|Pilot|Kock
+4|Vad kallas en person som lagar mat på restaurang?|Kock|Bagare|Frisör|Lärare
+5|Vilken kemisk beteckning har syre?|O|S|Sy|Y
+5|Vilken kemisk beteckning har kol?|C|K|Co|Ko
+5|Vilken kemisk beteckning har natrium?|Na|N|Nu|Sa
+5|Vilken är den kemiska formeln för koldioxid?|CO2|CO|C2O|O2C
+5|Vilket organ använder man för att tänka?|Hjärnan|Hjärtat|Magen|Levern
+5|Vilka organ renar blodet från avfall och bildar urin?|Njurarna|Lungorna|Mjälten|Levern
+5|Vilket är kroppens största ben?|Lårbenet|Skenbenet|Överarmsbenet|Ryggraden
+5|Hur många revben har en människa vanligen totalt?|24|12|20|30
+5|Hur många tänder har ett barn med alla mjölktänder?|20|32|28|24
+5|Hur många traditionella sinnen brukar man räkna med hos människan?|Fem|Tre|Sju|Nio
+5|Hur många kammare har människans hjärta?|Fyra|Två|Tre|Sex
+5|Vilket organ pumpar blod genom kroppen?|Hjärtat|Levern|Njuren|Magen
+5|Vilket organ i kroppen filtrerar blodet och bryter ned gifter, bland annat alkohol?|Levern|Lungorna|Mjälten|Bukspottkörteln
+5|Vad kallas den största pulsådern i kroppen?|Aortan|Venen|Hjärnbalken|Luftstrupen
+5|Vilken del av kroppen skyddas av kraniet?|Hjärnan|Hjärtat|Lungorna|Magen
+6|Vilket språk har ordet hola?|Spanska|Italienska|Portugisiska|Franska
+6|Vad betyder det italienska ordet ciao?|Hej eller hejdå|Tack|Förlåt|God natt
+6|Vad betyder det tyska ordet danke?|Tack|Hej|Snälla|Förlåt
+6|Vad betyder det franska ordet merci?|Tack|Förlåt|Hej|Snälla
+6|Vad betyder det tyska ordet Haus?|Hus|Hund|Hand|Hals
+6|Vad betyder det engelska ordet knife?|Kniv|Gaffel|Sked|Sax
+6|Vad kallas bokstäverna A, E, I, O, U, Y, Å, Ä och Ö?|Vokaler|Konsonanter|Siffror|Accenter
+6|Hur många vokaler har det svenska alfabetet?|Nio|Fem|Sju|Elva
+6|Vad kallas ord som betyder motsatsen till varandra?|Antonymer|Synonymer|Homonymer|Akronymer
+6|Vad kallas ord som betyder samma sak?|Synonymer|Antonymer|Homonymer|Akronymer
+6|Vad kallas en förkortning bildad av första bokstäverna, till exempel NATO?|Akronym|Synonym|Antonym|Metafor
+6|Vad kallas ett ord som stavas och låter likadant men har olika betydelse?|Homonym|Synonym|Akronym|Antonym
+6|Vad kallas en bildlig jämförelse som tiden är pengar?|Metafor|Ironi|Allitteration|Ordspråk
+6|Vad betyder det spanska ordet gracias?|Tack|Hej|Snälla|Vatten
+6|Vad betyder det engelska ordet window?|Fönster|Dörr|Tak|Golv
+6|Vad betyder det engelska ordet river?|Flod|Sjö|Hav|Berg
+7|Fyll i ordspråket: Det som göms i snö ...|kommer upp i tö|ligger kvar|blir kallt|glöms bort
+7|Fyll i ordspråket: Det är inte guld allt som ...|glimmar|finns|väger|växer
+7|Fyll i ordspråket: Alla goda ting är ...|tre|fyra|två|sju
+7|Fyll i ordspråket: Bättre sent än ...|aldrig|tidigt|alltid|ofta
+7|Fyll i ordspråket: Bättre en fågel i handen än ...|tio i skogen|två på taket|hundra i luften|en i buren
+7|Fyll i ordspråket: Man ska inte kasta sten när man bor i ...|glashus|stenhus|kolonistuga|trähus
+7|Fyll i ordspråket: Skrattar bäst som ...|skrattar sist|skrattar först|skrattar högst|skrattar ofta
+7|Fyll i ordspråket: Ju förr desto ...|bättre|sämre|längre|mindre
+7|Fyll i ordspråket: Som man bäddar får man ...|ligga|sova|drömma|vila
+7|Fyll i ordspråket: Lyckan står den djärve ...|bi|nära|emot|kvar
+7|Fyll i ordspråket: Ingen rök utan ...|eld|vind|gnista|vatten
+7|Fyll i ordspråket: Övning ger ...|färdighet|trötthet|kunskap|lycka
+7|Fyll i ordspråket: Tiden läker alla ...|sår|fel|dagar|barn
+7|Fyll i ordspråket: Många bäckar små gör en stor ...|å|sjö|flod|pöl
+7|Fyll i ordspråket: Äpplet faller inte långt från ...|trädet|marken|korgen|gården
+8|Fyll i talesättet: Att slå två flugor i ...|en smäll|ett kast|en dag|ett slag
+8|Fyll i talesättet: Att kasta pärlor för ...|svin|hästar|fåglar|hundar
+8|Fyll i talesättet: Det är droppen som får bägaren att ...|rinna över|gå sönder|tömmas|stå still
+8|Fyll i talesättet: Att få en spik i ...|kistan|foten|handen|väggen
+8|Fyll i talesättet: Att skjuta sig själv i ...|foten|handen|knät|huvudet
+8|Fyll i talesättet: Att dra sitt strå till ...|stacken|skogen|ladan|bäcken
+8|Fyll i talesättet: Att hålla sig på ...|mattan|banan|stigen|linjen
+8|Vad betyder talesättet att ha skinn på näsan?|Vara djärv och orädd|Vara förkyld|Vara gammal|Vara snål
+8|Vad betyder talesättet att köpa grisen i säcken?|Köpa utan att se vad man får|Köpa billigt|Köpa för mycket|Sälja djur
+8|Vad betyder talesättet att regnet står som spön i backen?|Det regnar kraftigt|Det blåser|Det är soligt|Det snöar
+8|Vad betyder talesättet att hälla olja på elden?|Förvärra en konflikt|Lugna ner|Laga mat|Rädda någon
+8|Vad betyder talesättet att ta till harpan?|Börja gråta|Börja spela|Börja sjunga|Börja dansa
+8|Vad betyder talesättet att vara ute och cykla?|Ha helt fel|Motionera|Resa|Vara glad
+8|Vad betyder talesättet att ha is i magen?|Vara lugn och behärskad|Vara hungrig|Vara sjuk|Vara kall
+8|Vad betyder talesättet att kasta in handduken?|Ge upp|Börja träna|Städa|Vinna
+8|Vad betyder talesättet att sätta myror i huvudet på någon?|Göra någon orolig|Lära någon något|Göra någon glad|Skratta åt någon
+9|Vilket ord betyder motsatsen till skarp när det gäller en kniv?|Slö|Vass|Spetsig|Stor
+9|Vilket ord betyder samma som ödmjuk?|Anspråkslös|Högfärdig|Arg|Lat
+9|Vilket ord betyder samma som prydlig?|Ordentlig|Slarvig|Rädd|Hastig
+9|Vilket ord betyder motsatsen till expandera?|Krympa|Växa|Sprida|Bygga
+9|Vilket ord betyder samma som envis?|Halsstarrig|Foglig|Rädd|Glad
+9|Vilket ord betyder samma som sällsynt?|Ovanlig|Vanlig|Dyr|Stor
+9|Vilket ord betyder motsatsen till horisontell?|Vertikal|Diagonal|Rund|Platt
+9|Vilket ord betyder motsatsen till majoritet?|Minoritet|Kvantitet|Enighet|Maximum
+9|Vilket ord betyder motsatsen till offensiv?|Defensiv|Intensiv|Expansiv|Aggressiv
+9|Vad betyder uttrycket ad hoc?|För detta ändamål|För evigt|I förväg|Utan ersättning
+9|Vad betyder det latinska uttrycket carpe diem?|Ta vara på dagen|Kom och se|Ära åt Gud|Allt eller inget
+9|Vad betyder det latinska uttrycket et cetera?|Och så vidare|Det vill säga|Till exempel|Se ovan
+9|Vad betyder det latinska uttrycket id est, förkortat i.e.?|Det vill säga|Till exempel|Och så vidare|Se nedan
+9|Vad betyder förkortningen bl.a.?|Bland annat|Bara andra|Bortsett från alla|Både och
+9|Vad betyder förkortningen m.fl.?|Med flera|Mycket fint|Mer från läraren|Många fel
+9|Vad betyder förkortningen ca?|Cirka|Cykel|Centimeter|Cirkel
+10|Från vilket språk kommer ordet ketchup ursprungligen?|Kinesiska|Engelska|Italienska|Spanska
+10|Från vilket språk kommer ordet karaoke?|Japanska|Kinesiska|Koreanska|Thailändska
+10|Från vilket språk kommer ordet yoga?|Sanskrit|Kinesiska|Arabiska|Hebreiska
+10|Från vilket språk kommer ordet alkohol?|Arabiska|Latin|Grekiska|Hebreiska
+10|Från vilket språk kommer ordet kaffe ursprungligen?|Arabiska|Italienska|Portugisiska|Kinesiska
+10|Från vilket språk kommer ordet schack?|Persiska|Arabiska|Latin|Grekiska
+10|Från vilket språk kommer ordet orkester?|Grekiska|Latin|Franska|Tyska
+10|Från vilket språk kommer ordet demokrati?|Grekiska|Latin|Franska|Italienska
+10|Från vilket språk kommer ordet slalom?|Norska|Tyska|Franska|Italienska
+10|Från vilket språk kommer ordet tomat ursprungligen?|Nahuatl|Arabiska|Latin|Kinesiska
+10|Från vilket språk kommer ordet mango ursprungligen via portugisiska?|Tamil|Arabiska|Spanska|Kinesiska
+10|Från vilket språk kommer ordet bumerang?|Aboriginska språk|Maori|Hawaiianska|Aztekiska
+10|Från vilket språk kommer ordet kimono?|Japanska|Kinesiska|Koreanska|Thailändska
+10|Från vilket språk kommer ordet sjal?|Persiska|Arabiska|Turkiska|Hindi
+10|Från vilket språk kommer ordet kiwi?|Maori|Hawaiianska|Aboriginska språk|Samoanska
+11|Vem lät bygga Taj Mahal till minne av sin hustru Mumtaz Mahal?|Shah Jahan|Akbar|Babur|Aurangzeb
+11|Vem grundade Akademien i Aten?|Platon|Aristoteles|Epikuros|Zenon
+11|Vem var Alexander den stores lärare?|Aristoteles|Platon|Sokrates|Herodotos
+11|Vem dömdes år 399 f.Kr. till döden med giftdryck i Aten?|Sokrates|Platon|Aristoteles|Diogenes
+11|Vem skrev Iliaden enligt traditionen?|Homeros|Vergilius|Sofokles|Ovidius
+11|Vem grundade stoicismen?|Zenon från Kition|Epikuros|Seneca|Marcus Aurelius
+11|Vilken romersk kejsare skrev Självbetraktelser?|Marcus Aurelius|Nero|Hadrianus|Augustus
+11|Vilken romersk talare höll Catilinarietalen?|Cicero|Caesar|Seneca|Vergilius
+11|Vilken kartagisk fältherre korsade Alperna med elefanter?|Hannibal|Hamilkar|Scipio|Pyrrhos
+11|Vilken makedonsk kung erövrade det persiska riket?|Alexander den store|Filip II|Leonidas|Perikles
+11|Vilken egyptisk drottning var Caesars och Marcus Antonius älskarinna?|Kleopatra|Nefertiti|Hatshepsut|Nefertari
+11|Vilket folk byggde Machu Picchu?|Inkafolket|Mayafolket|Aztekerna|Olmekerna
+11|Vilket folk byggde Chichén Itzá?|Mayafolket|Inkafolket|Aztekerna|Olmekerna
+11|Vilket folk byggde staden Tenochtitlan?|Aztekerna|Inkafolket|Mayafolket|Toltekerna
+11|Vem sade enligt Shakespeare Mitt kungarike för en häst?|Richard III|Hamlet|Macbeth|Othello
+11|Vem sade enligt traditionen Och ändå rör den sig?|Galileo Galilei|Giordano Bruno|Nikolaus Kopernikus|Johannes Kepler
+12|Vilket av antikens sju underverk låg i Efesos?|Artemistemplet|Mausoleet|Kolossen på Rhodos|Fyren i Alexandria
+12|Vilket av antikens sju underverk låg i Halikarnassos?|Mausoleet|Artemistemplet|Zeusstatyn|Fyren i Alexandria
+12|Vilket av antikens sju underverk låg på ön Faros?|Fyren i Alexandria|Mausoleet|Artemistemplet|Zeusstatyn
+12|Vilket av antikens sju underverk var en jättelik staty över solguden Helios?|Kolossen på Rhodos|Zeusstatyn|Mausoleet|Artemistemplet
+12|Vilken kung lät enligt traditionen bygga Babylons hängande trädgårdar?|Nebukadnessar II|Hammurabi|Kyros|Dareios
+12|Vilket av de moderna världsunderen från 2007 ligger i Mexiko?|Chichén Itzá|Machu Picchu|Petra|Taj Mahal
+12|Vilket av de moderna världsunderen från 2007 ligger i Italien?|Colosseum|Pantheon|Peterskyrkan|Forum Romanum
+12|Vilket av de moderna världsunderen från 2007 ligger i Indien?|Taj Mahal|Qutb Minar|Röda fortet|Lotustemplet
+12|Vilket av de moderna världsunderen från 2007 ligger i Peru?|Machu Picchu|Chichén Itzá|Petra|Kristusstatyn
+12|Vilket av de moderna världsunderen från 2007 ligger i Jordanien?|Petra|Chichén Itzá|Colosseum|Taj Mahal
+12|Vilket år valdes de nya sju världsunderen?|2007|2000|2012|1999
+12|Vilket tempel på Akropolis i Aten är tillägnat Athena?|Parthenon|Zeustemplet|Hadrianus bibliotek|Pantheon
+12|Vilket av de moderna världsunderen från 2007 ligger i Brasilien?|Kristusstatyn|Machu Picchu|Chichén Itzá|Colosseum
+12|Vilket av de moderna världsunderen från 2007 ligger i Kina?|Kinesiska muren|Forbidden City|Terrakottaarmén|Potalapalatset
+13|Vilka var först med att bestiga Mount Everest 1953 enligt bekräftade uppgifter?|Edmund Hillary och Tenzing Norgay|George Mallory och Andrew Irvine|Reinhold Messner och Peter Habeler|Junko Tabei och Pasang Lhamu
+13|Vem var första kvinnan att bestiga Mount Everest?|Junko Tabei|Wanda Rutkiewicz|Pasang Lhamu Sherpa|Arlene Blum
+13|Vilka flög först non-stop över Atlanten 1919?|Alcock och Brown|Lindbergh och Chamberlin|Wiley Post och Harold Gatty|Wright och Curtiss
+13|Vem flög först över Engelska kanalen 1909?|Louis Blériot|Charles Rolls|Alberto Santos-Dumont|Glenn Curtiss
+13|Vem var första kvinna att flyga solo över Atlanten 1932?|Amelia Earhart|Amy Johnson|Bessie Coleman|Jacqueline Cochran
+13|Vem blev första kvinnan i rymden 1963?|Valentina Teresjkova|Sally Ride|Svetlana Savitskaja|Eileen Collins
+13|Vem blev först med att segla jorden runt ensam och utan uppehåll 1968-69?|Robin Knox-Johnston|Francis Chichester|Joshua Slocum|Bernard Moitessier
+13|Vem blev först med att simma över Engelska kanalen 1875?|Matthew Webb|Gertrude Ederle|Johnny Weissmuller|Duke Kahanamoku
+13|Vem sprang först en engelsk mil på under fyra minuter 1954?|Roger Bannister|Emil Zátopek|Paavo Nurmi|Sebastian Coe
+13|Vilka nådde 1960 först botten av Marianergraven?|Jacques Piccard och Don Walsh|Jacques Cousteau och Philippe Tailliez|James Cameron och Tom Haines|Robert Ballard och Jean Jarry
+13|Vem blev först med att få Nobelpris två gånger?|Marie Curie|Linus Pauling|Frederick Sanger|John Bardeen
+13|Vem var första svensk i rymden?|Christer Fuglesang|Sven Grahn|Ulf Merbold|Claude Nicollier
+13|Vilken svensk upptäcktsresande genomförde Nordostpassagen med fartyget Vega 1878-79?|Adolf Erik Nordenskiöld|Sven Hedin|Salomon August Andrée|Otto Nordenskjöld
+13|Vem upptäckte Amerika enligt isländska sagor omkring år 1000?|Leif Eriksson|Erik den röde|Bjarni Herjólfsson|Snorre Sturlasson
+13|Vem anses vara den förste europé som nådde Indien sjövägen 1498?|Vasco da Gama|Bartolomeu Dias|Ferdinand Magellan|Christofer Columbus
+14|Vem upptäckte neutronen 1932?|James Chadwick|Ernest Rutherford|Niels Bohr|Enrico Fermi
+14|Vem upptäckte atomkärnan 1911?|Ernest Rutherford|J.J. Thomson|Niels Bohr|James Chadwick
+14|Vem föreslog 1913 en atommodell med kvantiserade elektronbanor?|Niels Bohr|Ernest Rutherford|Erwin Schrödinger|Werner Heisenberg
+14|Vem upptäckte kärnklyvning med Fritz Strassmann 1938?|Otto Hahn|Enrico Fermi|Max Planck|Niels Bohr
+14|Vem ledde bygget av världens första kärnreaktor i Chicago 1942?|Enrico Fermi|Robert Oppenheimer|Edward Teller|Niels Bohr
+14|Vem ledde det vetenskapliga arbetet vid Los Alamos under Manhattanprojektet?|Robert Oppenheimer|Enrico Fermi|Edward Teller|Albert Einstein
+14|Vem formulerade osäkerhetsrelationen 1927?|Werner Heisenberg|Erwin Schrödinger|Paul Dirac|Max Born
+14|Vem formulerade vågekvationen inom kvantmekaniken 1926?|Erwin Schrödinger|Werner Heisenberg|Niels Bohr|Louis de Broglie
+14|Vem förutsade teoretiskt antimateria 1928?|Paul Dirac|Carl Anderson|Wolfgang Pauli|Max Planck
+14|Vem upptäckte positronen 1932?|Carl Anderson|Paul Dirac|James Chadwick|Enrico Fermi
+14|Vem lade fram teorin om en urexplosion som kallas Big Bang?|Georges Lemaître|Fred Hoyle|Edwin Hubble|Stephen Hawking
+14|Vem upptäckte 1929 att universum expanderar?|Edwin Hubble|Albert Einstein|Harlow Shapley|Fred Hoyle
+14|Vem upptäckte pulsarer 1967?|Jocelyn Bell Burnell|Subrahmanyan Chandrasekhar|Martin Ryle|Carl Sagan
+14|Vem upptäckte Pluto 1930?|Clyde Tombaugh|Percival Lowell|William Herschel|Edwin Hubble
+14|Vem upptäckte Neptunus genom observation 1846 efter Le Verriers beräkningar?|Johann Galle|William Herschel|John Couch Adams|Percival Lowell
+15|Vem lade fram en lista med 23 matematiska problem år 1900?|David Hilbert|Henri Poincaré|Bernhard Riemann|Georg Cantor
+15|Vem införde det kartesiska koordinatsystemet i verket La Géométrie?|René Descartes|Pierre de Fermat|Blaise Pascal|Isaac Newton
+15|Vem utvecklade differentialkalkylen oberoende av Newton?|Gottfried Wilhelm Leibniz|Leonhard Euler|Blaise Pascal|Pierre de Fermat
+15|Vem införde beteckningen e för basen i den naturliga logaritmen?|Leonhard Euler|Isaac Newton|Carl Friedrich Gauss|Gottfried Leibniz
+15|Vem löste Baselproblemet om summan av 1/n i kvadrat 1734?|Leonhard Euler|Jakob Bernoulli|Carl Friedrich Gauss|Pierre de Fermat
+15|Vem bevisade Poincarés förmodan i början av 2000-talet?|Grigori Perelman|Andrew Wiles|Terence Tao|Richard Hamilton
+15|Vem lade som tjugoåring grunden till gruppteorin och dog i en duell 1832?|Évariste Galois|Niels Henrik Abel|Carl Jacobi|Augustin Cauchy
+15|Vem införde logaritmerna 1614?|John Napier|Henry Briggs|Isaac Newton|Johannes Kepler
+15|Vem skrev verket Almagest om astronomi?|Ptolemaios|Hipparchos|Aristarchos|Eratosthenes
+15|Vem var den persiske matematikern vars namn gett oss ordet algoritm?|al-Khwarizmi|Omar Khayyam|Avicenna|Alhazen
+15|Vem introducerade det indisk-arabiska talsystemet i Europa med verket Liber Abaci 1202?|Fibonacci|Pythagoras|Euklides|Descartes
+15|Vem bevisade 1882 att talet pi är transcendent?|Ferdinand von Lindemann|Charles Hermite|Joseph Liouville|Georg Cantor
+15|Vem bevisade 1873 att talet e är transcendent?|Charles Hermite|Ferdinand von Lindemann|Joseph Liouville|Leonhard Euler
+15|Vem utvecklade mängdläran på 1870-talet?|Georg Cantor|Richard Dedekind|Gottlob Frege|Bertrand Russell
+15|Vem skrev verket Arithmetica om ekvationer med heltalslösningar?|Diofantos|Euklides|Arkimedes|Apollonios
+15|Vem skrev verket Astronomia nova och lade fram de två första planetlagarna 1609?|Johannes Kepler|Galileo Galilei|Tycho Brahe|Nikolaus Kopernikus

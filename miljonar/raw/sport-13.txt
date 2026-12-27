@@ -1,0 +1,54 @@
+1|Vilken färg har gräset på en fotbollsplan?|Grön|Blå|Röd|Gul
+1|Vilket redskap använder man för att slå bollen i baseboll?|Slagträ|Racket|Hockeyklubba|Spade
+1|I vilken sport försöker man kasta en boll genom en korg?|Basket|Handboll|Bowling|Fotboll
+1|Vilken sport utövar man på två långa skidor i ett spår i skogen?|Längdskidåkning|Slalom|Backhoppning|Snowboard
+1|I vilken sport förekommer ord som mål och hörnspark?|Fotboll|Golf|Tennis|Bowling
+1|I vilken sport förekommer ord som hål och green?|Golf|Fotboll|Ishockey|Simning
+1|I vilken sport förekommer ord som nät och ess?|Tennis|Bowling|Golf|Skidskytte
+1|Vilken sport utövar man med paddel i en smal båt?|Kanotsport|Simning|Golf|Handboll
+1|Vilken sport utövar man med ryttare och häst?|Ridsport|Bowling|Curling|Simning
+1|Vilken sport går ut på att hoppa över en ribba så högt som möjligt?|Höjdhopp|Längdhopp|Tresteg|Simhopp
+1|Vilken sport går ut på att springa 100 meter så fort som möjligt?|Sprint|Maraton|Golf|Curling
+2|Hur många poäng ger ett mål i handboll?|Ett|Två|Tre|Fyra
+2|Hur många poäng ger ett vanligt skott inifrån trepoängslinjen i basket?|Två|Ett|Tre|Fyra
+2|Vad heter den högsta fotbollsligan för herrar i Sverige?|Allsvenskan|Superettan|Ettan|Elitserien
+2|Vad heter den högsta fotbollsligan i England?|Premier League|Bundesliga|La Liga|Serie A
+2|Vilken sport spelas med boll, mål och simbassäng?|Vattenpolo|Simhopp|Segling|Rodd
+2|Vilken sport spelas på sand med ett högt nät och två personer per lag?|Beachvolleyboll|Bordtennis|Badminton|Squash
+2|Vilken sport kombinerar simning, cykling och löpning?|Triathlon|Femkamp|Tiokamp|Sjukamp
+2|Vad kallas det när fyra löpare lämnar över en stafettpinne?|Stafett|Maraton|Häcklopp|Sprint
+2|Vilken sport har ord som fairway och green?|Golf|Tennis|Curling|Bowling
+2|Vilken sport har ord som rond och knockout?|Boxning|Golf|Simning|Bowling
+3|Vad heter den högsta fotbollsligan i Spanien?|La Liga|Serie A|Bundesliga|Ligue 1
+3|Vad heter den högsta fotbollsligan i Italien?|Serie A|La Liga|Bundesliga|Premier League
+3|Vad heter den högsta fotbollsligan i Tyskland?|Bundesliga|Serie A|La Liga|Ligue 1
+3|Vad heter Sveriges högsta ishockeyliga?|SHL|Hockeyallsvenskan|Allsvenskan|Division 1
+3|Vilken sport spelar man på hästrygg med klubba och boll?|Polo|Golf|Curling|Cricket
+3|Vad kallas hockey som spelas på gräs?|Landhockey|Bandy|Innebandy|Isjakt
+4|Vad heter den högsta fotbollsligan i Frankrike?|Ligue 1|Serie A|Eredivisie|Bundesliga
+4|Vad heter den högsta damfotbollsligan i Sverige?|Damallsvenskan|Superettan|Elitettan|Allsvenskan
+4|Vad heter den näst högsta herrfotbollsligan i Sverige?|Superettan|Damallsvenskan|Division 3|Elitserien
+4|Vilket smeknamn har fotboll ofta?|The Beautiful Game|The Ice Game|The Fast Game|The Big Hit
+4|Vad står förkortningen NHL för?|National Hockey League|National Handball League|Nordic Hockey League|National Hockey Ladder
+4|Vad står förkortningen NFL för?|National Football League|National Fitness League|Nordic Football League|New Football League
+4|Vad kallas fotbollens världsförbund?|FIFA|UEFA|IOK|FIBA
+4|Vad kallas Europas fotbollsförbund?|UEFA|FIFA|IOK|NHL
+4|Vad kallas USA:s högsta fotbollsliga?|MLS|NFL|NBA|MLB
+15|Vilken engelsk domare dömde VM-finalen 1950?|George Reader|William Ling|Arthur Ellis|Jack Taylor
+15|Vilken svensk tennisspelare vann herrsingeln vid tennisdemonstrationen i OS 1984?|Stefan Edberg|Mats Wilander|Björn Borg|Anders Järryd
+15|Vilken tjeckoslovak vann OS-guld i herrsingel i tennis 1988 när sporten kom tillbaka?|Miloslav Mečíř|Ivan Lendl|Tomáš Šmíd|Karel Nováček
+15|Vilken skotte vann den första Open Championship 1860?|Willie Park Sr|Old Tom Morris|Young Tom Morris|Willie Anderson
+15|Vilket land vann den första Ryder Cup 1927?|USA|Storbritannien|Sverige|Australien
+15|Vilket år släpptes Sega Mega Drive i Japan?|1988|1983|1991|1995
+15|I vilken stad grundades FIFA 1904?|Paris|Zürich|London|Bryssel
+15|I vilken stad grundades Internationella olympiska kommittén 1894?|Paris|Aten|London|Lausanne
+15|Vilket år grundades UEFA?|1954|1904|1930|1970
+15|Vilket lag vann den första FA-cupfinalen 1872?|Wanderers|Royal Engineers|Preston North End|Aston Villa
+15|Hur slutade den första internationella fotbollslandskampen mellan Skottland och England 1872?|0–0|1–0 till Skottland|2–1 till England|3–3
+15|Vilket lag vann den första ligasäsongen i engelsk fotboll 1888/89 utan förlust?|Preston North End|Aston Villa|Blackburn Rovers|Everton
+15|Hur många lag deltog i det första fotbolls-VM 1930?|13|8|16|24
+15|Vilken svensk var Sveriges ende deltagare vid de första moderna OS i Aten 1896?|Henrik Sjöberg|Gustaf Lindblom|Ernst Fast|Eric Lemming
+15|Vilken amerikan vann den första OS-guldmedaljen i modern tid 1896?|James Connolly|Robert Garrett|Thomas Burke|Ellery Clark
+15|Vem tände den olympiska elden i Lillehammer 1994 genom ett skidhopp?|Stein Gruben|Ole Gunnar Fidjestøl|Jens Weißflog|Espen Bredesen
+15|Vem tände den olympiska elden i Berlin 1936?|Fritz Schilgen|Luz Long|Rudolf Harbig|Carl Diem
+15|Vem tände den olympiska elden i Tokyo 1964?|Yoshinori Sakai|Isao Yoshiyuki|Sadaharu Oh|Kenichi Ohmae

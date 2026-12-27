@@ -1,0 +1,162 @@
+2|Vad kallas ett djur som lever av växter?|Växtätare|Köttätare|Allätare|Asätare
+2|Vilken kroppsdel har ögon, näsa och mun?|Ansiktet|Foten|Magen|Ryggen
+2|Vilken årstid har längst dagar i Sverige?|Sommaren|Vintern|Hösten|Våren
+2|Vilket redskap använder man för att gräva i marken?|Spade|Sax|Kam|Sked
+2|Vilken är den största fågeln, som inte kan flyga?|Struts|Örn|Duva|Svan
+2|Vilken färg har mogna jordgubbar?|Röd|Blå|Grön|Svart
+3|Vad kallas det heta flytande berget under jordskorpan?|Magma|Is|Vatten|Sand
+3|Vilken kroppsdel gör att vi kan böja armen på mitten?|Armbågen|Hakan|Pannan|Naveln
+3|Vad kallas ett fordon som kan åka under vattnet?|Ubåt|Cykel|Flygplan|Tåg
+3|Vilken del av kroppen har hjärtat och lungorna inuti?|Bröstkorgen|Huvudet|Foten|Handen
+3|Hur många hörn har en triangel?|Tre|Fyra|Fem|Sex
+3|Vilken form har jorden ungefär?|Klot|Kub|Platt skiva|Pyramid
+3|Vilken sorts djur är en tupp?|Fågel|Däggdjur|Insekt|Fisk
+3|Vilken färg får man om man blandar rött och gult?|Orange|Grönt|Lila|Brunt
+3|Vilken sorts djur är en snigel?|Blötdjur|Insekt|Fisk|Fågel
+3|Vad får man kvar om man kokar bort allt vatten ur havsvatten?|Salt|Socker|Mjöl|Olja
+4|Vad kallas det när en växt sprider sina frön med vinden?|Vindspridning|Eldspridning|Vattenspridning|Djurspridning
+4|Vilken enhet mäter hur mycket något väger i vardagen?|Kilogram|Meter|Liter|Sekund
+4|Vilket organ i kroppen hjälper oss att se?|Ögat|Örat|Näsan|Huden
+5|Vad kallas en grupp av celler som tillsammans har samma uppgift, till exempel muskelvävnad?|Vävnad|Organ|Molekyl|Atom
+5|Vilken är kroppens största muskel?|Sätesmuskeln|Hjärtmuskeln|Biceps|Tungan
+5|Vilken sorts vätska finns i lederna och fungerar som smörjmedel?|Ledvätska|Galla|Saliv|Urin
+5|Vad kallas det när man andas in luft i lungorna?|Inandning|Utandning|Matsmältning|Svettning
+5|Vad kallas det yttersta lagret av huden?|Överhuden|Lederhuden|Underhuden|Fettvävnaden
+6|Vilken enhet motsvarar 1 000 meter?|Kilometer|Millimeter|Decimeter|Hektometer
+6|Vilket prefix står för en tusendel, som i millimeter?|Milli|Mikro|Centi|Kilo
+6|Vilket prefix står för tusen, som i kilogram?|Kilo|Mega|Hekto|Giga
+6|Vilket prefix står för en miljon, som i megawatt?|Mega|Giga|Kilo|Tera
+6|Vilket prefix står för en miljarddel, som i nanometer?|Nano|Mikro|Milli|Pico
+6|Vilket redskap använder man för att mäta vinklar?|Gradskiva|Linjal|Våg|Passare
+6|Vad kallas ett ämne som består av två eller flera olika grundämnen bundna till varandra?|Kemisk förening|Legering|Isotop|Atom
+6|Vilket moln är högt, tunt och fjäderlikt?|Cirrusmoln|Cumulonimbus|Stratus|Nimbostratus
+7|Vilket moln är typiskt för åskväder?|Cumulonimbus|Cirrus|Stratus|Altocumulus
+7|Vilken enhet används för lufttryck i väderrapporter?|Hektopascal|Gram|Volt|Meter
+7|Vad heter instrumentet som visar vindens riktning?|Vindflöjel|Barometer|Hygrometer|Termometer
+7|Vad står förkortningen USB för?|Universal Serial Bus|United System Board|Unit Storage Block|Universal Signal Battery
+7|Vilken sorts energi lagras i ett uppladdat batteri?|Kemisk energi|Rörelseenergi|Ljusenergi|Ljudenergi
+7|Vad kallas en vinkel som är större än 90 grader men mindre än 180 grader?|Trubbig vinkel|Spetsig vinkel|Rät vinkel|Rak vinkel
+7|Vad kallas en vinkel på exakt 180 grader?|Rak vinkel|Rät vinkel|Trubbig vinkel|Spetsig vinkel
+7|Vad kallas en månghörning med åtta sidor?|Oktagon|Hexagon|Pentagon|Nonagon
+7|Vad kallas en månghörning med fem sidor?|Pentagon|Hexagon|Heptagon|Oktagon
+7|Hur många hörn har ett prisma med triangelformad bas?|Sex|Fem|Fyra|Tre
+7|Vad kallas nätverket som kopplar ihop datorer över hela världen?|Internet|Bluetooth|Hotspot|Lokalnät
+7|Vad kallas en kemisk reaktion där ett ämne tar upp syre?|Oxidation|Reduktion|Neutralisation|Kondensation
+8|Vilket är det minsta primtalet?|2|1|3|0
+8|Vad är 15 procent av 200?|30|15|20|25
+8|Vad kallas en fyrhörning med fyra lika långa sidor och fyra räta vinklar?|Kvadrat|Rektangel|Romb|Trapets
+8|Hur stor är varje inre vinkel i en regelbunden sexhörning?|120 grader|60 grader|90 grader|135 grader
+8|Vad heter hinnan i örat som vibrerar av ljud?|Trumhinnan|Hörselsnäckan|Näthinnan|Hornhinnan
+8|Vilken del av ögat registrerar ljus och färg?|Näthinnan|Hornhinnan|Pupillen|Linsen
+8|Vilka celler i näthinnan ger färgseende?|Tappar|Stavar|Pupiller|Linser
+8|Vilka celler i näthinnan fungerar bäst i svagt ljus?|Stavar|Tappar|Nervtrådar|Pigmentceller
+8|Vad heter kroppens största blodkärl som för blod från hjärtat?|Aorta|Lungvenen|Halsvenen|Hjärtvenen
+8|Vilka organ innehåller alveoler där gasutbyte sker?|Lungorna|Njurarna|Levern|Magen
+9|Vad kallas ett ämne som inte leder ström, till exempel gummi?|Isolator|Ledare|Halvledare|Supraledare
+9|Vilket grundämne används mest i datorchip som halvledare?|Kisel|Koppar|Järn|Bly
+9|Vilken typ av kraftverk finns i Forsmark?|Kärnkraftverk|Vattenkraftverk|Vindkraftverk|Gaskraftverk
+9|Vilket bränsle används i kärnkraftverk?|Uran|Kol|Olja|Ved
+9|Vilken energienhet står vanligen på elräkningen?|Kilowattimme|Kilogram|Kilometer|Kilopascal
+9|Vilken spänning har ett vanligt AA-batteri?|1,5 volt|12 volt|230 volt|9 volt
+9|Vilket material leder ström utan motstånd vid mycket låga temperaturer?|Supraledare|Isolator|Halvledare|Elektrolyt
+9|Vilken typ av kraftverk utnyttjar värme från jordens inre?|Geotermiskt kraftverk|Vågkraftverk|Tidvattenkraftverk|Solkraftverk
+10|Vem formulerade lagen om samband mellan spänning, ström och resistans 1827?|Georg Ohm|Alessandro Volta|Michael Faraday|André-Marie Ampère
+10|Hur stor andel av luften är syre ungefär?|21 procent|78 procent|1 procent|50 procent
+10|Hur stor andel av luften är kväve ungefär?|78 procent|21 procent|50 procent|90 procent
+10|Hur stor andel av luften är koldioxid ungefär?|0,04 procent|4 procent|0,4 procent|14 procent
+10|Vad är vattnets kokpunkt i Kelvin vid normalt lufttryck?|373,15|273,15|100|473,15
+10|Vid vilken temperatur visar Celsius och Fahrenheit samma tal?|-40|0|32|-32
+10|Vad är vattnets kokpunkt i grader Fahrenheit vid normalt lufttryck?|212|100|180|250
+10|Hur många meter är en nautisk mil?|1 852|1 609|1 000|2 000
+10|Hur många meter är en engelsk mile ungefär?|1 609|1 852|1 000|1 760
+10|Hur många centimeter är en tum?|2,54|2,45|3,14|1,25
+10|Hur många liter är en kubikmeter?|1 000|100|10|10 000
+10|Hur många ljusår motsvarar ungefär en parsec?|3,26|1|9,46|0,3
+10|Hur många ljusår bort ligger stjärnsystemet Alfa Centauri ungefär?|4,4|0,4|44|440
+10|Hur lång tid tar det för Merkurius att kretsa ett varv runt solen?|88 dagar|365 dagar|24 dagar|225 dagar
+10|Hur lång tid tar det för Venus att kretsa ett varv runt solen ungefär?|225 dagar|88 dagar|365 dagar|687 dagar
+10|Hur lång tid tar ett marsår ungefär, mätt i jordår?|1,9 år|0,5 år|11 år|3 år
+10|Hur lång tid tar det för Jupiter att kretsa ett varv runt solen ungefär?|12 år|1 år|30 år|5 år
+10|Hur lång tid tar det för Saturnus att kretsa ett varv runt solen ungefär?|29 år|12 år|84 år|165 år
+11|Vem observerade 1665 celler i kork genom ett mikroskop och gav dem namnet?|Robert Hooke|Antonie van Leeuwenhoek|Louis Pasteur|Matthias Schleiden
+11|Vem observerade först bakterier i sitt egenbyggda mikroskop?|Antonie van Leeuwenhoek|Robert Hooke|Christiaan Huygens|Jan Swammerdam
+11|Vem beskrev blodets kretslopp 1628?|William Harvey|Galenos|Andreas Vesalius|Hippokrates
+11|Vem utvecklade vaccinet mot smittkoppor 1796?|Edward Jenner|Louis Pasteur|Robert Koch|Alexander Fleming
+11|Vem upptäckte tuberkelbakterien 1882?|Robert Koch|Louis Pasteur|Joseph Lister|Paul Ehrlich
+11|Vilken stjärnbild innehåller stjärnorna Betelgeuse och Rigel?|Orion|Karlavagnen|Skorpionen|Lyra
+11|Vilken röd superjätte ingår i stjärnbilden Orion?|Betelgeuse|Rigel|Sirius|Vega
+11|Vilken stjärna lyser starkast på natthimlen sett från jorden, bortsett från planeter?|Sirius|Polstjärnan|Vega|Arcturus
+11|Vilken stjärnbild tillhör Polstjärnan?|Lilla björn|Stora björn|Orion|Kassiopeja
+11|Vilken stor spiralgalax ligger närmast Vintergatan och syns med blotta ögat från mörka platser?|Andromedagalaxen|Triangelgalaxen|Whirlpoolgalaxen|Sombrerogalaxen
+11|Vilken planet är ljusast på natthimlen sett från jorden?|Venus|Jupiter|Mars|Saturnus
+11|Vilken planet har månarna Io, Europa, Ganymedes och Callisto?|Jupiter|Saturnus|Uranus|Neptunus
+11|Vilken är Saturnus största måne?|Titan|Enceladus|Rhea|Mimas
+11|Vilken är Neptunus största måne?|Triton|Nereid|Proteus|Charon
+12|Vilket prefix står för 10 upphöjt till 12?|Tera|Giga|Mega|Peta
+12|Vilket prefix står för 10 upphöjt till minus 12?|Pico|Nano|Femto|Mikro
+12|Vilket prefix står för 10 upphöjt till 15?|Peta|Tera|Exa|Giga
+12|Vilket prefix står för 10 upphöjt till minus 15?|Femto|Pico|Atto|Nano
+12|Vilket prefix står för 10 upphöjt till 18?|Exa|Peta|Zetta|Tera
+12|Vilket prefix står för 10 upphöjt till minus 18?|Atto|Femto|Zepto|Pico
+12|Hur stort är normalt lufttryck vid havsytan i pascal?|101 325|1 013|10 000|1 000 000
+12|Hur många pascal är en bar?|100 000|1 000|10 000|1 000 000
+12|Vilket år skickades det första e-postmeddelandet mellan datorer i nätverk, med @-tecken?|1971|1981|1961|1991
+12|Vilket företag tillverkade mikroprocessorn 4004?|Intel|IBM|Motorola|AMD
+12|Vilket år lanserades mikroprocessorn Intel 4004?|1971|1961|1981|1991
+12|Vem formulerade Moores lag 1965?|Gordon Moore|Robert Noyce|Andy Grove|Jack Kilby
+12|Vem lade grunden till informationsteorin 1948?|Claude Shannon|Alan Turing|John von Neumann|Norbert Wiener
+12|Vem skapade programmeringsspråket C++?|Bjarne Stroustrup|Dennis Ritchie|James Gosling|Guido van Rossum
+12|Vem byggde 1941 den första fungerande programmerbara datorn Z3?|Konrad Zuse|John von Neumann|Howard Aiken|John Atanasoff
+12|Vad står ASCII för?|American Standard Code for Information Interchange|Applied Standard Code for Internet Information|American System Code for Integrated Information|Advanced Standard Character Index Interface
+12|Hur många olika värden kan en byte rymma?|256|128|512|65 536
+13|Vilken sond var först med en lyckad landning på Mars år 1976 som sände tillbaka data?|Viking 1|Mars 3|Mars Pathfinder|Mariner 9
+13|Vilken sond blev först att kretsa kring Mars 1971?|Mariner 9|Mariner 4|Viking 1|Mars Pathfinder
+13|Vilken rover fanns med Mars Pathfinder 1997?|Sojourner|Spirit|Curiosity|Opportunity
+13|Vilket år landade Curiosity på Mars?|2012|2004|2021|2008
+13|Vilket år landade Perseverance på Mars?|2021|2012|2018|2024
+13|Vilken liten helikopter flög på Mars 2021?|Ingenuity|Sojourner|Curiosity|Phoenix
+13|Vilken sond kretsade kring Saturnus mellan 2004 och 2017?|Cassini|Voyager 1|Galileo|Juno
+13|Vilken sond kretsade kring Jupiter mellan 1995 och 2003?|Galileo|Juno|Cassini|Pioneer 11
+13|Vilket år sändes Voyager 1 upp?|1977|1969|1985|1972
+13|Vilken sond flög förbi Uranus 1986?|Voyager 2|Voyager 1|Pioneer 11|Galileo
+13|Vilken sond flög förbi Neptunus 1989?|Voyager 2|Voyager 1|Pioneer 10|Cassini
+13|Vilken ESA-sond flög förbi Halleys komet 1986?|Giotto|Rosetta|Ulysses|Hipparcos
+13|Vilken Apollo-färd var den första bemannade som kretsade kring månen?|Apollo 8|Apollo 10|Apollo 11|Apollo 7
+13|Vilken Apollo-färd var den första som hade en månbil?|Apollo 15|Apollo 12|Apollo 14|Apollo 11
+13|Vilken Apollo-färd var den sista som landade på månen?|Apollo 17|Apollo 16|Apollo 15|Apollo 13
+13|Vilken Apollo-färd fick avbryta månlandningen efter en explosion i en syrgastank?|Apollo 13|Apollo 1|Apollo 12|Apollo 10
+13|Vilken var den första amerikanska rymdstationen, sänd upp 1973?|Skylab|Mir|Salyut|Tiangong
+13|Vilken rysk rymdstation var i omloppsbana 1986 till 2001?|Mir|Skylab|Salyut 1|Tiangong
+13|Vilken var den första rymdstationen, sänd upp av Sovjetunionen 1971?|Salyut 1|Mir|Skylab|Tiangong
+13|Vilket år flög Christer Fuglesang ut i rymden första gången?|2006|1996|2012|2001
+14|Vem formulerade raketekvationen 1903?|Konstantin Tsiolkovskij|Robert Goddard|Wernher von Braun|Hermann Oberth
+14|Vilken sovjetisk chefskonstruktör ledde arbetet med Sputnik och Vostok?|Sergej Koroljov|Wernher von Braun|Valentin Gluško|Konstantin Tsiolkovskij
+14|Vilken typ av omloppsbana ligger cirka 35 786 km över ekvatorn och följer jordens rotation?|Geostationär bana|Polär bana|Låg jordbana|Molnija-bana
+14|Vem föreslog 1945 satelliter i geostationär bana för kommunikation?|Arthur C. Clarke|Wernher von Braun|Carl Sagan|Isaac Asimov
+14|Hur stor är flykthastigheten från jordytan ungefär?|11,2 km/s|7,8 km/s|3 km/s|30 km/s
+14|Hur snabbt rör sig en satellit i låg jordbana ungefär?|7,8 km/s|11,2 km/s|1 km/s|30 km/s
+14|Vilken astronom visade 1924 att Andromeda är en egen galax utanför Vintergatan?|Edwin Hubble|Harlow Shapley|Heber Curtis|Vesto Slipher
+14|Vilken astronom visade 1929 att galaxer rör sig bort från oss med hastigheter proportionella mot avståndet?|Edwin Hubble|Harlow Shapley|Georges Lemaître|Fred Hoyle
+14|Vilken belgisk präst och astronom föreslog 1927 ett expanderande universum?|Georges Lemaître|Edwin Hubble|George Gamow|Fred Hoyle
+14|Vem myntade uttrycket Big Bang i en radiosändning 1949?|Fred Hoyle|George Gamow|Edwin Hubble|Georges Lemaître
+14|Vilken astronom mätte tidigt galaxers radiella hastigheter med rödförskjutning från 1912?|Vesto Slipher|Edwin Hubble|Harlow Shapley|Milton Humason
+14|Vilken amerikansk astronom fann bevis för mörk materia i galaxers rotation?|Vera Rubin|Cecilia Payne|Henrietta Leavitt|Jocelyn Bell
+14|Vilken astronom visade 1925 att stjärnor mest består av väte och helium?|Cecilia Payne-Gaposchkin|Henrietta Leavitt|Annie Jump Cannon|Vera Rubin
+15|Vem fick Nobelpriset i fysik 1938 för arbete med neutronbestrålning och nya radioaktiva ämnen?|Enrico Fermi|Otto Hahn|James Chadwick|Ernest Lawrence
+15|Vem fick Nobelpriset i kemi 1944 för upptäckten av kärnklyvning?|Otto Hahn|Lise Meitner|Fritz Strassmann|Enrico Fermi
+15|Vem fick Nobelpriset i fysik 1932 för kvantmekanikens skapande?|Werner Heisenberg|Erwin Schrödinger|Paul Dirac|Max Born
+15|Vem delade Nobelpriset i fysik 1933 med Erwin Schrödinger?|Paul Dirac|Werner Heisenberg|Max Born|Wolfgang Pauli
+15|Vem fick Nobelpriset i fysik 1945 för uteslutningsprincipen?|Wolfgang Pauli|Enrico Fermi|Niels Bohr|Paul Dirac
+15|Vem fick Nobelpriset i fysik 1922 för studiet av atomernas struktur och strålning?|Niels Bohr|Max Planck|Albert Einstein|Ernest Rutherford
+15|Vem fick Nobelpriset i kemi 1908 för studier av grundämnenas sönderfall?|Ernest Rutherford|Marie Curie|Frederick Soddy|Henri Becquerel
+15|Vem fick Nobelpriset i fysik 1918 för upptäckten av energikvanta?|Max Planck|Albert Einstein|Niels Bohr|Max Born
+15|Vem bestämde den mekaniska värmeekvivalenten i experiment på 1840-talet?|James Joule|Lord Kelvin|Sadi Carnot|Hermann von Helmholtz
+15|Vem presenterade 1824 en teori om värmemaskiners högsta verkningsgrad?|Sadi Carnot|James Joule|Rudolf Clausius|Lord Kelvin
+15|Vem föreslog 1848 en absolut temperaturskala med noll vid absoluta nollpunkten?|Lord Kelvin|James Joule|Anders Celsius|Rudolf Clausius
+15|Vem skrev 1661 boken The Sceptical Chymist?|Robert Boyle|Antoine Lavoisier|Joseph Priestley|John Dalton
+15|Vem upptäckte väte 1766 och kallade det brännbar luft?|Henry Cavendish|Joseph Priestley|Antoine Lavoisier|Robert Boyle
+15|Vilken tysk kemist syntetiserade urea 1828 från oorganiska ämnen?|Friedrich Wöhler|Justus von Liebig|Robert Bunsen|August Kekulé
+15|Vem föreslog 1865 att bensen har en ringstruktur?|August Kekulé|Friedrich Wöhler|Justus von Liebig|Dmitrij Mendelejev
+15|Vem lade fram 1884 i en avhandling i Uppsala teorin om elektrolytisk dissociation?|Svante Arrhenius|The Svedberg|Jöns Jacob Berzelius|Anders Celsius
+15|Vem upptäckte ädelgasen argon 1894 tillsammans med Lord Rayleigh?|William Ramsay|Henry Cavendish|Frederick Soddy|Joseph Priestley
+15|Vem isolerade helium på jorden 1895?|William Ramsay|Norman Lockyer|Lord Rayleigh|Pierre Janssen

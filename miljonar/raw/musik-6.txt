@@ -1,0 +1,152 @@
+8|Vem skrev musiken till westernfilmen Den gode, den onde, den fule?|Ennio Morricone|John Williams|Hans Zimmer|Bernard Herrmann
+8|Vem skrev filmmusiken till Sagan om ringen-filmerna?|Howard Shore|John Williams|Hans Zimmer|James Horner
+8|Vem skrev orkestermusiken till Disneys Lejonkungen?|Hans Zimmer|John Williams|Alan Menken|Danny Elfman
+8|Vilket land förknippas med musikgenren fado?|Portugal|Spanien|Brasilien|Italien
+8|Vilket land förknippas med musikgenren bossa nova?|Brasilien|Portugal|Kuba|Argentina
+8|Vilket land förknippas med folkinstrumentet hardingfela?|Norge|Sverige|Finland|Irland
+8|Vilket land förknippas med folkinstrumentet kantele?|Finland|Sverige|Island|Irland
+8|Vilket land förknippas med instrumentet balalajka?|Ryssland|Polen|Bulgarien|Ungern
+8|Vilket land förknippas med trumman tabla?|Indien|Kina|Egypten|Iran
+8|Vilket land förknippas med instrumentet bouzouki?|Grekland|Italien|Turkiet|Spanien
+8|Vilken musikal har sången Don't Cry for Me Argentina?|Evita|Cats|Chess|Les Misérables
+8|Vilken musikal har sången I Dreamed a Dream?|Les Misérables|Phantom of the Opera|Chicago|Evita
+8|Vilken musikal har sången Defying Gravity?|Wicked|Hamilton|Cats|Rent
+8|Vilken musikal har sången All That Jazz?|Chicago|Cabaret|Grease|Hair
+8|Vilken musikal har sången The Time Warp?|The Rocky Horror Show|Hair|Grease|Cabaret
+8|Vilken musikal har sången Tradition?|Spelman på taket|Oliver!|Oklahoma!|Annie
+8|Vilken musikal har sången Edelweiss?|The Sound of Music|Oklahoma!|My Fair Lady|Mary Poppins
+8|Vilken musikal har sången The Music of the Night?|Phantom of the Opera|Cats|Les Misérables|Evita
+8|Vilken amerikansk tonsättare skrev musikalerna Sweeney Todd och Into the Woods?|Stephen Sondheim|Leonard Bernstein|Richard Rodgers|Cole Porter
+8|Vilken sångerska sjöng Let It Go i originalversionen av Frost på engelska i filmen?|Idina Menzel|Demi Lovato|Kristen Bell|Anna Kendrick
+8|Vem skrev musiken till Disneys Skönheten och odjuret 1991?|Alan Menken|Elton John|Randy Newman|Phil Collins
+8|Vem sjöng Footloose?|Kenny Loggins|Bryan Adams|Huey Lewis|Bruce Springsteen
+8|Vilket år släpptes albumet Nevermind med Nirvana?|1991|1988|1994|1996
+8|Vilket år dog David Bowie?|2016|2013|2018|2014
+8|Vilket år dog Prince?|2016|2014|2018|2012
+8|Vilket år dog Kurt Cobain?|1994|1990|1997|1992
+8|Vilket år dog Amy Winehouse?|2011|2008|2014|2009
+8|Vilken sångerska i Roxette gick bort 2019?|Marie Fredriksson|Carola|Lena Philipsson|Agnetha Fältskog
+8|Vilken svensk artist representerade Sverige i Eurovision 2014 med Undo?|Sanna Nielsen|Loreen|Helena Paparizou|Anna Bergendahl
+8|Vilket land kommer duon Daft Punk från?|Frankrike|Belgien|Tyskland|Kanada
+8|Vilket land kommer bandet Kraftwerk från?|Tyskland|Österrike|Schweiz|Nederländerna
+8|Vem är sångare i R.E.M.?|Michael Stipe|Bono|Thom Yorke|Eddie Vedder
+8|Vilket instrument spelar Ravi Shankar?|Sitar|Tabla|Sarod|Harmonium
+8|Vilket instrument spelar Lang Lang?|Piano|Fiol|Cello|Gitarr
+9|Vilket band gjorde albumet Master of Puppets?|Metallica|Slayer|Megadeth|Anthrax
+9|Vilket band sjöng Black Hole Sun?|Soundgarden|Pearl Jam|Alice in Chains|Stone Temple Pilots
+9|Vilket band sjöng Blue Monday?|New Order|Depeche Mode|The Cure|Joy Division
+9|Vilket band sjöng Enjoy the Silence?|Depeche Mode|New Order|The Cure|Duran Duran
+9|Vilken rappare sjöng Juicy och Big Poppa?|The Notorious B.I.G.|Tupac Shakur|Nas|Jay-Z
+9|Vilken rappare heter egentligen Calvin Broadus?|Snoop Dogg|Dr. Dre|Ice Cube|Coolio
+9|Vilken rappare och producent heter egentligen Andre Young?|Dr. Dre|Snoop Dogg|Ice Cube|Eazy-E
+9|Vilken rappare heter egentligen Curtis Jackson?|50 Cent|Ludacris|Jay-Z|Nas
+9|Vilken rappare heter egentligen Shawn Carter?|Jay-Z|Kanye West|Nas|Drake
+9|Vem är sångare i Mötley Crüe?|Vince Neil|Axl Rose|Sebastian Bach|Bret Michaels
+9|Vem är sångare i Judas Priest?|Rob Halford|Bruce Dickinson|Ronnie James Dio|Geoff Tate
+9|Vem är sångare i Scorpions?|Klaus Meine|Till Lindemann|Udo Dirkschneider|Joey Tempest
+9|Vem tog över som sångare i Genesis efter att Peter Gabriel lämnat bandet?|Phil Collins|Mike Rutherford|Tony Banks|Steve Hackett
+9|Vilken tonsättare kallas ofta symfonins fader?|Joseph Haydn|Mozart|Beethoven|Bach
+9|Vem skrev operorna Salome och Rosenkavaljeren?|Richard Strauss|Wagner|Puccini|Mahler
+9|Vem skrev Carmina Burana?|Carl Orff|Paul Hindemith|Kurt Weill|Richard Strauss
+9|Vem skrev pianostycket Träumerei ur Barnscener?|Schumann|Brahms|Mendelssohn|Chopin
+9|Vem skrev sångcykeln Winterreise?|Schubert|Schumann|Brahms|Mahler
+9|I vilken italiensk stad verkade instrumentbyggaren Antonio Stradivari?|Cremona|Venedig|Florens|Milano
+9|Vilket instrument spelade Pablo Casals?|Cello|Fiol|Piano|Gitarr
+9|Vilket instrument spelade Jacqueline du Pré?|Cello|Fiol|Piano|Harpa
+9|Vilken ukrainsk sångerska vann Eurovision 2004 med Wild Dances?|Ruslana|Jamala|Verka Serduchka|Svetlana Loboda
+9|Vilken artist vann Eurovision 2005 för Grekland med My Number One?|Helena Paparizou|Anna Vissi|Despina Vandi|Katy Garbi
+9|Vilket land vann Eurovision 2007 med Molitva?|Serbien|Bulgarien|Kroatien|Montenegro
+9|Vilket land vann Eurovision 2008 med Believe?|Ryssland|Ukraina|Belarus|Grekland
+9|Vilket land vann Eurovision 1982 med Nicoles Ein bißchen Frieden?|Västtyskland|Österrike|Schweiz|Nederländerna
+9|Vilken låt tävlade ABBA med i Melodifestivalen 1973 utan att vinna?|Ring Ring|Waterloo|SOS|Honey Honey
+9|I vilken svensk stad föddes Agnetha Fältskog?|Jönköping|Stockholm|Göteborg|Malmö
+9|Vilket år släpptes ABBA:s comebackalbum Voyage?|2021|2018|2019|2023
+9|Vem vann Melodifestivalen 2013 med låten You?|Robin Stjernberg|Eric Saade|Robin Bengtsson|David Lindgren
+9|Vilken kvartett spelade in jazzstandarden Take Five?|Dave Brubeck Quartet|Modern Jazz Quartet|Miles Davis Quintet|Duke Ellington Orchestra
+9|Vem spelade in albumet A Love Supreme?|John Coltrane|Miles Davis|Charlie Parker|Thelonious Monk
+9|Vilken jazzmusiker kallades Bird?|Charlie Parker|Dizzy Gillespie|Louis Armstrong|Lester Young
+9|Vilket skivbolag i Memphis gav ut Elvis Presleys första skivor?|Sun Records|Motown|Atlantic|Stax
+9|Vilken sångerska i Fleetwood Mac sjöng Dreams?|Stevie Nicks|Christine McVie|Linda Ronstadt|Emmylou Harris
+9|Vilket band sjöng Mr. Blue Sky?|Electric Light Orchestra|10cc|Supertramp|Queen
+9|Vilket band sjöng Chasing Cars?|Snow Patrol|Keane|Coldplay|Travis
+9|I vilken svensk stad hålls Sweden Rock Festival?|Sölvesborg|Hultsfred|Borlänge|Örebro
+9|I vilket land hålls musikfestivalen Tomorrowland?|Belgien|Nederländerna|Tyskland|Spanien
+9|Vem sjöng Stand By Me 1961?|Ben E. King|Sam Cooke|Otis Redding|Marvin Gaye
+9|Vilket band sjöng Even Flow?|Pearl Jam|Soundgarden|Alice in Chains|Nirvana
+9|Vilket band sjöng Free Bird?|Lynyrd Skynyrd|The Allman Brothers Band|ZZ Top|Eagles
+9|Vilket band sjöng Fortunate Son?|Creedence Clearwater Revival|The Doors|Steppenwolf|The Byrds
+9|Vilket band sjöng Riders on the Storm?|The Doors|The Byrds|Cream|Jefferson Airplane
+9|Vilket band sjöng Born to Be Wild?|Steppenwolf|Deep Purple|Blue Cheer|The Animals
+9|Vilket band sjöng Take Me Out?|Franz Ferdinand|The Strokes|Kaiser Chiefs|Bloc Party
+9|Vilket band sjöng Don't You (Forget About Me)?|Simple Minds|Tears for Fears|Duran Duran|Spandau Ballet
+9|Vem sjöng på albumet Bat Out of Hell?|Meat Loaf|Bruce Springsteen|Billy Joel|Bon Jovi
+9|Vem skrev musiken till filmen Titanic?|James Horner|John Williams|Hans Zimmer|Howard Shore
+9|Vilken svensk sångerska är känd för Sakta vi gå genom stan?|Monica Zetterlund|Alice Babs|Lill Lindfors|Siw Malmkvist
+9|Vilket år släpptes Beatles album Sgt. Pepper's Lonely Hearts Club Band?|1967|1965|1969|1971
+9|Vilket år framträdde The Beatles första gången i The Ed Sullivan Show?|1964|1962|1966|1968
+9|Vilket år dog Jimi Hendrix?|1970|1967|1972|1974
+9|Vilket år dog Bob Marley?|1981|1977|1985|1979
+9|Vilket år dog Whitney Houston?|2012|2009|2015|2010
+9|Vilken amerikansk sångerska gjorde albumet Tapestry?|Carole King|Carly Simon|Joni Mitchell|Linda Ronstadt
+9|Vilket land är steelpan ursprungligen från?|Trinidad och Tobago|Jamaica|Kuba|Barbados
+9|Vilket land är instrumentet koto ursprungligen från?|Japan|Kina|Korea|Vietnam
+9|Vilket instrument ger orkestern stämtonen A?|Oboe|Fiol|Flöjt|Klarinett
+9|Vilket tangentinstrument från barocken har strängar som knäpps med plekter?|Cembalo|Klavikord|Orgel|Celesta
+9|Vilken musikalisk form har ett återkommande huvudtema som växlar med kontrasterande avsnitt?|Rondo|Fuga|Kanon|Passacaglia
+9|Hur många kryss har G-dur?|Ett|Två|Tre|Inget
+9|Vilken musikal har sången Seasons of Love?|Rent|Hair|Hamilton|Wicked
+9|Vilken musikal har sången One Day More?|Les Misérables|Evita|Phantom of the Opera|Miss Saigon
+9|Vilken musikal har sången Oh, What a Beautiful Mornin'?|Oklahoma!|Carousel|South Pacific|Show Boat
+9|Vilket instrument spelade Django Reinhardt?|Gitarr|Fiol|Piano|Banjo
+9|Vilket instrument spelade Glenn Gould?|Piano|Orgel|Cembalo|Fiol
+9|Vilket instrument spelar Wynton Marsalis?|Trumpet|Saxofon|Trombon|Piano
+9|Vem var sångare i Sex Pistols?|Johnny Rotten|Joe Strummer|Sid Vicious|Billy Idol
+10|Vilken artist representerade Sverige i Eurovision 2009 med La Voix?|Malena Ernman|Carola|Charlotte Perrelli|Sanna Nielsen
+10|Vilken artist representerade Sverige i Eurovision 2010 med This Is My Life?|Anna Bergendahl|Eric Saade|Danny Saucedo|Helena Paparizou
+10|Vilken artist representerade Sverige i Eurovision 2016 med If I Were Sorry?|Frans|Robin Bengtsson|Måns Zelmerlöw|John Lundvik
+10|Vilken artist representerade Sverige i Eurovision 2017 med I Can't Go On?|Robin Bengtsson|Benjamin Ingrosso|John Lundvik|Frans
+10|Vilken artist representerade Sverige i Eurovision 2018 med Dance You Off?|Benjamin Ingrosso|Robin Bengtsson|John Lundvik|Tusse
+10|Vilken artist representerade Sverige i Eurovision 2019 med Too Late for Love?|John Lundvik|Benjamin Ingrosso|Tusse|Cornelia Jakobs
+10|Vilken artist representerade Sverige i Eurovision 2021 med Voices?|Tusse|John Lundvik|Cornelia Jakobs|Benjamin Ingrosso
+10|Vilken artist representerade Sverige i Eurovision 2022 med Hold Me Closer?|Cornelia Jakobs|Tusse|Loreen|Sanna Nielsen
+10|Vilket land vann Eurovision 2003 med Everyway That I Can?|Turkiet|Grekland|Cypern|Ukraina
+10|Vilket land vann Eurovision 2011 med Running Scared?|Azerbajdzjan|Armenien|Georgien|Ryssland
+10|Vilket land vann Eurovision 1976 med Save Your Kisses for Me?|Storbritannien|Irland|Frankrike|Nederländerna
+10|Vilket land vann Eurovision 1967 med Sandie Shaws Puppet on a String?|Storbritannien|Irland|Frankrike|Tyskland
+10|Vilken duo vann Eurovision 1985 med La det swinge för Norge?|Bobbysocks|Secret Garden|Wig Wam|a-ha
+10|Vilken sångerska vann Eurovision 1970 för Irland med All Kinds of Everything?|Dana|Sandie Shaw|Linda Martin|Niamh Kavanagh
+10|Vad heter Robyn i riktigt för- och efternamn?|Robin Miriam Carlsson|Robin Anna Lindström|Robin Maria Nilsson|Robin Karin Persson
+10|Vad heter Max Martin egentligen i för- och efternamn?|Karl Martin Sandberg|Martin Max Karlsson|Karl Max Andersson|Max Martin Olsson
+10|Vilken studio och vilket bolag grundade Denniz PoP i Stockholm?|Cheiron|Polar|Sonet|Stockholm Records
+10|Vilka två syskon bildade duon The Knife?|Karin och Olof Dreijer|Karin och Olle Andersson|Lena och Mats Berg|Anna och Jonas Nilsson
+10|Vilken tonsättare skrev Symphonie fantastique?|Berlioz|Liszt|Debussy|Gounod
+10|Vilket band sjöng Common People?|Pulp|Blur|Suede|Oasis
+10|Vilket band sjöng Love Will Tear Us Apart?|Joy Division|The Smiths|The Cure|Bauhaus
+10|Vem ersatte Syd Barrett som gitarrist i Pink Floyd?|David Gilmour|Roger Waters|Richard Wright|Nick Mason
+10|Vem är sångare i Def Leppard?|Joe Elliott|Rick Savage|Phil Collen|Vivian Campbell
+10|Vem är sångare i System of a Down?|Serj Tankian|Daron Malakian|Shavo Odadjian|John Dolmayan
+10|Vem är sångare i Rage Against the Machine?|Zack de la Rocha|Chris Cornell|Tom Morello|Maynard James Keenan
+10|Vilken tonsättare var anställd av familjen Esterházy under många år?|Joseph Haydn|Mozart|Beethoven|Schubert
+10|Vad kallas en italiensk komisk opera?|Opera buffa|Opera seria|Operett|Singspiel
+10|Vem skrev Moldau ur cykeln Mitt fädernesland?|Smetana|Dvořák|Janáček|Martinů
+10|Vem skrev Prélude à l'après-midi d'un faune?|Debussy|Ravel|Fauré|Satie
+10|Vem skrev Humlans flykt?|Rimskij-Korsakov|Tjajkovskij|Borodin|Mussorgskij
+10|Vem skrev Valse triste?|Sibelius|Grieg|Nielsen|Alfvén
+10|Vilket år släpptes The Beatles album Revolver?|1966|1964|1968|1970
+10|Vilket år släpptes The Beatles album Abbey Road?|1969|1967|1971|1965
+10|Vilket år släpptes Queens Bohemian Rhapsody som singel?|1975|1972|1978|1980
+10|Vilket år släpptes Amy Winehouses album Back to Black?|2006|2003|2009|2011
+10|Vilket år släpptes Adeles album 21?|2011|2008|2013|2015
+10|Vilket år släpptes John Lennons album Imagine?|1971|1968|1975|1973
+10|Vilket år dog Jim Morrison?|1971|1969|1973|1975
+10|Vilket år dog George Harrison?|2001|1999|2003|1997
+10|Vilket instrument spelade Jascha Heifetz?|Fiol|Cello|Piano|Flöjt
+10|Vilket instrument spelade Yehudi Menuhin?|Fiol|Cello|Piano|Harpa
+10|Vilket instrument spelade Mstislav Rostropovitj?|Cello|Fiol|Piano|Trumpet
+10|Vilket instrument spelade Andrés Segovia?|Gitarr|Piano|Fiol|Cello
+10|Vilket instrument spelade Arthur Rubinstein?|Piano|Fiol|Cello|Gitarr
+10|Vilken romsk jazzgitarrist spelade i Quintette du Hot Club de France?|Django Reinhardt|Wes Montgomery|Charlie Christian|Joe Pass
+10|Vem är sångare i Talking Heads?|David Byrne|Lou Reed|Iggy Pop|Brian Eno
+10|Vem var sångare i The Stooges?|Iggy Pop|Lou Reed|Johnny Rotten|Joe Strummer
+10|Vem var sångare i The Clash tillsammans med Mick Jones?|Joe Strummer|Johnny Rotten|Paul Weller|Billy Bragg
+10|Vem var sångare i The Jam?|Paul Weller|Joe Strummer|Ian Dury|Elvis Costello

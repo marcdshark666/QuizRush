@@ -1,0 +1,73 @@
+11|Vilket år blev Gustav V svensk kung?|1907|1905|1950|1897
+11|Vilken kvinna var Karl XIV Johans gemål och drottning av Sverige?|Désirée Clary|Josefine|Marie Louise|Eugénie
+11|I vilken fransk stad föddes Jean-Baptiste Bernadotte?|Pau|Paris|Lyon|Marseille
+11|Vilken svensk greve grundade Åbo universitet 1640 som generalguvernör?|Per Brahe den yngre|Axel Oxenstierna|Magnus Gabriel De la Gardie|Carl Gustaf Wrangel
+11|Vilket universitet i Livland grundade Gustav II Adolf 1632?|Dorpat|Riga|Reval|Åbo
+11|Vem grundade Stockholms Banco 1656, Europas första bank som gav ut sedlar?|Johan Palmstruch|Louis De Geer|Axel Oxenstierna|Erik Dahlbergh
+11|Vilken dansk kung grundade Kristiania efter branden i Oslo 1624?|Kristian IV|Fredrik II|Fredrik III|Kristian V
+11|Vilken dansk astronom byggde observatoriet Uraniborg?|Tycho Brahe|Ole Rømer|Niels Bohr|Peder Horrebow
+11|Vilken dansk astronom mätte ljusets hastighet 1676?|Ole Rømer|Tycho Brahe|Niels Bohr|Hans Christian Ørsted
+11|Vilken dansk fysiker upptäckte elektromagnetismen 1820?|Hans Christian Ørsted|Niels Bohr|Ole Rømer|Tycho Brahe
+11|Vilket år fick Niels Bohr Nobelpriset i fysik?|1922|1901|1945|1965
+11|Vilken finländare samlade Kalevala 1835?|Elias Lönnrot|Johan Ludvig Runeberg|Zacharias Topelius|Aleksis Kivi
+11|Vilken finländsk marskalk blev president 1944?|Carl Gustaf Mannerheim|Juho Kusti Paasikivi|Urho Kekkonen|Risto Ryti
+11|Vilken fred 1940 avslutade vinterkriget?|Freden i Moskva|Freden i Åbo|Freden i Fredrikshamn|Freden i Tartu
+11|Vilket år instiftades det isländska Alltinget enligt traditionen?|930|1262|1000|1944
+11|Vilket år blev Island en självständig republik?|1944|1918|1874|1262
+11|Vilken norsk polarforskare fick Nobels fredspris 1922?|Fridtjof Nansen|Roald Amundsen|Thor Heyerdahl|Otto Sverdrup
+11|Vilken norsk politiker styrde under tyska ockupationen?|Vidkun Quisling|Johan Nygaardsvold|Einar Gerhardsen|Christian Michelsen
+11|Vilken brittisk admiral deltog i slaget vid Köpenhamn 1801?|Horatio Nelson|Francis Drake|John Jervis|Thomas Cochrane
+11|Vilket slag 1864 var ett avgörande danskt nederlag mot Preussen?|Dybbøl|Fredericia|Isted|Lund
+11|Vilket år återförenades Sønderjylland delvis med Danmark?|1920|1864|1945|1815
+12|Vilka två bröder försökte genomföra jordreformer i Rom på 100-talet f.Kr.?|Gracchi|Scipio|Flaminini|Julii
+12|Vilken gladiator ledde ett slavuppror mot Rom 73-71 f.Kr.?|Spartacus|Crixus|Arminius|Vercingetorix
+12|Vilka tre män bildade det första triumviratet?|Caesar, Pompeius och Crassus|Augustus, Antonius och Lepidus|Sulla, Marius och Cinna|Cicero, Cato och Brutus
+12|Vilket slag 48 f.Kr. vann Caesar över Pompeius?|Pharsalos|Aktion|Filippi|Munda
+12|Vilket slag 31 f.Kr. avgjorde kampen mellan Octavianus och Antonius?|Aktion|Pharsalos|Filippi|Zama
+12|Vilket slag 9 e.Kr. förintade tre romerska legioner i Germanien?|Teutoburgerskogen|Cannae|Adrianopel|Aktion
+12|Vilken germansk ledare besegrade Varus 9 e.Kr.?|Arminius|Vercingetorix|Boudicca|Alarik
+12|Vilket slag 216 f.Kr. blev Roms värsta nederlag mot Hannibal?|Cannae|Zama|Trasimenus|Trebia
+12|Vilken epirotisk kung vann dyrköpta segrar mot Rom 280-279 f.Kr.?|Pyrrhus|Alexander|Perseus|Antiochos
+12|Vilket slag 378 där kejsar Valens stupade gjorde goter segrare mot Rom?|Adrianopel|Katalauniska fälten|Teutoburgerskogen|Pharsalos
+12|Vilken kejsare delade 395 riket mellan sina söner?|Theodosius I|Konstantin|Valentinianus|Diocletianus
+12|Vilken general avsatte 476 Romulus Augustulus?|Odoaker|Alarik|Teoderik|Geiserik
+12|Vem var den förste kalifen efter Muhammeds död 632?|Abu Bakr|Umar|Uthman|Ali
+12|Vilket slag 680 är centralt i shiaislams historia?|Karbala|Badr|Yarmuk|Siffin
+12|Vilket slag 636 gav araberna Syrien från bysantinarna?|Yarmuk|Nehavand|Ajnadayn|Poitiers
+12|Vilken berberisk fältherre ledde invasionen av Spanien 711?|Tariq ibn Ziyad|Musa ibn Nusayr|Abd al-Rahman|Yusuf ibn Tashfin
+12|Vilket slag 778 i Pyrenéerna är bakgrunden till Rolandssången?|Roncevaux|Poitiers|Covadonga|Verdun
+12|Vilken sachsisk ledare bjöd motstånd mot Karl den store?|Widukind|Arminius|Rolf|Hengist
+12|Vilket fördrag 843 delade Karl den stores rike mellan tre sonsöner?|Verdun|Mersen|Prüm|Aachen
+12|Vilka bröder skapade ett slaviskt alfabet på 800-talet?|Kyrillos och Methodios|Basil och Gregorios|Johannes och Jakob|Petrus och Paulus
+12|Vilken bulgarisk khan kristnade Bulgarien omkring 864?|Boris I|Simeon I|Krum|Asparuh
+12|Vilken normandisk hövding erövrade Syditalien på 1000-talet?|Robert Guiscard|Rollo|Tancred|Bohemund
+12|Vilken normandisk härskare blev kung av Sicilien 1130?|Roger II|Robert Guiscard|Vilhelm I|Fredrik II
+12|Vilken bysantinsk kejsare bad 1095 påven om hjälp mot turkarna?|Alexios I Komnenos|Basileios II|Justinianus|Manuel I
+12|Vilken korsriddare blev herre över Jerusalem 1099?|Godfrid av Bouillon|Bohemund|Rikard Lejonhjärta|Baldwin II
+12|Vilket år grundades tempelherreorden?|1119|1054|1204|1291
+12|Vilken ordensgrundare i Assisi ledde ett liv i fattigdom omkring 1209?|Franciskus|Dominicus|Benedictus|Bernhard av Clairvaux
+12|Vilken italiensk teolog skrev Summa Theologica?|Thomas av Aquino|Augustinus|Anselm|Bonaventura
+12|Vilken florentinsk skald skrev Den gudomliga komedin?|Dante Alighieri|Petrarca|Boccaccio|Ariosto
+12|Vem skrev Decamerone omkring 1350?|Boccaccio|Dante|Petrarca|Machiavelli
+12|Vilken engelsk skald skrev Canterburysagor?|Geoffrey Chaucer|William Langland|John Milton|Edmund Spenser
+12|Vilken arkitekt byggde kupolen på Florens katedral?|Filippo Brunelleschi|Michelangelo|Leon Battista Alberti|Donato Bramante
+12|Vilken ungersk kung under 1400-talet var renässansherrare med ett stort bibliotek?|Matthias Corvinus|Stefan I|Béla IV|Sigismund
+12|Vilken rumänsk furste kallades Draculea?|Vlad III|Mircea den gamle|Stefan den store|Mihai Viteazul
+12|Vilken albansk nationalhjälte kämpade mot osmanerna på 1400-talet?|Skanderbeg|Enver Hoxha|Ali Pasha|Zog
+12|Vilken engelsk kung dog 1377 efter att ha regerat sedan 1327?|Edvard III|Edvard II|Henrik IV|Rikard II
+12|Vilket uppror 1381 i England riktades mot en kopskatt?|Bondeupproret under Wat Tyler|Kett's rebellion|Pilgrimage of Grace|Jack Cades uppror
+12|Vilken engelsk reformator översatte Bibeln till engelska på 1300-talet?|John Wycliffe|William Tyndale|Thomas Cranmer|John Foxe
+12|Vilken engelsk man översatte Nya testamentet och avrättades 1536?|William Tyndale|John Wycliffe|Thomas More|Thomas Cranmer
+12|Vilken engelsk kardinal föll i onåd 1529 efter att inte ha löst Henrik VIII:s skilsmässa?|Thomas Wolsey|Thomas More|Thomas Cromwell|Reginald Pole
+12|Vilken engelsk ärkebiskop skrev Book of Common Prayer?|Thomas Cranmer|Thomas Wolsey|William Laud|Matthew Parker
+12|Vilken skotsk reformator ledde den protestantiska reformationen i Skottland?|John Knox|Andrew Melville|George Wishart|James Hamilton
+12|Vilken kung av Skottland blev Englands kung 1603?|Jakob VI|Karl I|Jakob V|David II
+12|Vilken fransk statsminister under Ludvig XIV byggde upp finanserna och manufakturerna?|Jean-Baptiste Colbert|Richelieu|Mazarin|Fouquet
+12|Vilket krig 1688-1697 kallas även Pfalziska tronföljdskriget?|Niotåriga kriget|Trettioåriga kriget|Sjuåriga kriget|Spanska tronföljdskriget
+12|Vilken svensk drottning gifte sig med Fredrik I och regerade 1718-1720?|Ulrika Eleonora|Kristina|Lovisa Ulrika|Hedvig Sofia
+12|Vilken rysk härskare valdes 1613 efter oroligheternas tid?|Mikael Romanov|Boris Godunov|Dmitrij I|Vasilij Sjujskij
+12|Vilken polsk kung besegrade turkarna vid Wien 1683 och hette Johan?|Johan III Sobieski|Stefan Batory|Johan Kasimir|Johan Albrekt
+12|Vilken kung av Preussen skapade Preussens militärmakt som soldatkungen?|Fredrik Wilhelm I|Fredrik I|Fredrik II|Wilhelm I
+12|Vilken engelsk kung Georg I kom från vilket tyskt furstendöme?|Hannover|Sachsen|Bayern|Preussen
+12|Vilken skotsk resning 1745 leddes av Bonnie Prince Charlie?|Jakobitupproret|Bondeupproret|Pilgrimsfärden|Gordonupproret
+12|Vilket slag 1746 krossade jakobiterna?|Culloden|Bannockburn|Flodden|Prestonpans

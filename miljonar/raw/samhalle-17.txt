@@ -1,0 +1,77 @@
+15|Vilken svensk kung genomförde den stora reduktionen 1680?|Karl XI|Karl X Gustav|Gustav II Adolf|Karl XII
+15|Vilken svensk stad grundades 1680 av Karl XI som flottbas?|Karlskrona|Karlstad|Karlshamn|Karlskoga
+15|Vilket fördrag 1617 gav Sverige Ingermanland och Kexholm?|Stolbovafreden|Altmarkfreden|Knäredfreden|Teusinafreden
+15|Vilket slag 1631 var Gustav II Adolfs första stora seger i Tyskland?|Breitenfeld|Nördlingen|Lützen|Wittstock
+15|Vilket slag 1634 slutade i ett stort svenskt nederlag mot kejserliga trupper?|Nördlingen|Breitenfeld|Lützen|Wittstock
+15|Vilket slag 1675 förlorade Sverige mot Brandenburg i Skånska kriget?|Fehrbellin|Lund|Landskrona|Halmstad
+15|Vilken svensk fältherre vann slaget vid Helsingborg 1710?|Magnus Stenbock|Carl Gustaf Rehnskiöld|Adam Ludwig Lewenhaupt|Lennart Torstensson
+15|Vilket slag 1712 vann Magnus Stenbock i Mecklenburg?|Gadebusch|Helsingborg|Fraustadt|Holowczyn
+15|Vad kallades bråket 1713 då Karl XII försvarade sig mot turkiska trupper?|Kalabaliken i Bender|Slaget vid Narva|Bendersaffären|Pruthfälttåget
+15|Vilket år brann slottet Tre Kronor i Stockholm?|1697|1650|1709|1754
+15|Vilken arkitekt ritade Stockholms slott efter branden?|Nicodemus Tessin den yngre|Nicodemus Tessin den äldre|Carl Hårleman|Jean de la Vallée
+15|Vem ritade Stockholms stadshus?|Ragnar Östberg|Ferdinand Boberg|Ivar Tengbom|Gunnar Asplund
+15|Vem ritade Riksdagshuset i Stockholm?|Aron Johansson|Ragnar Östberg|Fredrik Blom|Carl Westman
+15|Vilket år flyttade riksdagen in i det nuvarande riksdagshuset?|1905|1866|1971|1921
+15|Vilken fred avslutade hattarnas ryska krig 1743?|Freden i Åbo|Freden i Nystad|Freden i Fredrikshamn|Freden i Värälä
+15|Vilken fred avslutade Gustav III:s ryska krig 1790?|Freden i Värälä|Freden i Åbo|Freden i Nystad|Freden i Fredrikshamn
+15|Vilken sjöfästning lämnades över till Ryssland 1808 under Finska kriget?|Sveaborg|Karlskrona|Älvsborg|Vaxholm
+15|Vilken svensk greve mördades 1810 under kronprinsens begravning?|Axel von Fersen den yngre|Magnus Brahe|Hans Henric von Essen|Gustaf Mauritz Armfelt
+15|Vilket stånd saknades i den svenska ståndsriksdagen?|Arbetare|Präster|Borgare|Bönder
+15|Vilket år avskaffades ståndsriksdagen i Sverige?|1866|1809|1921|1971
+15|Vilket år grundades enligt traditionen Stockholm av Birger jarl?|1252|1187|1323|1397
+15|Vem grundade bankirhuset Stockholms Enskilda Bank 1856?|André Oscar Wallenberg|Marcus Wallenberg|Knut Wallenberg|Jacob Wallenberg
+15|Vilken svensk ingenjör uppfann den trefasiga växelströmmen för ASEA?|Jonas Wenström|Gustaf de Laval|Jonas Hesselman|Ernst Alexanderson
+15|Vilken svensk uppfann tillsammans med Carl Munters absorptionskylskåpet?|Baltzar von Platen|Axel Wenner-Gren|Gustaf Dalén|Sven Wingquist
+15|Vem utvecklade den första implanterbara pacemakern, som sattes in 1958?|Rune Elmqvist|Lars Leksell|Inge Edler|Per-Ingvar Brånemark
+15|Vilken svensk neurokirurg utvecklade gammakniven?|Lars Leksell|Rune Elmqvist|Nils Alwall|Inge Edler
+15|Vilken svensk läkare utvecklade tillsammans med Hellmuth Hertz ultraljudsundersökning av hjärtat?|Inge Edler|Lars Leksell|Nils Alwall|Rune Elmqvist
+15|Vilken svensk professor i Lund konstruerade en av de första konstgjorda njurarna för dialys?|Nils Alwall|Lars Leksell|Rune Elmqvist|Inge Edler
+15|Vilken svensk forskare upptäckte osseointegration och tandimplantat?|Per-Ingvar Brånemark|Lars Leksell|Nils Alwall|Gösta Ekman
+15|Vilken svensk affärsman kallades Tändsticks-kungen och dog i Paris 1932?|Ivar Kreuger|Axel Wenner-Gren|Marcus Wallenberg|Sven Wingquist
+15|Vilken svensk skapade Electrolux-koncernens expansion på 1920-talet?|Axel Wenner-Gren|Ivar Kreuger|Ruben Rausing|Hjalmar Wicander
+15|Vem fick Nobelpriset i medicin 1911 för arbete om ögats ljusbrytning?|Allvar Gullstrand|Hugo Theorell|Ragnar Granit|Ulf von Euler
+15|Vem fick Nobelpriset i medicin 2022 för studier av utdöda människoarters genom?|Svante Pääbo|Arvid Carlsson|Bengt Samuelsson|Torsten Wiesel
+15|Vem fick Nobelpriset i kemi 1948 för arbete om elektrofores och adsorption?|Arne Tiselius|The Svedberg|Svante Arrhenius|Hans von Euler-Chelpin
+15|Vem fick Nobelpriset i fysik 1981 för utveckling av elektronspektroskopi?|Kai Siegbahn|Manne Siegbahn|Hannes Alfvén|Bengt Edlén
+15|Vem var den yngste Nobelpristagaren i fysik, 25 år gammal 1915?|William Lawrence Bragg|Albert Einstein|Werner Heisenberg|Paul Dirac
+15|Vem fick Nobelpriset i litteratur 1982?|Gabriel García Márquez|Pablo Neruda|Octavio Paz|Mario Vargas Llosa
+15|Vem fick Nobelpriset i litteratur 1991?|Nadine Gordimer|Toni Morrison|Doris Lessing|Wisława Szymborska
+15|Vilken ekonom fick Nobelpriset 1978 för teorin om begränsad rationalitet?|Herbert Simon|Daniel Kahneman|Gary Becker|Kenneth Arrow
+15|Vilken ekonom skrev 1970 uppsatsen The Market for Lemons?|George Akerlof|Joseph Stiglitz|Michael Spence|Kenneth Arrow
+15|Vilken ekonom fick Nobelpriset 1990 för portföljteorin?|Harry Markowitz|William Sharpe|Merton Miller|Eugene Fama
+15|Vilken ekonom skrev The Tragedy of the Commons 1968?|Garrett Hardin|Elinor Ostrom|Mancur Olson|Ronald Coase
+15|Vilken ekonom fick Nobelpriset 2017 för arbete inom beteendeekonomi och knuffteori?|Richard Thaler|Daniel Kahneman|Robert Shiller|Eugene Fama
+15|Vilken ekonom fick Nobelpriset 2022 tillsammans med Diamond och Dybvig för arbete om banker och finanskriser?|Ben Bernanke|Alan Greenspan|Paul Krugman|Janet Yellen
+15|Vilken ekonom blev 2023 mottagare av Nobelpriset för studier av kvinnors arbetsmarknadsutfall?|Claudia Goldin|Esther Duflo|Elinor Ostrom|Janet Yellen
+15|Vilken psykolog är känd för begreppet zonen för proximal utveckling?|Lev Vygotskij|Jean Piaget|Jerome Bruner|Maria Montessori
+15|Vilken psykolog utförde marshmallow-testet vid Stanford?|Walter Mischel|Albert Bandura|Martin Seligman|Harry Harlow
+15|Vilken psykolog är känd för forskning om falska minnen och ögonvittnens tillförlitlighet?|Elizabeth Loftus|Mary Ainsworth|Carol Gilligan|Anna Freud
+15|Vilken psykolog är känd för begreppet inlärd hjälplöshet?|Martin Seligman|Aaron Beck|Walter Mischel|Carl Rogers
+15|Vilken psykolog introducerade begreppet flow?|Mihaly Csikszentmihalyi|Martin Seligman|Abraham Maslow|Daniel Goleman
+15|Vilken psykolog är känd för sin forskning om growth mindset?|Carol Dweck|Angela Duckworth|Barbara Fredrickson|Susan Fiske
+15|Vilken psykolog skapade fältteorin och kallas social psykologis fader?|Kurt Lewin|Solomon Asch|Leon Festinger|Muzafer Sherif
+15|Vilken psykoanalytiker utvecklade teorin om mindervärdeskomplex?|Alfred Adler|Carl Jung|Sigmund Freud|Otto Rank
+15|Vilken psykoanalytiker utvecklade lekterapi för barn och objektrelationsteorin?|Melanie Klein|Anna Freud|Karen Horney|Helene Deutsch
+15|Vilken psykolog är en av gestaltpsykologins grundare och skrev om schimpansers insikt?|Wolfgang Köhler|Max Wertheimer|Kurt Koffka|Kurt Lewin
+15|Vilken psykolog skrev Principles of Psychology 1890?|William James|Wilhelm Wundt|G. Stanley Hall|John Dewey
+15|Vilken psykolog beskrev sex grundkänslor och mikrouttryck i ansikten?|Paul Ekman|Daniel Goleman|Carroll Izard|Silvan Tomkins
+15|Vilken österrikisk-amerikansk neurolog fick Nobelpriset 2000 för studier av minnets molekylära grund?|Eric Kandel|Arvid Carlsson|Paul Greengard|Torsten Wiesel
+15|Vilket fördrag 1929 skapade Vatikanstaten?|Lateranfördragen|Konkordatet i Worms|Westfaliska freden|Romfördraget
+15|Vilken påve undertecknade Lateranfördragen med Mussolini?|Pius XI|Pius XII|Benedictus XV|Leo XIII
+15|Vilket kyrkomöte 451 fastställde att Kristus har två naturer?|Chalkedon|Nicaea|Efesos|Konstantinopel
+15|Vilket kyrkomöte 431 kallade Maria Guds moder, theotokos?|Efesos|Chalkedon|Nicaea|Trient
+15|Vilken indisk kejsare konverterade till buddhism efter slaget vid Kalinga?|Ashoka|Akbar|Chandragupta|Kanishka
+15|Vilken Vishnus avatar är Rama enligt traditionen?|Den sjunde|Den åttonde|Den tredje|Den tionde
+15|Vilka två delar består Talmud av?|Mishna och Gemara|Torah och Nevi'im|Tanakh och Midrash|Sefer och Zohar
+15|Vilka tre delar består den judiska bibeln Tanakh av?|Torah, Nevi'im och Ketuvim|Mishna, Gemara och Midrash|Genesis, Exodus och Leviticus|Zohar, Sefer och Talmud
+15|Vilken kalif var den förste efter Muhammeds död?|Abu Bakr|Umar|Uthman|Ali
+15|Vilken stad grundades 762 som huvudstad för abbasidernas kalifat?|Bagdad|Damaskus|Kairo|Medina
+15|Vilken stad var huvudstad för umayyadernas kalifat?|Damaskus|Bagdad|Kairo|Medina
+15|Vilken fransk filosof skrev Sisyfosmyten 1942?|Albert Camus|Jean-Paul Sartre|Maurice Blanchot|André Malraux
+15|Vilken filosof skrev Totalitarismens ursprung 1951?|Hannah Arendt|Karl Popper|Isaiah Berlin|Raymond Aron
+15|Vilken filosof skrev Principia Ethica 1903?|G.E. Moore|Bertrand Russell|A.J. Ayer|Alfred Whitehead
+15|Vilket land har en flagga i form av två staplade trianglar och är inte rektangulär?|Nepal|Bhutan|Sri Lanka|Mongoliet
+15|Vilket land har en drake på sin flagga?|Bhutan|Nepal|Vietnam|Kambodja
+15|Vilket land har en cederträd på sin flagga?|Libanon|Syrien|Jordanien|Cypern
+15|Vilket land har en öppen bok och ett gevär på sin flagga?|Moçambique|Angola|Zimbabwe|Eritrea
+15|Vad står förkortningen TT för i svensk media?|Tidningarnas Telegrambyrå|Tryckfrihetens Tidning|Telegrafverkets Tjänst|Tankar och Tryck

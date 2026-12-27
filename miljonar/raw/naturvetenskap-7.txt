@@ -1,0 +1,63 @@
+2|Vilken planet ligger närmast solen?|Merkurius|Venus|Mars|Jorden
+2|Vilken är den största planeten i solsystemet?|Jupiter|Saturnus|Neptunus|Uranus
+2|Vilken planet kallas den röda planeten?|Mars|Venus|Merkurius|Jupiter
+2|Vilken planet är känd för sina stora ringar?|Saturnus|Jupiter|Mars|Merkurius
+3|Hur många planeter finns det i vårt solsystem?|Åtta|Nio|Sju|Tio
+4|Vilken planet är den hetaste i solsystemet?|Venus|Merkurius|Mars|Jupiter
+4|Vilken planet ligger längst bort från solen?|Neptunus|Uranus|Saturnus|Pluto
+5|Vilken planet ligger närmast solen efter Merkurius?|Venus|Mars|Jorden|Jupiter
+4|Vad heter vår galax?|Vintergatan|Andromeda|Triangelgalaxen|Sombrerogalaxen
+5|Vilken galax är den närmaste stora spiralgalaxen till Vintergatan?|Andromedagalaxen|Triangelgalaxen|Sombrerogalaxen|Whirlpoolgalaxen
+3|Vad kallas jordens enda naturliga måne?|Månen|Luna Två|Titan|Phobos
+3|Vilken typ av himlakropp är solen?|En stjärna|En planet|En komet|En måne
+6|Vilken typ av stjärna är solen?|Gul dvärg|Röd jätte|Vit dvärg|Neutronstjärna
+5|Vilken stjärna ligger närmast solen?|Proxima Centauri|Sirius|Polstjärnan|Betelgeuse
+5|Vilken stjärna syns ljusast på natthimlen från Jorden (solen oräknad)?|Sirius|Polstjärnan|Betelgeuse|Vega
+4|Vilken stjärna visar ungefär norr på norra halvklotet?|Polstjärnan|Sirius|Vega|Rigel
+6|Vilken stjärna i Orion är en röd superjätte?|Betelgeuse|Rigel|Sirius|Vega
+5|Vad är ett ljusår?|Ett avstånd|En tid|En ljusstyrka|En hastighet
+6|Ungefär hur lång tid tar det för solljus att nå jorden?|Cirka 8 minuter|Cirka 8 sekunder|Cirka 8 timmar|Cirka 8 dagar
+6|Ungefär hur snabbt färdas ljuset i vakuum?|300 000 km/s|30 000 km/s|3 000 km/s|3 miljoner km/s
+7|Hur gammalt är universum ungefär enligt dagens mätningar?|13,8 miljarder år|4,5 miljarder år|1 miljard år|100 miljarder år
+6|Hur gammal är jorden ungefär?|4,5 miljarder år|13,8 miljarder år|450 miljoner år|45 miljarder år
+5|Vilket är det högsta berget i solsystemet?|Olympus Mons på Mars|Mount Everest|Mauna Kea|Maxwell Montes på Venus
+5|Vad heter Jupiters största måne och solsystemets största måne?|Ganymedes|Titan|Io|Europa
+6|Vad heter Saturnus största måne?|Titan|Ganymedes|Enceladus|Triton
+7|Vilken av Jupiters månar har många aktiva vulkaner?|Io|Europa|Callisto|Ganymedes
+4|Vad heter Mars två små månar?|Phobos och Deimos|Io och Europa|Titan och Rhea|Triton och Nereid
+5|Vad heter det stora oväder på Jupiter som pågått i hundratals år?|Stora röda fläcken|Stora mörka fläcken|Jupiters öga|Cykloniska ringen
+5|Mellan vilka planeter ligger asteroidbältet?|Mars och Jupiter|Jorden och Mars|Jupiter och Saturnus|Venus och Jorden
+6|Vad heter den största kroppen i asteroidbältet, en dvärgplanet?|Ceres|Vesta|Pallas|Eris
+6|Vilket år degraderades Pluto till dvärgplanet?|2006|1996|2016|1986
+7|Vem upptäckte Pluto 1930?|Clyde Tombaugh|Edwin Hubble|Galileo Galilei|Carl Sagan
+7|Vilken är den enda planeten som lutar nästan ”på sidan” med sin rotationsaxel?|Uranus|Neptunus|Saturnus|Mars
+8|Vilken planet upptäcktes 1846 genom matematiska beräkningar?|Neptunus|Uranus|Pluto|Saturnus
+7|Vilken planet har en dag längre än sitt år på ytan, och roterar baklänges?|Venus|Merkurius|Mars|Uranus
+5|Hur lång tid tar en jordomloppsbana runt solen?|Ett år|En månad|Ett dygn|Tio år
+6|Ungefär hur lång tid tar ett varv runt solen för Merkurius?|88 dagar|365 dagar|24 dagar|12 år
+7|Ungefär hur lång tid tar ett varv runt solen för Jupiter?|Cirka 12 år|Cirka 1 år|Cirka 30 år|Cirka 84 år
+4|Vem var första människan på månen 1969?|Neil Armstrong|Buzz Aldrin|Jurij Gagarin|Alan Shepard
+3|Vilket år landade människor första gången på månen?|1969|1959|1979|1989
+3|Vilken rymdfärd tog Neil Armstrong till månen?|Apollo 11|Apollo 13|Gemini 4|Sojuz 1
+4|Vem var första människan i rymden 1961?|Jurij Gagarin|Neil Armstrong|Alan Shepard|Valentina Teresjkova
+7|Vem var första kvinnan i rymden, 1963?|Valentina Teresjkova|Sally Ride|Svetlana Savitskaja|Peggy Whitson
+6|Vad hette den första konstgjorda satelliten, uppskjuten 1957?|Sputnik 1|Explorer 1|Vostok 1|Telstar
+5|Vad heter den internationella rymdstationen?|ISS|Mir|Skylab|Tiangong
+6|Vad heter Sveriges mest kända astronaut, som flugit med rymdfärjan?|Christer Fuglesang|Gustaf Dalén|Anders Celsius|Claes Johnson
+5|Vad heter det stora rymdteleskopet som sköts upp 1990?|Hubbleteleskopet|James Webb-teleskopet|Keplerteleskopet|Chandra
+6|Vilket rymdteleskop sköts upp i slutet av 2021 och observerar i infrarött?|James Webb-teleskopet|Hubbleteleskopet|Keplerteleskopet|Spitzerteleskopet
+8|Vilken rymdsond lämnade heliosfären 2012 och är människans mest avlägsna farkost?|Voyager 1|Pioneer 10|Cassini|New Horizons
+7|Vilken rymdsond flög förbi Pluto 2015?|New Horizons|Voyager 2|Cassini|Galileo
+7|Vad heter NASA:s rover som landade på Mars 2021?|Perseverance|Curiosity|Opportunity|Sojourner
+6|Vem upptäckte Jupiters fyra stora månar 1610?|Galileo Galilei|Isaac Newton|Johannes Kepler|Nicolaus Copernicus
+6|Vem föreslog att jorden och planeterna kretsar kring solen (heliocentriskt)?|Nicolaus Copernicus|Galileo Galilei|Claudius Ptolemaios|Tycho Brahe
+7|Vilken dansk astronom byggde observatoriet Uraniborg på Ven?|Tycho Brahe|Ole Rømer|Niels Bohr|Johannes Kepler
+7|Vem formulerade lagarna för planeternas rörelser i ellipser?|Johannes Kepler|Isaac Newton|Galileo Galilei|Albert Einstein
+5|Vad kallas ett område i rymden där gravitationen är så stark att inte ens ljus kan fly?|Svart hål|Nebulosa|Pulsar|Supernova
+6|Vad kallas en stjärnas explosion i slutet av dess liv?|Supernova|Nebulosa|Komet|Meteor
+5|Vilken komet återvänder ungefär vart 76:e år och syns nästa gång 2061?|Halleys komet|Hale-Bopp|Shoemaker-Levy 9|Encke
+4|Vad kallas det när månen går framför solen och skymmer den för oss?|Solförmörkelse|Månförmörkelse|Skottår|Nymåne
+4|Vad kallas det när jorden går mellan solen och månen?|Månförmörkelse|Solförmörkelse|Tidvatten|Ekvinox
+6|Hur många grader lutar jordaxeln ungefär?|23,5 grader|90 grader|45 grader|10 grader
+5|Vilken är den enda planeten som är mindre tät än vatten (skulle flyta)?|Saturnus|Jupiter|Uranus|Neptunus
+5|Vad kallas den teori som beskriver universums begynnelse i en het och tät explosion?|Big bang|Steady state|Kvantlappen|Kosmiska ägget

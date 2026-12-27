@@ -1,0 +1,73 @@
+2|Vilket år började första världskriget?|1914|1905|1920|1939
+2|Vilket år började andra världskriget?|1939|1914|1945|1933
+2|Vem var Storbritanniens premiärminister under större delen av andra världskriget?|Winston Churchill|Neville Chamberlain|Margaret Thatcher|Tony Blair
+2|Vilken svensk kung stupade i slaget vid Lützen 1632?|Gustav II Adolf|Karl XII|Gustav Vasa|Karl X Gustav
+2|Vem anses ha grundat Stockholm enligt traditionen år 1252?|Birger jarl|Gustav Vasa|Magnus Ladulås|Engelbrekt
+2|Vilket land var Sveriges historiska ärkefiende på 1700-talet österut?|Ryssland|Spanien|Portugal|Italien
+2|Vilken svensk kung dog vid Fredriksten i Norge 1718?|Karl XII|Gustav III|Karl XI|Oscar I
+2|Vilket år utropade USA sin självständighet?|1776|1492|1812|1865
+2|Vem var USA:s förste president?|George Washington|Abraham Lincoln|Thomas Jefferson|John Adams
+2|Vilken religion grundades av Muhammed?|Islam|Buddhism|Hinduism|Judendom
+2|Vem byggde det stora trähästsvindlet enligt myten om Troja?|Grekerna|Romarna|Egyptierna|Perserna
+2|Vilken roman-lik berättelse av Homeros handlar om Odysseus resa hem?|Odysséen|Iliaden|Eneiden|Beowulf
+2|Vilken stad grundades enligt legenden av Romulus och Remus?|Rom|Aten|Sparta|Kartago
+2|Vilken kejsare lät enligt sägnen spela fiol medan Rom brann?|Nero|Augustus|Trajanus|Hadrianus
+2|Vilken stor pest drabbade Europa på 1300-talet?|Digerdöden|Spanska sjukan|Kolera|Tyfus
+2|Vilken sjukdom orsakade spanska sjukan 1918?|Influensa|Pest|Kolera|Malaria
+2|Vilket land var det första som lät kvinnor rösta i hela riket 1893?|Nya Zeeland|Sverige|USA|Frankrike
+2|Vilken svensk uppfinnare skapade dynamiten?|Alfred Nobel|Gustaf Dalén|Anders Celsius|Carl von Linné
+2|Vilken svensk botaniker skapade systemet för namngivning av växter och djur?|Carl von Linné|Anders Celsius|Jöns Jacob Berzelius|Emanuel Swedenborg
+2|Vilket land var Marie Curie född i?|Polen|Frankrike|Tyskland|Ryssland
+2|Vilken var Leonardo da Vincis mest berömda målning?|Mona Lisa|Skriet|Stjärnenatten|Guernica
+2|Vilken italiensk stad är känd som renässansens vagga med Medici?|Florens|Palermo|Turin|Bari
+2|Vilken period i europeisk historia efter medeltiden kallas konstens och vetenskapens pånyttfödelse?|Renässansen|Barocken|Rokokon|Reformationen
+2|Vem spikade enligt traditionen upp 95 teser i Wittenberg 1517?|Martin Luther|Johannes Calvin|Gustav Vasa|Erasmus
+2|Vilket land var Martin Luther född i?|Tyskland|Frankrike|Sverige|England
+2|Vilket djur användes av Hannibal för att korsa Alperna?|Elefanter|Kameler|Hästar|Åsnor
+2|Vilket antikt imperium leddes av Alexander den store?|Makedonien|Rom|Egypten|Karthago
+2|Vilken stad i Turkiet hette tidigare Konstantinopel?|Istanbul|Ankara|Izmir|Antalya
+2|Vilket land kallades förr för Siam?|Thailand|Vietnam|Burma|Kambodja
+2|Vilken stat grundades 1948 efter andra världskriget i Mellanöstern?|Israel|Irak|Syrien|Libanon
+2|Vilket land gav namn åt den industriella revolutionens första stora framväxt på 1700-talet?|Storbritannien|Spanien|Ryssland|Sverige
+2|Vem var Rysslands ledare efter revolutionen 1917 som ledde bolsjevikerna?|Lenin|Nikolaj II|Stalin|Gorbatjov
+2|Vilken rysk tsar dödades tillsammans med sin familj 1918?|Nikolaj II|Peter den store|Alexander II|Ivan den förskräcklige
+2|Vilken vikingahövding upptäckte enligt sagorna Grönland?|Erik den röde|Harald Hårfager|Knut den store|Ragnar Lodbrok
+2|Vem seglade till Nordamerika omkring år 1000 före Columbus?|Leif Eriksson|Roald Amundsen|Fridtjof Nansen|Olof Skötkonung
+2|Vilket land var Roald Amundsen från?|Norge|Sverige|Danmark|Finland
+2|Vem nådde Sydpolen först i december 1911?|Roald Amundsen|Robert Scott|Ernest Shackleton|Edmund Hillary
+2|Vem besteg Mount Everest först 1953 tillsammans med Tenzing Norgay?|Edmund Hillary|George Mallory|Reinhold Messner|Roald Amundsen
+2|Vilken sovjetisk kosmonaut blev första människan i rymden 1961?|Jurij Gagarin|Valentina Tereshkova|Aleksej Leonov|Neil Armstrong
+2|Vilket år landade människan första gången på månen?|1969|1961|1975|1957
+2|Vilken nation skickade upp Sputnik, den första satelliten?|Sovjetunionen|USA|Kina|Frankrike
+2|Vilken mur bildade en gräns mellan Öst- och Västberlin?|Berlinmuren|Kinesiska muren|Hadrianus mur|Atlantmuren
+2|Vilket krig fördes mellan nord- och sydstaterna i USA?|Amerikanska inbördeskriget|Sjuårskriget|Revolutionskriget|Mexikanska kriget
+2|Vilken fråga stod i centrum för amerikanska inbördeskriget?|Slaveriet|Skatten på te|Religionsfrihet|Handelstullar mot Kina
+2|Vem ledde Indiens icke-våldsrörelse mot brittiskt styre?|Mahatma Gandhi|Nehru|Jinnah|Buddha
+2|Vilket år blev Indien självständigt från Storbritannien?|1947|1919|1965|1930
+2|Vilket land styrdes av apartheid till 1990-talet?|Sydafrika|Nigeria|Kenya|Egypten
+2|Vem mördade Julius Caesar enligt traditionen tillsammans med andra senatorer?|Brutus|Antonius|Cicero|Augustus
+2|Vilken kejsare var den förste romerske kejsaren?|Augustus|Nero|Caligula|Trajanus
+2|Vilken kejsare gjorde kristendomen laglig i Romarriket 313 tillsammans med Licinius?|Konstantin den store|Nero|Diocletianus|Marcus Aurelius
+2|Vem var Frankrikes Solkung?|Ludvig XIV|Ludvig XVI|Napoleon III|Karl den store
+2|Vilken fransk drottning dog på giljotinen 1793?|Marie Antoinette|Josefine|Katarina av Medici|Eleonora av Akvitanien
+2|Vilket fängelse stormades i Paris den 14 juli 1789?|Bastiljen|Louvren|Versailles|Tuilerierna
+2|Vem blev kung av England efter slaget vid Hastings 1066?|Vilhelm Erövraren|Harald Hårdråde|Knut den store|Rikard Lejonhjärta
+2|Vilken engelsk drottning lät avrätta sin kusin Maria Stuart?|Elizabeth I|Victoria|Maria I|Anne
+2|Vilken kung i England hade sex fruar?|Henrik VIII|Edvard III|Georg III|Rikard III
+2|Vilket land förlorade Sverige 1809 till Ryssland?|Finland|Norge|Estland|Skåne
+2|Vilka landskap förlorade Danmark till Sverige i freden i Roskilde 1658?|Skåne, Halland och Blekinge|Gotland och Öland|Norrland|Åland och Finland
+2|Vilket krig förde Sverige på 1600-talet med många segrar i Tyskland?|Trettioåriga kriget|Hundraåriga kriget|Sjuårskriget|Rosornas krig
+2|Vilken stad var Sveriges huvudstad som Gustav Vasa regerade från?|Stockholm|Uppsala|Kalmar|Västerås
+2|Vem var Sveriges första statsminister 1876?|Louis De Geer|Hjalmar Branting|Olof Palme|Per Albin Hansson
+2|Vilken svensk statsminister mördades 1986?|Olof Palme|Tage Erlander|Per Albin Hansson|Ingvar Carlsson
+2|Vilken sovjetisk reaktor exploderade 1986?|Tjernobyl|Fukushima|Three Mile Island|Windscale
+2|Vilket land hade Fidel Castro som ledare efter 1959?|Kuba|Mexiko|Chile|Argentina
+2|Vilket land attackerades av Irak 1990?|Kuwait|Iran|Saudiarabien|Syrien
+2|Vilken händelse den 11 september 2001 påverkade världen kraftigt?|Terrorattackerna i USA|Berlinmurens fall|Sovjetunionens upplösning|Euron infördes
+2|Vilken valuta infördes som sedlar och mynt i flera EU-länder 2002?|Euro|Dollar|Franc|Mark
+2|Vilket kallades det krig mellan USA och Sovjetunionen som aldrig blev heta strider?|Kalla kriget|Hundraåriga kriget|Napoleonkrigen|Rosornas krig
+2|Vem var USA:s president under Kubakrisen 1962?|John F. Kennedy|Dwight Eisenhower|Lyndon Johnson|Harry Truman
+2|Vilken svensk kung gifte sig med Silvia Sommerlath 1976?|Carl XVI Gustaf|Gustav VI Adolf|Gustav V|Oscar II
+2|Vilken tidsålder kom efter bronsåldern?|Järnåldern|Stenåldern|Medeltiden|Vasatiden
+2|Vilket folk hade sin storhet i Sydamerikas Anderna och byggde Machu Picchu?|Inka|Maya|Azteker|Olmeker
+2|Vilket folk byggde pyramiderna i Mexiko kring Chichén Itzá?|Maya|Inka|Egyptierna|Romarna

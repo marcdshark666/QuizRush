@@ -1,0 +1,190 @@
+1|Vilken färg har gräs oftast?|Grön|Blå|Röd|Lila
+1|Vad använder fåglar för att flyga?|Vingar|Fenor|Tassar|Hovar
+1|Vad har fiskar för att simma?|Fenor|Vingar|Klor|Horn
+1|Vilket djur har taggar på ryggen och rullar ihop sig som en boll?|Igelkott|Hare|Älg|Ekorre
+1|Vad blir snö när det blir varmt?|Vatten|Sten|Jord|Sand
+1|Åt vilket håll går solen upp?|Öster|Väster|Norr|Söder
+1|Vad är ett kylskåp till för?|Hålla mat kall|Värma mat|Tvätta kläder|Spela musik
+1|Vilken apparat använder man för att ta bilder?|Kamera|Brödrost|Dammsugare|Våg
+1|Vilket djur ger oss ägg?|Höna|Ko|Gris|Hund
+1|Vilket djur har pucklar och klarar sig länge i öknen?|Kamel|Delfin|Pingvin|Ren
+1|Vilken kroppsdel har fem fingrar?|Handen|Örat|Näsan|Knät
+1|Vad hjälper ett paraply mot?|Regn|Jordbävning|Mörker|Kyla
+1|Vilket djur är känt för att samla nötter inför vintern?|Ekorre|Haj|Lejon|Groda
+1|Vad kallas det när isen på sjön smälter på våren?|Islossning|Dimma|Jordbävning|Åska
+2|Vilket djur är störst i havet?|Blåval|Haj|Bläckfisk|Delfin
+2|Vad kallas de små hårstrån som växer ur huden på djur och människor?|Hår|Fjäll|Fjädrar|Taggar
+2|Vilken sorts djur är en örn?|Fågel|Fisk|Insekt|Däggdjur
+2|Vilken gas finns i ballonger som får dem att sväva?|Helium|Syre|Kväve|Koldioxid
+2|Vad tillverkar en silkesmask?|Silke|Honung|Ull|Mjölk
+2|Vilket redskap använder man för att mäta hur varmt det är ute?|Termometer|Linjal|Våg|Kompass
+2|Vilket djur har ett skal på ryggen och kan dra in huvudet i det?|Sköldpadda|Hund|Hare|Fisk
+2|Vilket av dessa växter är en bärbuske?|Blåbär|Gran|Mossa|Svamp
+2|Vad kallas det när en fågel lämnar landet på hösten och flyttar söderut?|Flyttning|Dvala|Hibernering|Ruvning
+2|Vad gör en björn ofta under vintern?|Sover i ide|Flyger söderut|Simmar i havet|Bygger bo i träd
+2|Vilken sorts djur är en nyckelpiga?|Insekt|Spindel|Fågel|Groda
+2|Vad kallas det varma området runt jordens mitt, mellan polerna?|Ekvatorn|Nordpolen|Sydpolen|Polcirkeln
+2|Vilken färg har blod?|Röd|Blå|Grön|Gul
+2|Vad lever kor på att äta?|Gräs|Kött|Fisk|Plast
+3|Vad kallas ett djur som bara äter kött?|Köttätare|Växtätare|Allätare|Bladätare
+3|Vilken sorts djur är en kyckling när den är liten?|Fågel|Däggdjur|Groddjur|Kräldjur
+3|Vad får växter från solen?|Energi|Vatten|Jord|Salt
+3|Vilken gas andas växter in och använder?|Koldioxid|Syre|Helium|Neon
+3|Hur många planeter ligger närmare solen än jorden?|Två|En|Tre|Fyra
+3|Vad kallas det när vattenånga i luften blir till vattendroppar?|Kondensation|Förbränning|Frysning|Smältning
+3|Vilken sorts djur är en ödla?|Kräldjur|Groddjur|Fisk|Fågel
+3|Vilken del av blomman producerar pollen?|Ståndare|Rot|Blad|Stam
+3|Vilken kontinent är känd för sina pingviner och sitt is?|Antarktis|Afrika|Sydamerika|Australien
+3|Vilket djur är ett rovdjur?|Varg|Ko|Får|Kanin
+3|Vilket djur är världens största på land av dessa fyra?|Elefant|Häst|Björn|Lejon
+3|Vilken kroppsdel behövs för att tugga mat?|Tänder|Naglar|Ögonbryn|Öron
+3|Vilket ämne gör att sockerlösning blir söt?|Socker|Salt|Peppar|Mjöl
+3|Hur många ben har en fjäril?|Sex|Fyra|Åtta|Tio
+3|Vad kallas det när en vulkan sprutar ut het sten?|Utbrott|Jordskred|Översvämning|Snöstorm
+3|Vilket djur flyger och sover upp och ned i grottor?|Fladdermus|Örn|Svala|Uggla
+4|Hur många planeter i solsystemet har ringar?|Fyra|Två|Tre|Sex
+4|Vad heter den yttersta delen av jordens fasta yta?|Jordskorpan|Manteln|Kärnan|Atmosfären
+4|Vilken gas bildas när man eldar kol och olja?|Koldioxid|Helium|Neon|Argon
+4|Vilken typ av djur är en groda i sin vuxna form?|Groddjur|Fisk|Reptil|Däggdjur
+4|Vilket organ i kroppen fyller tarmarna med enzymer och producerar insulin?|Bukspottkörteln|Hjärtat|Lungorna|Hjärnan
+4|Vilken av dessa är en ädel metall?|Guld|Järn|Bly|Zink
+4|Vilken sorts lins har ett förstoringsglas?|Konvex|Konkav|Plan|Cylindrisk
+4|Vilket organ pumpar syrerikt blod ut i kroppen?|Hjärtat|Levern|Mjälten|Njuren
+4|Vad kallas vattenångan som syns när man andas ut i kall luft?|Kondens|Rök|Damm|Aska
+4|Vilken sorts ström har ett vanligt batteri?|Likström|Växelström|Statisk|Kraftström
+4|Vilken himlakropp är jordens enda naturliga satellit?|Månen|Mars|Solen|Jupiter
+4|Vad heter stjärnan som ligger ungefär rakt norr och används vid navigering?|Polstjärnan|Sirius|Betelgeuse|Venus
+5|Vilken är den största kontinenten?|Asien|Afrika|Nordamerika|Europa
+5|Vad kallas jordens yttersta lager av gas?|Atmosfären|Litosfären|Hydrosfären|Magnetosfären
+5|Vilket organ i kroppen är en del av nervsystemet och styr kroppen?|Hjärnan|Levern|Magen|Njuren
+5|Vad heter den kraft som får en boll att stanna när den rullar på marken?|Friktion|Gravitation|Magnetism|Spänning
+5|Vilken typ av ström kommer ur vanliga eluttag i Sverige?|Växelström|Likström|Statisk|Pulsström
+5|Vilken spänning har vanligt eluttag i Sverige ungefär?|230 volt|110 volt|12 volt|1 000 volt
+5|Vad kallas de molekyler som bär arvsanlag?|DNA|Insulin|Klorofyll|Hemoglobin
+5|Vad kallas ett djur som lever på eller i en annan organism och tar näring därifrån?|Parasit|Rovdjur|Växtätare|Asätare
+5|Vilket är det vanligaste ämnet i diamant?|Kol|Kisel|Syre|Kalk
+5|Vilken är den kemiska beteckningen för helium?|He|H|Hl|Hm
+5|Vilken är den kemiska beteckningen för kol?|C|K|Ko|Cl
+5|Vilket av dessa djur är ett skaldjur?|Räka|Sill|Lax|Torsk
+5|Vilken typ av ljus upplever vi när alla färger blandas?|Vitt|Svart|Grönt|Rosa
+5|Vad kallas solens atmosfärs yttersta del som syns vid solförmörkelse?|Koronan|Kärnan|Fläcken|Isen
+6|Vilken är den kemiska beteckningen för kalcium?|Ca|K|C|Cl
+6|Vilket är det mest förekommande ämnet i havsvatten förutom vatten?|Salt|Socker|Järn|Kalk
+6|Vilken sorts energi lagras i bensin?|Kemisk energi|Rörelseenergi|Kärnenergi|Värmeenergi
+6|Vilken planet i solsystemet har kortast år?|Merkurius|Venus|Mars|Jorden
+6|Vad kallas ett ämne som bara består av en sorts atomer?|Grundämne|Förening|Blandning|Legering
+6|Vad heter vetenskapen om jordens bergarter och uppbyggnad?|Geologi|Meteorologi|Zoologi|Botanik
+6|Vilket av dessa är ett träslag med barr?|Tall|Björk|Ek|Lönn
+6|Vad kallas den delen av ögat som styr hur mycket ljus som släpps in?|Pupillen|Hornhinnan|Näthinnan|Synnerven
+6|Hur många hjärnhalvor har människans hjärna?|Två|Tre|Fyra|Sex
+6|Hur många procent av jordens yta täcks ungefär av vatten?|70|30|50|90
+6|Vilket redskap mäter hastigheten hos vinden?|Anemometer|Barometer|Termometer|Seismograf
+6|Vad kallas det när vatten sipprar ned i marken och bildar grundvatten?|Infiltration|Avdunstning|Nederbörd|Smältning
+7|Vilken sorts energi omvandlar en vindkraftverks turbin till elektricitet?|Rörelseenergi|Värmeenergi|Kärnenergi|Kemisk energi
+7|Hur många ben har en vuxen insekt, och hur många kroppsdelar?|Sex ben och tre kroppsdelar|Åtta ben och två kroppsdelar|Sex ben och två kroppsdelar|Fyra ben och tre kroppsdelar
+7|Vilken är den kemiska formeln för ammoniak?|NH3|NH4|N2H|NO3
+7|Vilken är vitaminet som bildas i huden av solljus?|D-vitamin|C-vitamin|A-vitamin|K-vitamin
+7|Vilken svensk botaniker skapade det moderna systemet för att namnge arter?|Carl von Linné|Anders Celsius|Jöns Jacob Berzelius|Svante Arrhenius
+7|Vad kallas det när kroppen bryter ned mat till små näringsmolekyler?|Matsmältning|Fotosyntes|Gäsning|Andning
+7|Vilken planet är känd för sitt starka magnetfält och många månar och är störst?|Jupiter|Saturnus|Neptunus|Uranus
+7|Vilken skala används i vetenskapen för absolut temperatur?|Kelvin|Celsius|Fahrenheit|Réaumur
+7|Hur många sekunder är ett dygn?|86 400|3 600|36 000|864 000
+7|Vad är det kemiska namnet för sockret i druvor och frukter, formel C6H12O6?|Glukos|Sackaros|Laktos|Maltos
+7|Hur många byte är ett kilobyte om man räknar i tvåpotenser (KiB)?|1 024|1 000|512|2 048
+7|Vilket djur har den längsta halsen?|Giraff|Kamel|Struts|Alpacka
+8|Vilken enhet mäter ljudstyrka?|Decibel|Hertz|Watt|Newton
+8|Vilket av dessa är en jordartsmetall som används i magneter?|Neodym|Natrium|Kalium|Bly
+8|Vilken typ av teknik använder en fjärrkontroll till TV-n oftast?|Infraröd strålning|Röntgenstrålning|Ultraljud|Radioaktivitet
+8|Vad kallas enzym som bryter ned stärkelse i munnen?|Amylas|Pepsin|Lipas|Insulin
+8|Vilken planet ligger närmast solen efter Merkurius?|Venus|Jorden|Mars|Jupiter
+8|Hur många hörn har en kub?|Åtta|Sex|Tolv|Fyra
+8|Vilken är den kemiska formeln för glukos?|C6H12O6|C12H22O11|CH4|C2H5OH
+8|Vilken gas utgör nästan all luft på planeten Venus?|Koldioxid|Kväve|Syre|Metan
+8|Vilket organ producerar galla?|Levern|Bukspottkörteln|Magsäcken|Njuren
+8|Vem är känd för att ha konstruerat en av de första mekaniska datorerna, Analytical Engine?|Charles Babbage|Alan Turing|Bill Gates|Steve Jobs
+8|Vilket instrument mäter luftfuktighet?|Hygrometer|Barometer|Termometer|Seismograf
+9|Vad är roten ur 144?|12|14|16|11
+9|Hur många kvadratmeter är en hektar?|10 000|1 000|100|100 000
+9|Hur många gram är ett kilogram?|1 000|100|10 000|10
+9|Vilken brittisk forskare formulerade evolutionsteorin genom naturligt urval?|Charles Darwin|Gregor Mendel|Louis Pasteur|Carl von Linné
+9|Vad heter den franska forskaren som utvecklade vaccin mot rabies och pastöriserade mjölk?|Louis Pasteur|Robert Koch|Marie Curie|Antoine Lavoisier
+9|Vilken är tryckenheten i SI-systemet?|Pascal|Bar|Torr|Newton
+9|Vilka två grundämnen består vatten av?|Väte och syre|Kol och syre|Väte och kväve|Syre och kväve
+9|Vilket grundämne är det vanligaste i jordens atmosfär?|Kväve|Syre|Argon|Koldioxid
+9|Vilken vetenskapsman upptäckte radium tillsammans med sin man Pierre?|Marie Curie|Lise Meitner|Rosalind Franklin|Ada Lovelace
+9|Vilket stort sjukdomsutbrott utrotades helt 1980 genom vaccination?|Smittkoppor|Mässling|Polio|Influensa
+9|Vilken typ av elektromagnetisk strålning används i mikrovågsugnar?|Mikrovågor|Röntgenstrålning|Gammastrålning|Ultraviolett strålning
+9|Vilka är de tre aggregationstillstånden som är vanligast?|Fast, flytande och gas|Varmt, kallt och ljummet|Atom, molekyl och jon|Fast, tung och lätt
+10|Vad kallas en grupp av celler med samma funktion?|Vävnad|Organ|Organism|Molekyl
+10|Vad heter organellen som bygger proteiner i cellen?|Ribosom|Mitokondrie|Cellkärna|Lysosom
+10|Vad kallas processen där celler delar sig för att bilda könsceller?|Meios|Mitos|Fotosyntes|Jäsning
+10|Vilken är den kemiska formeln för etanol?|C2H5OH|CH3OH|C3H7OH|C2H6
+10|Vilken tidsålder kom närmast efter Perm?|Trias|Jura|Krita|Karbon
+10|Vad är volymen av en sfär med radien r?|4/3 pi r i kubik|pi r i kvadrat|4 pi r i kvadrat|2 pi r
+10|Vilken är arean av ytan hos en sfär med radien r?|4 pi r i kvadrat|pi r i kvadrat|2 pi r|4/3 pi r i kubik
+10|Vilken är arean av en cirkel med radien r?|pi r i kvadrat|2 pi r|4 pi r i kvadrat|pi r
+10|Vilken är den vanliga formeln för Pythagoras sats i en rätvinklig triangel?|a i kvadrat plus b i kvadrat är c i kvadrat|a plus b är c|a gånger b är c|a i kubik plus b i kubik är c i kubik
+10|Vilket tal är fakultet fem?|120|60|24|720
+10|Vilket tal är summan av alla heltal från 1 till 100?|5 050|5 000|4 950|10 100
+10|Vad är log10 av 1 000?|3|2|10|100
+10|Hur många hörn har en ikosaeder?|12|20|30|8
+11|Vilket organ har stapes som är kroppens minsta ben?|Örat|Näsan|Foten|Handen
+11|Vad kallas processen där RNA används för att bygga proteiner?|Translation|Transkription|Replikation|Mutation
+11|Vad kallas processen där DNA kopieras till RNA?|Transkription|Translation|Replikation|Meios
+11|Vad kallas kroppens huvudsakliga energimolekyl i cellerna?|ATP|DNA|RNA|Insulin
+11|Vilken typ av bergart är marmor?|Metamorf|Magmatisk|Sedimentär|Vulkanisk
+11|Vilken bergart bildas när kalksten omvandlas av tryck och värme?|Marmor|Granit|Basalt|Sandsten
+11|Vilket mineral är huvudbeståndsdelen i gips?|Kalciumsulfat|Kalciumkarbonat|Natriumklorid|Kiseldioxid
+11|Hur många diagonaler har en femhörning?|5|4|6|10
+11|Vad kallas en vätska som leder elektrisk ström när ämnen är lösta i den?|Elektrolyt|Isolator|Halvledare|Katalysator
+11|Vilket år hade Tjernobylolyckan i dåvarande Sovjetunionen?|1986|1979|1991|1976
+11|Vilken är enheten för kapacitans?|Farad|Henry|Weber|Siemens
+11|Vilken typ av blodkärl har tunnast vägg och utbyter ämnen med vävnaderna?|Kapillärer|Artärer|Vener|Aorta
+11|Vilken forskare formulerade lagarna för elektromagnetism, med fyra ekvationer?|James Clerk Maxwell|Michael Faraday|Nikola Tesla|Heinrich Hertz
+11|Vilket är den enda ädelgasen som är radioaktiv av dessa?|Radon|Argon|Neon|Krypton
+12|Vilken enhet har induktans?|Henry|Farad|Weber|Tesla
+12|Vilken enhet har magnetiskt flöde?|Weber|Tesla|Henry|Gauss
+12|Vilken är den kemiska beteckningen för zink?|Zn|Z|Zi|Sn
+12|Vilket grundämne har symbolen Pt?|Platina|Palladium|Plutonium|Polonium
+12|Hur många protoner har en heliumatom?|2|4|1|8
+12|Vilken är det vetenskapliga namnet på människan?|Homo sapiens|Homo erectus|Pan troglodytes|Australopithecus afarensis
+12|Vad kallas processen där en större atomkärna bildas av två lättare?|Kärnfusion|Kärnklyvning|Beta-sönderfall|Alfa-sönderfall
+12|Vilken tidsålder föregick Devon?|Silur|Karbon|Perm|Kambrium
+12|Vilken period följde efter Devon?|Karbon|Silur|Perm|Trias
+12|Vilket grundämne har ordningstal 20?|Kalcium|Kalium|Klor|Krom
+13|Vad kallas de fem lösningar där små kroppar kan hållas stilla relativt två stora kroppar?|Lagrangepunkter|Roche-gränser|Hill-sfärer|Kepler-banor
+13|Vem upptäckte neutronstjärnor genom pulsarer 1967?|Jocelyn Bell Burnell|Cecilia Payne|Annie Cannon|Vera Rubin
+13|Vilken spektralklass har solen?|G|K|F|M
+13|Vem upptäckte Titan, Saturnus största måne, år 1655?|Christiaan Huygens|Giovanni Cassini|Galileo Galilei|William Herschel
+13|Vem konstruerade den första raketen med flytande bränsle och sköt upp den 1926?|Robert Goddard|Wernher von Braun|Konstantin Tsiolkovskij|Sergej Koroljov
+13|Vilken enhet används ofta för stjärnavstånd och motsvarar 3,26 ljusår?|Parsec|Astronomisk enhet|Ångström|Kilometer
+13|Vilken sond var den första som färdades nära Jupiter år 1973?|Pioneer 10|Voyager 1|Galileo|Ulysses
+13|Vilken svensk fysiker föreslog 1896 att koldioxid i atmosfären värmer jorden?|Svante Arrhenius|Anders Celsius|Hannes Alfvén|Anders Ångström
+13|Vilken enhet motsvarar 10^-10 meter och är uppkallad efter en svensk fysiker?|Ångström|Celsius|Sievert|Siegbahn
+14|Vad kallas det att en stjärnas ljus förskjuts mot längre våglängder när den rör sig bort?|Rödförskjutning|Blåförskjutning|Parallax|Gravitationslins
+14|Vilken matematisk konstant är lika med summan 1 + 1/1! + 1/2! + 1/3! + ...?|e|pi|Gyllene snittet|Kvadratroten ur 2
+14|Vilket tal är summan av 1/n i kvadrat för alla n, enligt Euler, uttryckt med pi?|pi i kvadrat delat med 6|pi delat med 4|pi i kvadrat delat med 12|pi delat med 2
+14|Hur många kanter har en dodekaeder?|30|20|12|60
+14|Hur många hörn har en dodekaeder?|20|12|30|24
+14|Vilken är Eulers formel för polyedrar (hörn minus kanter plus ytor)?|2|0|1|3
+14|Hur många primtal finns det mellan 1 och 100?|25|20|30|24
+14|Vilket år bevisades fyrfärgssatsen med datorhjälp av Appel och Haken?|1976|1956|1986|1996
+14|Hur många Millennieproblem finns det, utsedda av Clay Mathematics Institute?|Sju|Fem|Tio|Tre
+14|Vilken är den första ytterplaneten Voyager 2 besökte?|Jupiter|Saturnus|Uranus|Neptunus
+14|Vem upptäckte Saturnus ringars delning 1675?|Giovanni Cassini|Christiaan Huygens|Galileo Galilei|William Herschel
+14|Vilken sond var den första som besökte Mercurius 1974?|Mariner 10|Mariner 4|Messenger|Voyager 2
+14|Vilken sond kom först till Mars 1965 och tog närbilder?|Mariner 4|Viking 1|Mars 3|Pioneer 10
+14|Vilket år landade Viking 1 på Mars?|1976|1969|1985|1971
+14|Vilken är temperaturen på kosmisk bakgrundsstrålning ungefär?|2,7 Kelvin|27 Kelvin|0,27 Kelvin|270 Kelvin
+15|Vilken var den första rymdfarkosten som flög förbi Pluto?|New Horizons|Voyager 2|Pioneer 11|Cassini
+15|Vilken rymdsond kretsade runt både Vesta och Ceres?|Dawn|Rosetta|Hayabusa|Galileo
+15|Vilken amerikan genomförde den första amerikanska rymdpromenaden 1965?|Ed White|Neil Armstrong|Alan Shepard|Buzz Aldrin
+15|Vem genomförde den första rymdpromenaden 1965?|Aleksej Leonov|Jurij Gagarin|Ed White|Vladimir Komarov
+15|Vilken rymdfarkost tog första bilderna av månens baksida 1959?|Luna 3|Luna 2|Ranger 4|Sputnik 2
+15|Vilket år upptäckte Johannes Kepler en supernova i Ormbäraren?|1604|1572|1054|1987
+15|Vilket år observerade Tycho Brahe en supernova i Cassiopeja?|1572|1604|1054|1680
+15|Vem föreslog 1924 att partiklar har vågegenskaper?|Louis de Broglie|Max Born|Niels Bohr|Erwin Schrödinger
+15|Vem formulerade 1926 en vågekvation för kvantmekaniska system?|Erwin Schrödinger|Werner Heisenberg|Max Planck|Wolfgang Pauli
+15|Vem lanserade atommodellen med kvantiserade banor 1913?|Niels Bohr|Ernest Rutherford|J.J. Thomson|Max Planck
+15|Vilken svensk uppfann kullagret i dess moderna självjusterande form 1907?|Sven Wingquist|Gustaf Dalén|Alfred Nobel|Gideon Sundback
+15|Vilken kvinna var först i rymden 1963?|Valentina Tereshkova|Svetlana Savitskaja|Sally Ride|Helen Sharman

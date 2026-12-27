@@ -1,0 +1,104 @@
+7|Vilket svenskt band sjöng Lovefool?|The Cardigans|Ace of Base|Roxette|Gyllene Tider
+8|Vilken sångerska är frontfigur i The Cardigans?|Nina Persson|Marie Fredriksson|Robyn|Lykke Li
+8|Hur många toner har en pentatonisk skala?|Fem|Tre|Sju|Tolv
+9|Vilken är den lägsta strängen på en standardstämd gitarr?|E|A|D|G
+9|Vilken durtonart har ett b som förtecken?|F-dur|G-dur|D-dur|B-dur
+9|Vilken är den parallella molltonarten till C-dur?|a-moll|e-moll|d-moll|g-moll
+9|Vad kallas intervallet mellan tonerna C och G?|Kvint|Kvart|Ters|Sext
+9|Vad kallas den tredje tonen i en durskala?|Ters|Sekund|Kvart|Kvint
+9|Vilken svensk grupp toppade den amerikanska singellistan 1974 med Hooked on a Feeling?|Blue Swede|Hep Stars|ABBA|Ola & the Janglers
+9|Från vilken svensk stad kommer Gyllene Tider?|Halmstad|Malmö|Umeå|Falun
+9|Vem är sångare i det svenska bandet The Ark?|Ola Salo|Joakim Berg|Mando Diao|Peter Morén
+9|Vilket svenskt band sjöng Crying at the Discoteque?|Alcazar|Army of Lovers|Ace of Base|Rednex
+9|Vilket svenskt band sjöng Crucified?|Army of Lovers|Alcazar|Ace of Base|Dr. Alban
+9|Vem av dessa var medlem i Swedish House Mafia?|Axwell|Alesso|Eric Prydz|Avicii
+9|Vem skrev Fidelio, sin enda opera?|Beethoven|Mozart|Haydn|Schubert
+9|Vem skrev Matteuspassionen?|Johann Sebastian Bach|Händel|Monteverdi|Haydn
+9|Vem skrev Goldbergvariationerna?|Johann Sebastian Bach|Händel|Scarlatti|Couperin
+9|Vem skrev Djurens karneval?|Saint-Saëns|Ravel|Bizet|Poulenc
+9|Vem skrev operetten Läderlappen?|Johann Strauss d.y.|Lehár|Offenbach|Kálmán
+9|Vem skrev tonpoemet Så talade Zarathustra?|Richard Strauss|Wagner|Mahler|Liszt
+9|Vem skrev operan Nabucco?|Verdi|Puccini|Rossini|Donizetti
+9|Vem skrev balettmusiken till Romeo och Julia från 1930-talet?|Prokofjev|Tjajkovskij|Stravinskij|Chatjaturjan
+9|Vem skrev En amerikan i Paris?|Gershwin|Copland|Bernstein|Barber
+9|Vem skrev operan Porgy and Bess?|Gershwin|Bernstein|Copland|Sondheim
+9|Vem skrev sången Erlkönig?|Schubert|Schumann|Brahms|Mahler
+10|Vilken är den högsta strängen på en vanlig fiol?|E|A|D|G
+10|Vad kallas intervallet mellan tonerna C och F?|Kvart|Kvint|Ters|Sext
+10|Vem skrev Missa solemnis?|Beethoven|Mozart|Haydn|Schubert
+10|Vem skrev Ein deutsches Requiem?|Brahms|Verdi|Fauré|Mozart
+10|Vem skrev Forellkvintetten?|Schubert|Mozart|Haydn|Mendelssohn
+10|Vem skrev Danse macabre?|Saint-Saëns|Bizet|Berlioz|Gounod
+10|Vem skrev Orfeus i underjorden med den berömda cancan?|Offenbach|Strauss|Lehár|Bizet
+10|Vem skrev operetten Den glada änkan?|Lehár|Johann Strauss d.y.|Offenbach|Kálmán
+10|Vem skrev operan Eugen Onegin?|Tjajkovskij|Mussorgskij|Rimskij-Korsakov|Borodin
+10|Vem skrev Symfoni nr 5 i d-moll från 1937?|Sjostakovitj|Prokofjev|Stravinskij|Chatjaturjan
+10|Vem komponerade stycket 4'33 som består av tystnad?|John Cage|Philip Glass|Steve Reich|Karlheinz Stockhausen
+10|Vilket album av Sex Pistols från 1977 innehåller Anarchy in the U.K.?|Never Mind the Bollocks|London Calling|Ramones|Unknown Pleasures
+10|Vilket band släppte rockoperan Tommy?|The Who|The Kinks|Pink Floyd|Genesis
+10|Vilket band gjorde albumet The Joshua Tree?|U2|R.E.M.|Simple Minds|The Cure
+10|Vilket album av Oasis innehåller Wonderwall?|(What's the Story) Morning Glory?|Definitely Maybe|Be Here Now|Heathen Chemistry
+10|Vilket album av Eminem innehåller The Real Slim Shady?|The Marshall Mathers LP|The Slim Shady LP|The Eminem Show|Encore
+10|Vilket skivbolag grundades av Berry Gordy i Detroit?|Motown|Stax|Atlantic|Chess
+10|Vilket skivbolag grundades av Richard Branson?|Virgin Records|Island Records|EMI|Factory Records
+10|Vilket band har medlemmarna Thom Yorke, Jonny Greenwood och Colin Greenwood?|Radiohead|Coldplay|Muse|Blur
+11|Vilket land vann Eurovision 2002 med Marie Ns I Wanna?|Lettland|Estland|Litauen|Slovenien
+11|Vilket land vann Eurovision 2001 med Tanel Padar och Dave Bentons Everybody?|Estland|Lettland|Litauen|Finland
+11|Vilket land vann Eurovision 1990 med Toto Cutugnos Insieme: 1992?|Italien|Frankrike|Spanien|Jugoslavien
+11|Vilken belgisk artist blev som 13-åring Eurovisions yngsta vinnare 1986?|Sandra Kim|Lena Meyer-Landrut|Dana|Nicole
+11|Vilket land vann Eurovision 1979 med låten Hallelujah?|Israel|Grekland|Frankrike|Spanien
+11|Vilket land vann Eurovision 1975 med Teach-Ins Ding-a-dong?|Nederländerna|Belgien|Tyskland|Luxemburg
+11|Vilket land vann Eurovision 1972 med Vicky Leandros Après toi?|Luxemburg|Frankrike|Monaco|Belgien
+11|Vilket land vann Eurovision 1966 med Udo Jürgens Merci, Chérie?|Österrike|Tyskland|Schweiz|Luxemburg
+11|Vilket land vann Eurovision 1964 med Gigliola Cinquettis Non ho l'età?|Italien|Frankrike|Spanien|Schweiz
+11|Vilket land vann Eurovision 1963 med Dansevise?|Danmark|Norge|Sverige|Tyskland
+11|Vilket land vann Eurovision 1996 med Eimear Quinns The Voice?|Irland|Storbritannien|Malta|Norge
+11|Vilket land vann Eurovision 1995 med Secret Gardens Nocturne?|Norge|Irland|Sverige|Island
+11|Vilket land vann Eurovision tre år i rad 1992 till 1994?|Irland|Storbritannien|Frankrike|Luxemburg
+11|Vilket land vann Eurovision 1968 med Massiels La, la, la?|Spanien|Portugal|Italien|Frankrike
+11|Vilket land vann Eurovision 1989 med Rivas Rock Me?|Jugoslavien|Österrike|Italien|Grekland
+11|Vilket album av The Rolling Stones hade ett omslag med ett riktigt blixtlås, designat av Andy Warhol?|Sticky Fingers|Exile on Main St.|Let It Bleed|Beggars Banquet
+11|Vilket band har ett album med en banan på omslaget designat av Andy Warhol?|The Velvet Underground|The Rolling Stones|The Doors|Talking Heads
+11|Vilket album av The Clash släpptes 1979 och har titelspåret London Calling?|London Calling|Sandinista!|Give 'Em Enough Rope|The Clash
+11|Vilket album av The Beach Boys anses vara Brian Wilsons mästerverk från 1966?|Pet Sounds|Surf's Up|Smiley Smile|Summer Days
+11|Vilket band gjorde debutalbumet Definitely Maybe?|Oasis|Blur|Suede|Pulp
+11|Vilket band gjorde albumet Parklife?|Blur|Oasis|Pulp|Suede
+11|Vilket album av Nirvana släpptes 1993?|In Utero|Nevermind|Bleach|Incesticide
+11|Vilket band gjorde debutalbumet Ten?|Pearl Jam|Soundgarden|Alice in Chains|Stone Temple Pilots
+11|Vilket hiphop-album släppte N.W.A 1988?|Straight Outta Compton|The Chronic|Ready to Die|Illmatic
+11|Vilket år släpptes Pink Floyds The Dark Side of the Moon?|1973|1970|1977|1979
+11|Vilket år släpptes Miles Davis Kind of Blue?|1959|1955|1963|1967
+11|Vilket år släpptes albumet Hotel California med Eagles?|1976|1972|1980|1974
+11|Vilket år släpptes Bruce Springsteens album Born to Run?|1975|1971|1979|1984
+11|Vilket år släpptes Bob Dylans Like a Rolling Stone?|1965|1961|1969|1971
+11|Vilket år släpptes Elvis Presleys första singel That's All Right?|1954|1950|1958|1956
+11|Vilket år hölls konserten Live 8?|2005|2002|2008|2000
+11|Vilken sångare ledde Velvet Underground?|Lou Reed|David Bowie|Iggy Pop|Jim Morrison
+11|Vilket skivbolag i Memphis gav ut Otis Redding?|Stax|Motown|Sun|Chess
+11|Vilken tangomusiker skapade nuevo tango och spelade bandoneon?|Astor Piazzolla|Carlos Gardel|Juan D'Arienzo|Osvaldo Pugliese
+11|Vilken svensk stad kommer The Cardigans från?|Jönköping|Malmö|Göteborg|Umeå
+11|Vem skrev operan Peter Grimes?|Benjamin Britten|Ralph Vaughan Williams|Edward Elgar|Gustav Holst
+11|Vem skrev Fanfare for the Common Man?|Aaron Copland|Samuel Barber|George Gershwin|Leonard Bernstein
+11|Vem skrev Adagio for Strings?|Samuel Barber|Aaron Copland|Charles Ives|Leonard Bernstein
+11|Vem skrev sångcykeln Dichterliebe?|Schumann|Schubert|Brahms|Mendelssohn
+11|Vem skrev operan Orfeo från 1607?|Monteverdi|Purcell|Händel|Vivaldi
+11|Vem skrev operan Dido och Aeneas?|Purcell|Händel|Monteverdi|Britten
+11|Vem skrev Requiem op. 48 med Pie Jesu?|Fauré|Mozart|Verdi|Duruflé
+11|Vem skrev operan Lucia di Lammermoor?|Donizetti|Bellini|Rossini|Verdi
+11|Vem skrev operan Cavalleria rusticana?|Mascagni|Leoncavallo|Puccini|Verdi
+11|Vem skrev operan Pajazzo?|Leoncavallo|Mascagni|Puccini|Verdi
+11|Vem skrev operan Boris Godunov?|Mussorgskij|Borodin|Tjajkovskij|Rimskij-Korsakov
+11|Vem skrev Sabeldansen?|Chatjaturjan|Prokofjev|Sjostakovitj|Rachmaninov
+11|Vem grundade tolvtonsmusiken?|Arnold Schönberg|Alban Berg|Anton Webern|Igor Stravinskij
+11|Vilken amerikansk stad var hemmet för skivbolaget Chess Records?|Chicago|Detroit|Memphis|New York
+11|Vilket band leddes av Ian Anderson som spelade tvärflöjt?|Jethro Tull|Genesis|Yes|King Crimson
+11|Vilket band gjorde albumet Close to the Edge?|Yes|Genesis|Pink Floyd|Emerson Lake and Palmer
+11|Vilken svensk artist var frontfigur i Hoola Bandoola Band?|Mikael Wiehe|Ulf Lundell|Björn Afzelius|Lars Winnerbäck
+11|Vilket svenskt band sjöng Livet är en fest?|Nationalteatern|Kebnekajse|Hoola Bandoola Band|Eldkvarn
+11|Vilket svenskt band släppte albumet Bring 'Em In 2002?|Mando Diao|The Hives|Kent|Sahara Hotnights
+11|Vilket svenskt band släppte albumet Veni Vidi Vicious år 2000?|The Hives|Mando Diao|The Ark|Sahara Hotnights
+11|Vilken svensk popduo släppte albumet Look Sharp! 1988?|Roxette|Europe|Ace of Base|Secret Service
+11|Vilket instrument spelade Jean-Pierre Rampal?|Flöjt|Oboe|Klarinett|Fagott
+11|Vilket instrument spelar Evelyn Glennie?|Slagverk|Piano|Fiol|Cello
+11|Vilket instrument spelade Stéphane Grappelli i jazzen?|Fiol|Piano|Saxofon|Trumpet
+11|Vilken frekvens har stämtonen A i vanlig konsertstämning?|440 Hz|220 Hz|880 Hz|392 Hz

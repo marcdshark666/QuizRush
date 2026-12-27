@@ -1,0 +1,75 @@
+3|Vad heter Italiens valuta före euron?|Lira|Franc|Mark|Peseta
+3|Vad hette Tysklands valuta före euron?|D-mark|Lira|Gulden|Schilling
+3|Vad hette Frankrikes valuta före euron?|Franc|Lira|Peseta|Mark
+3|Vad hette Spaniens valuta före euron?|Peseta|Escudo|Lira|Franc
+3|Vilken stad är Spaniens näststörsta och känd för Sagrada Família?|Barcelona|Sevilla|Valencia|Bilbao
+3|Vilket land är världens största till ytan?|Ryssland|Kanada|Kina|USA
+3|Vad heter Kanadas huvudstad?|Ottawa|Toronto|Montreal|Vancouver
+3|Vad heter Australiens huvudstad?|Canberra|Sydney|Melbourne|Perth
+3|Vad heter Brasiliens huvudstad?|Brasília|Rio de Janeiro|São Paulo|Salvador
+3|Vad heter Schweiz huvudstad?|Bern|Zürich|Genève|Basel
+3|Vad heter Turkiets huvudstad?|Ankara|Istanbul|Izmir|Antalya
+3|Vad heter Polens huvudstad?|Warszawa|Krakow|Gdansk|Poznan
+3|Vad heter Indiens huvudstad?|New Delhi|Mumbai|Kolkata|Bangalore
+3|Vad heter Estlands huvudstad?|Tallinn|Riga|Vilnius|Tartu
+3|Vilken stad ligger vid floden Seine?|Paris|London|Berlin|Madrid
+3|Vilken stad ligger vid floden Themsen?|London|Dublin|Edinburgh|Cardiff
+3|Vilken stad ligger vid floden Tibern?|Rom|Florens|Milano|Turin
+3|Vad heter den kristna högtiden som infaller 40 dagar efter påsk?|Kristi himmelsfärdsdag|Pingst|Advent|Alla helgons dag
+3|Vilken högtid firas sju veckor efter påsk?|Pingst|Advent|Trettondagen|Midsommar
+3|Vad heter den fyra veckor långa tiden före jul?|Advent|Fastan|Lidande|Pingst
+3|Hur många ljus tänds i en adventsljusstake?|Fyra|Tre|Fem|Sju
+3|Vilken dag är den muslimska veckans stora bönedag?|Fredag|Söndag|Lördag|Måndag
+3|Vilken månad fastar muslimer under?|Ramadan|Muharram|Rajab|Safar
+3|Vilken indisk ljusfest firar hinduer i oktober eller november?|Diwali|Holi|Vesak|Eid
+3|Vad kallas den muslimska högtiden efter fastemånaden?|Eid al-Fitr|Hanukka|Diwali|Purim
+3|Vilket land har kungen Harald V?|Norge|Danmark|Sverige|Nederländerna
+3|Vilken kung i England fick sex hustrur enligt historien?|Henrik VIII|Henrik V|Edvard VII|Georg III
+3|Vilken brittisk drottning regerade i över 70 år fram till 2022?|Elizabeth II|Viktoria|Elizabeth I|Anne
+3|Vilken svensk kung föll vid Lützen 1632?|Gustav II Adolf|Karl XII|Gustav Vasa|Erik XIV
+3|Vilken svensk kung grundade Vasadynastin 1523?|Gustav Vasa|Gustav III|Karl X Gustav|Johan III
+3|Vilken svensk kung mördades på en maskeradbal 1792?|Gustav III|Gustav II Adolf|Karl XI|Oscar I
+3|Vilken svensk kung dog vid Fredriksten 1718?|Karl XII|Karl XI|Gustav IV Adolf|Fredrik I
+3|Vilken partifärg symboliserar ofta socialdemokraterna?|Röd|Blå|Grön|Gul
+3|Vilket svenskt parti förknippas med färgen grön och miljö?|Miljöpartiet|Moderaterna|Liberalerna|Kristdemokraterna
+3|Vad kallas en grupp människor som tillsammans bildar ett politiskt parti?|Parti|Klubb|Fabrik|Domstol
+3|Vem leder riksdagens arbete i kammaren?|Talmannen|Statsministern|Kungen|Landshövdingen
+3|Hur ofta hålls val till riksdagen i Sverige?|Vart fjärde år|Vartannat år|Varje år|Vart sjätte år
+3|Vilken organisation arbetar för världsfred med huvudkontor i New York?|FN|NATO|EU|OECD
+3|Vad står EU för?|Europeiska unionen|Europeiska universiteten|Ekonomiska unionen|Europeiska ungdomen
+3|Vilket år gick Sverige med i EU?|1995|1985|2000|1990
+3|Vad är euron?|Gemensam valuta i många EU-länder|Svensk valuta|Amerikansk bank|Europeisk flagga
+3|Vilken stad är EU:s politiska centrum med många institutioner?|Bryssel|Paris|Berlin|Rom
+3|Vilket land i Norden är inte medlem i EU?|Norge|Sverige|Finland|Danmark
+3|Hur många bokstäver har det svenska alfabetet?|29|26|28|30
+3|Vilka tre bokstäver är unika för svenska alfabetet jämfört med engelska?|Å, Ä och Ö|Æ, Ø och Å|Ü, Ö och Ä|Ñ, Ç och Ð
+3|Vilken sorts organisation delar ut Nobelpriset i litteratur?|Svenska Akademien|Riksdagen|Karolinska institutet|Nobelstiftelsen enbart
+3|Vilket Nobelpris delas ut i Oslo?|Fredspriset|Litteraturpriset|Fysikpriset|Kemipriset
+3|Vilket år delades Nobelpriset ut första gången?|1901|1895|1920|1945
+3|Vem grundade IKEA?|Ingvar Kamprad|Stefan Persson|Erling Persson|Hans Rausing
+3|Vilken svensk uppfann tre-punkts-bilbältet till Volvo?|Nils Bohlin|Gideon Sundback|Alfred Nobel|Lars Magnus Ericsson
+3|Vilket musikstreamingföretag grundades i Stockholm?|Spotify|Netflix|Apple Music|Tidal
+3|Vilken svensk popgrupp vann Eurovision 1974?|ABBA|Roxette|Ace of Base|Europe
+3|Vilken sjö ligger Mariefred vid?|Mälaren|Vättern|Vänern|Storsjön
+3|Vilken religion har Dalai Lama som andlig ledare?|Buddhism|Hinduism|Islam|Judendom
+3|Vad kallas en buddhistisk präst eller helig man?|Munk|Biskop|Imam|Rabbin
+3|Vilken helig bok tillhör judendomen?|Tanakh|Koranen|Bibeln enbart|Vedaböckerna
+3|Vilken religion firar Diwali?|Hinduism|Islam|Kristendom|Judendom
+3|Vilken filosof sägs ha lärt ut genom frågor och blev dömd till döden i Aten?|Sokrates|Platon|Aristoteles|Epikuros
+3|Vem var Sokrates elev som skrev Staten?|Platon|Aristoteles|Diogenes|Pythagoras
+3|Vilken tysk filosof skrev Så talade Zarathustra?|Friedrich Nietzsche|Immanuel Kant|Karl Marx|Hegel
+3|Vilken psykolog är känd som grundare av psykoanalysen?|Sigmund Freud|Carl Jung|Ivan Pavlov|B.F. Skinner
+3|Vem utvecklade evolutionsteorin?|Charles Darwin|Isaac Newton|Louis Pasteur|Gregor Mendel
+3|Vem skrev Kommunistiska manifestet tillsammans med Friedrich Engels?|Karl Marx|Lenin|Stalin|Adam Smith
+3|Vem skrev boken Välfärdens grunder om marknadens osynliga hand?|Adam Smith|Karl Marx|John Maynard Keynes|Milton Friedman
+3|Vilket är världens minsta land till ytan?|Vatikanstaten|Monaco|San Marino|Liechtenstein
+3|Vad heter den franska huvudstadens kända konstmuseum?|Louvren|Prado|Uffizierna|Rijksmuseum
+3|Vem är sagd ha målat Mona Lisa?|Leonardo da Vinci|Michelangelo|Rafael|Rembrandt
+3|Vad heter samerna Sveriges urfolk?|Samer|Finnar|Tornedalingar|Romer
+3|Vad heter Sveriges nordligaste landskap?|Lappland|Norrbotten|Jämtland|Härjedalen
+3|Vilken sorts val hålls i Sverige samtidigt som riksdagsvalet?|Kommun- och regionval|Presidentval|Folkomröstning|Påvevalet
+3|Vad kallas statens budget som beslutas av riksdagen varje år?|Statsbudgeten|Skattebetalarna|Valmanifestet|Grundlagen
+3|Vad kallas ett lån som man tar för att köpa en bostad?|Bolån|Studiebidrag|Pension|Hyra
+3|Vad kallas en banks ränta på lån?|Ränta|Skatt|Bonus|Moms
+3|Vad kallas skatten som läggs på varor och tjänster i Sverige?|Moms|Arvsskatt|Inkomstskatt|Fastighetsavgift
+3|Hur mycket är den vanligaste momssatsen i Sverige?|25 procent|10 procent|15 procent|30 procent

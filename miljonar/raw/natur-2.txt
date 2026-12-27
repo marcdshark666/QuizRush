@@ -1,0 +1,99 @@
+1|Vilken fågel säger "kukeliku"?|Tuppen|Ugglan|Duvan|Svanen
+1|Vilket djur lägger ägg som vi äter till frukost?|Hönan|Kon|Fåret|Hästen
+1|Vilken fågel säger "kvack"?|Anden|Ugglan|Örnen|Duvan
+1|Vilken färgglad fågel kan lära sig prata efter människor?|Papegojan|Kråkan|Måsen|Sparven
+1|Vilket litet djur har sex ben och bor i en stack?|Myran|Spindeln|Snigeln|Grodan
+1|Vilket insekt gör honung?|Bin|Flugor|Myror|Mygg
+1|Vilket djur har fjädrar och vingar?|Fågeln|Hunden|Fisken|Ormen
+1|Vilket djur har åtta ben och spinner nät?|Spindeln|Myran|Flugan|Fjärilen
+1|Vilket djur simmar och har fenor?|Fisken|Fågeln|Hunden|Haren
+1|Vilket djur hoppar och kväker i dammen?|Grodan|Ormen|Musen|Snigeln
+1|Vilket långsamt djur har ett skal på ryggen?|Sköldpaddan|Haren|Geparden|Hästen
+1|Vilken insekt har vackra vingar och har varit en larv?|Fjärilen|Myran|Spindeln|Snigeln
+1|Vilket långt djur utan ben väser "ssss"?|Ormen|Grodan|Musen|Fågeln
+1|Vilket djur har åtta armar och bor i havet?|Bläckfisken|Sälen|Valrossen|Pingvinen
+1|Vilken svartvit fågel kan inte flyga och bor på Sydpolen?|Pingvinen|Måsen|Duvan|Skatan
+2|Vilken är världens största fågel?|Strutsen|Pingvinen|Örnen|Svanen
+2|Vilken fågel är känd för sin enorma, färgglada stjärt?|Påfågeln|Duvan|Sparven|Kråkan
+2|Vilken fågel är en rovfågel?|Örnen|Duvan|Sparven|Hönan
+2|Vilket djur är en insekt?|Myran|Spindeln|Snigeln|Masken
+2|Vilken insekt är röd med svarta prickar?|Nyckelpigan|Humlan|Getingen|Myggan
+2|Vilken orange fisk bor bland sjöanemoner och blev känd i filmen om Nemo?|Clownfisken|Hajen|Torsken|Laxen
+2|Vilket havsdjur är en stor rovfisk med en trekantig ryggfena?|Hajen|Torsken|Sillen|Sjöhästen
+2|Vilket djur går sidledes?|Krabban|Hajen|Sälen|Valen
+2|Vilken insekt hoppar långt och kan "spela" med benen?|Gräshoppan|Myran|Fjärilen|Nyckelpigan
+2|Vilken fågel har simhud mellan tårna?|Anden|Kråkan|Ugglan|Örnen
+2|Vilket djur fångar flugor med sin klibbiga tunga?|Grodan|Hästen|Kon|Hunden
+2|Vilken fågel har ett knack-knack när den hackar i träd?|Hackspetten|Ugglan|Örnen|Svanen
+2|Vilket djur är känt för att kunna bli över 100 år och bära ett skal?|Sköldpaddan|Haren|Musen|Hamstern
+2|Vilket havsdjur har långa armar och sprutar bläck?|Bläckfisken|Sjöstjärnan|Manet|Musslan
+3|Vad kallas fåglars hem av grenar och strån?|Bo|Kupa|Gryt|Ide
+3|Vad kallas en grodas unge?|Grodyngel|Kid|Föl|Kalv
+3|Vilken fågel säger "ko-ko" om våren?|Göken|Sparven|Duvan|Ugglan
+3|Vilken fågel är symbol för fred?|Duvan|Örnen|Ugglan|Hackspetten
+3|Vilken stor vit fågel simmar elegant på sjöar och har lång hals?|Svanen|Gråsparven|Skatan|Kråkan
+3|Hur många ben har en insekt?|Sex|Fyra|Åtta|Tio
+3|Hur många ben har en spindel?|Åtta|Sex|Fyra|Tio
+3|Vilket havsdjur har formen av en stjärna?|Sjöstjärnan|Manet|Snäckan|Krabban
+3|Vilken fågel är symbol för visdom?|Ugglan|Duvan|Måsen|Hönan
+3|Vilken fågel bygger bo av lera under taksprång?|Svalan|Sparven|Kråkan|Hönan
+3|Vilket djur byter hud och är långt utan ben?|Ormen|Musen|Grodan|Fågeln
+3|Vilken fågel är symbol för USA?|Vithövdad havsörn|Gås|Kråka|Duva
+3|Vilket djur har ett stort skal som spiral och lämnar slem?|Snigeln|Musslan|Spindeln|Maskarna
+4|Vilken är den enda giftiga ormen i Sverige?|Huggormen|Snoken|Hasselsnoken|Kopparormen
+4|Vilken fisk simmar tillbaka upp i älvar för att leka?|Laxen|Torsken|Sillen|Makrillen
+4|Vilken fågel lägger sina ägg i andra fåglars bon?|Göken|Svalan|Sparven|Hackspetten
+4|Vilken sorts djur är en krokodil?|Reptil|Groddjur|Fisk|Däggdjur
+4|Vilken sorts djur är en groda?|Groddjur|Reptil|Fisk|Däggdjur
+4|Vilken sorts djur är en haj?|Fisk|Däggdjur|Reptil|Groddjur
+4|Vilken stor ödla finns på Komodo och kallas "dragen"?|Komodovaranen|Gekon|Kameleonten|Leguanen
+4|Vilken fågel har rosa fjädrar och står ofta på ett ben?|Flamingon|Svanen|Gåsen|Måsen
+4|Vilken fisk blir ofta fiskpinnar?|Torsk|Haj|Clownfisk|Piranha
+4|Vilken fågel kan svepa tyst i natten och fånga möss?|Ugglan|Duvan|Hönan|Ankan
+4|Vilken stor färgglad fågel har en enorm näbb och bor i Sydamerika?|Tukanen|Sparven|Måsen|Duvan
+5|Vilket djur har sex ben och tre kroppsdelar?|Insekten|Spindeln|Kräftan|Masken
+5|Vilken sorts djur är en spindel?|Spindeldjur|Insekt|Kräftdjur|Mollusk
+5|Hur många hjärtan har en bläckfisk?|Tre|Ett|Två|Fyra
+5|Vilket djur förvandlas från grodyngel till vuxen?|Grodan|Ormen|Fisken|Ödlan
+5|Vilken fisk lever både i havet och i älvarna och vandrar till Sargassohavet för att leka?|Ålen|Torsken|Sillen|Hajen
+5|Vad kallas en grupp fiskar som simmar tillsammans?|Stim|Flock|Hjord|Koppel
+5|Vilket havsdjur saknar hjärna och har långa trådar som svider?|Manet|Sjöstjärna|Bläckfisk|Krabba
+5|Vilken är den giftiga ormen som har sicksackmönster på ryggen i Sverige?|Huggorm|Snok|Kopparorm|Hasselsnok
+5|Vilken fisk har ränder och är vanlig i svenska sjöar?|Abborre|Torsk|Haj|Lax
+6|Vilken är den största nu levande ödlan?|Komodovaranen|Leguanen|Kameleonten|Geckon
+6|Vilken är världens största fisk?|Valhajen|Blåvalen|Svärdfisken|Tonfisken
+6|Vad kallas det när fåglar flyttar söderut på hösten?|Flyttning|Ruggning|Vintervila|Häckning
+6|Vilken är det största ägget av alla fåglar?|Strutsens|Pingvinens|Örnens|Svanens
+6|Vilken fisk har båda ögonen på samma sida av kroppen?|Flundran|Torsken|Laxen|Gäddan
+6|Vilket djur har ögon som kan titta åt olika håll och en lång klibbig tunga?|Kameleonten|Geckon|Ödlan|Ormen
+6|Vilken fågel pryder ofta Hornborgasjön i Västergötland på våren och dansar?|Tranan|Svalan|Sparven|Skatan
+6|Vilken fisk blir ofta stor och rovgirig och har långa tänder i sjöar?|Gädda|Sill|Abborre|Mört
+6|Vilken fågel brukar vi se på julkort sittande på grenar och är röd i bröstet?|Rödhaken|Sparven|Skatan|Svalan
+6|Vilken stor fågel är symbol för vår och kommer från Afrika och bygger bo på tak?|Storken|Sparven|Tranan|Duvan
+6|Vilket insektsliv har flera steg: ägg, larv, puppa och vuxen?|Fjäril|Gräshoppa|Kackerlacka|Trollslända
+6|Vilket havsdjur har åtta ben och kan ändra färg i sekunder?|Bläckfisken|Sjöstjärnan|Manet|Musslan
+6|Vilket djur är känt för att dansa och kommunicera med andra bin om var maten finns?|Honungsbiet|Humlan|Getingen|Myran
+7|Vad kallas insektsarbetaren hos bin?|Arbetsbi|Drönare|Drottning|Larv
+7|Vilken fågel är den snabbaste i störtdykning?|Pilgrimsfalken|Duvan|Havsörnen|Gåsen
+7|Vilken fågel kan flyga baklänges?|Kolibrin|Svalan|Örnen|Duvan
+7|Vilket djur har skelett av brosk och är en fisk?|Hajen|Torsken|Laxen|Gäddan
+7|Vilken insekt är oftast ansvarig för att sprida malaria?|Stickmyggan|Flugan|Humlan|Myran
+7|Vilket djur har tungan som sticker ut i luften för att känna doft och saknar ben?|Ormen|Grodan|Musen|Fågeln
+7|Vilken fisk kan simma uppför vattenfall och är mycket vanlig i svenska älvar?|Laxen|Gäddan|Abborren|Mörten
+7|Vilket djur tillhör kräftdjuren?|Hummern|Snigeln|Musslan|Bläckfisken
+7|Vilken fågel är världens minsta?|Humlekolibrin|Gråsparven|Gärdsmygen|Domherren
+7|Vilket djur bor i en stor kupol av jord och lever i Afrika och Australien och är en insekt?|Termiten|Biet|Humlan|Gräshoppan
+7|Vilken fågel kan inte flyga och är symbol för Nya Zeeland?|Kiwin|Tukanen|Pelikanen|Örnen
+8|Vilken fågel har den längsta flyttningen i världen mellan polerna?|Silvertärnan|Svalan|Storken|Gåsen
+8|Vilken fågel har den största vingbredden bland levande fåglar?|Vandringsalbatrossen|Strutsen|Kondoren|Örnen
+8|Vilken färg har blodet hos bläckfisken?|Blå|Röd|Grön|Gul
+8|Vilket pigment ger flamingos deras rosa färg?|Karotenoider från födan|Klorofyll|Hemoglobin|Melanin
+8|Vilken sköldpadda är världens största?|Havslädersköldpaddan|Galápagossköldpaddan|Gröna havssköldpaddan|Dossköldpaddan
+8|Vad är en manet?|Ett nässeldjur|En fisk|En mollusk|Ett kräftdjur
+8|Vilken stor krokodilart lever i saltvatten och är världens största reptil?|Saltvattenkrokodilen|Nilkrokodilen|Alligatorn|Gavialen
+8|Vilket djur skiljer sig från krokodilen genom sin breda U-formade nos?|Alligatorn|Nilkrokodilen|Gavialen|Saltvattenkrokodilen
+8|Vilket mexikanskt groddjur kan växa ut nya kroppsdelar och kallas ofta "gående fisk"?|Axolotl|Grodan|Salamandern|Paddan
+8|Vilken orm lever främst av andra ormar?|Kungskobran|Huggormen|Snoken|Boaormen
+8|Vilken insekt dör efter att ha stuckit när den lämnar kvar sitt gadd?|Honungsbiet|Getingen|Humlan|Bålgetingen
+8|Vilken hanbi saknar gadd?|Drönaren|Arbetsbiet|Drottningen|Alla har
+8|Vilken fisk lockar bytesdjur med ett ljus i djuphavet?|Havsdjävul|Tonfisk|Sill|Torsk

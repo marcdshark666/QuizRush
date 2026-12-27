@@ -1,0 +1,257 @@
+1|Vem bor på taket i en av Astrid Lindgrens böcker?|Karlsson|Emil|Pelle|Alfred
+1|Hur många bockar finns det i sagan om Bockarna Bruse?|Tre|Två|Fyra|Fem
+1|Vilket djur äter upp mormor i sagan om Rödluvan?|Vargen|Björnen|Räven|Draken
+1|Vem försöker förgifta Snövit med ett äpple?|Den onda drottningen|Rödluvan|Gudmodern|Askungen
+1|Vilken färg har tomtens luva?|Röd|Blå|Grön|Svart
+1|Vilket språk talas i Spanien?|Spanska|Portugisiska|Italienska|Franska
+1|Vilket språk talas i England?|Engelska|Franska|Walesiska|Latin
+1|Vad kallas en person som skriver böcker?|Författare|Bibliotekarie|Förläggare|Läsare
+1|Vad kallas en person som skriver dikter?|Poet|Målare|Skulptör|Tecknare
+1|Vad kallas stället där man kan låna böcker gratis?|Bibliotek|Museum|Teater|Bank
+1|Vad heter boken man slår upp ord i för att få deras betydelse?|Ordbok|Atlas|Kokbok|Almanacka
+1|Vad kallas berättelser om troll, prinsessor och drakar?|Sagor|Nyheter|Dagböcker|Läxor
+1|Vad kallas en person som målar tavlor?|Konstnär|Bagare|Läkare|Pilot
+1|Vad kallas bilderna i en bok?|Illustrationer|Rubriker|Kapitel|Fotnoter
+1|Vilket språk talas i Danmark?|Danska|Finska|Isländska|Holländska
+1|Vem föddes enligt Bibeln i ett stall i Betlehem?|Jesus|Mose|Johannes|David
+1|Vilket språk talas i Japan?|Japanska|Kinesiska|Koreanska|Thailändska
+2|Vad låg under madrasserna i sagan om prinsessan på ärten?|En ärta|En sten|En nål|En pärla
+2|I vilken saga klättrar en pojke upp för en jättestor böna?|Jack och bönstjälken|Hans och Greta|Pinocchio|Aladdin
+2|Hur många bokstäver har det engelska alfabetet?|26|24|29|30
+2|Vem hjälper Askungen att komma till balen?|Hennes gudmor, en fe|En häxa|Prinsen|En tomte
+2|Vilket djur liknar Mumintrollen mest?|Flodhäst|Elefant|Säl|Björn
+2|Vilket djur bär stövlar i sagan om Mästerkatten?|Katten|Hunden|Räven|Haren
+2|Vad kallas en målning föreställande en person?|Porträtt|Landskap|Stilleben|Karta
+2|Vad kallas en målning föreställande en naturvy?|Landskap|Porträtt|Stilleben|Figur
+2|Vad kallar man brädet som en målare blandar sina färger på?|Palett|Staffli|Duk|Pensel
+2|Vad kallas en bok med kartor över världen?|Atlas|Almanacka|Ordbok|Kokbok
+2|Vad kallas en av delarna som en bok är indelad i?|Kapitel|Strof|Akt|Scen
+2|Vad kallas en person som översätter böcker till ett annat språk?|Översättare|Illustratör|Förläggare|Redaktör
+2|Vad kallas en person som tecknar bilder till en bilderbok?|Illustratör|Översättare|Författare|Bibliotekarie
+2|Vilket språk talas i Grekland?|Grekiska|Latin|Turkiska|Bulgariska
+2|Vad heter den första kvinnan enligt Bibeln?|Eva|Sara|Maria|Rebecka
+2|På vilket språk skrev H.C. Andersen sina sagor?|Danska|Svenska|Tyska|Engelska
+2|Vem skrev sagan om Tummelisa?|H.C. Andersen|Astrid Lindgren|Elsa Beskow|Selma Lagerlöf
+3|Vad heter Emils lillasyster i Emil i Lönneberga?|Ida|Lotta|Karin|Lisa
+3|Vad heter gatan där Lotta bor i Astrid Lindgrens bok?|Bråkmakargatan|Storgatan|Vasagatan|Drottninggatan
+3|Vad heter Ronjas pappa i Ronja Rövardotter?|Mattis|Birk|Lovis|Borka
+3|Vad heter rövarborgen där Ronja bor?|Mattisborgen|Borkaborgen|Kungsborgen|Skogsborgen
+3|Vad säger Karlsson på taket att han är bäst i världen på?|Allt|Att flyga|Att äta|Att baka
+3|Vilket djur är Charlotte i boken Charlottes spindelnät?|Spindel|Fluga|Myra|Bi
+3|Vilken ung detektiv leder Vita rosen i Astrid Lindgrens böcker?|Kalle Blomkvist|Emil|Rasmus|Pelle Svanslös
+3|Vad kallas den del av en sång eller dikt som upprepas?|Refräng|Strof|Rim|Rytm
+3|Vilket odjur med tjurhuvud bor i en labyrint på Kreta?|Minotauren|Kerberos|Kimairan|Hydran
+3|Vem har ormar i håret i grekisk mytologi?|Medusa|Hera|Athena|Artemis
+3|Vilken grekisk hjälte utförde tolv svåra arbeten?|Herakles|Perseus|Theseus|Akilles
+3|Vad heter lustgården där Adam och Eva bodde enligt Bibeln?|Eden|Betlehem|Nasaret|Sion
+3|Vilket djur fick enligt Bibeln Eva att äta av den förbjudna frukten?|Ormen|Fisken|Lejonet|Duvan
+3|Vad heter dalen där Mumintrollen bor?|Mumindalen|Törnrosdalen|Körsbärsdalen|Björndalen
+3|Vilket berg bodde de grekiska gudarna på?|Olympen|Etna|Sinai|Parnassos
+3|Vem såldes enligt Bibeln av sina bröder som slav till Egypten?|Josef|Benjamin|Juda|Ruben
+3|Hur många evangelier finns det i Nya testamentet?|Fyra|Tre|Sju|Tolv
+4|Vad heter Madickens lillasyster?|Lisabet|Lotta|Ida|Mia
+4|I vilken småländsk stad föddes Astrid Lindgren?|Vimmerby|Växjö|Jönköping|Kalmar
+4|Vad heter ön i tv-serien och boken Vi på Saltkråkan?|Saltkråkan|Bullerön|Tjörn|Ven
+4|Vad heter pojken Karlsson på taket besöker, i dagligt tal Lillebror?|Svante|Kalle|Bosse|Eriksson
+4|Vad har Karlsson på ryggen som gör att han kan flyga?|En propeller|Vingar|En ballong|En raket
+4|Hur många uppgifter utförde Herakles enligt myten?|Tolv|Sju|Tio|Nio
+4|Vem är gudarnas budbärare med bevingade skor?|Hermes|Ares|Apollon|Hefaistos
+4|Vem skrev om Nils Karlsson Pyssling?|Astrid Lindgren|Elsa Beskow|Tove Jansson|Gösta Knutsson
+4|Vilket djur släppte enligt Bibeln Noa ut för att se om vattnet sjunkit?|En duva|En kråka|En örn|En svala
+4|Vad kallas ett stycke av en dikt med flera rader?|Strof|Kapitel|Akt|Scen
+4|Vad kallas STORA bokstäver?|Versaler|Gemener|Kursiv|Fetstil
+4|Vilken ordklass är ordet röd i meningen en röd bil?|Adjektiv|Verb|Substantiv|Adverb
+4|Vad kallas en kort rimmad text som är lätt att komma ihåg?|Ramsa|Roman|Fabel|Essä
+4|Vilket yrke hade Josef, Jesu jordiske far, enligt traditionen?|Snickare|Fiskare|Herde|Skräddare
+4|Vilka fyra personer kallas evangelisterna?|Matteus, Markus, Lukas och Johannes|Petrus, Paulus, Jakob och Judas|Mose, Aron, Josua och Kaleb|Noa, Abraham, Isak och Jakob
+4|Fortsätt ordspråket: Som man bäddar får man ...|ligga|sova|vakna|drömma
+4|Fortsätt ordspråket: Lika barn leka ...|bäst|ofta|länge|gärna
+4|Vad heter Odens hall för stupade krigare?|Valhall|Asgård|Bifrost|Midgård
+5|Vad kallas Karl i familjen i Bröderna Lejonhjärta?|Skorpan|Lejonhjärta|Kaninen|Pyret
+5|Vem grundade enligt legenden staden Rom?|Romulus|Aeneas|Julius Caesar|Augustus
+5|Vilken norsk sagohjälte är den yngste sonen som ofta vinner prinsessan?|Askeladden|Peter Pan|Pelle|Ole Lukøje
+5|Vilka gåvor förde de tre vise männen med sig till Jesus?|Guld, rökelse och myrra|Guld, silver och brons|Mjöl, vin och olja|Frukt, bröd och fisk
+5|Vad heter Bibelns sångbok med fromma dikter och böner?|Psaltaren|Ordspråksboken|Predikaren|Klagovisorna
+5|Vad kallas små bokstäver?|Gemener|Versaler|Kursiv|Fetstil
+5|Vad heter Mumintrollets flickvän?|Snorkfröken|Mymlan|Lilla My|Too-Ticky
+5|Vad heter Emils pappa i Emil i Lönneberga?|Anton|Alfred|Gustav|Karl
+5|Vad heter pigan hos Emils familj på Katthult?|Lina|Ida|Alma|Greta
+5|Vad heter drängen på Katthult i Emil i Lönneberga?|Alfred|Anton|Lukas|Karl
+5|Vad heter luffaren som Rasmus följer i Rasmus på luffen?|Oskar|Alfred|Karlsson|Anton
+5|Vilken flicka berättar i Alla vi barn i Bullerbyn?|Lisa|Britta|Anna|Kerstin
+5|Vad heter Kalle Blomkvists flickvän i Astrid Lindgrens böcker?|Eva-Lotta|Britta|Lotta|Madicken
+5|Vilka två grupper strider mot varandra i böckerna om Kalle Blomkvist?|Vita rosen och Röda rosen|Röda och Gröna draken|Blå och Gula laget|Svarta och Vita riddarna
+5|Vilken julsaga av Charles Dickens handlar om den snåle Scrooge?|En julsaga|Oliver Twist|Great Expectations|David Copperfield
+5|Vem tolkade enligt Bibeln faraos drömmar?|Josef|Mose|Daniel|Aron
+5|Vilket djur är Akka från Kebnekajse i Nils Holgersson?|Gås|Älg|Örn|Räv
+6|Vad heter Snorkfröknens bror i Muminböckerna?|Snork|Sniff|Hemulen|Snufkin
+6|Vad heter staden där Kalle Blomkvist bor?|Lillköping|Stenköping|Småstad|Vimmerby
+6|Vad heter Ronjas mamma?|Lovis|Borka|Undis|Skalle-Per
+6|Vem skrev enligt traditionen många av psalmerna i Psaltaren?|David|Mose|Salomo|Jesaja
+6|Vad kallas ord som härmar ljud, som pang och kvack?|Onomatopoetiska ord|Pronomen|Prepositioner|Konjunktioner
+6|Fortsätt ordspråket: Man ska inte ropa hej förrän man är över ...|bäcken|berget|gränsen|bron
+6|Vilken titan bär himlavalvet på sina axlar?|Atlas|Prometheus|Kronos|Hyperion
+6|Vilken tvillingbror hade Artemis?|Apollon|Ares|Hermes|Dionysos
+6|Vem var kung över Judeen vid Jesu födelse enligt Bibeln?|Herodes|Saul|David|Salomo
+6|Vilken man förlorade enligt Bibeln allt men höll fast vid sin tro?|Job|Jona|Jesaja|Jeremia
+6|Vem var enligt Bibeln Israels förste kung?|Saul|David|Salomo|Josua
+6|Vad hette Paulus innan han omvände sig?|Saulus|Silas|Simon|Stefanus
+6|Vilken ordklass är ord som på, under och över?|Prepositioner|Konjunktioner|Adverb|Pronomen
+6|Vad kallas ett påhittat namn som en författare skriver under?|Pseudonym|Anagram|Akronym|Synonym
+6|Vilken berättelsesamling innehåller Aladdin och Sinbad sjöfararen?|Tusen och en natt|Dekameron|Canterbury-berättelser|Sagan om Ringen
+6|Vad heter den tama gåsen som Nils Holgersson flyger med?|Mårten Gåskarl|Akka|Smirre|Bataki
+6|Vilken egyptisk gud är solguden?|Ra|Osiris|Anubis|Seth
+7|Hur många muser finns det i grekisk mytologi?|Nio|Sju|Tolv|Tre
+7|Vem drömde enligt Bibeln om en stege som nådde till himlen?|Jakob|Josef|Mose|Elia
+7|Vem ledde israeliterna när Jerikos murar föll?|Josua|Mose|Gideon|Saul
+7|Vilken judisk drottning räddade enligt Bibeln sitt folk i Persien?|Ester|Rut|Sara|Debora
+7|Vem skrev flest av breven i Nya testamentet?|Paulus|Petrus|Johannes|Jakob
+7|Vilken berättare förhindrar sin död genom att berätta sagor i Tusen och en natt?|Shahrazad|Aladdin|Ali Baba|Sinbad
+7|Vilken egyptisk gud med schakalhuvud förknippas med mumifiering?|Anubis|Horus|Ra|Thot
+7|Vad kallas första sidan i en bok med titel och författare?|Titelblad|Baksida|Innehållsförteckning|Register
+7|Vad kallas ord som oj, aj och hurra?|Interjektioner|Konjunktioner|Prepositioner|Pronomen
+7|Fortsätt ordspråket: Man ska inte döma hunden efter ...|hårena|svansen|skallet|ögonen
+7|Fortsätt ordspråket: Den ena handen tvår ...|den andra|ansiktet|bordet|fingret
+7|Fortsätt ordspråket: Den som sover syndar ...|inte|aldrig mer|ofta|mer
+7|Vem skrev och sjöng Balladen om briggen Blue Bird av Hull?|Evert Taube|Cornelis Vreeswijk|Carl Michael Bellman|Nils Ferlin
+7|Vilken biskop och skald skrev Frithiofs saga?|Esaias Tegnér|Johan Ludvig Runeberg|Carl Snoilsky|Gustaf Fröding
+7|Vem var enligt Bibeln Abrahams son som nästan offrades?|Isak|Ismael|Jakob|Esau
+7|Hur många söner hade Jakob enligt Bibeln?|Tolv|Sju|Tio|Tre
+7|Vad heter räven som jagar Nils Holgersson och gässen?|Smirre|Mickel|Reinard|Bataki
+8|Vem sålde sin förstfödslorätt för en skål linssoppa?|Esau|Jakob|Isak|Ismael
+8|Vad hände enligt Bibeln med Lots hustru när hon såg sig om?|Hon blev en saltstod|Hon dog av sjukdom|Hon blev blind|Hon blev kvar i Sodom
+8|Vilka var Isaks tvillingsöner?|Esau och Jakob|Kain och Abel|Perez och Serach|Efraim och Manasse
+8|Var förvandlade Jesus enligt Johannesevangeliet vatten till vin?|Kana|Betlehem|Nasaret|Jeriko
+8|Vem löste enligt myten sfinxens gåta?|Oidipus|Theseus|Herakles|Perseus
+8|Vem är tyrann i Törnrosdalen i Bröderna Lejonhjärta?|Tengil|Orvar|Mattis|Kato
+8|Vad heter draken som terroriserar Törnrosdalen i Bröderna Lejonhjärta?|Katla|Fafner|Smaug|Grendel
+8|Vilket år föddes Astrid Lindgren?|1907|1897|1917|1927
+8|Vilken självbiografisk roman skrev Strindberg om sin barndom?|Tjänstekvinnans son|Röda rummet|Hemsöborna|Svarta fanor
+8|Vem skrev Hugo och Josefin?|Maria Gripe|Astrid Lindgren|Inger Brattström|Lennart Hellsing
+8|Vem illustrerade böckerna om Mamma Mu?|Sven Nordqvist|Jan Lööf|Eva Eriksson|Ilon Wikland
+8|Vem skrev böckerna om lilla Totte?|Gunilla Wolde|Barbro Lindgren|Inger Sandberg|Maria Gripe
+8|Vad kallas en dikt som hyllar något eller någon?|Ode|Elegi|Epigram|Sonett
+8|Vad kallas det när djur eller saker får mänskliga egenskaper i en text?|Personifikation|Hyperbol|Metafor|Ironi
+8|Vad heter Lillebrors syskon i Karlsson på taket?|Bosse och Betty|Kalle och Lotta|Jonas och Mia|Anders och Eva
+8|Vad heter den stränga hushållerskan i Karlsson på taket?|Fröken Bock|Fröken Julie|Fru Svensson|Fröken Hård
+8|Vem skrev Pygmalion?|George Bernard Shaw|Oscar Wilde|Samuel Beckett|Henrik Ibsen
+8|Vem kallas historieskrivningens fader?|Herodotos|Thukydides|Xenofon|Plutarkos
+9|Vilken roman av Selma Lagerlöf handlar om bönder från Dalarna som reser till Palestina?|Jerusalem|Gösta Berlings saga|Körkarlen|Kejsarn av Portugallien
+9|Vad kallas upprepning av samma begynnelseljud i närliggande ord?|Allitteration|Assonans|Hyperbol|Ironi
+9|Vad kallas en sorgsen dikt över någon som dött?|Elegi|Ode|Sonett|Epigram
+9|Vilken illustratör gjorde bilderna till Mio, min Mio och Bröderna Lejonhjärta?|Ilon Wikland|Ingrid Vang Nyman|Eva Eriksson|Marit Törnqvist
+9|Vem skrev böckerna om den lilla spöket Laban?|Inger och Lasse Sandberg|Gunilla Bergström|Barbro Lindgren|Elsa Beskow
+9|Vem skrev dikten Du har tappat ditt ord?|Nils Ferlin|Evert Taube|Lars Forssell|Bo Setterlind
+9|Vem salvade enligt Bibeln David till kung?|Samuel|Natan|Elia|Saul
+9|Vad hette Moses syster enligt Bibeln?|Mirjam|Debora|Rut|Hanna
+9|Vilket av evangelierna är det kortaste?|Markusevangeliet|Matteusevangeliet|Lukasevangeliet|Johannesevangeliet
+9|Vilken stad skickades Jona att varna för Guds dom?|Nineve|Babylon|Sodom|Jerusalem
+9|Vad heter Mios vita häst i Mio, min Mio?|Miramis|Kato|Gullfaxe|Sleipner
+9|Vem skrev texten till Nu tändas tusen juleljus?|Emmy Köhler|Lina Sandell|Karin Boye|Zacharias Topelius
+9|Vem skrev texten till Tryggare kan ingen vara?|Lina Sandell|Emmy Köhler|Karin Boye|Selma Lagerlöf
+9|Hur många böcker ingår i Vilhelm Mobergs utvandrarserie?|Fyra|Tre|Fem|Sex
+9|Vilket år utkom den första boken om Pippi Långstrump?|1945|1935|1955|1965
+9|Vilket yrke hade Gösta Berling innan han avskedades?|Präst|Soldat|Läkare|Lärare
+9|Vem skrev Gökboet?|Ken Kesey|Joseph Heller|Kurt Vonnegut|Jack Kerouac
+10|Vilken småländsk by kommer Karl Oskar och Kristina från i Utvandrarna?|Duvemåla|Katthult|Bullerbyn|Lönneberga
+10|Vem skrev barnboken Krakel Spektakel?|Lennart Hellsing|Hans Alfredson|Gösta Knutsson|Barbro Lindgren
+10|Vad kallas det när man använder en del för att beteckna helheten, som kronan för kungen?|Metonymi|Metafor|Hyperbol|Ironi
+10|Vem skrev psalmen Blott en dag, ett ögonblick i sänder?|Lina Sandell|Emmy Köhler|Karin Boye|Nils Ferlin
+10|Vem skrev pjäsen Moder Courage och hennes barn?|Bertolt Brecht|Friedrich Dürrenmatt|Max Frisch|Arthur Miller
+10|Vem skrev romanen Moment 22?|Joseph Heller|Kurt Vonnegut|Ken Kesey|J.D. Salinger
+10|Vem skrev Slakthus fem?|Kurt Vonnegut|Joseph Heller|Thomas Pynchon|Norman Mailer
+10|Vem skrev På drift (On the Road)?|Jack Kerouac|Allen Ginsberg|William S. Burroughs|Henry Miller
+10|Vem skrev Kärlek i kolerans tid?|Gabriel García Márquez|Isabel Allende|Mario Vargas Llosa|Julio Cortázar
+10|Vem skrev Andarnas hus?|Isabel Allende|Gabriel García Márquez|Laura Esquivel|Clarice Lispector
+10|Vem skrev Bombi Bitt och jag?|Fritiof Nilsson Piraten|Gustaf Hellström|Frank Heller|Hasse Z
+10|Vad kallas Gösta Berlings vänner på Ekeby?|Kavaljererna|Riddarna|Musketörerna|Bröderna
+10|Vem var den första kvinnan i Svenska Akademien?|Selma Lagerlöf|Karin Boye|Astrid Lindgren|Elin Wägner
+10|Vem skrev Ivanhoe?|Walter Scott|Charles Dickens|Daniel Defoe|Robert Louis Stevenson
+10|Vem skrev Mörkrets hjärta?|Joseph Conrad|Rudyard Kipling|Graham Greene|E.M. Forster
+10|Vem skrev Lady Chatterleys älskare?|D.H. Lawrence|James Joyce|Henry Miller|Aldous Huxley
+10|Vad kallas den första fullständiga svenska bibelöversättningen från 1541?|Gustav Vasas bibel|Karl XII:s bibel|Folkbibeln|Bibel 2000
+11|Vad heter Karl Oskars bror som utvandrar i Utvandrarna?|Robert|Jonas Petter|Arvid|Anders
+11|Vem skrev romanen Ett öga rött?|Jonas Hassen Khemiri|Jan Guillou|Johannes Anyuru|Ian Wachtmeister
+11|Vem skrev romanen Svinalängorna?|Susanna Alakoski|Åsa Larsson|Kristina Sandberg|Sara Stridsberg
+11|Vem skrev pjäsen Huset Bernarda Albas?|Federico García Lorca|Miguel de Unamuno|Luis Buñuel|Antonio Machado
+11|Vilken skald från Lesbos skrev kärleksdikter på 600-talet f.Kr.?|Sapfo|Pindaros|Homeros|Anakreon
+11|Vem anses vara haikudiktens främsta mästare, och skrev Den smala vägen mot det inre?|Matsuo Bashō|Yosa Buson|Kobayashi Issa|Masaoka Shiki
+11|Vem skrev Mästaren och Margarita?|Michail Bulgakov|Boris Pasternak|Maxim Gorkij|Isaak Babel
+11|Vem skrev romanen Pan?|Knut Hamsun|Sigrid Undset|Henrik Ibsen|Jonas Lie
+11|Vem anses enligt traditionen ha skrivit Apostlagärningarna?|Lukas|Markus|Paulus|Petrus
+11|Vem var Davids son som gjorde uppror mot sin far?|Absalom|Salomo|Adonia|Amnon
+11|Vad heter morgonrodnadens gudinna hos romarna?|Aurora|Luna|Flora|Fauna
+11|Vilken ekorre springer upp och ned i Yggdrasil och för skvaller?|Ratatosk|Nidhögg|Sleipner|Fenrir
+11|Vem hämnades enligt myten sin far Agamemnon?|Orestes|Telemachos|Hektor|Aias
+11|Vem skrev dikten Ode till en näktergal?|John Keats|Lord Byron|Percy Shelley|William Wordsworth
+11|Vilken författare skrev Grannarna från 1837?|Fredrika Bremer|Emilie Flygare-Carlén|Sophie Elkan|Anna Maria Lenngren
+11|Vem skrev Kreutzersonaten?|Lev Tolstoj|Fjodor Dostojevskij|Anton Tjechov|Ivan Turgenjev
+11|Vem skrev Dårskapens lov?|Erasmus av Rotterdam|Thomas More|Martin Luther|Jean Calvin
+12|Vad heter huvudpersonen i Selma Lagerlöfs Körkarlen?|David Holm|Gösta Berling|Jan Andersson|Arne Arnesson
+12|Vad heter hjältinnan i Herr Arnes penningar?|Elsalill|Ingrid|Kristina|Margareta
+12|Vem skrev pjäsen Noshörningarna (Rhinocéros)?|Eugène Ionesco|Samuel Beckett|Jean Genet|Harold Pinter
+12|Vilken valkyria älskar Sigurd Fafnesbane i Völsungasagan?|Brynhild|Gudrun|Kriemhild|Isolde
+12|Vem var amasonernas drottning enligt grekisk myt?|Hippolyta|Penthesilea|Atalanta|Antigone
+12|Vem var Ruts svärmor i Gamla testamentet?|Noomi|Sara|Hanna|Rebecka
+12|Vem dödade enligt Bibeln Absalom?|Joab|Abner|Natan|Benaja
+12|Vilket år utkom Strindbergs Röda rummet?|1879|1859|1889|1899
+12|Vilken drake gnager på Yggdrasils rot?|Nidhögg|Fafner|Jörmungandr|Ratatosk
+12|Vilket instrument spelar Väinämöinen i Kalevala?|Kantele|Fiol|Nyckelharpa|Lur
+12|Vad heter Gilgameshs vän som skapats av gudarna?|Enkidu|Utnapishtim|Humbaba|Siduri
+12|Vilken eddadikt är en völvas spådom om världens skapelse och undergång?|Völuspá|Håvamål|Lokasenna|Trymskvida
+12|Vilken bok av Pär Lagerkvist utkom 1925?|Gäst hos verkligheten|Ångest|Järn och människor|Hjärtats sånger
+12|Vem skrev romanen Oblomov?|Ivan Gontjarov|Lev Tolstoj|Ivan Turgenjev|Nikolaj Gogol
+12|Vem skrev Ett uppehåll i helvetet?|Arthur Rimbaud|Charles Baudelaire|Paul Verlaine|Stéphane Mallarmé
+12|Vem skrev diktsamlingen Songs of Innocence?|William Blake|William Wordsworth|John Keats|Lord Byron
+12|Vem skrev romanen Livläkarens besök?|Per Olov Enquist|Torgny Lindgren|Sven Delblanc|Göran Tunström
+13|Vem skrev romanen Mannen utan egenskaper?|Robert Musil|Hermann Broch|Joseph Roth|Stefan Zweig
+13|Vem skrev Berlin Alexanderplatz?|Alfred Döblin|Erich Kästner|Hans Fallada|Erich Maria Remarque
+13|Vem skrev Kaptensdottern?|Aleksandr Pusjkin|Michail Lermontov|Nikolaj Gogol|Lev Tolstoj
+13|Vem skrev diktsamlingen Alcools från 1913?|Guillaume Apollinaire|Charles Baudelaire|Paul Éluard|Jean Cocteau
+13|Vem skrev dramat Prometheus Unbound?|Percy Bysshe Shelley|Lord Byron|John Keats|William Blake
+13|Vem skrev eposet The Faerie Queene?|Edmund Spenser|John Milton|Geoffrey Chaucer|Philip Sidney
+13|Vem skrev romanen Pamela?|Samuel Richardson|Henry Fielding|Daniel Defoe|Laurence Sterne
+13|Vem skrev Tristram Shandy?|Laurence Sterne|Henry Fielding|Samuel Richardson|Tobias Smollett
+13|Vem skrev romanen Adam Bede?|George Eliot|Charlotte Brontë|Elizabeth Gaskell|Jane Austen
+13|Vem skrev romanen Moll Flanders?|Daniel Defoe|Jonathan Swift|Henry Fielding|Samuel Richardson
+13|Vem skrev Ormens väg på hälleberget?|Torgny Lindgren|Sven Delblanc|Göran Tunström|Per Olov Enquist
+13|Vem skrev romanen Åminne?|Sven Delblanc|Torgny Lindgren|Göran Tunström|Lars Gyllensten
+13|Vem skrev romanen Juloratoriet?|Göran Tunström|Torgny Lindgren|Sven Delblanc|Kerstin Ekman
+13|Vem skrev Then Swänska Argus?|Olof von Dalin|Carl Michael Bellman|Johan Henric Kellgren|Gustaf Fredrik Gyllenborg
+13|Vilket verk av Olaus Magnus från 1555 skildrar nordens natur och folk?|Historia om de nordiska folken|Atlantica|Svea rikes krönika|Hercules
+13|Vem skrev kvartinerna Rubaiyat?|Omar Khayyam|Hafez|Rumi|Ferdousi
+13|Vem skrev Anabasis om grekernas tåg genom Persien?|Xenofon|Herodotos|Thukydides|Plutarkos
+14|Vem skrev eposet Argonautika om Jasons färd?|Apollonios från Rhodos|Homeros|Hesiodos|Kallimachos
+14|Vem skrev romanen Den gyllene åsnan?|Apuleius|Petronius|Ovidius|Vergilius
+14|Vem uppfostrade Sigurd Fafnesbane och smidde svärdet Gram åt honom?|Regin|Andvare|Brokk|Mime
+14|Vilken eddadikt skildrar hur Loke smädar gudarna på ett gästabud?|Lokasenna|Håvamål|Trymskvida|Völuspá
+14|Vem kallas den svenska poesins fader på 1600-talet?|Georg Stiernhielm|Lars Wivallius|Johan Runius|Haquin Spegel
+14|Vem skrev Atlantica där Sverige beskrivs som Atlantis?|Olof Rudbeck|Georg Stiernhielm|Olaus Magnus|Johannes Messenius
+14|Vilken svensk romantiker utgav tidskriften Phosphoros?|Per Daniel Amadeus Atterbom|Erik Gustaf Geijer|Esaias Tegnér|Carl Jonas Love Almqvist
+14|Vem skrev diktverket Dīwān över Fursten av Emgión?|Gunnar Ekelöf|Harry Martinson|Tomas Tranströmer|Erik Lindegren
+14|Vem skrev Om tingens natur (De rerum natura)?|Lucretius|Vergilius|Ovidius|Horatius
+14|Vem skrev Germania om de germanska folken?|Tacitus|Caesar|Livius|Plinius
+14|Vem skrev Gudsstaten?|Augustinus|Hieronymus|Ambrosius|Thomas av Aquino
+14|Vem skrev Prinsessan av Clèves?|Madame de La Fayette|Madame de Sévigné|George Sand|Marguerite de Navarre
+14|Vilket år utkom Bellmans Fredmans epistlar?|1790|1770|1810|1830
+14|Vem skrev Alexandriakvartetten?|Lawrence Durrell|E.M. Forster|Graham Greene|Evelyn Waugh
+14|Vem skrev eposet Pharsalia om inbördeskriget?|Lucanus|Vergilius|Statius|Ovidius
+14|Vem skrev kalenderdikten Fasti?|Ovidius|Horatius|Tibullus|Propertius
+14|Vem skrev eposet Det befriade Jerusalem?|Torquato Tasso|Ludovico Ariosto|Dante Alighieri|Giovanni Boccaccio
+15|Vem var Svenska Akademiens förste ständige sekreterare?|Nils von Rosenstein|Johan Henric Kellgren|Carl Gustaf af Leopold|Gudmund Jöran Adlerbeth
+15|Vilket år utkom Bellmans Fredmans sånger?|1791|1771|1801|1811
+15|Vem skrev riddarromanen Tirant lo Blanc?|Joanot Martorell|Miguel de Cervantes|Fernando de Rojas|Garci Rodríguez de Montalvo
+15|Vem skrev tragikomedin La Celestina?|Fernando de Rojas|Miguel de Cervantes|Lope de Vega|Calderón de la Barca
+15|Vem skrev det romerska eposet Thebaiden?|Statius|Lucanus|Silius Italicus|Valerius Flaccus
+15|På vilket språk är Silverbibeln, som förvaras i Uppsala, skriven?|Gotiska|Latin|Fornsvenska|Grekiska
+15|Vem översatte Bibeln till gotiska på 300-talet?|Wulfila|Hieronymus|Augustinus|Beda
+15|Vem skrev Rosengården (Gulistan)?|Saadi|Hafez|Rumi|Ferdousi
+15|Vem skrev De vulgari eloquentia?|Dante Alighieri|Francesco Petrarca|Giovanni Boccaccio|Niccolò Machiavelli
+15|Vem tillskrivs berättelsesamlingen Panchatantra?|Vishnu Sharma|Valmiki|Vyasa|Kalidasa
+15|Vilken fransk skaldinna skrev lais, korta berättande dikter, på 1100-talet?|Marie de France|Christine de Pisan|Héloïse|Louise Labé
+15|Vilka två poeter skrev Rosenromanen?|Guillaume de Lorris och Jean de Meun|Chrétien de Troyes och Villon|Rutebeuf och Adam de la Halle|Marie de France och Villon
+15|Vem skrev medeltidsepoet Parzival?|Wolfram von Eschenbach|Gottfried von Strassburg|Hartmann von Aue|Walther von der Vogelweide
+15|Vem skrev medeltidsepoet Tristan och Isolde på tyska?|Gottfried von Strassburg|Wolfram von Eschenbach|Hartmann von Aue|Walther von der Vogelweide
+15|Vem skrev minnessången Under der linden?|Walther von der Vogelweide|Wolfram von Eschenbach|Heinrich von Veldeke|Oswald von Wolkenstein
+15|Vem skrev berättelsen om Lancelot och gralen på 1100-talet?|Chrétien de Troyes|Wace|Marie de France|Thomas Malory
+15|Vem skrev Hovmannen (Il Cortegiano)?|Baldassare Castiglione|Niccolò Machiavelli|Pietro Bembo|Ludovico Ariosto

@@ -1,0 +1,100 @@
+2|Vad heter världens högsta berg över havet?|Mount Everest|K2|Mont Blanc|Kebnekaise
+4|Vad heter Sveriges högsta berg?|Kebnekaise|Åreskutan|Sylarna|Helagsfjället
+5|Vad heter Norges högsta berg?|Galdhøpiggen|Glittertind|Snøhetta|Kebnekaise
+6|Vilket berg är världens näst högsta?|K2|Kangchenjunga|Mont Blanc|Denali
+7|Vilket berg är Afrikas högsta?|Kilimanjaro|Mount Kenya|Toubkal|Mont Blanc
+7|Vilket berg är Sydamerikas högsta?|Aconcagua|Chimborazo|Huascarán|Cotopaxi
+7|Vilket berg är Nordamerikas högsta?|Denali|Mount Whitney|Mount Logan|Pico de Orizaba
+8|Vilket berg är Antarktis högsta?|Vinson Massif|Mount Erebus|Mount Kosciuszko|Aconcagua
+8|Vilket berg i Kaukasus räknas ofta som Europas högsta?|Elbrus|Mont Blanc|Matterhorn|Ararat
+5|Vilket berg är högst i Alperna?|Mont Blanc|Matterhorn|Eiger|Zugspitze
+6|Vilket berg i Alperna har en tydlig pyramidform och ligger vid gränsen mellan Schweiz och Italien?|Matterhorn|Eiger|Mont Blanc|Zugspitze
+9|Vilket berg är högst om man mäter från havsbotten till toppen?|Mauna Kea|Mount Everest|K2|Denali
+5|Vilken bergskedja har jordens högsta toppar?|Himalaya|Anderna|Alperna|Klippiga bergen
+8|Vilken är världens längsta bergskedja över land?|Anderna|Himalaya|Klippiga bergen|Alperna
+7|Vilken bergskedja skiljer Europa från Asien i Ryssland?|Uralbergen|Alperna|Karpaterna|Pyrenéerna
+4|Vilket hav är världens största?|Stilla havet|Atlanten|Indiska oceanen|Norra ishavet
+7|Vad heter den djupaste kända punkten i världshaven?|Challengerdjupet|Puerto Rico-graven|Javagraven|Tongagraven
+8|I vilket hav ligger Marianergraven?|Stilla havet|Atlanten|Indiska oceanen|Norra ishavet
+9|Vilken är jordens lägsta landpunkt?|Döda havets strand|Death Valley|Kaspiska havets strand|Qattarasänkan
+4|Vilken är Sveriges största sjö?|Vänern|Vättern|Mälaren|Hjälmaren
+5|Vilken är Sveriges näst största sjö?|Vättern|Mälaren|Hjälmaren|Storsjön
+7|Vilken är världens djupaste sjö?|Bajkalsjön|Kaspiska havet|Tanganyikasjön|Övre sjön
+7|Vilken är världens största insjö till ytan?|Kaspiska havet|Övre sjön|Victoriasjön|Bajkalsjön
+8|Vilken är Afrikas största sjö till ytan?|Victoriasjön|Tanganyikasjön|Malawisjön|Tchadsjön
+6|Vilken flod för mest vatten av alla floder på jorden?|Amazonfloden|Nilen|Mississippi|Yangtze
+5|Vilken flod brukar traditionellt anges som världens längsta?|Nilen|Amazonfloden|Yangtze|Donau
+6|Vilken är Europas längsta flod?|Volga|Donau|Rhen|Dnepr
+5|Vilken flod rinner genom Paris?|Seine|Loire|Rhen|Rhône
+4|Vilket land är störst i världen till ytan?|Ryssland|Kanada|Kina|USA
+5|Vilket land är näst störst i världen till ytan?|Kanada|Kina|USA|Brasilien
+4|Vilket land är minst i världen till ytan?|Vatikanstaten|Monaco|San Marino|Liechtenstein
+6|Vilket land har flest invånare i världen idag?|Indien|Kina|USA|Indonesien
+5|Vilken är världens största ö som inte är en kontinent?|Grönland|Nya Guinea|Borneo|Madagaskar
+8|Vilken är världens näst största ö?|Nya Guinea|Borneo|Madagaskar|Baffinön
+5|Vilken är Sveriges största ö?|Gotland|Öland|Orust|Tjörn
+6|Vilken är Sveriges näst största ö?|Öland|Gotland|Orust|Värmdö
+4|Vilken är världens största varma öken?|Sahara|Gobi|Kalahari|Arabiska öknen
+8|Vilken är världens största öken om man räknar även kalla öknar?|Antarktis|Sahara|Arktis|Gobi
+6|Vilken kontinent är minst till ytan?|Oceanien|Europa|Antarktis|Sydamerika
+8|Vilket är världens högsta vattenfall?|Angelfallen|Niagarafallen|Victoriafallen|Iguazúfallen
+8|I vilket land ligger Angelfallen?|Venezuela|Brasilien|Colombia|Peru
+9|Vilken storstad ligger högst över havet av de stora regeringsstäderna?|La Paz|Quito|Bogotá|Addis Abeba
+7|Vilken är världens äldsta nationalpark, grundad 1872?|Yellowstone|Yosemite|Grand Canyon|Banff
+6|Vilken är Sveriges första nationalpark, invigd 1909 (en av Europas första)?|Sarek|Abisko|Stora Sjöfallet|Fulufjället
+3|Vad heter Australiens huvudstad?|Canberra|Sydney|Melbourne|Perth
+3|Vad heter Kanadas huvudstad?|Ottawa|Toronto|Montreal|Vancouver
+4|Vad heter Brasiliens huvudstad?|Brasília|Rio de Janeiro|São Paulo|Salvador
+4|Vad heter Turkiets huvudstad?|Ankara|Istanbul|Izmir|Bursa
+3|Vad heter Schweiz huvudstad?|Bern|Zürich|Genève|Basel
+4|Vad heter Nya Zeelands huvudstad?|Wellington|Auckland|Christchurch|Queenstown
+2|Vad heter Japans huvudstad?|Tokyo|Kyoto|Osaka|Hiroshima
+2|Vad heter Egyptens huvudstad?|Kairo|Alexandria|Giza|Luxor
+3|Vad heter Argentinas huvudstad?|Buenos Aires|Córdoba|Rosario|Mendoza
+5|Vad heter Marockos huvudstad?|Rabat|Casablanca|Marrakech|Fès
+6|Vad heter Nigerias huvudstad?|Abuja|Lagos|Kano|Ibadan
+4|Vad heter Kenyas huvudstad?|Nairobi|Mombasa|Kisumu|Nakuru
+3|Vad heter Thailands huvudstad?|Bangkok|Phuket|Chiang Mai|Pattaya
+4|Vad heter Vietnams huvudstad?|Hanoi|Ho Chi Minh-staden|Da Nang|Hue
+3|Vad heter Sydkoreas huvudstad?|Seoul|Busan|Incheon|Pyongyang
+4|Vad heter Indiens huvudstad?|New Delhi|Mumbai|Kolkata|Bangalore
+5|Vad heter Pakistans huvudstad?|Islamabad|Karachi|Lahore|Peshawar
+8|Vad heter Myanmars huvudstad sedan 2006?|Naypyidaw|Yangon|Mandalay|Bago
+7|Vad heter Kazakstans huvudstad?|Astana|Almaty|Bisjkek|Tasjkent
+3|Vad heter Islands huvudstad?|Reykjavik|Akureyri|Keflavik|Selfoss
+2|Vad heter Norges huvudstad?|Oslo|Bergen|Trondheim|Stavanger
+2|Vad heter Finlands huvudstad?|Helsingfors|Åbo|Tammerfors|Uleåborg
+2|Vad heter Danmarks huvudstad?|Köpenhamn|Århus|Odense|Aalborg
+3|Vad heter Polens huvudstad?|Warszawa|Kraków|Gdańsk|Łódź
+3|Vad heter Ungerns huvudstad?|Budapest|Debrecen|Szeged|Pécs
+2|Vad heter Österrikes huvudstad?|Wien|Salzburg|Graz|Innsbruck
+3|Vad heter Tjeckiens huvudstad?|Prag|Brno|Ostrava|Plzeň
+2|Vad heter Greklands huvudstad?|Aten|Thessaloniki|Patras|Kreta
+2|Vad heter Portugals huvudstad?|Lissabon|Porto|Faro|Braga
+2|Vad heter Irlands huvudstad?|Dublin|Cork|Galway|Limerick
+3|Vad heter Estlands huvudstad?|Tallinn|Tartu|Pärnu|Narva
+3|Vad heter Lettlands huvudstad?|Riga|Daugavpils|Liepāja|Jūrmala
+3|Vad heter Litauens huvudstad?|Vilnius|Kaunas|Klaipėda|Šiauliai
+4|Vad heter Ukrainas huvudstad?|Kyiv|Charkiv|Odesa|Lviv
+4|Vad heter Rumäniens huvudstad?|Bukarest|Cluj|Timișoara|Iași
+4|Vad heter Bulgariens huvudstad?|Sofia|Plovdiv|Varna|Burgas
+4|Vad heter Kroatiens huvudstad?|Zagreb|Split|Dubrovnik|Rijeka
+4|Vad heter Serbiens huvudstad?|Belgrad|Novi Sad|Niš|Kragujevac
+4|Vad heter Perus huvudstad?|Lima|Cusco|Arequipa|Trujillo
+4|Vad heter Chiles huvudstad?|Santiago|Valparaíso|Concepción|Antofagasta
+4|Vad heter Colombias huvudstad?|Bogotá|Medellín|Cali|Cartagena
+3|Vad heter Kubas huvudstad?|Havanna|Santiago de Cuba|Varadero|Camagüey
+3|Vad heter Mexikos huvudstad?|Mexico City|Guadalajara|Monterrey|Cancún
+4|Vad heter Etiopiens huvudstad?|Addis Abeba|Dire Dawa|Gondar|Hawassa
+5|Vad heter Ghanas huvudstad?|Accra|Kumasi|Tamale|Takoradi
+9|Vad heter Tanzanias officiella huvudstad?|Dodoma|Dar es Salaam|Arusha|Zanzibar
+10|Vad heter Elfenbenskustens officiella huvudstad?|Yamoussoukro|Abidjan|Bouaké|San-Pédro
+4|Vad heter Irans huvudstad?|Teheran|Isfahan|Shiraz|Tabriz
+4|Vad heter Iraks huvudstad?|Bagdad|Basra|Mosul|Erbil
+4|Vad heter Saudiarabiens huvudstad?|Riyadh|Jeddah|Mecka|Medina
+3|Vad heter Malaysias huvudstad?|Kuala Lumpur|Penang|Johor Bahru|Malacka
+4|Vad heter Filippinernas huvudstad?|Manila|Cebu|Davao|Quezon City
+3|Vad heter Indonesiens nuvarande huvudstad?|Jakarta|Surabaya|Bandung|Bali
+4|Vad heter Nepals huvudstad?|Katmandu|Pokhara|Lalitpur|Biratnagar
+5|Vad heter Mongoliets huvudstad?|Ulan Bator|Karakorum|Erdenet|Darkhan
+4|Vad heter Afghanistans huvudstad?|Kabul|Kandahar|Herat|Mazar-i-Sharif

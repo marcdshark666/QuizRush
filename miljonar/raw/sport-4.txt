@@ -1,0 +1,149 @@
+4|Vilket land mötte Sverige i VM-finalen 1958 på Råsunda?|Brasilien|Västtyskland|Frankrike|England
+4|Vilken klubb började Zlatan Ibrahimović sin professionella karriär i?|Malmö FF|AIK|Hammarby|IFK Göteborg
+4|Vilken placering tog Sverige i fotbolls-VM 1994?|Trea|Etta|Tvåa|Fyra
+4|Vilken färg har Ferraris Formel 1-bilar traditionellt?|Röd|Blå|Gul|Grön
+4|I vilken stad slutar Tour de France traditionellt?|Paris|Lyon|Marseille|Bordeaux
+4|I vilket land uppfanns basketbollen?|USA|Kanada|England|Frankrike
+4|Hur många poäng ger ett straffkast i basket?|En|Två|Tre|Fyra
+4|Hur många vunna set behövs för att vinna en herrmatch i Grand Slam-turneringarna?|Tre|Två|Fyra|Fem
+4|Vilket år var Sverige värd för fotbolls-EM för herrar?|1992|1984|1988|1996
+4|Vilket lag mötte Argentina i VM 1986 när Maradona gjorde sitt mål med handen?|England|Brasilien|Västtyskland|Italien
+4|Vilken svensk stjärna avgjorde OS-finalen mot Kanada 1994 med ett berömt straffmål?|Peter Forsberg|Mats Sundin|Mats Näslund|Tomas Sandström
+4|Hur många kort delar man ut till varje spelare i klassisk femkortspoker?|Fem|Tre|Sju|Nio
+4|Hur många spelare spelar ett parti bridge?|Fyra|Två|Tre|Sex
+4|Vad heter hjälten i spelserien The Legend of Zelda?|Link|Zelda|Ganon|Mario
+4|I vilken spelserie spelar man som Lara Croft?|Tomb Raider|Uncharted|Resident Evil|Hitman
+4|Vilket företag lanserade den handhållna konsolen Game Boy?|Nintendo|Sony|Sega|Atari
+4|Vilket företag tillverkade spelkonsolen Wii?|Nintendo|Sony|Microsoft|Sega
+4|Hur lång är en olympisk simbassäng?|50 meter|25 meter|100 meter|33 meter
+4|I vilken stad tog Michael Phelps sina åtta guld vid ett och samma OS?|Peking|Aten|London|Rio de Janeiro
+4|Vilken poäng kommer efter 30 i tennis?|40|35|45|50
+4|Vilken färg ska spelarna bära på Wimbledon enligt klädkoden?|Vit|Svart|Grön|Blå
+4|Vad kallas den korta, noga skötta gräsytan runt hålet i golf?|Green|Fairway|Bunker|Rough
+4|Vilken position spelade Thomas Ravelli i fotbollslandslaget?|Målvakt|Anfallare|Mittfältare|Back
+4|Vilken sport är Magdalena Forsberg känd för?|Skidskytte|Alpin skidåkning|Backhoppning|Konståkning
+4|Vilken svensk fotbollsspelare var känd i den skotska klubben Celtic?|Henrik Larsson|Tomas Brolin|Kennet Andersson|Zlatan Ibrahimović
+4|Hur många perioder är en basketmatch indelad i?|Fyra|Två|Tre|Sex
+4|Hur många poäng är en touchdown värd i amerikansk fotboll?|Sex|Tre|Fem|Sju
+4|Hur många poäng kan man som mest få i ett parti bowling?|300|200|250|500
+4|Vad kallas det i bowling när man fäller de kvarvarande käglorna på andra kastet?|Spare|Strike|Split|Ränna
+4|Hur många spelare från ett lag står på planen i amerikansk fotboll?|Elva|Nio|Tio|Tretton
+4|Hur många spelare finns i ett cricketlag?|Elva|Nio|Femton|Tretton
+4|Hur många spelare finns på planen per lag i baseboll i försvar?|Nio|Sju|Elva|Tolv
+4|Hur många spelare från ett lag står på planen i innebandy, inklusive målvakt?|Sex|Fem|Sju|Elva
+4|Vilket land räknas som ursprungsland för golf?|Skottland|USA|Irland|Frankrike
+4|Vilket land räknas som ursprungsland för modern ishockey?|Kanada|Sverige|Ryssland|USA
+4|Vilket land räknas som ursprungsland för schack?|Indien|Kina|Italien|Frankrike
+4|Hur många poäng ger mitten av en dartskiva, bullseye?|50|25|100|60
+4|Hur många poäng är det högsta man kan få med tre pilar i dart?|180|150|200|301
+4|Hur många röda bollar finns i början av snooker?|15|10|21|12
+4|Vilken nummerfärgad boll är svart i pool?|Åtta|Sju|Nio|Tio
+4|Vilken pokerhand består av fem kort i följd?|Stege|Färg|Kåk|Triss
+4|Vilken pokerhand består av fem kort i samma färg?|Färg|Stege|Kåk|Fyrtal
+4|Hur många VM-titlar vann Pelé som spelare?|Tre|Två|Fyra|Fem
+4|Hur många mål gjorde Pelé i VM-finalen 1958 mot Sverige?|Två|Ett|Tre|Inget
+4|Hur många gånger blev Michael Schumacher världsmästare i Formel 1?|Sju|Fem|Sex|Åtta
+4|Hur många gånger blev Lewis Hamilton världsmästare i Formel 1?|Sju|Fem|Sex|Åtta
+4|Vilket land ligger F1-banan Monza i?|Italien|Spanien|Frankrike|Tyskland
+4|Vilket land ligger F1-banan Silverstone i?|England|Skottland|Irland|Australien
+4|Vilken F1-förare från Sverige körde på 1970-talet och dog efter en olycka i Monza 1978?|Ronnie Peterson|Gunnar Nilsson|Stefan Johansson|Jo Bonnier
+4|Vilken gren är Carolina Klüft mest känd för?|Sjukamp|Maraton|Stavhopp|Diskus
+4|Vilken gren vann Stefan Holm OS-guld i 2004?|Höjdhopp|Längdhopp|Stavhopp|Tresteg
+4|Vilken gren är Christian Olsson mest känd för?|Tresteg|Höjdhopp|Spjutkastning|Diskus
+4|Vilken gren är Kajsa Bergqvist mest känd för?|Höjdhopp|Längdhopp|Stavhopp|Kulstötning
+4|Vilken gren är Tony Rickardsson mest känd för?|Speedway|Motocross|Rally|Banracing
+4|Vilket NHL-lag var Mats Sundin lagkapten för?|Toronto Maple Leafs|Boston Bruins|Detroit Red Wings|Chicago Blackhawks
+4|Vilket NHL-lag representerade Henrik Lundqvist under hela sin NHL-karriär?|New York Rangers|Boston Bruins|Detroit Red Wings|Montreal Canadiens
+4|Vilket land vann OS-guld i fotboll för herrar 1948?|Sverige|England|Jugoslavien|Ungern
+4|Hur många gånger har Tyskland (inklusive Västtyskland) vunnit herrarnas fotbolls-VM?|Fyra|Tre|Två|Fem
+4|Hur många gånger har Italien vunnit herrarnas fotbolls-VM?|Fyra|Tre|Två|Fem
+4|Hur många gånger har Argentina vunnit herrarnas fotbolls-VM?|Tre|Två|Fyra|Fem
+4|Hur många gånger har Frankrike vunnit herrarnas fotbolls-VM?|Två|Ett|Tre|Fyra
+4|Vilket land vann herrarnas fotbolls-VM 1974?|Västtyskland|Nederländerna|Brasilien|Polen
+4|Vilket land vann herrarnas fotbolls-VM 1986?|Argentina|Västtyskland|Frankrike|Brasilien
+4|Vilket land vann herrarnas fotbolls-VM 1990?|Västtyskland|Argentina|Italien|England
+4|Vilket land vann herrarnas fotbolls-VM 1994?|Brasilien|Italien|Sverige|Bulgarien
+4|Vilket land vann herrarnas fotbolls-VM 1982?|Italien|Västtyskland|Polen|Frankrike
+4|Vilket land vann herrarnas fotbolls-VM 1978?|Argentina|Nederländerna|Brasilien|Västtyskland
+5|Vilket land ligger tennisarenan Roland Garros i?|Frankrike|Spanien|Italien|Belgien
+5|Vilken stad ligger Flushing Meadows i, där US Open spelas?|New York|Los Angeles|Chicago|Miami
+5|Vilken stad spelas Australian Open i?|Melbourne|Sydney|Perth|Brisbane
+5|Vilket år spelades det första Vasaloppet?|1922|1900|1945|1960
+5|Vilken svensk kung inspirerade Vasaloppet?|Gustav Vasa|Karl XII|Gustav II Adolf|Karl XIV Johan
+5|Hur lång är Vasaloppet?|90 kilometer|45 kilometer|60 kilometer|120 kilometer
+5|Vilken sträcka är Vätternrundan?|30 mil|10 mil|20 mil|50 mil
+5|Hur lång är Lidingöloppet?|30 kilometer|15 kilometer|42 kilometer|90 kilometer
+5|Hur lång är en halvmaraton?|Drygt 21 kilometer|10 kilometer|Drygt 30 kilometer|Drygt 15 kilometer
+5|Vilket land har vunnit flest sommar-OS-guld genom tiderna?|USA|Sovjetunionen|Kina|Storbritannien
+5|Vilket land har vunnit flest vinter-OS-guld genom tiderna?|Norge|USA|Tyskland|Kanada
+5|Vilken färg har den översta vänstra ringen i den olympiska symbolen?|Blå|Gul|Röd|Grön
+5|Vilket lag mötte Brasilien i VM-finalen 2002?|Tyskland|Italien|Turkiet|Frankrike
+5|Vilket land slutade tvåa i VM 1974 med Johan Cruyff som stjärna?|Nederländerna|Polen|Brasilien|Italien
+5|Vilken svensk skidåkare vann OS-guld i både slalom och storslalom 1980?|Ingemar Stenmark|Gunde Svan|Thomas Wassberg|Sixten Jernberg
+5|Vilken cyklist vann Tour de France fem gånger i rad 1991 till 1995?|Miguel Indurain|Eddy Merckx|Bernard Hinault|Lance Armstrong
+5|Vilket land är Eddy Merckx från?|Belgien|Frankrike|Italien|Nederländerna
+5|Vilken färg har den ledande cyklistens tröja i Giro d'Italia?|Rosa|Gul|Röd|Grön
+5|Hur många Tour de France-segrar fråntogs Lance Armstrong?|Sju|Fem|Tre|Nio
+5|Vilket år startade Tour de France första gången?|1903|1880|1925|1950
+5|Vilket år hölls de första moderna olympiska spelen?|1896|1900|1888|1924
+5|Vem grundade de moderna olympiska spelen?|Pierre de Coubertin|Avery Brundage|Juan Antonio Samaranch|Thomas Bach
+5|Vilken stad var värd för de första moderna olympiska spelen?|Aten|Paris|London|Rom
+5|Vilken svensk boxare blev världsmästare i tungvikt 1959?|Ingemar Johansson|Eddie Machen|Floyd Patterson|Sonny Liston
+5|Vilken boxare slog Ingemar Johansson tillbaka i returmatchen 1960?|Floyd Patterson|Sonny Liston|Muhammad Ali|Joe Frazier
+5|Vilken svensk längdåkare kallades Mora-Nisse?|Nils Karlsson|Gunde Svan|Sixten Jernberg|Thomas Wassberg
+5|Vilken svensk tennisspelare nådde finalen i Franska öppna både 2009 och 2010?|Robin Söderling|Thomas Enqvist|Magnus Norman|Joachim Johansson
+5|Vilken sport spelar Henrik Stenson?|Golf|Tennis|Fotboll|Ishockey
+5|Vilken svensk kvinna dominerade golfen och vann tio majors?|Annika Sörenstam|Anna Nordqvist|Liselotte Neumann|Sophie Gustafson
+5|Vilken färg har jackan som vinnaren av Masters får?|Grön|Röd|Gul|Blå
+5|Vilka två områden möts i golfens Ryder Cup?|Europa och USA|Asien och Afrika|Sverige och Norge|England och Skottland
+5|Hur många poäng är ett mål värt i rugby union om man gör try?|Fem|Tre|Sex|Sju
+5|Hur många spelare står på planen i rugby union per lag?|Femton|Elva|Tretton|Sju
+5|Hur många spelare brukar finnas i ett volleybollag på banan?|Sex|Fem|Sju|Tolv
+5|Hur lång är en handbollsmatch (herrar, spelad tid)?|60 minuter|90 minuter|40 minuter|80 minuter
+5|Hur lång är en ishockeymatch i effektiv spelad tid?|60 minuter|90 minuter|45 minuter|40 minuter
+5|Vad heter IFK Göteborgs smeknamn?|Blåvitt|Gnaget|Kamraterna|Himlablå
+5|Vilken svensk klubb vann Uefa-cupen 1982 och 1987?|IFK Göteborg|Malmö FF|Helsingborg|AIK
+5|Vilken svensk klubb förlorade Europacupfinalen mot Nottingham Forest 1979?|Malmö FF|IFK Göteborg|Östers IF|AIK
+5|Vilket land vann OS-guld i ishockey 2006 efter final mot Finland?|Sverige|Ryssland|Kanada|Tjeckien
+5|Hur många guldmedaljer vann Michael Phelps vid OS i Peking 2008?|Åtta|Sex|Sju|Fem
+5|Vilken svensk simmare vann OS-guld på 100 meter fjäril 2016?|Sarah Sjöström|Therese Alshammar|Louise Hansson|Michelle Coleman
+5|Vilken gymnast fick den första perfekta tian i OS 1976?|Nadia Comăneci|Olga Korbut|Simone Biles|Larisa Latynina
+5|Vilket spel skapade Alexej Pazjitnov?|Tetris|Pac-Man|Pong|Space Invaders
+5|Vilket företag skapade Pac-Man?|Namco|Nintendo|Sega|Atari
+5|Vilket företag skapade spelet Pong?|Atari|Nintendo|Sega|Namco
+5|Vilken svensk skapade Minecraft?|Markus Persson|Felix Kjellberg|Daniel Ek|Niklas Zennström
+5|Vilket svenskt spelföretag står bakom Candy Crush?|King|DICE|Paradox|Mojang
+5|Vilket svenskt spelföretag står bakom Battlefield?|DICE|King|Paradox|Starbreeze
+5|Vilket företag köpte Mojang och Minecraft 2014?|Microsoft|Sony|Google|Nintendo
+5|Vad heter hjälten i spelserien Halo?|Master Chief|Kratos|Gordon Freeman|Marcus Fenix
+5|Vad heter huvudpersonen i God of War-serien?|Kratos|Link|Master Chief|Nathan Drake
+5|Vad heter en vanlig tärningskombination med fem lika i Yatzy?|Yatzy|Kåk|Stege|Triss
+6|Hur många gånger vann Björn Borg Wimbledon i rad?|Fem|Tre|Fyra|Sex
+6|Hur många Grand Slam-titlar vann Björn Borg totalt?|Elva|Åtta|Tio|Tretton
+6|Hur många gånger vann Rafael Nadal Franska öppna?|Fjorton|Tio|Tolv|Sexton
+6|Hur många Grand Slam-singeltitlar vann Serena Williams?|23|18|21|25
+6|Hur många Grand Slam-titlar vann Stefan Edberg?|Sex|Fyra|Åtta|Tio
+6|Hur många Grand Slam-titlar vann Mats Wilander?|Sju|Fem|Nio|Tolv
+6|Vilket år vann Sverige Davis Cup första gången?|1975|1965|1985|1995
+6|Hur många gånger har Sverige vunnit Davis Cup?|Sju|Fem|Nio|Tre
+6|Vilken färg har poängplockarens tröja i Tour de France?|Grön|Gul|Röd|Blå
+6|Vilket land vann OS-guld i fotboll för herrar 1948 med Gre-No-Li?|Sverige|Italien|Brasilien|Danmark
+6|Vilken svensk trio kallades Gre-No-Li?|Gren, Nordahl och Liedholm|Gren, Nilsson och Lindh|Grahn, Nordin och Lövgren|Gren, Nyberg och Larsson
+6|Vilket land vann VM-finalen 1950 i Rio efter ett överraskande resultat mot Brasilien?|Uruguay|Argentina|Sverige|Spanien
+6|Vilket land slog Ungern i den så kallade Miraklet i Bern 1954?|Västtyskland|Brasilien|Österrike|Uruguay
+6|Hur många mål gjorde England-hjälten Geoff Hurst i VM-finalen 1966?|Tre|Två|Ett|Fyra
+6|Vilken spelare gjorde två nickmål i VM-finalen 1998 mot Brasilien?|Zinedine Zidane|Thierry Henry|Youri Djorkaeff|Emmanuel Petit
+6|Vilken italiensk spelare missade avgörande straffen i VM-finalen 1994?|Roberto Baggio|Paolo Maldini|Franco Baresi|Gianluca Vialli
+6|Vilken spelare blev VM-historiens främste målskytt genom tiderna?|Miroslav Klose|Pelé|Ronaldo Nazário|Gerd Müller
+6|Hur många mål gjorde Miroslav Klose i VM-slutspel?|16|14|12|18
+6|Vilken position spelade Lev Jasjin, den ende målvakt som fått Ballon d'Or?|Målvakt|Anfallare|Försvarare|Mittfältare
+6|Vilket land kom Lev Jasjin ifrån?|Sovjetunionen|Polen|Ungern|Jugoslavien
+6|Vilket land kommer Johan Cruyff ifrån?|Nederländerna|Belgien|Tyskland|Danmark
+6|Vilken svensk tennisspelare vann French Open 1988 och två till?|Mats Wilander|Stefan Edberg|Thomas Enqvist|Magnus Norman
+6|Vilken sort hoppteknik introducerade Dick Fosbury vid OS 1968?|Fosburyflopp|Saxhopp|Rullhopp|Västerländsk rulle
+6|Vilken amerikan hoppade 8,90 meter i längdhopp vid OS 1968?|Bob Beamon|Carl Lewis|Mike Powell|Jesse Owens
+6|Vilken tid är världsrekordet på 100 meter för herrar?|9,58 sekunder|9,69 sekunder|9,79 sekunder|9,48 sekunder
+6|Vilken engelsman sprang första gången en engelsk mil på under fyra minuter 1954?|Roger Bannister|Sebastian Coe|Steve Ovett|John Landy
+6|Vilket mönster har bergspriskungens tröja i Tour de France?|Röda prickar på vit botten|Gula ränder|Svarta rutor|Blå ränder
+5|Hur många meter från målet ligger straffpunkten i fotboll?|Elva|Sex|Nio|Tolv
+5|Vilket år släpptes den första Playstation-konsolen i Japan?|1994|1985|1990|2000

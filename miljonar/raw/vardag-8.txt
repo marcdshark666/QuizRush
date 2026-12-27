@@ -1,0 +1,70 @@
+15|Vilket japanskt område bytte 1978 från högertrafik till vänstertrafik?|Okinawa|Hokkaido|Kyushu|Honshu
+15|Hur lång är ett marsdygn, en sol, ungefär?|24 timmar och 40 minuter|23 timmar och 56 minuter|25 timmar och 30 minuter|22 timmar
+15|Hur lång är det gregorianska kalenderårets genomsnittliga längd?|365,2425 dagar|365,25 dagar|365 dagar|365,2 dagar
+15|Hur många olika sätt finns det att bygga ihop sex 2x4-klossar i Lego, ungefär?|915 miljoner|6 miljoner|100 tusen|10 miljarder
+15|Hur många siffror måste minst vara givna i en Sudoku för att den ska ha en unik lösning?|17|12|21|25
+15|Hur många olika sekvenser av fyra halvdrag är möjliga i schack från startställningen?|197 281|8 902|20|1 miljon
+15|Hur många prickar finns det totalt i ett vanligt dominospel med dubbel-sex?|168|84|126|210
+15|Hur många poäng är maximalt möjligt i en omgång svenska Yatzy?|374|300|420|350
+15|Vad står bokstäverna DKW för i det tyska bilmärket?|Dampf-Kraft-Wagen|Deutsche Kraftwagen Werke|Dresdner Kleinwagen Werke|Der Kleine Wagen
+15|Vad står bokstäverna NSU för i det tyska märket?|Neckarsulmer Strickmaschinen-Fabrik|Neue Sachsen Union|Nordische Stahl Union|Nürnberger Sport Union
+15|Vad står bokstäverna MG för i bilmärket MG?|Morris Garages|Motor Group|Midland Garages|Metropolitan Garage
+15|Vad står bokstäverna AMG för i Mercedes-AMG?|Aufrecht, Melcher, Großaspach|Auto Motor Garage|Advanced Mercedes Group|Alpine Motor Gesellschaft
+15|Vad står bokstäverna GTO för i bilnamnet Ferrari GTO?|Gran Turismo Omologato|Grand Touring Olympic|Gran Turbo Otto|Giro Tutto Olimpico
+15|Vad exporterade Samsung från början?|Torkad fisk och grönsaker|Elektronik|Bilar|Textilier
+15|Vad började LG, då Lucky, tillverka först?|Kosmetika|Elektronik|Bilar|Hushållsmaskiner
+15|Vad började Hyundai med att göra innan bilar?|Byggverksamhet|Skeppsbyggnad|Elektronik|Textil
+15|Vad hette Canons första kameraprototyp från 1934?|Kwanon|Canonet|Nikkor|Hansa
+15|Vad står Nikon för i det ursprungliga företagsnamnet?|Nippon Kogaku|Nihon Kikai|Nikko Kamera|Nagoya Kogyo
+15|Vad betyder namnet Hitachi på japanska?|Solens uppgång|Stark maskin|Vid floden|Vacker hamn
+15|Vad började Yamaha tillverka 1887?|Orglar|Motorcyklar|Skivspelare|Gitarrer
+15|Vad började Suzuki tillverka 1909?|Vävstolar|Motorcyklar|Bilar|Cyklar
+15|Vem identifierade smaken umami 1908?|Kikunae Ikeda|Soichiro Honda|Akio Morita|Masaru Ibuka
+15|Vad är garum?|Romersk fermenterad fisksås|Grekisk ostsås|Egyptiskt dryckesvin|Fransk kryddsmör
+15|Vilken utdöd kryddväxt från Cyrene var mycket värdefull i antiken?|Silphium|Saffran|Lavendel|Anis
+15|Vad är asafoetida?|Stark kryddvara i indisk matlagning|En fisksås|En kokosolja|En söt sirap
+15|Vilket land förknippas med kryddblandningen berbere?|Etiopien|Marocko|Indien|Libanon
+15|Vilket land förknippas med nöt- och kryddblandningen dukkah?|Egypten|Libanon|Iran|Grekland
+15|Vad är shichimi togarashi?|Japansk sju-kryddblandning|Koreansk chilipasta|Kinesisk sojasås|Thailändsk curry
+15|Vad är katsuobushi?|Torkad fermenterad bonito|Torkad tång|Rökt ål|Syrad ingefära
+15|Vad är galangal?|Ingefärsliknande rot|Röd frukt|Grön lök|Torkad svamp
+15|Vad är pandan i sydostasiatisk matlagning?|Aromatiskt blad|En fisk|En sås|En nudel
+15|Vad kallas även trädtomat?|Tamarillo|Cherimoya|Physalis|Kumquat
+15|Vilken frukt är Jamaicas nationalfrukt?|Ackee|Mango|Papaya|Guava
+15|Vilken frukt kallas ibland fruktens drottning och har purpurskal?|Mangostan|Rambutan|Durian|Lychee
+15|Hur många år är ett lustrum i romersk tideräkning?|Fem|Tio|Tre|Sju
+15|Vad kallas en period på sju år?|Septennium|Lustrum|Decennium|Triennium
+15|Hur många armar har en hanukkia?|Nio|Sju|Åtta|Tolv
+15|Hur många armar har templets menorah?|Sju|Nio|Åtta|Fem
+15|Hur många hus finns i bank i ett standardspel av Monopol?|32|44|24|60
+15|Hur många hotell finns i bank i ett standardspel av Monopol?|12|16|8|24
+15|Hur många brickor ingår i en dominouppsättning dubbel-nio?|55|45|66|100
+15|Hur många pjäser har varje spelare i japansk shogi?|20|16|18|24
+15|Hur många kort finns i en vanlig Uno-lek?|108|52|96|120
+15|Hur många skärningspunkter finns på ett vanligt Go-bräde?|361|256|400|289
+15|Hur många poäng ger bokstaven Z i engelsk Scrabble?|10|8|5|12
+15|Hur många kort ingår i en komplett tarotlek?|78|52|64|90
+15|Hur många kort ingår i en Skat-lek?|32|52|40|36
+15|Vem designade logotypen Bibendum för Michelin 1898?|O'Galop|Toulouse-Lautrec|Alfons Mucha|Cassandre
+15|Vilket år infördes lejonet som logotyp för Peugeot?|1858|1758|1908|1958
+15|Vad symboliserar de tre uddarna i Mercedes stjärna?|Land, hav och luft|Tre grundare|Tre kontinenter|Tre modeller
+15|Vilka fyra märken slogs ihop 1932 till Auto Union?|Audi, DKW, Horch och Wanderer|BMW, Opel, Audi och Horch|Audi, Mercedes, Opel och DKW|Wanderer, NSU, Horch och BMW
+15|Vem grundade Chevrolet tillsammans med William Durant?|Louis Chevrolet|Henry Ford|Walter Chrysler|Ransom Olds
+15|Vem var ursprungligen från Skottland och gav namn åt Buick?|David Dunbar Buick|Henry Buick|John Buick|William Buick
+15|Vem grundade Oldsmobile?|Ransom E. Olds|Henry Ford|Louis Chevrolet|John Dodge
+15|Vad betyder DS i Citroën DS på franska?|Déesse, gudinna|Diesel Speciale|Design Superior|Double Siège
+15|Vad kallades Fiat 500 från 1936 på italienska?|Topolino|Cinquino|Piccolo|Bambino
+15|Vad betyder Vespa på italienska?|Geting|Humla|Fjäril|Skalbagge
+15|Vilken italiensk stad grundades Ducati i?|Bologna|Milano|Turin|Rom
+15|Vilket år grundades Harley-Davidson i Milwaukee?|1903|1883|1923|1943
+15|Vilken stad i Italien grundades cykelföretaget Bianchi i, 1885?|Milano|Rom|Turin|Florens
+15|det engelska cykelmärket Raleigh grundades vilket år?|1887|1847|1927|1967
+15|Vem skapade den hopfällbara cykeln Brompton?|Andrew Ritchie|Alex Moulton|Karl Drais|John Starley
+15|Vilken stad är Monark-cyklarna kända från i Sverige?|Varberg|Gävle|Eskilstuna|Borås
+14|När grundades Peugeot som familjeföretag?|1810|1710|1910|1860
+14|Vilket år lanserades Fiat 500 Topolino?|1936|1916|1956|1976
+14|Hur många kort finns i en Pokémon-lek vid turneringsspel?|60|40|52|100
+14|Vem grundade bilmärket Lincoln, uppkallat efter en president?|Henry Leland|Henry Ford|Edsel Ford|Ransom Olds
+14|Vilket år kom spelet Scrabble ut under det namnet?|1948|1938|1958|1968
+14|Vilket år introducerades Vespa?|1946|1926|1966|1986
+14|Vilket år startades Ducati?|1926|1906|1946|1966

@@ -1,0 +1,73 @@
+7|Vilken fransk kung kallades Solkungen?|Ludvig XIV|Ludvig XVI|Henrik IV|Karl X
+7|Vilket slott lät Ludvig XIV bygga utanför Paris?|Versailles|Fontainebleau|Chambord|Amboise
+7|Vilken drottning av England besegrade den spanska armadan 1588?|Elizabeth I|Maria I|Viktoria|Anne
+7|Vilken dynasti regerade Ryssland till 1917?|Romanov|Habsburg|Hohenzollern|Rurik
+7|Vilken tsar grundade Sankt Petersburg 1703?|Peter den store|Ivan den förskräcklige|Nikolaj II|Katarina den stora
+7|Vilken kejsardynasti styrde Österrike-Ungern?|Habsburg|Romanov|Hohenzollern|Bourbon
+7|Vilken tysk kansler samlade Tyskland 1871?|Otto von Bismarck|Konrad Adenauer|Helmut Kohl|Willy Brandt
+7|Vilken tysk kansler lade ned knäet i Warszawa 1970?|Willy Brandt|Helmut Schmidt|Konrad Adenauer|Ludwig Erhard
+7|Vilken brittisk premiärminister ledde landet under andra världskriget?|Winston Churchill|Neville Chamberlain|Clement Attlee|Harold Macmillan
+7|Vilken brittisk premiärminister kallades Järnladyn?|Margaret Thatcher|Theresa May|Elizabeth II|Indira Gandhi
+7|Vilken fransk president grundade Femte republiken 1958?|Charles de Gaulle|Georges Pompidou|François Mitterrand|Valéry Giscard d'Estaing
+7|Vilken sovjetisk ledare införde glasnost och perestrojka?|Michail Gorbatjov|Boris Jeltsin|Leonid Brezjnev|Nikita Chrusjtjov
+7|Vilket år upplöstes Sovjetunionen?|1991|1989|1985|1999
+7|Vilken kinesisk ledare grundade Folkrepubliken Kina 1949?|Mao Zedong|Deng Xiaoping|Sun Yat-sen|Chiang Kai-shek
+7|Vilken indisk ledare förespråkade ickevåld och ledde självständighetskampen?|Mahatma Gandhi|Jawaharlal Nehru|Subhas Chandra Bose|Muhammad Ali Jinnah
+7|Vilket år blev Indien självständigt?|1947|1930|1950|1962
+7|Vilken sydafrikansk politik av rasåtskillnad avskaffades på 1990-talet?|Apartheid|Segregationen i Alabama|Kolonialismen|Slaveriet
+7|Vilket år släpptes Nelson Mandela ur fängelse?|1990|1985|1994|1980
+7|Vilket år blev Mandela Sydafrikas president?|1994|1990|1999|1989
+7|Vilken amerikansk president var i tjänst vid Pearl Harbor 1941?|Franklin D. Roosevelt|Harry Truman|Herbert Hoover|Dwight Eisenhower
+7|Vilken amerikansk president avgick efter Watergateskandalen?|Richard Nixon|Gerald Ford|Jimmy Carter|Lyndon Johnson
+7|Vilken amerikansk president mördades i Dallas 1963?|John F. Kennedy|Lyndon Johnson|Robert Kennedy|Richard Nixon
+7|Vilken amerikansk president föreslog New Deal?|Franklin D. Roosevelt|Herbert Hoover|Harry Truman|Woodrow Wilson
+7|Vilket år kraschade Wall Street-börsen i den stora depressionen?|1929|1914|1939|1945
+7|Vilken amerikansk ekonom var chef för Federal Reserve när 2008 års kris bröt ut?|Ben Bernanke|Alan Greenspan|Paul Volcker|Janet Yellen
+7|Vilken amerikansk bank gick i konkurs i september 2008 och utlöste krisen?|Lehman Brothers|Goldman Sachs|Citibank|JPMorgan
+7|Vilken ekonomisk teori förespråkas av Milton Friedman?|Monetarism|Keynesianism|Marxism|Merkantilism
+7|Vilken valuta är världens vanligaste reservvaluta?|Amerikansk dollar|Euro|Yen|Pund
+7|Vilken stad är sätet för Världsbanken?|Washington D.C.|New York|Genève|Paris
+7|Vilket land är det största i EU till ytan?|Frankrike|Tyskland|Spanien|Sverige
+7|Vilket land har flest invånare i EU?|Tyskland|Frankrike|Italien|Spanien
+7|Vilket EU-land har minst invånare?|Malta|Luxemburg|Cypern|Estland
+7|Vilket EU-land använder inte euron men har krona som valuta?|Danmark|Frankrike|Italien|Belgien
+7|Vilket land i Norden har euron som valuta?|Finland|Danmark|Norge|Island
+7|Vilket organ i EU föreslår nya lagar?|Europeiska kommissionen|Europeiska rådet|Europaparlamentet|EU-domstolen
+7|Vilket land har haft kung Juan Carlos I som statschef?|Spanien|Portugal|Italien|Grekland
+7|Vilket europeiskt land är ett furstendöme vid Medelhavet känt för casino?|Monaco|Andorra|Liechtenstein|San Marino
+7|Vilket land är ett storhertigdöme i Europa?|Luxemburg|Liechtenstein|Monaco|Andorra
+7|Vilket land styrs av en sultan i Sydostasien och är mycket rikt på olja?|Brunei|Thailand|Vietnam|Filippinerna
+7|Vilket land är en teokrati med en högsta ledare sedan revolutionen 1979?|Iran|Irak|Saudiarabien|Afghanistan
+7|Vilken religiös ledare ledde den iranska revolutionen 1979?|Khomeini|Saddam Hussein|Gaddafi|Mubarak
+7|Vilket land hade en revolution 1959 under Fidel Castro?|Kuba|Chile|Argentina|Mexiko
+7|Vilket land styrdes av Augusto Pinochet 1973-1990?|Chile|Argentina|Peru|Bolivia
+7|Vilket land är en monarki där kungen kallas Dragon King i Himalaya?|Bhutan|Nepal|Tibet|Sikkim
+7|Vilket land har Dalai Lama bott i exil i sedan 1959?|Indien|Nepal|Kina|Bhutan
+7|Vilken buddhistisk riktning dominerar i Thailand?|Theravada|Mahayana|Zen|Vajrayana
+7|Vilken är den största religionen i Indien?|Hinduismen|Islam|Buddhismen|Kristendomen
+7|Vilken är världens största religion räknat i anhängare?|Kristendomen|Islam|Hinduismen|Buddhismen
+7|Vilken är världens näst största religion räknat i anhängare?|Islam|Hinduismen|Buddhismen|Judendomen
+7|Vilket år splittrades kyrkan i katolsk och ortodox gren, stora schismen?|1054|800|1517|1204
+7|Vilken kyrka grundades av Henrik VIII efter brytning med Rom?|Church of England|Presbyterianska kyrkan|Lutherska kyrkan|Metodistkyrkan
+7|Vilken svensk kung genomförde reformationen i Sverige på 1520-talet?|Gustav Vasa|Karl IX|Johan III|Erik XIV
+7|Vilken svensk kyrkomöte 1593 fastställde lutherdomen?|Uppsala möte|Västerås riksdag|Örebro möte|Lunds möte
+7|Vilket år hölls Västerås riksdag som införde reformationen?|1527|1523|1593|1617
+7|Vad kallas Islams heliga pilgrimsfärd till Mecka?|Hajj|Zakat|Salat|Sawm
+7|Vilken helig plats i Mecka är mål för pilgrimerna?|Kaba|Klagomuren|Gyllene templet|Haga Sofia
+7|Vilket land ligger Klagomuren i?|Israel|Egypten|Jordanien|Libanon
+7|Vilken hög judisk högtid firas i september och oktober som nyår?|Rosh Hashana|Hanukka|Purim|Pesach
+7|Vilken judisk högtid minns uttåget ur Egypten?|Pesach|Rosh Hashana|Hanukka|Sukkot
+7|Vilken hinduisk gud kallas förstöraren i treenigheten?|Shiva|Brahma|Vishnu|Krishna
+7|Vilken hinduisk gud kallas skaparen i treenigheten?|Brahma|Shiva|Vishnu|Ganesha
+7|Vilken hinduisk gud kallas bevararen i treenigheten?|Vishnu|Shiva|Brahma|Hanuman
+7|Vad kallas den hinduiska föreställningen om själens återfödelse?|Reinkarnation|Karma|Nirvana|Moksha
+7|Vad kallas buddhismens mål att nå frihet från lidande?|Nirvana|Karma|Dharma|Samsara
+7|Vilken filosof grundade stoicismen i Aten?|Zenon från Kition|Epiktetos|Seneca|Marcus Aurelius
+7|Vilken romersk kejsare skrev Självbetraktelser?|Marcus Aurelius|Nero|Caesar|Augustus
+7|Vilken romersk talare och politiker mördades 43 f.Kr. efter att ha kritiserat Antonius?|Cicero|Cato|Seneca|Brutus
+7|Vilken romersk härskare mördades 44 f.Kr.?|Julius Caesar|Augustus|Nero|Caligula
+7|Vilken filosofisk skola förknippas med Epikuros?|Epikurism|Stoicism|Skepticism|Cynism
+7|Vilken filosof sade Jag vet att jag inget vet enligt traditionen?|Sokrates|Platon|Aristoteles|Heraklit
+7|Vilken filosof myntade begreppet übermensch?|Nietzsche|Kant|Hegel|Schopenhauer
+7|Vilken filosof skrev Varat och Intet?|Jean-Paul Sartre|Martin Heidegger|Albert Camus|Maurice Merleau-Ponty
+7|Vilken filosof är känd för frasen Gud är död?|Nietzsche|Marx|Kierkegaard|Schopenhauer

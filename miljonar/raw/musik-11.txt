@@ -1,0 +1,65 @@
+1|Vilket av dessa är ett musikinstrument?|Trumpet|Hammare|Skruvmejsel|Kniv
+1|Vilket av dessa är ett blåsinstrument?|Flöjt|Trumma|Fiol|Piano
+1|Vilket av dessa är ett stråkinstrument?|Fiol|Trumpet|Trumma|Flöjt
+1|Vilket av dessa är ett slagverk?|Trumma|Flöjt|Fiol|Trumpet
+1|Vilket av dessa är ett tangentinstrument?|Piano|Fiol|Trumpet|Flöjt
+1|Vilket av dessa är ett svenskt band?|ABBA|The Beatles|Queen|Oasis
+1|Vilket av dessa är ett brittiskt band?|The Beatles|ABBA|Roxette|Europe
+1|Vilket instrument har en lång hals, sex strängar och spelas ofta av rockstjärnor?|Elgitarr|Tuba|Harpa|Cello
+2|Vilket band sjöng Highway to Hell?|AC/DC|Kiss|Scorpions|Metallica
+2|Vilket band sjunger Sugar och Moves Like Jagger?|Maroon 5|Coldplay|OneRepublic|Imagine Dragons
+2|Vilken sångerska sjunger Happier Than Ever?|Billie Eilish|Taylor Swift|Dua Lipa|Ariana Grande
+2|Vilken sångerska sjunger Anti-Hero?|Taylor Swift|Billie Eilish|Adele|Katy Perry
+3|Vilket band sjöng Hey Jude?|The Beatles|The Rolling Stones|Queen|The Who
+3|Vilken sångerska sjöng Waka Waka inför fotbolls-VM 2010?|Shakira|Rihanna|Beyoncé|Jennifer Lopez
+3|Vilken artist sjöng Old Town Road?|Lil Nas X|Drake|Post Malone|Travis Scott
+3|Vilken sångerska sjöng Believe 1998?|Cher|Madonna|Kylie Minogue|Tina Turner
+3|Vilket koreanskt band sjöng Dynamite?|BTS|Blackpink|Twice|EXO
+3|Vilken sångare sjöng Tiny Dancer?|Elton John|Billy Joel|Rod Stewart|David Bowie
+3|Vilken sångare sjöng I'm Still Standing?|Elton John|Rod Stewart|Phil Collins|Billy Joel
+3|Vilken sångare sjöng Tears in Heaven?|Eric Clapton|Phil Collins|Sting|Elton John
+3|Vilken skådespelare sjöng Shallow tillsammans med Lady Gaga?|Bradley Cooper|Ryan Gosling|Justin Timberlake|Bruno Mars
+5|Vilket band sjöng Another Brick in the Wall?|Pink Floyd|Led Zeppelin|The Doors|Genesis
+5|Vilket band bildade Dave Grohl efter Nirvana?|Foo Fighters|Pearl Jam|Green Day|Queens of the Stone Age
+5|Vilken pojkgrupp var Justin Timberlake med i?|NSYNC|Backstreet Boys|Take That|98 Degrees
+5|Vilket instrument spelade Sting i The Police?|Bas|Trummor|Piano|Fiol
+5|Vilken Take That-medlem skrev och sjöng Back for Good?|Gary Barlow|Robbie Williams|Mark Owen|Howard Donald
+10|Vilken stad var värd för Eurovision Song Contest 2005?|Kiev|Moskva|Istanbul|Aten
+10|Vilken stad var värd för Eurovision Song Contest 2006?|Aten|Istanbul|Belgrad|Kiev
+10|Vilken stad var värd för Eurovision Song Contest 2007?|Helsingfors|Stockholm|Oslo|Köpenhamn
+10|Vilken stad var värd för Eurovision Song Contest 2008?|Belgrad|Zagreb|Moskva|Sofia
+10|Vilken stad var värd för Eurovision Song Contest 2009?|Moskva|Sankt Petersburg|Kiev|Minsk
+10|Vilken stad var värd för Eurovision Song Contest 2011?|Düsseldorf|Berlin|Hamburg|München
+11|Vilken amerikansk stad räknas som technons vagga och är hemmet för Belleville Three?|Detroit|Chicago|New York|Memphis
+13|Vem skrev tonpoemet Ein Heldenleben?|Richard Strauss|Gustav Mahler|Richard Wagner|Anton Bruckner
+13|Vem skrev Alpensinfonin?|Richard Strauss|Gustav Mahler|Anton Bruckner|Max Reger
+13|Vem skrev oratoriet Elias?|Mendelssohn|Haydn|Händel|Brahms
+13|Vem skrev operan Rusalka?|Dvořák|Smetana|Janáček|Martinů
+13|Vem skrev operan Den försålda bruden?|Smetana|Dvořák|Janáček|Martinů
+13|Vem skrev operan En midsommarnattsdröm från 1960?|Benjamin Britten|Ralph Vaughan Williams|William Walton|Michael Tippett
+13|Vem skrev operan Billy Budd?|Benjamin Britten|Ralph Vaughan Williams|William Walton|Michael Tippett
+13|Vem skrev operan Einstein on the Beach?|Philip Glass|Steve Reich|John Adams|Terry Riley
+13|Vem skrev Skotska symfonin, symfoni nr 3?|Mendelssohn|Schumann|Brahms|Schubert
+13|Vem skrev dramat Boris Godunov som Mussorgskijs opera bygger på?|Pusjkin|Tolstoj|Dostojevskij|Gogol
+13|Vem skrev texterna till sångcykeln Winterreise?|Wilhelm Müller|Heinrich Heine|Goethe|Friedrich Schiller
+14|Vem skrev tonpoemet Don Quijote för cello och orkester?|Richard Strauss|Maurice Ravel|Gustav Mahler|Claude Debussy
+14|Vem skrev Rhenska symfonin?|Robert Schumann|Felix Mendelssohn|Johannes Brahms|Anton Bruckner
+14|Vem skrev Harold i Italien?|Berlioz|Liszt|Paganini|Gounod
+14|Vem skrev pianosviten Valses nobles et sentimentales?|Ravel|Debussy|Satie|Poulenc
+14|Vem skrev operan Rinaldo, en av hans första operor i London?|Händel|Purcell|Vivaldi|Gluck
+14|Vem skrev operan Jenůfa?|Leoš Janáček|Antonín Dvořák|Bedřich Smetana|Bohuslav Martinů
+14|Vem skrev operan Lulu?|Alban Berg|Arnold Schönberg|Anton Webern|Paul Hindemith
+14|Vem skrev operan The Rake's Progress?|Igor Stravinskij|Benjamin Britten|Sergej Prokofjev|Kurt Weill
+14|Vem skrev operan Nixon in China?|John Adams|Philip Glass|Steve Reich|Aaron Copland
+14|Vem skrev texterna till sångcykeln Die schöne Müllerin?|Wilhelm Müller|Heinrich Heine|Goethe|Friedrich Rückert
+14|Vem skrev berättelsen som Tjajkovskijs opera Spader dam bygger på?|Pusjkin|Tolstoj|Gogol|Dostojevskij
+14|Vilken författare skrev berättelsen om Nötknäpparen och Musekungen?|E.T.A. Hoffmann|Hans Christian Andersen|Bröderna Grimm|Charles Perrault
+15|Vilken författare skrev dramat Woyzeck som operan Wozzeck bygger på?|Georg Büchner|Friedrich Schiller|Goethe|Heinrich von Kleist
+15|Vilken Shakespearepjäs bygger Verdis Falstaff delvis på?|Muntra fruarna i Windsor|Hamlet|Köpmannen i Venedig|Stormen
+15|Vem skrev pjäsen Tosca som Puccinis opera bygger på?|Victorien Sardou|Victor Hugo|Alexandre Dumas|Émile Zola
+15|Vem skrev pjäsen som Puccinis Madama Butterfly bygger på?|David Belasco|Victorien Sardou|Giacomo Puccini|Henrik Ibsen
+15|Vilken pjäs av Victor Hugo bygger Verdis Rigoletto på?|Kungen roar sig|Notre-Dame i Paris|Hernani|Ruy Blas
+15|Vem skrev texten till Händels oratorium Messias?|Charles Jennens|Alexander Pope|John Dryden|Nahum Tate
+15|Vem skrev texten till Haydns oratorium Skapelsen?|Gottfried van Swieten|Lorenzo Da Ponte|Emanuel Schikaneder|Johann Wolfgang von Goethe
+15|Vem skrev texten till Bachs Matteuspassionen?|Picander|Martin Luther|Paul Gerhardt|Salomon Franck
+15|I vilket kloster hittades handskriften Carmina Burana?|Benediktbeuern|Cluny|Monte Cassino|Melk

@@ -1,0 +1,113 @@
+8|I vilket land ligger F1-banan Spa-Francorchamps?|Belgien|Nederländerna|Frankrike|Luxemburg
+8|I vilket land ligger F1-banan Suzuka?|Japan|Kina|Sydkorea|Thailand
+8|I vilket land ligger F1-banan Interlagos?|Brasilien|Argentina|Mexiko|Chile
+8|Vilken färg har ledartröjan i Vuelta a España sedan 2010?|Röd|Gul|Rosa|Blå
+9|Vilken färg har ungdomstävlandets tröja i Tour de France?|Vit|Gul|Grön|Blå
+10|Vilken brittisk man vann Wimbledon 2013 som förste britt sedan Fred Perry 1936?|Andy Murray|Tim Henman|Greg Rusedski|Kyle Edmund
+10|Vilken tennisspelare besegrade Roger Federer i OS-finalen på Wimbledon 2012?|Andy Murray|Novak Djokovic|Rafael Nadal|Juan Martín del Potro
+10|Vilken svensk målvakt var hjälten när Sverige vann OS-guld i ishockey 2006?|Henrik Lundqvist|Tommy Salo|Johan Hedberg|Jonas Gustavsson
+10|Vilket smeknamn har Nürburgrings Nordschleife?|Gröna helvetet|Svarta skogen|Den eviga slingan|Eldslandet
+11|Vilken färg har bergspristrøjan i Giro d'Italia?|Blå|Rosa|Grön|Vit
+11|Vilken brittisk kvinna vann Wimbledon på hemmaplan 1977?|Virginia Wade|Ann Jones|Sue Barker|Jo Durie
+11|Vem fick den allra första Ballon d'Or 1956?|Stanley Matthews|Alfredo Di Stéfano|Raymond Kopa|Lev Jasjin
+11|Vilken engelsman fick Ballon d'Or 1966 efter VM-guldet?|Bobby Charlton|Bobby Moore|Geoff Hurst|Gordon Banks
+11|Vilken nordirländare fick Ballon d'Or 1968?|George Best|Pat Jennings|Danny Blanchflower|Norman Whiteside
+11|Vilken tysk fick Ballon d'Or 1970 efter VM i Mexiko?|Gerd Müller|Franz Beckenbauer|Uwe Seeler|Berti Vogts
+11|Vilken engelsman fick Ballon d'Or 1978 och 1979 som spelare i Hamburg?|Kevin Keegan|Trevor Brooking|Glenn Hoddle|Peter Shilton
+11|Vilken försvarare fick Ballon d'Or 2006?|Fabio Cannavaro|Paolo Maldini|Lilian Thuram|John Terry
+11|Vilken brasilianare fick Ballon d'Or 2007?|Kaká|Ronaldinho|Ronaldo|Robinho
+11|Hur många Ballon d'Or vann Marco van Basten?|Tre|Två|Fyra|En
+11|Vilket lag besegrade Portugal 1–0 i EM-finalen 2004?|Grekland|Tjeckien|Spanien|Frankrike
+11|Vilket lag besegrade Malmö FF i Europacupfinalen 1979?|Nottingham Forest|Liverpool|Aston Villa|Ajax
+11|Vilket lag besegrade Borussia Dortmund i Champions League-finalen 2013 på Wembley?|Bayern München|Barcelona|Real Madrid|Chelsea
+11|Vilket lag besegrade Manchester United i Champions League-finalen 2011 på Wembley?|Barcelona|Real Madrid|Chelsea|Bayern München
+11|Vilket land uteslöts från EM 1992 och ersattes av Danmark?|Jugoslavien|Sovjetunionen|Rumänien|Bulgarien
+12|Hur många mål gjorde Eusébio under VM 1966?|Nio|Sju|Åtta|Tio
+12|Hur många mål gjorde Gerd Müller under VM 1970?|Tio|Åtta|Sju|Tolv
+12|Vilken argentinsk spelare blev skyttekung i VM 1978?|Mario Kempes|Daniel Passarella|Leopoldo Luque|Diego Maradona
+12|Vilken kroatisk anfallare blev skyttekung i VM 1998?|Davor Šuker|Zvonimir Boban|Robert Prosinečki|Alen Bokšić
+12|Vilken kamerunsk spelare blev 1994 den äldste målskytten i VM-historien?|Roger Milla|Samuel Eto'o|Rigobert Song|Thomas N'Kono
+12|Vilket land slog Italien med 1–0 i VM 1966 i en av turneringens stora skrällar?|Nordkorea|Chile|Sovjetunionen|Nordirland
+12|I vilken stad spelades VM-finalen 1954?|Bern|Rio de Janeiro|London|Berlin
+12|Vilken spelare gjorde mål i alla fem Europacupfinaler Real Madrid vann 1956 till 1960?|Alfredo Di Stéfano|Ferenc Puskás|Raymond Kopa|Francisco Gento
+12|Vilken italiensk målvakt blev VM-vinnande lagkapten som 40-åring 1982?|Dino Zoff|Gianluigi Buffon|Walter Zenga|Stefano Tacconi
+12|Hur många landslagsmål gjorde Ferenc Puskás på 85 matcher för Ungern?|84|65|99|110
+12|Hur många mål gjorde Lionel Messi under kalenderåret 2012?|91|79|86|100
+12|Vilken svensk gjorde 1–0 efter fyra minuter i VM-finalen 1958?|Nils Liedholm|Kurt Hamrin|Agne Simonsson|Gunnar Gren
+12|Hur många raka ligatitlar vann Bayern München i Bundesliga mellan 2013 och 2023?|Elva|Nio|Sju|Tretton
+12|Hur många raka ligatitlar vann Manchester City i Premier League mellan 2021 och 2024?|Fyra|Tre|Två|Fem
+12|Hur många matcher vann Arsenal av 38 under den obesegrade säsongen 2003/04?|26|20|30|24
+12|Vilket pris vann Zlatan Ibrahimović 2013 för sitt mål mot England?|Puskás-priset|Guldbollen|Ballon d'Or|Gyllene skon
+12|Hur många mål gjorde Michel Platini under EM 1984?|Nio|Sju|Sex|Elva
+12|Vem gjorde den berömda volleyn i EM-finalen 1988 mot Sovjetunionen?|Marco van Basten|Ruud Gullit|Frank Rijkaard|Ronald Koeman
+12|Vilket lag vann Europacupen 1971, 1972 och 1973?|Ajax|Bayern München|Real Madrid|Liverpool
+12|Vilket lag vann Europacupen 1974, 1975 och 1976?|Bayern München|Ajax|Liverpool|Borussia Mönchengladbach
+12|Vilket lag vann Europacupen 1977 och 1978?|Liverpool|Nottingham Forest|Bayern München|Ajax
+12|Vilket lag blev först från Frankrike att vinna Europacupen, 1993?|Marseille|Paris Saint-Germain|Monaco|Lyon
+12|Vilket lag besegrade Juventus med 3–1 i Champions League-finalen 1997?|Borussia Dortmund|Bayern München|Ajax|Real Madrid
+12|I vilken stad spelades Champions League-finalen 2006 där Barcelona besegrade Arsenal?|Paris|Rom|Madrid|London
+12|Vad blev slutresultatet i fjärde setets tiebreak i Wimbledonfinalen 1980 mellan Borg och McEnroe?|18–16|9–7|13–11|20–18
+12|Vilken svensk slog Pete Sampras i US Open-finalen 1992?|Stefan Edberg|Mats Wilander|Thomas Enqvist|Magnus Larsson
+12|Vad blev slutresultatet i femte setet i Isner mot Mahut på Wimbledon 2010?|70–68|36–34|22–20|50–48
+12|Vilket år började Open Era i tennis?|1968|1960|1975|1950
+12|Vilken kvinna vann alla fyra Grand Slam-turneringarna 1970?|Margaret Court|Billie Jean King|Chris Evert|Evonne Goolagong
+12|Vilken amatörgolfare vann Grand Slam 1930?|Bobby Jones|Walter Hagen|Ben Hogan|Gene Sarazen
+12|Hur många majors vann Seve Ballesteros?|Fem|Tre|Sju|Nio
+12|Hur många majors vann Arnold Palmer?|Sju|Fem|Nio|Elva
+12|Vilken golfare höll alla fyra majors samtidigt 2000 och 2001?|Tiger Woods|Phil Mickelson|Rory McIlroy|Jordan Spieth
+12|Vilken engelsman vann herrarnas olympiska golfguld i Rio 2016?|Justin Rose|Henrik Stenson|Rory McIlroy|Matt Kuchar
+12|Vilka hål kallas Amen Corner på Augusta National?|Hål 11, 12 och 13|Hål 9, 10 och 11|Hål 1, 2 och 3|Hål 16, 17 och 18
+12|Hur många majors har Phil Mickelson vunnit?|Sex|Fyra|Fem|Sju
+12|Hur många slag gjorde Annika Sörenstam på sin berömda runda 2001?|59|62|58|60
+12|Vilken tid sprang Michael Johnson 200 meter på vid OS i Atlanta 1996?|19,32|19,19|19,66|19,45
+12|Vilken tid är Florence Griffith Joyners världsrekord på 100 meter?|10,49|10,61|10,72|10,38
+12|Hur långt hoppade Mike Powell vid sitt världsrekord 1991?|8,95 meter|8,90 meter|9,05 meter|8,80 meter
+12|Hur högt är Javier Sotomayors världsrekord i höjdhopp?|2,45 meter|2,42 meter|2,40 meter|2,50 meter
+12|Vilken tid har Hicham El Guerroujs världsrekord på 1500 meter?|3:26,00|3:30,00|3:23,00|3:28,00
+12|Hur högt hoppade Kajsa Bergqvist som bäst?|2,08 meter|2,05 meter|2,10 meter|2,02 meter
+12|I vilken stad hölls det första friidrotts-VM 1983?|Helsingfors|Rom|Stockholm|Tokyo
+12|Hur många guld vann Fanny Blankers-Koen vid OS i London 1948?|Fyra|Två|Tre|Fem
+12|Hur många guld vann Wilma Rudolph vid OS 1960?|Tre|Två|Fyra|Ett
+12|Vilken australisk simmare vann 100 meter frisim tre OS i rad 1956 till 1964?|Dawn Fraser|Shane Gould|Leisel Jones|Ian Thorpe
+12|Vilken tid simmade Sarah Sjöström världsrekord på 100 meter fjäril i Rio 2016?|55,48|56,20|54,98|55,00
+12|Hur många OS-guld vann backhopparen Matti Nykänen?|Fyra|Tre|Två|Fem
+12|Hur många OS-guld vann Sixten Jernberg?|Fyra|Tre|Sex|Två
+12|Hur liten var Thomas Wassbergs marginal till Juha Mieto på 15 kilometer vid OS 1980?|0,01 sekunder|0,5 sekunder|1 sekund|0,1 sekunder
+12|Hur många gånger i rad vann Marcel Hirscher den totala alpina världscupen?|Åtta|Sex|Fem|Tio
+12|Vem vann störtloppet vid OS 1976 i Innsbruck?|Franz Klammer|Bernhard Russi|Ingemar Stenmark|Jean-Claude Killy
+12|Vilken österrikisk skidåkare störtade i Nagano 1998 men vann ändå två guld?|Hermann Maier|Franz Klammer|Marcel Hirscher|Benjamin Raich
+12|Hur många OS-guld vann konståkaren Gillis Grafström?|Tre|Två|Fyra|Ett
+12|Hur många OS-guld vann kanotisten Gert Fredriksson?|Sex|Fyra|Åtta|Tre
+12|Hur många gånger fällde Ingemar Johansson Floyd Patterson i tredje ronden 1959?|Sju|Tre|Fem|Nio
+12|Vilket år introducerades fackelstafetten vid OS?|1936|1896|1924|1948
+12|Vilket OS var det första där kvinnor fick delta?|Paris 1900|Aten 1896|London 1908|Stockholm 1912
+12|Vilket år hölls de första officiella Paralympiska spelen i Rom?|1960|1948|1972|1952
+12|Vilket OS var det första där herrbasket ingick?|Berlin 1936|London 1948|Paris 1924|Amsterdam 1928
+12|Vilket år delades Stanley Cup ut första gången?|1893|1875|1910|1925
+12|Hur många poäng gjorde Wayne Gretzky totalt i NHL:s grundserie?|2 857|2 100|3 000|2 500
+12|Hur många Norris Trophy vann Nicklas Lidström?|Sju|Fem|Tre|Nio
+12|Vilken svensk fick Conn Smythe Trophy 2008?|Henrik Zetterberg|Nicklas Lidström|Daniel Alfredsson|Peter Forsberg
+12|Hur många hemmerunnar slog Barry Bonds i karriären?|762|755|714|800
+12|Hur många gånger har New York Yankees vunnit World Series till och med 2023?|27|20|31|35
+12|Vilket lag vann den första Super Bowl 1967?|Green Bay Packers|Kansas City Chiefs|Dallas Cowboys|Baltimore Colts
+12|Hur många F1-segrar tog Ayrton Senna?|41|35|51|27
+12|Hur många F1-segrar tog Michael Schumacher?|91|72|103|85
+12|Vilken svensk vann den första förarmästerskapstiteln i rally-VM 1979?|Björn Waldegård|Stig Blomqvist|Ove Andersson|Per Eklund
+12|Vilken svensk vann Belgiens Grand Prix i F1 1977 för Lotus?|Gunnar Nilsson|Ronnie Peterson|Stefan Johansson|Reine Wisell
+12|Vilken svensk vann Holländska Grand Prix i F1 1959?|Jo Bonnier|Ronnie Peterson|Gunnar Nilsson|Harry Schell
+12|Vem blev F1-världsmästare under den allra första säsongen 1950?|Giuseppe Farina|Juan Manuel Fangio|Alberto Ascari|Stirling Moss
+12|Vem blev postumt F1-världsmästare 1970?|Jochen Rindt|Ronnie Peterson|Jim Clark|Bruce McLaren
+12|Vilken britt vann både F1-titeln och flera VM-titlar på motorcykel?|John Surtees|Mike Hailwood|Graham Hill|Jim Clark
+12|Hur lång cykelsträcka har en Ironman-tävling?|180 kilometer|90 kilometer|120 kilometer|240 kilometer
+12|Vilken kubansk stormästare var världsmästare i schack 1921 till 1927?|José Raúl Capablanca|Emanuel Lasker|Aleksandr Aljechin|Max Euwe
+12|Vilket år blev Wilhelm Steinitz den förste officielle världsmästaren i schack?|1886|1851|1900|1921
+12|Vilken nederländare blev schackvärldsmästare 1935?|Max Euwe|Mikhail Botvinnik|Anatolij Karpov|Jan Timman
+12|Vilken lettisk schackspelare blev världsmästare 1960 som 23-åring?|Michail Tal|Boris Spasskij|Tigran Petrosian|Vasilij Smyslov
+12|Vilken kinesisk spelare blev världsmästare i schack 2023?|Ding Liren|Hou Yifan|Wang Hao|Xie Jun
+12|Vad betyder zugzwang i schack?|Tvång att göra ett försämrande drag|Att få dra två gånger|Att kungen står i schack|Att partiet slutar remi
+12|Vad kallas det schackdrag där en bonde slår en bonde som just gått två steg?|En passant|Rockad|Gambit|Promotion
+12|Vilket var Pac-Mans ursprungliga namn i Japan?|Puck-Man|Pac-Dot|Mr Pac|Chomp-Man
+12|Vilket år grundades Nintendo som tillverkare av spelkort?|1889|1950|1920|1975
+12|Vilket japanskt bolag utvecklade Elden Ring?|FromSoftware|Capcom|Square Enix|Konami
+12|Vilket indiskt spel ligger till grund för Fia med knuff?|Pachisi|Senet|Chaturanga|Mancala
+12|Vilken kvinna skapade The Landlord's Game, föregångaren till Monopol?|Elizabeth Magie|Ruth Handler|Margaret Court|Anne Wilson

@@ -1,0 +1,68 @@
+6|Vilken fågel är störst bland skogshönsen i Sverige?|Tjädern|Orren|Järpen|Dalripan
+6|Vilket insekt bygger bon av papper?|Geting|Humla|Myra|Skalbagge
+6|Vad kallas drottningens uppgift i en bikupa?|Att lägga ägg|Att samla nektar|Att vakta kupan|Att bygga vaxkakor
+6|Vilken ormliknande ödla lever i Sverige och kallas kopparorm?|Kopparormen|Huggormen|Snoken|Hasselsnoken
+7|Vad kallas vatten som är mitt emellan sött och salt, som i Östersjön?|Bräckt vatten|Havsvatten|Sötvatten|Grundvatten
+7|Vilken liten fisk är vanligast i Östersjön och kallas strömming?|Sill|Torsk|Lax|Makrill
+7|Vilken är världens största fisk som äter plankton?|Valhajen|Vithajen|Hammarhajen|Tigerhajen
+7|Vilken fisk har ett par långa fenor som liknar vingar och glider över havet?|Flygfisken|Torsken|Sillen|Laxen
+7|Vilken insekt har bara honor som suger blod?|Stickmyggan|Fjärilen|Bin|Humlan
+7|Vilken är den giftigaste svenska ormen?|Huggormen|Snoken|Kopparormen|Hasselsnoken
+7|Vilken fågel är känd för sitt vackra sjungande i sommarnätter och bor i buskar?|Näktergalen|Kråkan|Skatan|Hönan
+7|Vilken kycklingfågel är känd för sin lek om våren med blåsvart fjäderdräkt och lyrformad stjärt?|Orren|Tjädern|Järpen|Fasanen
+7|Vilken insekt har ljus i bakkroppen och lyser på sommarnätter?|Eldflugan|Nyckelpigan|Humlan|Myran
+8|Vilken svensk fågel är den största ugglan?|Berguven|Hornugglan|Kattugglan|Jorduggla
+8|Vilken svensk hackspett är störst?|Spillkråkan|Större hackspett|Gröngölingen|Mindre hackspett
+8|Vilken insekts honor kan äta sina hanar efter parning och är känd för sin bönfigur?|Bönsyrsan|Gräshoppan|Syrsan|Trollsländan
+8|Vilken typ av djur är ett koralldjur?|Nässeldjur|Mollusk|Fisk|Svamp
+8|Vilken fisk byter ofta tänder hela livet?|Hajen|Torsken|Laxen|Sillen
+8|Vad kallas en hajs skelett av?|Brosk|Ben|Kalk|Keratin
+8|Vilken grupp tillhör sjöstjärnan och sjöborren?|Tagghudingar|Nässeldjur|Blötdjur|Leddjur
+8|Vilket är en hajs närmaste släkting bland fiskarna?|Rockan|Torsken|Laxen|Gäddan
+8|Vilket nässeldjur har ingen hjärna?|Maneten|Sjöhästen|Hajen|Krabban
+8|Vilken fågel har ett kluvet stjärt och kommer tillbaka på våren till sitt gamla bo under taket?|Ladusvalan|Sparven|Stararna|Kråkan
+9|Vilken fågel ruvar ägget på sina fötter under polarvintern?|Kejsarpingvinen|Albatrossen|Måsen|Örnen
+9|Hur långt kan en uggla vrida huvudet ungefär?|Cirka 270 grader|Cirka 90 grader|Hela 360 grader|Cirka 45 grader
+9|Vilken orm är världens tyngsta?|Anakondan|Kungskobran|Svarta mamban|Huggormen
+9|Vilken svensk rovfågel lever nästan enbart på fisk?|Fiskgjusen|Duvhöken|Ormvråken|Pilgrimsfalken
+9|Vilket djur smakar med fötterna?|Fjärilen|Bläckfisken|Haren|Fågeln
+9|Vilken fjäril flyttar tusentals kilometer till Mexiko varje år?|Monarkfjärilen|Citronfjärilen|Aurorafjärilen|Nässelfjärilen
+9|Vilket vuxet insekt lever ofta bara ett dygn eller några?|Dagsländan|Biet|Humlan|Skalbaggen
+9|Vad kallas trollsländans larv som lever i vatten?|Nymf|Puppa|Kokong|Gryta
+9|Vilken svensk groda är grön och kan klättra med hjälp av sina tåskivor?|Lövgrodan|Åkergrodan|Vanliga grodan|Paddan
+9|Vilken är den enda svenska ormen som lägger ägg?|Snoken|Huggormen|Hasselsnoken|Kopparormen
+9|Hur djup är Marianergraven ungefär?|Cirka 11 000 meter|Cirka 3 000 meter|Cirka 6 000 meter|Cirka 20 000 meter
+9|Vilken sorts fisk är en rocka?|Broskfisk|Benfisk|Däggdjur|Mollusk
+9|Vilket djur har ett skal som liknar en spiral och är släkt med bläckfisken?|Nautilus|Sjöstjärnan|Manet|Krabba
+10|Hur gammal kan en bidrottning bli som mest?|Cirka fem år|Cirka tre veckor|Cirka två månader|Cirka tjugo år
+10|Vilken är världens längsta orm?|Nätpytonen|Anakondan|Kungskobran|Svarta mamban
+10|Vilken orm är världens snabbaste på land?|Svarta mamban|Huggormen|Pytonen|Kungskobran
+10|Vilken fågel tillbringar större delen av sitt liv i luften och sover under flygning?|Tornseglaren|Svalan|Sparven|Duvan
+10|Vilket miljögift orsakade tunna äggskal hos havsörnen under 1900-talet?|DDT|Kvicksilver i fisk|Bly|Aceton
+10|Vilken myra odlar svamp som föda?|Bladskärarmyran|Hästmyran|Röda skogsmyran|Rödmyran
+10|Vad kallas insekters andningshål?|Spirakler|Gälar|Lungor|Svalg
+10|Vilket djur kan springa över vattnet och kallas Jesusödlan?|Basilisken|Kameleonten|Geckon|Leguanen
+10|Vilken fisk byter kön under sitt liv och är född som hane?|Clownfisken|Hajen|Laxen|Gäddan
+10|Hur många hjärtkammare har en krokodil?|Fyra|Två|Tre|Fem
+10|Vilket kryp är kallblodigt, andas luft och kan byta färg?|Kameleonten|Hunden|Fågeln|Valen
+11|Vad kallas insekters blod?|Hemolymf|Plasma|Serum|Blodvatten
+11|Vilken insektsgrupp har flest arter?|Skalbaggar|Fjärilar|Flugor|Myror
+11|Hur många år brukar periodiska cikador i USA leva under jord?|13 eller 17 år|2 år|5 år|50 år
+11|Vilken fågel bygger ett lusthus för att locka honor?|Lövsalsfågeln|Svalan|Kråkan|Sparven
+11|Vilken fågel härmar andra ljud, även från motorsågar och kamera?|Lyrfågeln|Svalan|Örnen|Ugglan
+11|Vilken pingvin dyker djupast bland fåglar, ungefär 500 meter?|Kejsarpingvinen|Adeliepingvinen|Humboldtpingvinen|Galápagospingvinen
+11|Vilka havsdjur har könet styrt av äggets temperatur?|Havssköldpaddor|Hajar|Valar|Delfiner
+11|Vilket djur har de största ögonen i djurriket?|Jättebläckfisken|Blåvalen|Strutsen|Giraffen
+11|Vilken fisk i Svenska sjöar är välkänd för att kunna överleva sedan istiden och är släkt med laxen?|Röding|Abborre|Gädda|Mört
+11|Vilket djur kan kasta ut inälvorna om det hotas?|Havsgurkan|Sjöstjärnan|Krabban|Musslan
+11|Vilket svenskt kräftdjur är utrotningshotat och släkt med signalkräftan?|Flodkräfta|Havskräfta|Hummer|Krabba
+11|Vilken är Europas största skalbagge med käkar som liknar hjorthorn?|Ekoxen|Majbaggen|Guldbaggen|Nyckelpigan
+11|Vilken svensk ödla föder levande ungar?|Skogsödlan|Sandödlan|Snoken|Hasselsnoken
+12|Vilken är den längst levande ryggradsdjuret?|Grönlandshajen|Blåvalen|Havssköldpaddan|Pilgrimshajen
+12|Vilken forskare fick Nobelpriset 1973 för studier av bins språk?|Karl von Frisch|Charles Darwin|Konrad Lorenz|Carl von Linné
+12|Vilket krokodildjur har lång smal nos och lever av fisk i Indien?|Gavialen|Alligatorn|Kajmanen|Nilkrokodilen
+12|Vilket kryp på Nya Zeeland kallas "levande fossil" och ser ut som en ödla?|Tuatara|Gekon|Leguan|Kameleont
+12|Vilken grupp av dinosaurier utvecklades fåglarna ur?|Teropoder|Sauropoder|Ornithiskier|Stegosaurier
+13|Vilken är den tyngsta ryggradslösa djuret?|Kolossala bläckfisken|Jättebläckfisken|Hummern|Nautilus
+13|Vilka djur är elektrisk ål egentligen släkt med?|Knivfiskar|Äkta ålar|Laxfiskar|Torskfiskar
+13|Vilken är världens äldsta kända vilda fågel som fortfarande häckar?|Wisdom albatrossen|Pilgrimsfalken|Ugglan|Örnen

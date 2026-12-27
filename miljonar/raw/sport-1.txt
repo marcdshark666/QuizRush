@@ -1,0 +1,63 @@
+1|Vilken sport spelas med en puck?|Ishockey|Bandy|Handboll|Volleyboll
+1|Vilket kort i fotboll betyder att spelaren utvisas?|Rött kort|Gult kort|Grönt kort|Blått kort
+1|Vilken sport spelas på Wimbledon?|Tennis|Golf|Rugby|Badminton
+1|Hur många ringar finns i den olympiska symbolen?|Fem|Fyra|Sex|Sju
+1|Vilken sport spelas med racket och en fjäderboll?|Badminton|Tennis|Squash|Bordtennis
+1|Hur många spelare från ett lag står på planen samtidigt i basket?|Fem|Fyra|Sex|Sju
+1|Vilken sport utövar man i en simhall?|Simning|Skidskytte|Boxning|Ridning
+1|I vilken sport slår man en liten vit boll mot ett hål med en klubba?|Golf|Tennis|Bowling|Curling
+1|Vilken sport är Björn Borg mest känd för?|Tennis|Golf|Fotboll|Skidor
+1|Vilken sport är Muhammad Ali mest känd för?|Boxning|Fotboll|Golf|Simning
+1|Vilken sport är LeBron James mest känd för?|Basket|Fotboll|Golf|Ishockey
+1|Vilken sport är Lionel Messi mest känd för?|Fotboll|Basket|Tennis|Ishockey
+1|Vilken sport är Mike Tyson mest känd för?|Boxning|Tennis|Fotboll|Simning
+1|Vilken sport är Sarah Sjöström mest känd för?|Simning|Skidor|Fotboll|Tennis
+1|Vilken sport är Stefan Edberg mest känd för?|Tennis|Fotboll|Ishockey|Golf
+1|Vilken sport spelas i NHL?|Ishockey|Basket|Baseboll|Fotboll
+1|Vilken sport spelas i NBA?|Basket|Ishockey|Fotboll|Baseboll
+1|Vilken sport spelas i Premier League?|Fotboll|Ishockey|Rugby|Tennis
+1|Vilken sport utövas i Tour de France?|Cykling|Löpning|Simning|Skidåkning
+1|Vilken sport utövas i Vasaloppet?|Längdskidåkning|Cykling|Löpning|Skridsko
+1|Vilken sport är slalom?|Alpin skidåkning|Simning|Cykling|Löpning
+1|Vilken sport utövar man i en boxningsring?|Boxning|Tennis|Simning|Curling
+1|Vilken sport spelas med käglor och ett tungt klot?|Bowling|Golf|Tennis|Curling
+1|Vilken sport utövas med stenar och kvastar på is?|Curling|Bowling|Ishockey|Bandy
+1|I vilken sport hoppar man från en trampolin eller hopptorn ner i vatten?|Simhopp|Stavhopp|Höjdhopp|Längdhopp
+1|Vilken sport utövar man med pilbåge?|Bågskytte|Fäktning|Skytte|Golf
+1|Vad heter sporten där man åker på en bräda på snö?|Snowboard|Surfing|Skateboard|Vattenskidor
+1|Vad heter sporten där man åker på en bräda på vågor?|Surfing|Snowboard|Skateboard|Segling
+1|Vilken sport spelas med ett nät, en gul boll och racketar på en gräs- eller grusbana?|Tennis|Handboll|Basket|Golf
+1|Vilken färg har tennisbollar vanligtvis?|Gul|Röd|Blå|Svart
+1|Vilken färg har en basketboll vanligtvis?|Orange|Blå|Grön|Svart
+1|Vilken färg har ledartröjan i Tour de France?|Gul|Röd|Blå|Svart
+1|Vilken färg har Sveriges fotbollslandslags hemmatröja?|Gul|Röd|Grön|Vit
+1|Vilken färg har Brasiliens fotbollslandslags hemmatröja?|Gul|Röd|Svart|Rosa
+1|Hur många minuter är en ordinarie fotbollsmatch?|90|60|80|120
+1|Hur många sidor har en vanlig tärning?|Sex|Fyra|Åtta|Tio
+1|Hur många kort ingår i en vanlig kortlek utan jokrar?|52|36|48|60
+1|Hur många rutor har ett schackbräde?|64|36|48|100
+1|Vilket brädspel går ut på att köpa gator och bygga hus och hotell?|Monopol|Schack|Fia med knuff|Yatzy
+1|Vilket brädspel spelar man med fyra pjäser per färg och en tärning där man kan knuffas hem?|Fia med knuff|Monopol|Schack|Dam
+1|Vilket spel har pjäser som kung, drottning, torn, löpare och springare?|Schack|Dam|Monopol|Yatzy
+1|Vilket tv-spel har en rörmokare med röd keps och mustasch som hjälte?|Super Mario|Sonic|Pac-Man|Tetris
+1|Vilken blå igelkott är hjälte i ett känt tv-spel?|Sonic|Mario|Link|Pikachu
+1|Vilket tv-spel går ut på att fallande klossar ska bilda hela rader?|Tetris|Minecraft|Pac-Man|Fortnite
+1|I vilket tv-spel bygger man med block och möter creepers?|Minecraft|Tetris|Pac-Man|Zelda
+1|Vilken gul figur äter prickar och undviker spöken i ett arkadspel?|Pac-Man|Sonic|Mario|Kirby
+1|Vilket spel handlar om att fånga monster som Pikachu?|Pokémon|Tetris|Minecraft|Pac-Man
+1|Vilket land är känt för sumobrottning?|Japan|Kina|Brasilien|Kanada
+1|Vilket land arrangerade sommar-OS år 2008?|Kina|Japan|Grekland|Brasilien
+1|Vilken sport är Brasilien allra mest känt för?|Fotboll|Ishockey|Curling|Skidskytte
+1|Vilket verktyg slår man bollen med i bordtennis?|Racket|Klubba|Käpp|Hand
+1|Vilken sport spelas i Allsvenskan och Premier League?|Fotboll|Ishockey|Basket|Golf
+1|Vad kallas det mål man gör i ishockey med en puck?|Mål|Korg|Try|Hål
+1|Vilken sport utövas med kula, diskus och spjut bland annat?|Friidrott|Simning|Cykling|Skytte
+1|Vilken sport har tävlingsformen sprint, höjdhopp och längdhopp?|Friidrott|Boxning|Ridning|Segling
+1|Vilket landslag kallas Tre Kronor?|Sveriges ishockeylandslag|Danmarks fotbollslandslag|Norges handbollslandslag|Finlands bandylandslag
+1|Vilken sport spelas med en ovalformad boll och kallas ofta rugby?|Rugby|Fotboll|Basket|Handboll
+1|Vad heter tävlingen där man springer 42 195 meter?|Maraton|Sprint|Stafett|Häcklöpning
+1|Vad kallas sporten där man kör bil och motorcykel i hög fart på bana?|Motorsport|Simning|Golf|Bågskytte
+1|I vilken sport spelar man på ett bord med nät och en lätt vit boll?|Bordtennis|Tennis|Golf|Bowling
+1|Vilken sport kallas ibland världens mest populära?|Fotboll|Curling|Bågskytte|Fäktning
+1|Vilket redskap används i skidskytte utöver skidor?|Gevär|Pilbåge|Racket|Klubba
+1|Vilken sport spelar man med en hockeyklubba och en liten boll på is och man kallar den Sveriges vinterbollsport?|Bandy|Golf|Tennis|Rugby

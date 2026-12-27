@@ -1,0 +1,57 @@
+10|Vilken stad är huvudstad i den mexikanska delstaten Jalisco?|Guadalajara|Monterrey|Puebla|Tijuana
+10|Vilken stad är huvudstad i den indiska delstaten Maharashtra?|Mumbai|Pune|Nagpur|Nashik
+10|Vilken stad är huvudstad i den indiska delstaten Västbengalen?|Kolkata|Darjeeling|Siliguri|Howrah
+10|Vilken stad är huvudstad i den österrikiska delstaten Tyrolen?|Innsbruck|Salzburg|Graz|Linz
+11|Vilken stad är huvudstad i den brasilianska delstaten Bahia?|Salvador|Recife|Fortaleza|Natal
+11|Vilken stad är huvudstad i den brasilianska delstaten Amazonas?|Manaus|Belém|Brasília|Porto Velho
+11|Vilken stad är huvudstad i den brasilianska delstaten Rio Grande do Sul?|Porto Alegre|Curitiba|Florianópolis|Pelotas
+11|Vilken stad är huvudstad i den brasilianska delstaten Minas Gerais?|Belo Horizonte|São Paulo|Uberlândia|Ouro Preto
+11|Vilken stad är huvudstad i den indiska delstaten Tamil Nadu?|Chennai|Madurai|Coimbatore|Kochi
+11|Vilken stad är huvudstad i den indiska delstaten Karnataka?|Bengaluru|Mysuru|Hubli|Mangaluru
+11|Vilken stad är huvudstad i den mexikanska delstaten Nuevo León?|Monterrey|Guadalajara|Puebla|Saltillo
+11|Vilken stad är huvudstad i den österrikiska delstaten Steiermark?|Graz|Linz|Salzburg|Klagenfurt
+11|Vilken stad är huvudstad i den kanadensiska provinsen Newfoundland och Labrador?|St. John's|Halifax|Charlottetown|Fredericton
+12|Vilken stad är huvudstad i den brasilianska delstaten Pernambuco?|Recife|Salvador|Natal|Maceió
+12|Vilken stad är huvudstad i den brasilianska delstaten Pará?|Belém|Manaus|Macapá|São Luís
+12|Vilken stad är huvudstad i den brasilianska delstaten Ceará?|Fortaleza|Natal|Recife|Teresina
+12|Vilken stad är huvudstad i den brasilianska delstaten Paraná?|Curitiba|Londrina|Maringá|Florianópolis
+12|Vilken stad är huvudstad i den indiska delstaten Rajasthan?|Jaipur|Jodhpur|Udaipur|Jaisalmer
+12|Vilken stad är huvudstad i den indiska delstaten Telangana?|Hyderabad|Warangal|Vijayawada|Nizamabad
+12|Vilken stad är huvudstad i den österrikiska delstaten Oberösterreich?|Linz|Wels|Steyr|Salzburg
+12|Vilken stad är huvudstad i den schweiziska kantonen Vaud?|Lausanne|Genève|Montreux|Vevey
+13|Vilken stad är huvudstad i den indiska delstaten Uttar Pradesh?|Lucknow|Kanpur|Varanasi|Agra
+13|Vilken stad är huvudstad i den brasilianska delstaten Santa Catarina?|Florianópolis|Joinville|Blumenau|Curitiba
+13|Vilken stad är huvudstad i den österrikiska delstaten Kärnten?|Klagenfurt|Villach|Graz|Linz
+13|Vilken stad är huvudstad i den schweiziska kantonen Ticino?|Bellinzona|Lugano|Locarno|Chur
+13|Vilken stad är huvudstad i den schweiziska kantonen Graubünden?|Chur|Davos|Sankt Moritz|Bellinzona
+13|Vilken är Europas högst belägna huvudstad?|Andorra la Vella|Madrid|Bern|Sofia
+14|Vilken stad är huvudstad i den mexikanska delstaten Yucatán?|Mérida|Cancún|Campeche|Chetumal
+14|Vilken stad är huvudstad i den mexikanska delstaten Baja California?|Mexicali|Tijuana|Ensenada|La Paz
+14|Vilken stad är huvudstad i den mexikanska delstaten Oaxaca?|Oaxaca de Juárez|Puebla|Veracruz|Tuxtla Gutiérrez
+14|Vilken stad är huvudstad i den brasilianska delstaten Goiás?|Goiânia|Brasília|Anápolis|Cuiabá
+14|Vilken stad är huvudstad i den brasilianska delstaten Rio Grande do Norte?|Natal|Fortaleza|João Pessoa|Mossoró
+14|Vilken stad är huvudstad i den indiska delstaten Punjab?|Chandigarh|Amritsar|Ludhiana|Jalandhar
+14|Vilken stad är huvudstad i den indiska delstaten Madhya Pradesh?|Bhopal|Indore|Gwalior|Jabalpur
+14|Vilken stad är huvudstad i den indiska delstaten Bihar?|Patna|Gaya|Ranchi|Lucknow
+14|Vilken stad är huvudstad i den österrikiska delstaten Vorarlberg?|Bregenz|Dornbirn|Feldkirch|Innsbruck
+14|Vilken stad är huvudstad i den österrikiska delstaten Burgenland?|Eisenstadt|Oberwart|Neusiedl|Graz
+14|Vilken stad är huvudstad i den österrikiska delstaten Niederösterreich?|Sankt Pölten|Wiener Neustadt|Krems|Linz
+14|Vilken stad är huvudstad i den schweiziska kantonen Valais?|Sion|Martigny|Brig|Zermatt
+15|Vilken stad är huvudstad i den brasilianska delstaten Mato Grosso?|Cuiabá|Campo Grande|Goiânia|Brasília
+15|Vilken stad är huvudstad i den brasilianska delstaten Maranhão?|São Luís|Teresina|Belém|Fortaleza
+15|Vilken stad är huvudstad i den brasilianska delstaten Amapá?|Macapá|Belém|Boa Vista|Manaus
+15|Vilken stad är huvudstad i den brasilianska delstaten Roraima?|Boa Vista|Manaus|Macapá|Porto Velho
+15|Vilken stad är huvudstad i den brasilianska delstaten Sergipe?|Aracaju|Maceió|Salvador|Natal
+15|Vilken stad är huvudstad i den brasilianska delstaten Paraíba?|João Pessoa|Campina Grande|Natal|Recife
+15|Vilken stad är huvudstad i den brasilianska delstaten Alagoas?|Maceió|Aracaju|Recife|Salvador
+15|Vilken stad är huvudstad i den brasilianska delstaten Espírito Santo?|Vitória|Vila Velha|Serra|Cariacica
+15|Vilken stad är huvudstad i den indiska delstaten Kerala?|Thiruvananthapuram|Kochi|Kozhikode|Thrissur
+15|Vilken stad är huvudstad i den indiska delstaten Gujarat?|Gandhinagar|Ahmedabad|Surat|Vadodara
+15|Vilken stad är huvudstad i den indiska delstaten Goa?|Panaji|Margao|Vasco da Gama|Mapusa
+15|Vilken stad är huvudstad i den indiska delstaten Odisha?|Bhubaneswar|Cuttack|Puri|Rourkela
+15|Vilken stad är huvudstad i den schweiziska kantonen Thurgau?|Frauenfeld|Kreuzlingen|Arbon|Weinfelden
+15|Vilken stad är huvudstad i den mexikanska delstaten Quintana Roo?|Chetumal|Cancún|Playa del Carmen|Cozumel
+15|Vilken stad är huvudstad i den mexikanska delstaten Sonora?|Hermosillo|Tijuana|Chihuahua|Culiacán
+15|Vilken stad är huvudstad i den mexikanska delstaten Chiapas?|Tuxtla Gutiérrez|San Cristóbal de las Casas|Tapachula|Oaxaca de Juárez
+15|Vilken stad är huvudstad i den mexikanska delstaten Coahuila?|Saltillo|Torreón|Monclova|Monterrey
+15|Vilken stad är huvudstad i den mexikanska delstaten Sinaloa?|Culiacán|Mazatlán|Los Mochis|Durango

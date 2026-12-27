@@ -1,0 +1,180 @@
+2|Vilket instrument har 47 strängar och förknippas ofta med änglar?|Harpa|Gitarr|Fiol|Piano
+2|Vilket stort stråkinstrument spelar man sittande med instrumentet mellan knäna?|Cello|Fiol|Viola|Ukulele
+2|Hur många medlemmar hade Spice Girls?|Fem|Tre|Fyra|Sex
+2|Vilken pojkgrupp sjöng I Want It That Way?|Backstreet Boys|Take That|Westlife|Boyzone
+2|Vilket band sjunger Yellow och Viva la Vida?|Coldplay|Muse|Keane|Travis
+2|Vilket land kommer bandet U2 från?|Irland|Skottland|Wales|Australien
+2|Vilket land kommer Björk från?|Island|Finland|Norge|Grönland
+2|Vilket land kommer Shakira från?|Colombia|Spanien|Mexiko|Argentina
+2|Vilket band sjöng Yesterday och Let It Be?|The Beatles|The Rolling Stones|The Who|The Kinks
+2|Vilken sångare sjöng My Way?|Frank Sinatra|Elvis Presley|Tom Jones|Dean Martin
+2|Vilken sångare sjöng Hound Dog och Jailhouse Rock?|Elvis Presley|Johnny Cash|Buddy Holly|Chuck Berry
+2|Vilket band sjöng We Will Rock You?|Queen|Kiss|Aerosmith|AC/DC
+2|Vilket band sjöng Sweet Child o' Mine?|Guns N' Roses|Bon Jovi|Aerosmith|Scorpions
+2|Vilken svensk artist sjunger Känn ingen sorg för mig Göteborg?|Håkan Hellström|Ulf Lundell|Tomas Ledin|Mikael Wiehe
+2|Vilken låt vann Loreen Eurovision 2023 med?|Tattoo|Euphoria|Heroes|Fångad av en stormvind
+2|Vilken sångare lämnade Take That och fick solohiten Angels?|Robbie Williams|Gary Barlow|Mark Owen|Jason Orange
+2|Vad kallas ett musikstycke för fyra musiker?|Kvartett|Trio|Kvintett|Duett
+2|Vad kallas ett musikstycke för tre musiker?|Trio|Duett|Kvartett|Solo
+2|Vilken sorts instrument är en xylofon?|Slagverk|Blåsinstrument|Stråkinstrument|Tangentinstrument
+2|Vilket land kommer Chopin från?|Polen|Frankrike|Österrike|Ungern
+2|Vilket land kommer Edvard Grieg från?|Norge|Sverige|Danmark|Finland
+2|Vilket land kommer Jean Sibelius från?|Finland|Estland|Norge|Ryssland
+2|Vilket land kommer Giuseppe Verdi från?|Italien|Frankrike|Tyskland|Spanien
+2|Vilket land kommer Johann Sebastian Bach från?|Tyskland|Österrike|Italien|Ungern
+2|Vad hette Mozart i förnamn?|Wolfgang Amadeus|Ludwig van|Franz Joseph|Johann Sebastian
+2|Vilken sångerska sjunger Diamonds och Umbrella?|Rihanna|Shakira|Sia|Pink
+2|Vilken sångerska sjunger Bad Guy?|Billie Eilish|Dua Lipa|Ariana Grande|Selena Gomez
+2|Vilken pojkgrupp var Harry Styles med i?|One Direction|Take That|Westlife|Backstreet Boys
+2|Vad kallas den svenska TV-tävling som utser Sveriges bidrag till Eurovision?|Melodifestivalen|Idol|Fame Factory|Let's Dance
+2|Vad heter den svenska streamingtjänsten för musik som grundades av Daniel Ek?|Spotify|Tidal|Deezer|Pandora
+2|Hur många strängar har en klassisk gitarr?|Sex|Fyra|Fem|Åtta
+2|Vad kallas den stora trumman i ett trumset?|Bastrumma|Virveltrumma|Pukor|Tamburin
+2|Vilket instrument förknippas med Skottland och spelas med en säck?|Säckpipa|Dragspel|Fiol|Flöjt
+3|Vilken brittisk popgrupp bestod av Posh, Scary, Baby, Sporty och Ginger?|Spice Girls|Girls Aloud|Sugababes|Little Mix
+3|Vilket band sjöng Mr. Brightside?|The Killers|Kings of Leon|Arctic Monkeys|The Strokes
+3|Vilken sångare sjunger Perfect Symphony tillsammans med Andrea Bocelli?|Ed Sheeran|Sam Smith|Shawn Mendes|Harry Styles
+3|Vilket instrument spelade Charlie Parker?|Saxofon|Trumpet|Piano|Kontrabas
+3|Vilket instrument finns som symbol på irländska euromynt?|Harpa|Säckpipa|Fiol|Flöjt
+3|Vilken sångare sjöng Sweet Caroline?|Neil Diamond|Billy Joel|Elton John|Paul Simon
+3|Vilket band sjunger Seven Nation Army?|The White Stripes|The Black Keys|Arctic Monkeys|Foo Fighters
+3|Vilket band ledd av Dave Grohl sjunger Everlong?|Foo Fighters|Nirvana|Pearl Jam|Green Day
+3|Vem skrev musiken till filmen Star Wars?|John Williams|Hans Zimmer|Ennio Morricone|Howard Shore
+3|Vem skrev musiken till Harry Potter-filmens huvudtema?|John Williams|Hans Zimmer|Danny Elfman|Alan Silvestri
+3|Vilken tonsättare skrev musiken till Pirates of the Caribbean och Gladiator?|Hans Zimmer|John Williams|Howard Shore|Alexandre Desplat
+3|Vilken sångare sjunger i bandet Metallica?|James Hetfield|Lars Ulrich|Kirk Hammett|Dave Mustaine
+3|Vilken sångerska gjorde Single Ladies?|Beyoncé|Rihanna|Alicia Keys|Kelly Clarkson
+3|Vilken sångerska sjöng Since U Been Gone och Stronger?|Kelly Clarkson|Pink|Avril Lavigne|Christina Aguilera
+3|Vilken rapper sjunger Lose Yourself?|Eminem|Jay-Z|Drake|Kanye West
+3|Vilken rapper är gift med Beyoncé?|Jay-Z|Kanye West|Drake|Snoop Dogg
+3|Vilken sångare sjunger Gangsta's Paradise?|Coolio|Tupac|Notorious B.I.G.|Ice Cube
+3|Vilket svenskt band sjöng Dancing With Somebody?|Mando Diao|The Hives|Kent|Bad Cash Quartet
+3|Vilket svenskt rockband sjöng Hate to Say I Told You So?|The Hives|Mando Diao|Kent|Backyard Babies
+3|Vilket svenskt band sjunger Dom som försvann och 747?|Kent|Mando Diao|Broder Daniel|Gyllene Tider
+3|Vilken svensk DJ och producent sjöng Levels?|Avicii|Alesso|Axwell|Eric Prydz
+3|Vilken svensk popsångare vann Melodifestivalen 2011 med Popular?|Eric Saade|Danny Saucedo|Robin Bengtsson|Måns Zelmerlöw
+4|Vilket album av Michael Jackson innehåller Beat It och Billie Jean?|Thriller|Bad|Dangerous|Off the Wall
+4|Vilket Beatles-album har omslaget med fyra personer som går över ett övergångsställe?|Abbey Road|Revolver|Help!|Let It Be
+4|Vilken artist kallades Godfather of Soul?|James Brown|Marvin Gaye|Otis Redding|Ray Charles
+4|Vilken sångare kallades Ol' Blue Eyes?|Frank Sinatra|Dean Martin|Bing Crosby|Tony Bennett
+4|Vilken artist skapade alter egot Slim Shady?|Eminem|Jay-Z|Snoop Dogg|Dr. Dre
+4|Vilket stråkinstrument är något större än fiolen och har ett lägre tonläge?|Viola|Cello|Kontrabas|Mandolin
+4|Vilket bleckblåsinstrument har lägst tonläge i en orkester?|Tuba|Trumpet|Valthorn|Trombon
+4|Vilken pianist och sångare skrev Piano Man?|Billy Joel|Elton John|Barry Manilow|Paul Simon
+4|Vilken artist sjöng Livin' la Vida Loca?|Ricky Martin|Enrique Iglesias|Marc Anthony|Luis Fonsi
+4|Vilket band sjöng Don't Stop Believin'?|Journey|Foreigner|Toto|Boston
+4|Vilket band sjöng Hotel California?|Eagles|Fleetwood Mac|Creedence Clearwater Revival|The Doors
+4|Vilket band sjöng Stairway to Heaven?|Led Zeppelin|Deep Purple|Pink Floyd|Genesis
+4|Vilket band sjöng Back in Black?|AC/DC|Kiss|Scorpions|Van Halen
+4|Vilket band sjöng Enter Sandman?|Metallica|Slayer|Megadeth|Anthrax
+4|Vilken sångare ledde bandet The Police?|Sting|Phil Collins|Peter Gabriel|Bryan Adams
+4|Vilket norskt band sjöng Take On Me?|a-ha|Mew|Kings of Convenience|Röyksopp
+4|Vilken sångare ledde Culture Club?|Boy George|George Michael|Morrissey|Robert Smith
+4|Vilken duo sjöng Wake Me Up Before You Go-Go?|Wham!|Pet Shop Boys|Eurythmics|Tears for Fears
+4|Vilken svensk låtskrivare skrev Baby One More Time åt Britney Spears?|Max Martin|Avicii|Denniz Pop|Benny Andersson
+4|Vilken svensk operasångerska kallades den svenska näktergalen?|Jenny Lind|Birgit Nilsson|Kerstin Thorborg|Elisabeth Söderström
+4|Vem skrev operan Carmen?|Bizet|Verdi|Puccini|Rossini
+4|Vem skrev operan Madama Butterfly?|Puccini|Verdi|Mozart|Donizetti
+4|Vem skrev operan Figaros bröllop?|Mozart|Rossini|Verdi|Wagner
+4|Vem skrev operan Barberaren i Sevilla?|Rossini|Mozart|Verdi|Bizet
+4|Vilken musikal bygger på Romeo och Julia och utspelar sig i New York?|West Side Story|Grease|Cats|Chicago
+4|Vilken musikal handlar om en föräldralös flicka med röda lockar och sången Tomorrow?|Annie|Oliver!|Matilda|Cats
+4|Vilken musikal har sången Summer Nights?|Grease|Hair|Cabaret|Chicago
+4|Vilken musikal handlar om mjölkbonden Tevje?|Spelman på taket|My Fair Lady|Oklahoma!|Kiss Me Kate
+4|Vilken musikal handlar om Eliza Doolittle och professor Higgins?|My Fair Lady|Evita|Cats|Oliver!
+4|Vilken musikal bygger på Victor Hugos roman om Jean Valjean?|Les Misérables|Phantom of the Opera|Miss Saigon|Chess
+4|Vilken musikal handlar om Alexander Hamilton?|Hamilton|Wicked|Rent|Hair
+4|Vilken musikal handlar om häxorna Elphaba och Glinda?|Wicked|Cats|Matilda|Chicago
+4|Vad betyder tempobeteckningen allegro?|Snabbt|Långsamt|Svagt|Starkt
+4|Vad betyder tempobeteckningen adagio?|Långsamt|Snabbt|Högt|Glädjefullt
+4|Vad betyder forte i noterna?|Starkt|Svagt|Snabbt|Långsamt
+4|Vad betyder piano i noterna?|Svagt|Starkt|Snabbt|Långsamt
+4|Hur många linjer har ett vanligt notsystem?|Fem|Tre|Fyra|Sex
+4|Hur många halvtoner finns det i en oktav?|Tolv|Sju|Åtta|Tio
+4|Hur många toner ingår i en treklang?|Tre|Två|Fyra|Fem
+4|Vad kallas en grupp med fem musiker?|Kvintett|Kvartett|Sextett|Trio
+4|Vad kallas ett musikstycke för åtta musiker?|Oktett|Septett|Nonett|Duett
+4|Vilket land kommer instrumentet sitar från?|Indien|Kina|Japan|Egypten
+4|Vilket land kommer instrumentet didgeridoo ursprungligen från?|Australien|Nya Zeeland|Kanada|Sydafrika
+4|Vilket svenskt folkinstrument spelas med stråke och har tangenter?|Nyckelharpa|Hardingfela|Kantele|Bouzouki
+4|Vilken instrumentfamilj tillhör oboen?|Träblåsinstrument|Bleckblåsinstrument|Slagverk|Stråkinstrument
+4|Vilken instrumentfamilj tillhör pukorna?|Slagverk|Träblås|Stråkar|Bleckblås
+4|Vilket land vann Eurovision 2006 med gruppen Lordi?|Finland|Sverige|Norge|Island
+4|Vem vann Eurovision 2014 för Österrike med Rise Like a Phoenix?|Conchita Wurst|Loreen|Netta|Jamala
+4|Vilken norsk artist vann Eurovision 2009 med Fairytale?|Alexander Rybak|Jan Johansen|Kurt Nilsen|Morten Harket
+4|Vilket italienskt rockband vann Eurovision 2021?|Måneskin|Il Volo|Negramaro|Pooh
+4|I vilken svensk stad hölls Eurovision Song Contest 2013?|Malmö|Göteborg|Stockholm|Uppsala
+4|I vilken svensk stad hölls Eurovision Song Contest 2016?|Stockholm|Göteborg|Malmö|Örebro
+4|Vilket land representerade bröderna Olsen när de vann Eurovision 2000?|Danmark|Norge|Sverige|Tyskland
+4|Vilken Beatles-medlem sköts till döds i New York 1980?|John Lennon|George Harrison|Paul McCartney|Ringo Starr
+4|Vilken Beatles-medlem intresserade sig för indisk musik och spelade sitar?|George Harrison|Paul McCartney|Ringo Starr|John Lennon
+4|Vilken sångare framförde Candle in the Wind vid prinsessan Dianas begravning 1997?|Elton John|Phil Collins|Sting|George Michael
+4|Vilken sångare sjöng Careless Whisper?|George Michael|Boy George|Rick Astley|Robbie Williams
+4|Vilken sångare sjöng Never Gonna Give You Up?|Rick Astley|George Michael|Morrissey|Simon Le Bon
+4|Vilket band sjöng Africa 1982?|Toto|Journey|Foreigner|Boston
+4|Vilket band sjöng Sultans of Swing?|Dire Straits|The Police|Genesis|Supertramp
+4|Vilket instrument spelade Miles Davis?|Trumpet|Saxofon|Piano|Trombon
+4|Vilken amerikansk stad anses vara jazzens vagga?|New Orleans|Chicago|New York|Memphis
+4|Vilken stad förknippas med countrymusik och Grand Ole Opry?|Nashville|Memphis|Dallas|Austin
+4|Vilken stad förknippas med skivbolaget Motown?|Detroit|Chicago|Memphis|Philadelphia
+4|Vem kallades The Man in Black?|Johnny Cash|Elvis Presley|Willie Nelson|Waylon Jennings
+4|Vilken artist sjunger Jolene och 9 to 5?|Dolly Parton|Tammy Wynette|Shania Twain|Loretta Lynn
+4|Vilken artist sjöng Despacito tillsammans med Daddy Yankee?|Luis Fonsi|Enrique Iglesias|Ricky Martin|Pitbull
+4|Vilken sångare sjunger Blinding Lights?|The Weeknd|Drake|Post Malone|Bruno Mars
+4|Vilken sångerska sjunger Don't Start Now?|Dua Lipa|Doja Cat|Ariana Grande|Lizzo
+4|Vad står bandnamnet ABBA för?|Medlemmarnas förnamns begynnelsebokstäver|Fyra svenska städer|Ett gammalt ord för musik|Skivbolagets namn
+4|Vilka två ABBA-medlemmar skrev de flesta av gruppens låtar?|Benny Andersson och Björn Ulvaeus|Agnetha Fältskog och Frida Lyngstad|Björn Ulvaeus och Agnetha Fältskog|Benny Andersson och Frida Lyngstad
+4|Vilken svensk kung mördades på Operan i Stockholm 1792?|Gustav III|Karl XII|Gustav II Adolf|Karl XIV Johan
+4|Vilken tonsättare skrev Månskenssonaten?|Beethoven|Mozart|Chopin|Liszt
+4|Vilken tonsättare skrev Peer Gynt-sviten?|Grieg|Sibelius|Nielsen|Wagner
+4|Vilken tonsättares nionde symfoni innehåller Ode till glädjen?|Beethoven|Mozart|Brahms|Schubert
+5|Vilken svensk popgrupp sjöng Happy Nation och Life Is a Flower?|Ace of Base|Roxette|Army of Lovers|Dr. Alban
+5|Vilken svensk DJ-trio sjöng Don't You Worry Child?|Swedish House Mafia|Daft Punk|Cascada|Basshunter
+5|Vad hette Aviciis riktiga förnamn?|Tim|Axel|Sebastian|Eric
+5|Vilken svensk rockgrupp från Eskilstuna har Joakim Berg som sångare?|Kent|Mando Diao|The Hives|Broder Daniel
+5|Vilket museum i Stockholm handlar om ABBA?|ABBA The Museum|Vasamuseet|Spritmuseum|Skansen
+5|Vilken svensk kung grundade Kungliga Operan i Stockholm?|Gustav III|Gustav Vasa|Karl XII|Oscar I
+5|Vilken svensk tonsättare skrev Midsommarvaka?|Hugo Alfvén|Wilhelm Stenhammar|Ture Rangström|Franz Berwald
+5|Vem skrev balettmusiken Bolero?|Ravel|Debussy|Satie|Fauré
+5|Vem skrev Ungerska danser?|Brahms|Liszt|Bartók|Dvořák
+5|Vem skrev valsen Den sköna blå Donau?|Johann Strauss d.y.|Mozart|Schubert|Haydn
+5|Vem skrev Valkyrieritten?|Wagner|Verdi|Strauss|Brahms
+5|Vem skrev oratoriet Messias med Hallelujakören?|Händel|Bach|Haydn|Mozart
+5|Vem skrev tonpoemet Finlandia?|Sibelius|Grieg|Nielsen|Alfvén
+5|Vem skrev Rhapsody in Blue?|George Gershwin|Leonard Bernstein|Aaron Copland|Cole Porter
+5|Vem skrev Requiem som blev ofullbordat vid hans död 1791?|Mozart|Haydn|Bach|Schubert
+5|I vilken stad hålls den berömda Nyårskonserten med Wienfilharmonikerna?|Wien|Berlin|Salzburg|Prag
+5|Vilket folk har musiktraditionen joik?|Samerna|Finländarna|Islänningarna|Grönlänningarna
+5|Vilket land är flamencon ursprungligen från?|Spanien|Portugal|Italien|Argentina
+5|Vilket land är tangon ursprungligen från?|Argentina|Spanien|Mexiko|Kuba
+5|Vilket land är sambans hemland?|Brasilien|Kuba|Portugal|Argentina
+5|I vilket land föddes reggaen?|Jamaica|Kuba|Haiti|Trinidad
+5|Vilken amerikansk stadsdel anses vara hiphopens vagga?|Bronx|Harlem|Brooklyn|Queens
+5|Vilken franska sångstil kallas chanson?|Fransk visa|Italiensk opera|Spansk dans|Tysk marsch
+5|Vilket instrument uppfann Adolphe Sax?|Saxofon|Klarinett|Trombon|Oboe
+5|Hur många ventiler har en trumpet?|Tre|Två|Fyra|Fem
+5|Vilket instrument spelar Yo-Yo Ma?|Cello|Fiol|Piano|Flöjt
+5|Vilket instrument spelade Dave Grohl i Nirvana?|Trummor|Bas|Gitarr|Piano
+5|Vilket instrument spelar Brian May i Queen?|Gitarr|Bas|Trummor|Piano
+5|Vilket instrument spelar Keith Richards i The Rolling Stones?|Gitarr|Trummor|Bas|Piano
+5|Vilket instrument spelade Charlie Watts i The Rolling Stones?|Trummor|Bas|Gitarr|Piano
+5|Hur många strängar har en fiol?|Fyra|Fem|Sex|Tre
+5|Vilken beteckning på noter ser ut som ett krökt tecken i början av raden för höga toner?|Diskantklav|Basklav|Alt-klav|Taktstreck
+5|Vilket tecken i noter höjer en ton en halv tonsteg?|Kors|Be|Fermat|Pausen
+5|Vilket tecken i noter sänker en ton en halv tonsteg?|Be|Kors|Fermat|Taktstreck
+5|Vilken tonart har inga förtecken alls och bara vita tangenter?|C-dur|G-dur|F-dur|D-dur
+5|Hur många slag har en helnot i fyrfjärdedelstakt?|Fyra|Två|Åtta|Sex
+5|Hur många toner finns det i en vanlig dur-skala innan den upprepas i oktaven?|Sju|Fem|Sex|Åtta
+5|Vilken musikstil kännetecknas av improvisation och swing och uppstod i New Orleans?|Jazz|Disco|Punk|Techno
+5|Vilket band gjorde albumet Sgt. Pepper's Lonely Hearts Club Band?|The Beatles|The Rolling Stones|The Beach Boys|The Who
+5|Vilket band gjorde albumet Nevermind med en simmande baby på omslaget?|Nirvana|Pearl Jam|Soundgarden|Green Day
+5|Vilket album av Adele innehåller Rolling in the Deep?|21|19|25|30
+5|Vilket band är känt för albumet The Dark Side of the Moon?|Pink Floyd|Genesis|Yes|King Crimson
+5|Vem sjunger Folsom Prison Blues?|Johnny Cash|Elvis Presley|Hank Williams|Willie Nelson
+5|Vilket band sjöng Smoke on the Water och har Ian Gillan som sångare?|Deep Purple|Black Sabbath|Rainbow|Whitesnake
+5|Vilken sångerska sjöng Fast Car på sent 80-tal?|Tracy Chapman|Suzanne Vega|Sade|Joan Armatrading
+5|Vilken sångerska sjöng Sweet Dreams (Are Made of This) i Eurythmics?|Annie Lennox|Alison Moyet|Kate Bush|Siouxsie Sioux
+5|Vilket band sjöng Under Pressure tillsammans med David Bowie?|Queen|Genesis|The Police|Yes
+5|Vilken sångare sjöng Space Oddity och Heroes?|David Bowie|Marc Bolan|Iggy Pop|Lou Reed
+5|Vilken artist var känd för alter egot Ziggy Stardust?|David Bowie|Elton John|Prince|Freddie Mercury
+5|Vilken sångare hette Farrokh Bulsara i födelsenamn?|Freddie Mercury|Elton John|David Bowie|Ozzy Osbourne

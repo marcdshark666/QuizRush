@@ -1,0 +1,182 @@
+1|Vilken frukt är gul och böjd?|Banan|Äpple|Päron|Apelsin
+1|Vad kallas det på julafton som man hänger på granen?|Julgranskulor|Påskägg|Midsommarkransar|Adventsljus
+1|Vilken dag firas julafton?|24 december|1 januari|6 januari|31 december
+1|Vilken färg har en mogen tomat?|Röd|Blå|Lila|Svart
+1|Hur många dagar har en vecka?|Sju|Fem|Sex|Åtta
+1|Hur många månader har ett år?|Tolv|Tio|Elva|Tretton
+1|Vad dricker man ofta till frukost i ett glas som är vitt?|Mjölk|Olja|Ättika|Sirap
+1|Vilket husdjur säger "mjau"?|Katt|Hund|Kanin|Häst
+1|Vad bakas av deg och äts med pålägg?|Bröd|Sten|Sand|Papper
+1|Vilken årstid kommer efter våren?|Sommaren|Vintern|Hösten|Våren igen
+1|Vilket fordon har två hjul och trampas?|Cykel|Buss|Tåg|Lastbil
+1|Vad använder man för att äta soppa?|Sked|Gaffel|Kniv|Sax
+1|Vilken frukt är röd och har ofta kärnor på utsidan?|Jordgubbe|Banan|Citron|Päron
+1|Vad äter man ofta på födelsedagen med ljus på?|Tårta|Soppa|Pannbiff|Gröt
+1|Vilket verktyg slår man i spikar med?|Hammare|Såg|Sax|Penna
+1|Vad ringer man på dörren med?|Dörrklocka|Cykelpump|Radio|Spegel
+1|Vilket djur ger oss ägg till frukost?|Höna|Ko|Gris|Får
+1|Vilket djur ger oss mjölk?|Ko|Höna|Fisk|Orm
+1|Vad kallas sängkläder man har över sig?|Täcke|Matta|Gardin|Duk
+1|Vilken sport spelas med en boll och mål där man inte får använda händerna (utom målvakten)?|Fotboll|Simning|Skidskytte|Boxning
+1|Vad kallas dagen efter måndag?|Tisdag|Söndag|Onsdag|Fredag
+1|Vad har man på fötterna innanför skorna?|Strumpor|Handskar|Mössa|Halsduk
+1|Vad sätter man på huvudet för att skydda mot kyla?|Mössa|Strumpa|Handske|Skärp
+1|Vilken färg har en banan när den är mogen?|Gul|Blå|Rosa|Svart
+1|Vad blåser man ut på en födelsedagstårta?|Ljus|Sockerbitar|Russin|Kryddor
+1|Vilken dryck görs av apelsiner?|Apelsinjuice|Äppelmust|Chokladmjölk|Te
+1|Vad gör man med en tandborste?|Borstar tänderna|Kammar håret|Tvättar kläder|Putsar skor
+1|Vilket fordon flyger i luften med vingar?|Flygplan|Ubåt|Cykel|Spårvagn
+1|Vilket fordon går på räls?|Tåg|Moped|Traktor|Skateboard
+1|Hur många timmar har ett dygn?|24|12|36|48
+1|Hur många minuter har en timme?|60|30|100|90
+1|Hur många sekunder har en minut?|60|100|30|120
+1|Vad äter man ofta med på spaghetti?|Köttfärssås|Sylt|Grädde|Honung
+1|Vilken är årets första månad?|Januari|Mars|December|Juni
+1|Vilken är årets sista månad?|December|November|Januari|Oktober
+1|Vad lägger påskharen traditionellt?|Påskägg|Julklappar|Pepparkakor|Lussekatter
+1|Vilken dryck dricker man gärna varm och göra av tepåse?|Te|Mjölk|Läsk|Juice
+1|Vad kallas ett litet hus i trädgården där man förvarar redskap?|Skjul|Slott|Lada|Kyrka
+1|Vilken färg har en citron?|Gul|Röd|Blå|Lila
+1|Vad används för att torka sig efter dusch?|Handduk|Duk|Mopp|Svamp
+1|Vilket djur är känt för att skälla?|Hund|Kyckling|Gris|Katt
+1|Vad kallas det när det snöar och är kallt?|Vinter|Sommar|Vår|Midsommar
+1|Vad åker man på i pulkabacken?|Pulka|Cykel|Moped|Kärra
+1|Vilken sorts skor har man i regn och lera?|Gummistövlar|Sandaler|Balettskor|Tofflor
+1|Vilken sorts mat är pizza ursprungligen från?|Italien|Sverige|Japan|Kanada
+1|Vilket land har en tulpan som nationalsymbol, är känt för kanaler och väderkvarnar?|Nederländerna|Spanien|Egypten|Kina
+1|Vad kallas äggen från hönan som man kokar?|Kokta ägg|Fiskrom|Pepparrot|Sylt
+1|Vilken sak använder man för att se vad klockan är?|Klocka|Termometer|Linjal|Våg
+1|Vilket verktyg använder man för att klippa papper?|Sax|Hammare|Spade|Såg
+1|Vad kallas det man blåser upp på kalas och släpper i luften?|Ballong|Gaffel|Boll|Mössa
+1|Vilken är färgen på mjölk?|Vit|Grön|Blå|Svart
+1|Vad sätter man fast i väggen för att hänga en tavla?|Spik|Mjölk|Kudde|Snöre
+1|Vad dricker man ofta ur ett glas på sommaren som är kallt och sött och fruktigt?|Saft|Kaffe|Buljong|Olja
+1|Vad kallas bilens fyra rullande delar?|Hjul|Fönster|Dörrar|Lampor
+1|I vilken månad firas jul?|December|Juni|Mars|September
+1|I vilken månad infaller midsommar?|Juni|December|Februari|Oktober
+1|Vilket djur kommer från ett ägg och blir en kyckling?|Höna|Gris|Ko|Hund
+1|Vad sätter man på brödet för att få smak, smör eller ost?|Pålägg|Tvättmedel|Färg|Sand
+1|Vad kallas en maträtt av potatis som kokats och mosats?|Potatismos|Pannkaka|Köttbulle|Tårta
+1|Vilken sorts frukt är en klementin?|Citrusfrukt|Bär|Nöt|Rotfrukt
+1|Vilken sak använder man för att torka bort regn från bilrutan?|Vindrutetorkare|Handduk|Termos|Kudde
+1|Vilket kök tillhör sushi?|Japanskt|Svenskt|Mexikanskt|Italienskt
+1|Vad kallas dagen före onsdag?|Tisdag|Torsdag|Måndag|Lördag
+1|Vilken dag kallas helgdagen i veckan som många har ledigt tillsammans med lördag?|Söndag|Måndag|Onsdag|Torsdag
+1|Vilket mjukt djur kramar små barn gärna i sängen?|Nalle|Hammare|Stövel|Kastrull
+1|Vad bygger man med klossar?|Torn|Gryta|Skog|Sjö
+1|Vad kallas det man äter på morgonen?|Frukost|Middag|Kvällsmat|Efterrätt
+1|Vad kallas måltiden man äter mitt på dagen?|Lunch|Frukost|Nattmål|Fika
+1|Vilken är färgen på gräs?|Grön|Rosa|Orange|Lila
+1|Vilket verktyg grävs det med i trädgården?|Spade|Sax|Penna|Sked
+2|Vilken kryddväxt är grön och används ofta på kokt potatis?|Dill|Kanel|Vanilj|Kardemumma
+2|Vilken färg har snö?|Vit|Röd|Svart|Blå
+2|Vad kallas den som bakar bröd och bullar?|Bagare|Smed|Sadelmakare|Skräddare
+2|Vad kallas det man sjunger på födelsedagen?|Ja, må han leva|Internationalen|Du gamla du fria|Sov gott
+2|Vilken sorts bil används för att bekämpa bränder?|Brandbil|Taxi|Limousin|Husvagn
+2|Vad kallas bullarna som äts på Lucia?|Lussekatter|Semlor|Kanelbullar|Muffins
+2|Vilken bulle äts traditionellt på fettisdagen i Sverige?|Semla|Lussekatt|Kardemummabulle|Wienerbröd
+2|Vad kallas bilen som man åker i och som har en taxameter?|Taxi|Ambulans|Traktor|Brandbil
+2|Vilken kaffesort är mjölkig och skummig och kommer från Italien?|Cappuccino|Buljong|Kakao|Saft
+2|Vad heter den gula pastan som är lång och smal?|Spaghetti|Ris|Couscous|Müsli
+2|Vad kallas skon man har på sig i en balettlektion?|Balettskor|Skridskor|Pjäxor|Klacksandaler
+2|Vad används termometern till?|Mäta temperatur|Mäta längd|Mäta vikt|Mäta tid
+2|Vilket redskap använder man för att mäta längd?|Måttband|Våg|Klocka|Sil
+2|Vad kallas det när man åker skidor nedför en brant backe?|Utförsåkning|Simhopp|Boxning|Rodd
+2|Vad åker man i på vintern och glider på isen?|Skridskor|Gummistövlar|Cykelskor|Sandaler
+2|Vilket husdjur har en liten hamsterhjul-bur?|Hamster|Häst|Ko|Gris
+2|Vilken frukt kallas ibland "kungen av frukter" och har taggigt skal i Asien?|Durian|Banan|Äpple|Blåbär
+2|Vilket land är känt för pasta och pizza?|Italien|Norge|Chile|Island
+2|Vilket land förknippas starkast med tacos och burritos?|Mexiko|Finland|Egypten|Schweiz
+2|sushi är typiskt för vilket land?|Japan|Peru|Tyskland|Irland
+2|Vilket land är känt för baguetter och croissanter?|Frankrike|Grekland|Brasilien|Australien
+2|Vilket land förknippas starkast med wienerschnitzel?|Österrike|Spanien|Mexiko|Vietnam
+2|Vad kallas den som kör ett tåg?|Lokförare|Pilot|Kapten|Chaufför
+2|Vem flyger ett flygplan?|Pilot|Lokförare|Kock|Förare
+2|Vem lagar mat på en restaurang?|Kock|Frisör|Snickare|Tandläkare
+2|Vem klipper håret på folk?|Frisör|Bagare|Polis|Läkare
+2|Vad kallas det när man bakar en kaka med mjöl, ägg och socker i ugnen?|Bakning|Frysning|Fiske|Jakt
+2|Vad kallas tidpunkten då dagen blir till natt?|Skymning|Gryning|Middag|Lunch
+2|Vad kallas tidpunkten då natten blir till dag?|Gryning|Skymning|Kväll|Eftermiddag
+2|Vad brukar man tända på julafton i fönstret?|Adventsstake|Midsommarstång|Påskris|Kräftskiva
+2|Vilket möbelföretag är känt för sina köttbullar i restaurangen?|IKEA|H&M|Volvo|Nike
+2|Vilken svensk bilmärke tillverkas i Göteborg?|Volvo|Opel|Ford|Renault
+2|Vilket svenskt klädesföretag grundades i Västerås och heter H&M?|Hennes & Mauritz|Lindex|Filippa K|Stadium
+2|Vilken färg har stoppljus?|Rött|Grönt|Blått|Vitt
+2|Vilken färg har trafikljuset som betyder "kör"?|Grönt|Rött|Blått|Lila
+2|Vad kallas det när det blåser mycket och snurrar rejält med regn och oväder?|Storm|Dimma|Frost|Dagg
+2|Vad kallas leksaken som snurrar på bordet och har en spetsig botten?|Snurra|Boll|Docka|Kloss
+2|Vilket märke gör Barbie dockorna?|Mattel|Lego|Nintendo|Adidas
+2|Vilken leksak består av små byggklossar som fästs ihop och kommer från Danmark?|Lego|Barbie|Monopol|Jojo
+2|Vilket brädspel handlar om att köpa gator och hotell?|Monopol|Fia med knuff|Schack|Yatzy
+2|Vilket spel spelas med tärningar och femton kast och poäng i Sverige?|Yatzy|Schack|Backgammon|Domino
+2|Vilket spel har en kung, dam och löpare?|Schack|Mastermind|Fia|Fiskespel
+2|Hur många sidor har en vanlig tärning?|Sex|Fyra|Åtta|Tolv
+2|Vilken färg har en vanlig kortlek hjärter?|Röd|Svart|Grön|Gul
+2|Vilket dryck gör man av kaffebönor?|Kaffe|Kakao|Te|Saft
+2|Vilket dryck görs av kakaobönor?|Choklad|Kaffe|Te|Cider
+2|Vad kallas en fruktdryck som tillverkas av pressade äpplen?|Äppelmust|Kaffe|Kvass|Buljong
+2|Vilken sorts is serveras ofta i en strut?|Glass|Smör|Bröd|Ost
+2|Vilket redskap steker man ägg i?|Stekpanna|Termos|Fruktskål|Tvättmaskin
+2|Vilket köksredskap använder man för att koka pasta i?|Kastrull|Plåt|Mugg|Tallrik
+2|Vilket redskap lyfter man ihop pannkaka med?|Stekspade|Såg|Skruvmejsel|Tång
+2|Vad lagar man pannkakor på?|Spis|Frys|Tvättmaskin|Cykel
+2|Vilken sorts maträtt äter man ofta på julbordet som är kokt och gjord av gris?|Julskinka|Kalkon|Hummer|Kräftor
+2|Vad äter svenskar traditionellt på midsommar tillsammans med sill och nypotatis?|Jordgubbar|Pepparkakor|Lussekatter|Semlor
+2|Vilken sorts skaldjur äts på kräftskiva?|Kräftor|Hummer|Musslor|Räkor
+2|Vilken sorts kakor bakar man ofta i december och hänger i fönstret i form av hjärtan?|Pepparkakor|Äppelkaka|Brownies|Havrekakor
+3|Vilken sorts dryck är gjord på jäst vört och humle?|Öl|Mjölk|Saft|Cider
+3|Vilken sorts frukt är en vindruva?|Bär|Nöt|Rotfrukt|Citrusfrukt
+3|Vad kallas den klädsel som skotska män bär kring midjan?|Kilt|Poncho|Kimono|Sari
+3|Vad kallas den traditionella japanska klädseln?|Kimono|Sari|Kilt|Poncho
+3|Vad kallas den traditionella indiska klädseln för kvinnor?|Sari|Kilt|Kimono|Poncho
+3|Vad kallas det vita huvudbonad som en kock bär?|Kockmössa|Basker|Fez|Sombrero
+3|Vad kallas den mexikanska hatten med stor brätte?|Sombrero|Fez|Basker|Panamahatt
+3|sin "Eiffeltorn" är typiskt för vilket land?|Frankrike|Spanien|Italien|Tyskland
+3|Vad heter bilmärket som har en stjärna i en ring på fronten?|Mercedes-Benz|Toyota|Volvo|Peugeot
+3|Vad har märket Audi som logotyp?|Fyra ringar|En stjärna|Ett lejon|En häst
+3|Vilket lands mest kända bil är Fiat?|Italien|Japan|Sverige|Sydkorea
+3|Vilket lands bilmärke är Toyota?|Japan|Tyskland|Italien|Frankrike
+3|Vilket lands bilmärke är Ford?|USA|Sverige|Japan|Spanien
+3|Vilket lands bilmärke är Renault?|Frankrike|Italien|Tyskland|Storbritannien
+3|Vilket företag tillverkar iPhone?|Apple|Samsung|Nokia|Sony
+3|Vilket företag tillverkar Galaxy-telefoner?|Samsung|Apple|Huawei|Nokia
+3|Vilket sportmärke har en "swoosh" som logotyp?|Nike|Adidas|Puma|Reebok
+3|Vilken sorts mat är McDonald's känt för?|Hamburgare|Sushi|Pasta|Smörgåstårta
+3|Vilket svenskt företag gör julgranspynt och möbler som "Billy"?|IKEA|Volvo|Ericsson|Saab
+3|Vilken färg har Coca-Colas klassiska etikett?|Röd|Grön|Blå|Gul
+3|Vilket djur är symbolen för Lacoste?|Krokodil|Lejon|Ormen|Hästen
+3|Vilket sorts djur är i logotypen för Ferrari?|Häst|Tjur|Lejon|Örn
+3|Vilket sorts djur är symbol för Lamborghini?|Tjur|Häst|Lejon|Orm
+3|Vad kallas en maträtt av ris, fisk och tång som rullas ihop?|Sushi|Gulasch|Paella|Ratatouille
+3|Vilken ost har hål?|Schweizerost|Brie|Fetaost|Mozzarella
+3|Vilken sorts ost är vit, salt och kommer från Grekland?|Fetaost|Cheddar|Gouda|Parmesan
+3|Vilket lands nationalrätt är paella?|Spanien|Italien|Grekland|Portugal
+3|Vilket land är känt för sin kimchi?|Korea|Mexiko|Norge|Tyskland
+3|Vilket land förknippas starkast med smörgåsbord och köttbullar?|Sverige|Egypten|Peru|Indien
+3|Vilken maträtt görs av fisk och pommes frites och är brittisk?|Fish and chips|Gulasch|Sushi|Moussaka
+3|Vilken sorts pasta är formad som små rör?|Penne|Spaghetti|Lasagneplattor|Tagliatelle
+3|Vad kallas en tunn rund italiensk maträtt med tomat och ost bakad i ugn?|Pizza|Pannkaka|Paj|Wrap
+3|Vilken sorts frukt kallas "Gala" och "Granny Smith"?|Äpple|Päron|Plommon|Citron
+3|Vilken sorts bär är blå och växer vilt i svenska skogar?|Blåbär|Hallon|Körsbär|Jordgubbe
+3|Vilken dag på året firas Lucia?|13 december|24 december|6 januari|1 maj
+3|Vilken dag firas nyår?|31 december|24 december|1 maj|6 juni
+3|Vad kallas Sveriges nationaldag?|6 juni|1 maj|21 juni|24 december
+3|Vilken dag firas första maj i Sverige?|Arbetarrörelsens dag|Nationaldagen|Julafton|Lucia
+3|Vad kallas veckodagen som kommer efter fredag?|Lördag|Söndag|Torsdag|Måndag
+3|Vilket tidsenhet består av sju dagar?|Vecka|Månad|Timme|Kvartal
+3|Hur många dagar har februari ett vanligt år?|28|30|31|29
+3|Hur många år är det i ett sekel?|100|10|50|1000
+3|Hur många årstider finns det i Sverige?|Fyra|Två|Tre|Sex
+3|Hur många veckor har ett år ungefär?|52|40|60|48
+3|Hur många dagar har ett vanligt år?|365|360|366|350
+3|Hur många månader har trettio dagar?|Fyra|Sex|Åtta|Tolv
+3|Vad kallas dagen som kommer efter lördag?|Söndag|Fredag|Måndag|Torsdag
+3|Vad kallas verktyget som man mäter rakhet med?|Vattenpass|Penna|Spade|Saxar
+3|Vad kallas bilens lampor som lyser framåt?|Strålkastare|Blinkers|Tak|Lås
+3|Vad kallas bilens plats där bagage förvaras?|Bagageutrymme|Motorhuv|Instrumentbräda|Baksäte
+3|Vad kallas det färdmedel som går under vatten?|Ubåt|Flygplan|Tåg|Cykel
+3|Vad kallas det färdmedel som seglar på sjön med segel?|Segelbåt|Cykel|Spårvagn|Helikopter
+3|Vilket fordon har rotorblad på taket?|Helikopter|Buss|Moped|Lastbil
+3|Vilket fordon kör man på snö och har medar?|Snöskoter|Cykel|Motorcykel|Traktor
+3|Hur många hjul har en vanlig bil?|Fyra|Två|Tre|Sex
+3|Hur många hjul har en trehjuling?|Tre|Två|Fyra|Sex

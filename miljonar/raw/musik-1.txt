@@ -1,0 +1,158 @@
+1|Vilket instrument har svarta och vita tangenter?|Piano|Fiol|Trumma|Flöjt
+1|Vilket land kommer popgruppen ABBA från?|Sverige|Norge|Danmark|Finland
+1|Vilket instrument spelade Ringo Starr i The Beatles?|Trummor|Gitarr|Piano|Trumpet
+1|Vem sjunger låten Shape of You?|Ed Sheeran|Justin Bieber|Bruno Mars|Harry Styles
+1|Vilken sångerska sjöng Like a Virgin?|Madonna|Adele|Rihanna|Shakira
+1|Vem sjöng Thriller?|Michael Jackson|Prince|Elton John|Stevie Wonder
+1|Vilket band sjöng Dancing Queen?|ABBA|Roxette|Europe|Ace of Base
+1|Hur många medlemmar hade ABBA?|Fyra|Tre|Fem|Sex
+1|Vilket instrument spelar man med en stråke?|Fiol|Trumpet|Piano|Dragspel
+1|Vad kallas den som leder en orkester?|Dirigent|Regissör|Kapten|Trumslagare
+1|Vilket instrument blåser man i och har tre ventiler som man trycker ned?|Trumpet|Fiol|Harpa|Cello
+1|Vilket djur raskar över isen i barnvisan?|Räven|Haren|Vargen|Ekorren
+1|Vilket djur klättrar upp för vattenröret i barnvisan Imse vimse?|Spindel|Mus|Orm|Myra
+1|Vilka djur dansar i sången Små grodorna?|Grodor|Fiskar|Kråkor|Möss
+1|Vad heter Sveriges nationalsång?|Du gamla, du fria|Kungssången|Sverige är vackert|Mitt Sverige
+1|Från vilken Disneyfilm kommer sången Let It Go?|Frost|Lejonkungen|Aladdin|Skönheten och odjuret
+1|Från vilken Disneyfilm kommer sången Hakuna Matata?|Lejonkungen|Frost|Pocahontas|Törnrosa
+1|Vilken svensk sångerska vann Eurovision Song Contest 2012 med Euphoria?|Loreen|Zara Larsson|Robyn|Tove Lo
+1|Vilken svensk artist vann Eurovision 2015 med låten Heroes?|Måns Zelmerlöw|Eric Saade|Robin Stjernberg|John Lundvik
+1|Vilket instrument spelar man genom att slå på det med trumpinnar?|Trumma|Harpa|Flöjt|Fiol
+1|Vem sjunger låten Hello från albumet 25?|Adele|Rihanna|Beyoncé|Katy Perry
+1|Vem sjunger Shake It Off?|Taylor Swift|Selena Gomez|Ariana Grande|Miley Cyrus
+1|Vilken sångare kallas rock'n'rollens kung?|Elvis Presley|Frank Sinatra|Bob Marley|David Bowie
+1|Från vilken stad kom The Beatles?|Liverpool|London|Manchester|Glasgow
+1|Vilket instrument spelade Jimi Hendrix?|Gitarr|Piano|Saxofon|Trummor
+1|Vem sjunger Rocket Man?|Elton John|Rod Stewart|Phil Collins|Billy Joel
+1|Vilken musikgenre är Eminem mest känd för?|Hiphop|Opera|Country|Reggae
+1|Vilken musikstil förknippas starkt med Bob Marley?|Reggae|Heavy metal|Opera|Schlager
+1|Vilken musikstil förknippas starkt med Louis Armstrong?|Jazz|Techno|Punk|Countrymusik
+1|Vad kallas en grupp människor som sjunger tillsammans?|Kör|Orkester|Publik|Klass
+1|Vilket instrument har strängar och spelas ofta vid lägerelden?|Gitarr|Tuba|Xylofon|Trombon
+1|Hur många strängar har en vanlig fiol?|Fyra|Två|Sex|Åtta
+1|Vilken sångare leder gruppen U2?|Bono|Sting|Freddie Mercury|Ozzy Osbourne
+1|Vilket band sjöng Bohemian Rhapsody?|Queen|The Rolling Stones|Led Zeppelin|Pink Floyd
+1|Vad heter sångaren i Queen i förnamn?|Freddie|Mick|Paul|Ringo
+1|Vilket instrument är störst av dessa?|Kontrabas|Fiol|Flöjt|Ukulele
+1|Vilket instrument är minst av dessa?|Piccolaflöjt|Tuba|Kontrabas|Harpa
+1|Vem sjunger låten Umbrella?|Rihanna|Beyoncé|Shakira|Pink
+1|Vem sjunger låten Bad Romance?|Lady Gaga|Madonna|Britney Spears|Katy Perry
+1|Vilken sångare sjöng Baby som tonåring och blev världskänd via internet?|Justin Bieber|Shawn Mendes|Harry Styles|Zayn Malik
+1|Vilken julsång handlar om ren med röd nos?|Rudolf med röda mulen|Jingle Bells|Stilla natt|Tomtarnas julnatt
+1|Vilken sång sjunger man ofta på midsommar när man dansar kring stången?|Små grodorna|Stilla natt|Sankta Lucia|Du gamla, du fria
+1|Vilken sång sjunger man traditionellt på Luciadagen?|Sankta Lucia|Små grodorna|Imse vimse spindel|Räven raskar
+1|Vad kallas ett instrument som man trycker på tangenter på och blåser luft genom med bälg?|Dragspel|Fiol|Trumma|Flöjt
+1|Vilken färg har tangenterna som är kortare och sitter högre upp på ett piano?|Svarta|Röda|Vita|Gröna
+1|Vilket instrument spelar Louis Armstrong främst?|Trumpet|Fiol|Piano|Gitarr
+1|Vilken musikgenre spelar The Rolling Stones?|Rock|Opera|Reggae|Kör
+1|Vad kallas det när en artist ger en konsert framför publik?|Livespelning|Inspelning|Repetition|Provsjungning
+1|Vad heter Sveriges mest kända popgrupp med fyra medlemmar som vann Eurovision 1974?|ABBA|Roxette|Europe|Ace of Base
+1|Vilket instrument spelar man genom att blåsa i ett munstycke med flera tonhål och som är av trä och ofta svart?|Klarinett|Trumpet|Fiol|Harpa
+1|Vem är den kända sångerskan som heter Beyoncé i förnamn?|Beyoncé|Rihanna|Adele|Shakira
+1|Vilket band består av John Lennon, Paul McCartney, George Harrison och Ringo Starr?|The Beatles|Queen|The Who|Oasis
+1|Vad kallas ett musikstycke som sjungs av en ensam person?|Solo|Kör|Duett|Kvartett
+1|Vad kallas en sång som sjungs av två personer?|Duett|Solo|Kör|Opera
+1|Vilken sångerska sjunger Dancing Queen i ABBA tillsammans med Agnetha?|Frida|Madonna|Céline Dion|Cher
+1|Vilken musikalisk term betyder att man sjunger utan instrument?|A cappella|Allegro|Forte|Presto
+1|Vad heter ABBA-medlemmen Björn i efternamn?|Ulvaeus|Andersson|Skifs|Gärdestad
+1|Vad heter ABBA-medlemmen Benny i efternamn?|Andersson|Ulvaeus|Fältskog|Lyngstad
+1|Vad heter ABBA-medlemmen Agnetha i efternamn?|Fältskog|Lyngstad|Andersson|Ulvaeus
+1|Vad heter ABBA-medlemmen Frida i efternamn?|Lyngstad|Fältskog|Ulvaeus|Andersson
+1|Vilket instrument spelar man genom att blåsa i det och dra ut en slid fram och tillbaka?|Trombon|Trumpet|Klarinett|Fiol
+1|Vilken pojkgrupp sjöng Back for Good?|Take That|Backstreet Boys|NSYNC|Westlife
+1|Vilken amerikansk sångare kallas The King of Pop?|Michael Jackson|Elvis Presley|Prince|Justin Timberlake
+1|Vilken sångare sjunger i gruppen The Rolling Stones?|Mick Jagger|Paul McCartney|Elton John|Rod Stewart
+1|Vilket instrument är huvudinstrumentet i en rockgrupp förutom bas och trummor?|Elgitarr|Harpa|Tuba|Flöjt
+1|Vem sjöng Happy från filmen Dumma mig 2?|Pharrell Williams|Bruno Mars|Justin Timberlake|Ed Sheeran
+1|Vilket instrument har både tangenter och rör och hörs i kyrkor?|Orgel|Fiol|Trumma|Ukulele
+1|Vilket instrument har en halvrund kropp, fyra strängar och spelas på Hawaii?|Ukulele|Tuba|Dragspel|Piano
+1|Vem sjunger Roar och Firework?|Katy Perry|Lady Gaga|Adele|Rihanna
+1|Vem sjunger Blank Space och Love Story?|Taylor Swift|Adele|Katy Perry|Billie Eilish
+1|Vilken sångare sjunger Perfect och Thinking Out Loud?|Ed Sheeran|Sam Smith|Bruno Mars|Shawn Mendes
+2|Vilken tonsättare blev döv men fortsatte att komponera, bland annat nionde symfonin?|Beethoven|Mozart|Bach|Chopin
+2|Vem skrev Eine kleine Nachtmusik?|Mozart|Beethoven|Wagner|Verdi
+2|Från vilket land kom Mozart?|Österrike|Italien|Frankrike|Spanien
+2|Vilken svensk popgrupp sjöng The Sign och All That She Wants?|Ace of Base|Roxette|Europe|ABBA
+2|Vilket svenskt band sjöng The Final Countdown?|Europe|Roxette|Ace of Base|Hardcore Superstar
+2|Vilket svenskt duo sjöng It Must Have Been Love?|Roxette|Ace of Base|Secret Service|Alcazar
+2|Vad heter Roxettes sångerska i förnamn?|Marie|Anni-Frid|Agnetha|Carola
+2|Vilken svensk DJ gjorde låten Wake Me Up tillsammans med Aloe Blacc?|Avicii|Alesso|Swedish House Mafia|Eric Prydz
+2|Vilken svensk sångerska sjunger Lush Life?|Zara Larsson|Robyn|Tove Lo|Loreen
+2|Vilken sångerska från Kanada sjunger My Heart Will Go On?|Céline Dion|Shania Twain|Avril Lavigne|Alanis Morissette
+2|My Heart Will Go On är temalåt till vilken film?|Titanic|Avatar|Ghost|Pretty Woman
+2|Vilken dansstil görs till tonerna av Svansjön?|Balett|Breakdance|Tango|Folkdans
+2|Vem skrev balettmusiken till Svansjön?|Tjajkovskij|Mozart|Brahms|Verdi
+2|Vem skrev Nötknäpparen?|Tjajkovskij|Bach|Beethoven|Grieg
+2|Vilken norsk tonsättare skrev I bergakungens sal?|Edvard Grieg|Jean Sibelius|Carl Nielsen|Wilhelm Stenhammar
+2|Vilken sångerska fick smeknamnet Queen of Soul?|Aretha Franklin|Whitney Houston|Tina Turner|Diana Ross
+2|Vem sjöng I Will Always Love You i filmen Bodyguard?|Whitney Houston|Mariah Carey|Aretha Franklin|Janet Jackson
+2|Vilken rockgrupp har en stor tunga som logotyp?|The Rolling Stones|Queen|Kiss|AC/DC
+2|Vilket band gjorde albumet The Dark Side of the Moon?|Pink Floyd|Led Zeppelin|Deep Purple|The Who
+2|Vilken sångare hette egentligen Reginald Dwight?|Elton John|David Bowie|Rod Stewart|Freddie Mercury
+2|Vilken sångare är känd för klippet Gangnam Style?|Psy|BTS|Rain|G-Dragon
+2|Från vilket land kommer popgenren K-pop?|Sydkorea|Japan|Kina|Thailand
+2|Vilken känd K-pop-grupp har sju medlemmar och heter BTS?|BTS|Blackpink|Twice|EXO
+2|Vilket år vann ABBA Eurovision med Waterloo?|1974|1972|1976|1978
+2|Vilket instrument spelar en cellist?|Cello|Fiol|Flöjt|Trumpet
+2|Hur många tangenter har en vanlig fullstor piano?|88|66|100|76
+2|Hur många strängar har en vanlig elbas?|Fyra|Två|Sex|Åtta
+2|Vilken svensk sångerska vann Eurovision 1991 med Fångad av en stormvind?|Carola|Lena Philipsson|Charlotte Perrelli|Sanna Nielsen
+2|Vilken svensk sångerska vann Eurovision 1999 med Take Me to Your Heaven?|Charlotte Nilsson|Carola|Lena Philipsson|Linda Bengtzing
+2|Vilken sång med Herreys vann Eurovision 1984?|Diggi-Loo Diggi-Ley|Waterloo|Euphoria|Fångad av en stormvind
+2|Vem skrev musikalen Cats?|Andrew Lloyd Webber|Stephen Sondheim|Benny Andersson|Tim Rice
+2|Vilken känd sång från musikalen Cats sjungs av Grizabella?|Memory|Cats|Tonight|Maria
+2|Vilken musikal bygger på ABBA:s låtar?|Mamma Mia!|Chess|Cats|Evita
+2|Vilken musikal handlar om fattiga barn i ett barnhem med Oliver?|Oliver!|Annie|Cats|Grease
+2|I vilken musikal sjunger man Do-Re-Mi?|The Sound of Music|Cats|Grease|Chicago
+2|Vilken sångerska spelade huvudrollen Sandy i filmen Grease?|Olivia Newton-John|Madonna|Cher|Barbra Streisand
+2|Vem spelade Danny i filmen Grease?|John Travolta|Patrick Swayze|Tom Cruise|Richard Gere
+2|Vad hette Michael Jacksons ranch?|Neverland|Graceland|Sunset|Paisley Park
+2|Vilket instrument spelade The Beatles' Paul McCartney främst?|Bas|Trummor|Piano|Fiol
+3|Vilken amerikansk jazztrumpetare kallades Satchmo?|Louis Armstrong|Miles Davis|Duke Ellington|Dizzy Gillespie
+3|Vilken sångare ledde bandet The Doors?|Jim Morrison|Mick Jagger|Jimi Hendrix|Eric Clapton
+3|Vilket band hade medlemmarna Robert Plant och Jimmy Page?|Led Zeppelin|Deep Purple|Black Sabbath|The Who
+3|Vilken sångare sjöng Purple Rain?|Prince|Michael Jackson|Stevie Wonder|Lenny Kravitz
+3|Vilket land kommer bandet AC/DC från?|Australien|England|USA|Kanada
+3|Vilket instrument spelar Angus Young i AC/DC?|Gitarr|Trummor|Bas|Piano
+3|Vilket band sjöng Smoke on the Water?|Deep Purple|Black Sabbath|Metallica|Iron Maiden
+3|Vilken sångerska sjöng Rolling in the Deep?|Adele|Amy Winehouse|Duffy|Sia
+3|Vilken brittisk sångerska sjöng Rehab och dog 2011?|Amy Winehouse|Adele|Duffy|Lily Allen
+3|Vilken sångare är medlem i gruppen Maroon 5?|Adam Levine|Chris Martin|Bruno Mars|Ed Sheeran
+3|Vilken sångare sjöng Uptown Funk tillsammans med Mark Ronson?|Bruno Mars|Pharrell Williams|Justin Timberlake|The Weeknd
+3|Vilket band sjöng Wonderwall?|Oasis|Blur|Coldplay|Radiohead
+3|Vilka två bröder var i centrum för Oasis?|Gallagher|Davies|Osbourne|Jonas
+3|Vilken sångare sjöng Billie Jean?|Michael Jackson|Prince|Lionel Richie|Justin Timberlake
+3|Vilken sångerska sjunger Poker Face?|Lady Gaga|Madonna|Katy Perry|Rihanna
+3|Vilken sångerska är känd för låten Toxic?|Britney Spears|Christina Aguilera|Kylie Minogue|Pink
+3|Vilken tonsättare skrev Fantasi-Impromptu och var pianist från Polen?|Chopin|Liszt|Brahms|Haydn
+3|Vilken stor tonsättare skrev Mässa i h-moll och många fugor?|Johann Sebastian Bach|Mozart|Verdi|Vivaldi
+3|Vem skrev De fyra årstiderna?|Vivaldi|Bach|Haydn|Handel
+3|Vilket land kommer Vivaldi från?|Italien|Tyskland|Frankrike|Spanien
+3|Vilken tonsättare skrev operan Trollflöjten?|Mozart|Verdi|Puccini|Wagner
+3|Vem skrev operan La traviata?|Verdi|Puccini|Rossini|Mozart
+3|Vilken tonsättare skrev operan Tosca och La Bohème?|Puccini|Verdi|Mozart|Wagner
+3|Vilken berömd italiensk operasångare sjöng Nessun dorma och dog 2007?|Luciano Pavarotti|Plácido Domingo|José Carreras|Andrea Bocelli
+3|Vilka tre tenorer uppträdde tillsammans på 1990-talet?|Pavarotti, Domingo och Carreras|Bocelli, Pavarotti och Domingo|Carreras, Bocelli och Callas|Caruso, Pavarotti och Bocelli
+3|Vilken svensk popgrupp sjöng Mamma Mia och Fernando?|ABBA|Roxette|Europe|Ace of Base
+3|Vilken svensk trubadur sjöng Fjäriln vingad syns på Haga?|Evert Taube|Cornelis Vreeswijk|Povel Ramel|Nils Ferlin
+3|Vilken svensk trubadur skrev och sjöng Balladen om det stora slagsmålet på Tegelbacken?|Cornelis Vreeswijk|Evert Taube|Ulf Lundell|Lasse Berghagen
+3|Vilken sångare ledde bandet Nirvana?|Kurt Cobain|Eddie Vedder|Chris Cornell|Layne Staley
+3|Vilket band sjöng Smells Like Teen Spirit?|Nirvana|Pearl Jam|Soundgarden|Green Day
+3|Vilket band sjöng Wake Me Up When September Ends och American Idiot?|Green Day|Blink-182|The Offspring|Sum 41
+3|Vilken sångare heter egentligen Paul David Hewson?|Bono|Sting|Prince|Seal
+3|Vilken sångare kallas The Boss?|Bruce Springsteen|Bob Dylan|Billy Joel|Tom Petty
+3|Vilken sångare fick Nobelpriset i litteratur 2016?|Bob Dylan|Leonard Cohen|Paul McCartney|Bruce Springsteen
+3|Vilken sångare sjöng Imagine efter The Beatles?|John Lennon|Paul McCartney|George Harrison|Ringo Starr
+3|Vilken rockgrupp sjöng Another One Bites the Dust?|Queen|Kiss|AC/DC|Aerosmith
+3|Vilken sångare ledde Aerosmith?|Steven Tyler|Axl Rose|David Lee Roth|Bon Jovi
+3|Vilken sångare ledde Guns N' Roses?|Axl Rose|Steven Tyler|Ozzy Osbourne|Bret Michaels
+3|Vilket instrument spelar Lemmy i Motörhead?|Bas|Trummor|Gitarr|Piano
+3|Vilken hårdrocksgrupp har maskoten Eddie?|Iron Maiden|Metallica|Slayer|Judas Priest
+3|Vilken sångare sjöng Livin' on a Prayer?|Jon Bon Jovi|Steven Tyler|Axl Rose|Sebastian Bach
+3|Vilken sångerska sjöng Like a Prayer?|Madonna|Cher|Tina Turner|Kylie Minogue
+3|Vilken sångerska sjöng Proud Mary med Ike?|Tina Turner|Aretha Franklin|Diana Ross|Gloria Gaynor
+3|Vilken sångerska sjöng I Will Survive?|Gloria Gaynor|Donna Summer|Diana Ross|Tina Turner
+3|Vilken sångerska kallades Disco Queen och sjöng I Feel Love?|Donna Summer|Gloria Gaynor|Chaka Khan|Cher
+3|Vilken disco-grupp sjöng Stayin' Alive?|Bee Gees|ABBA|Boney M|Village People
+3|Vilken disco-grupp sjöng YMCA?|Village People|Bee Gees|Boney M|Earth Wind and Fire
+3|Vilket band sjöng Rasputin och Daddy Cool?|Boney M|ABBA|Bee Gees|Baccara

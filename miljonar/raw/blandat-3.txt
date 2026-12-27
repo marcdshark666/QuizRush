@@ -1,0 +1,224 @@
+1|Hur mycket är 1 + 1?|Två|Ett|Tre|Fyra
+1|Vilken form har solen på en barnteckning?|Cirkel|Kvadrat|Triangel|Rektangel
+1|Vad hör man med?|Öronen|Ögonen|Näsan|Munnen
+1|Vad ser man med?|Ögonen|Öronen|Händerna|Fötterna
+1|Vilken färg har mjölk?|Vit|Blå|Grön|Röd
+1|Vilken färg har blod?|Röd|Grön|Blå|Gul
+1|Hur många tår har en fot?|Fem|Fyra|Sex|Tre
+1|Vad är motsatsen till dag?|Natt|Morgon|Kväll|Sol
+1|Hur många sidor har en kvadrat?|Fyra|Tre|Fem|Sex
+1|Vilket djur gör kukeliku?|Tupp|Anka|Gris|Gås
+1|Vilket djur säger kvack?|Anka|Hund|Ko|Lamm
+1|Vilket djur säger muu?|Ko|Häst|Katt|Fisk
+1|Vilken färg har en apelsin?|Orange|Blå|Svart|Vit
+1|Vilket tal kommer direkt före 2?|Ett|Tre|Fyra|Fem
+1|Vilken sport är Zlatan Ibrahimović känd för?|Fotboll|Tennis|Golf|Simning
+2|Vad är hälften av 20?|10|5|15|8
+2|Vad blir 5 + 7?|12|11|13|10
+2|Vilken bokstav kommer efter B i alfabetet?|C|A|D|E
+2|Vilken bokstav kommer före D i alfabetet?|C|B|E|F
+2|Vilken månad kommer efter juni?|Juli|Maj|Augusti|September
+2|Vilken veckodag kommer efter måndag?|Tisdag|Söndag|Onsdag|Fredag
+2|Vilken veckodag kommer före fredag?|Torsdag|Lördag|Onsdag|Söndag
+2|Vilket tal kommer härnäst: 2, 4, 6, 8, ...?|10|9|12|11
+2|Hur många hörn har en rektangel?|Fyra|Tre|Två|Sex
+2|Vad blir 20 minus 8?|12|14|10|13
+2|Vilket djur har en ficka på magen och hoppar omkring i Australien?|Känguru|Koala|Krokodil|Emu
+2|Vilket redskap använder man för att mäta temperatur?|Termometer|Linjal|Våg|Klocka
+2|Vilken färg har ett stopptecken i trafiken?|Röd|Blå|Grön|Gul
+2|Vilket trafikljus betyder att man får köra?|Grönt|Rött|Blått|Lila
+2|Vad kallas ett barn som just föddes?|Baby|Tonåring|Vuxen|Pensionär
+3|Vad blir 6 gånger 4?|24|20|28|18
+3|Vad blir 36 delat med 6?|6|7|5|9
+3|Vad kallas en fyrhörning med fyra lika långa sidor och fyra räta vinklar?|Kvadrat|Romb|Trapets|Parallellogram
+3|Vilket romerskt tal motsvarar 5?|V|X|I|L
+3|Vilken bokstav är nummer tre i alfabetet?|C|B|D|A
+3|Hur många bokstäver har ordet bil?|Tre|Två|Fyra|Fem
+3|Vad kallas talen 1, 3, 5 och 7?|Udda tal|Jämna tal|Primtal|Bråktal
+3|Vad kallas talen 2, 4, 6 och 8?|Jämna tal|Udda tal|Primtal|Decimaltal
+3|Hur många sidor har en kub?|Sex|Fyra|Åtta|Tolv
+3|Vilken färg får man om man blandar svart och vitt?|Grå|Brun|Rosa|Lila
+3|Vilken årstid faller löven från träden?|Hösten|Våren|Sommaren|Vintern
+3|Vilken kroppsdel använder man för att känna lukt?|Näsan|Örat|Munnen|Handen
+3|Hur många armar har en människa?|Två|Fyra|Ett|Tre
+3|Vilken sorts djur är en haj?|Fisk|Däggdjur|Fågel|Groda
+3|Vad heter systrarna i filmen Frost?|Anna och Elsa|Belle och Ariel|Aurora och Jasmine|Mulan och Pocahontas
+4|Vad blir 15 + 28?|43|42|44|53
+4|Vad är resultatet av 100 minus 37?|63|67|73|57
+4|Vilket svar får man på 11 gånger 11?|121|111|131|122
+4|Fortsätt talföljden 5, 10, 15, 20, ...|25|30|24|35
+4|Vilket tal kommer härnäst i följden 1, 3, 5, 7?|9|8|10|11
+4|Vad är nästa tal i raden 10, 20, 30, 40?|50|45|60|55
+4|Vilket romerskt tal är 100?|C|D|L|M
+4|Vad är IV som vanligt tal?|4|6|9|14
+4|Vad är IX som vanligt tal?|9|11|4|19
+4|Vilken bokstav står mellan F och H i alfabetet?|G|E|I|J
+4|Vilken färg ingår inte i regnbågen?|Svart|Rött|Blått|Gult
+4|Vad kallas din mammas mamma?|Mormor|Farmor|Moster|Faster
+4|Vad kallas din pappas mamma?|Farmor|Mormor|Moster|Faster
+4|Hur många dagar har ett vanligt år?|365|360|366|364
+4|Vad kallas en triangel där alla sidor är lika långa?|Liksidig|Likbent|Rätvinklig|Trubbvinklig
+5|Räkna ut svaret på 13 gånger 6.|78|72|68|84
+5|Hur mycket är 225 delat med 15?|15|25|12|18
+5|Hitta mönstret: 1, 2, 4, 7, 11. Vilket tal kommer sedan?|16|15|14|18
+5|Vad är XXV som vanligt tal?|25|15|35|30
+5|Vad är XIV som vanligt tal?|14|16|9|24
+5|Hur skrivs talet 19 med romerska siffror?|XIX|XVIV|IXX|XIIX
+5|Hur många grader har en rät vinkel?|90|45|180|60
+5|Hur många grader är ett helt varv?|360|180|90|270
+5|Vad blir en tiondel av 500?|50|5|100|5000
+5|Vad är resultatet av en fjärdedel av 200?|50|25|40|100
+5|Vilket svar får man på 10 procent av 250?|25|2,5|50|10
+5|Räkna ut svaret på 25 procent av 80.|20|25|15|40
+5|Vilken månad har 28 eller 29 dagar?|Februari|April|Juni|September
+5|Vilken färg får man om man blandar blått och rött?|Lila|Grönt|Orange|Brunt
+5|Vilken bokstav står mitt i det svenska alfabetet, nummer 15 av 29?|O|N|P|M
+6|Hur mycket är 17 gånger 6?|102|96|112|108
+6|Fortsätt talföljden 2, 6, 18, 54, ...|162|108|148|216
+6|Vilket tal kommer härnäst i följden 100, 90, 80, 70?|60|50|65|55
+6|Vad är nästa tal i raden 1, 2, 3, 5, 8?|13|11|12|10
+6|Hitta mönstret: 2, 3, 5, 7, 11. Vilket tal kommer sedan?|13|12|14|15
+6|Vad är MCM som vanligt tal?|1900|1100|1600|2100
+6|Vad är CL som vanligt tal?|150|60|105|140
+6|Vad blir kvadratroten ur 81?|9|8|7|11
+6|Vad är resultatet av 2 upphöjt till 5?|32|25|10|16
+6|Vilket svar får man på 3 upphöjt till 3?|27|9|18|81
+6|Räkna ut svaret på 7 gånger 13.|91|81|93|87
+6|Hur mycket är 1000 minus 357?|643|653|743|633
+6|Vad blir 0,5 plus 0,25?|0,75|0,7|0,8|0,55
+6|Hur många fingrar har en person på båda händerna tillsammans, tummarna inräknade?|Tio|Åtta|Tolv|Femton
+6|Vilken bokstav är nummer sju i det svenska alfabetet?|G|F|H|E
+7|Vad är resultatet av 19 gånger 7?|133|123|143|129
+7|Fortsätt talföljden 1, 8, 27, 64, ...|125|100|81|216
+7|Vilket tal kommer härnäst i följden 0, 1, 1, 2, 3, 5?|8|7|6|9
+7|Vad är nästa tal i raden 5, 11, 17, 23?|29|28|30|27
+7|Hitta mönstret: 3, 9, 27, 81. Vilket tal kommer sedan?|243|162|324|216
+7|Fortsätt talföljden 100, 81, 64, 49, ...|36|25|42|40
+7|Vilket tal kommer härnäst i följden 2, 5, 10, 17, 26?|37|36|35|38
+7|Vad är MCMXC som vanligt tal?|1990|1890|1900|1980
+7|Vad är DCC som vanligt tal?|700|600|800|1100
+7|Vad är XLIX som vanligt tal?|49|41|69|39
+7|Hur skrivs år 2024 med romerska siffror?|MMXXIV|MMXIV|MMXXVI|MMXLIV
+7|Vilket svar får man på 15 procent av 200?|30|15|20|25
+7|Räkna ut svaret på tre fjärdedelar av 80.|60|40|20|64
+7|Hur mycket är kvadratroten ur 169?|13|12|14|15
+7|Vilket tal är nästa: 1, 2, 4, 8, 16, 32, ...?|64|48|62|128
+8|Vad blir 23 gånger 17?|391|381|401|371
+8|Vad är resultatet av 2 upphöjt till 8?|256|128|512|64
+8|Vilket svar får man på 5 upphöjt till 4?|625|125|525|3125
+8|Räkna ut svaret på kvadratroten ur 400.|20|40|200|25
+8|Vilket är det sjunde primtalet?|17|19|15|13
+8|Hur mycket är 4 fakultet?|24|16|12|10
+8|Hur många minuter har ett dygn?|1440|1240|2400|1400
+8|Hur många sekunder har ett dygn?|86400|3600|14400|43200
+8|Vad är nästa tal i raden 4, 9, 16, 25, 36?|49|42|45|48
+8|Hitta mönstret: 7, 14, 28, 56. Vilket tal kommer sedan?|112|84|98|108
+8|Vad är CMXCIX som vanligt tal?|999|1099|899|989
+8|Vad är MCDXCII som vanligt tal?|1492|1592|1482|1392
+8|Vad blir en tredjedel av 369?|123|113|133|129
+8|Vad är resultatet av 999 plus 999?|1998|1988|2008|1898
+8|Vilket är det åttonde primtalet?|19|21|23|17
+9|Hur skrivs år 1994 med romerska siffror?|MCMXCIV|MCDXCIV|MDCCCXCIV|MCMLXIV
+9|Fortsätt talföljden 1, 4, 10, 20, 35, ...|56|50|54|60
+9|Vilket tal kommer härnäst i följden 1, 2, 6, 24, 120?|720|600|480|840
+9|Vad är nästa tal i raden 2, 3, 5, 9, 17?|33|31|34|27
+9|Hitta mönstret: 1, 3, 7, 15, 31. Vilket tal kommer sedan?|63|62|47|61
+9|Fortsätt talföljden 0, 3, 8, 15, 24, ...|35|32|36|30
+9|Vilket svar får man på summan av talen från 1 till 10?|55|50|45|65
+9|Räkna ut svaret på summan av talen från 1 till 100.|5050|5000|5100|4950
+9|Hur mycket är 5 fakultet?|120|100|60|24
+9|Hur många diagonaler har en hexagon?|9|6|12|8
+9|Hur många diagonaler har en femhörning?|5|4|6|10
+9|Hur många sidor har en dekagon?|Tio|Åtta|Nio|Tolv
+9|Vilket är det minsta tvåsiffriga primtalet?|11|13|17|10
+9|Vilket är det största tvåsiffriga primtalet?|97|99|93|91
+9|Hur många sidor har en nonagon?|Nio|Åtta|Tio|Sju
+10|Vad blir 47 gånger 23?|1081|1071|1091|1061
+10|Vad är resultatet av 3 upphöjt till 6?|729|243|512|81
+10|Vilket svar får man på kvadratroten ur 1296?|36|34|38|46
+10|Räkna ut svaret på 7 fakultet.|5040|720|40320|2520
+10|Hur mycket är 2 upphöjt till 12?|4096|2048|1024|8192
+10|Hur många diagonaler har en oktagon?|20|16|24|28
+10|Vilket tal kommer härnäst i följden 1, 4, 27, 256?|3125|1024|625|1296
+10|Vad är nästa tal i raden 2, 4, 12, 48, 240?|1440|960|1200|1920
+10|Hitta mönstret: 3, 4, 6, 9, 13. Vilket tal kommer sedan?|18|17|16|19
+10|Fortsätt talföljden 1, 5, 14, 30, 55, ...|91|85|90|81
+10|Vad är MMDCLXVI som vanligt tal?|2666|2656|2766|2566
+10|Hur många hörn har en ikosaeder?|12|20|30|8
+10|Hur många sidoytor har en ikosaeder?|20|12|30|24
+10|Hur många kanter har en oktaeder?|12|8|6|10
+10|Hur många sidoytor har en oktaeder?|Åtta|Sex|Tolv|Fyra
+11|Vilket är det tionde primtalet?|29|31|23|27
+11|Vad blir 8 fakultet?|40320|5040|362880|20160
+11|Vad är resultatet av summan av de tio första udda talen?|100|90|110|121
+11|Vilket svar får man på 19 upphöjt till 2?|361|351|371|341
+11|Vilket tal kommer härnäst i följden 1, 4, 10, 20, 35, 56?|84|80|78|90
+11|Vad är nästa tal i raden 2, 6, 12, 20, 30?|42|40|38|44
+11|Vilket är det minsta perfekta talet?|6|4|8|12
+11|På hur många olika sätt kan tre personer ställa sig i en rad?|6|3|9|12
+11|På hur många sätt kan man välja två personer ur en grupp om fem?|10|20|5|25
+11|Vilket vanligt tal är binära 1010?|10|5|20|12
+11|Vilket vanligt tal är binära 101?|5|3|6|10
+11|Vilket vanligt tal är binära 11111111?|255|256|127|511
+11|Vilket vanligt tal är binära 100000?|32|16|64|20
+11|Hitta mönstret: 1, 3, 6, 10, 15, 21, 28. Vilket tal kommer sedan?|36|35|37|34
+11|Hur många kanter har en dodekaeder?|30|20|12|60
+12|Hur skrivs talet 10 binärt?|1010|1001|1100|1110
+12|Hur skrivs talet 15 binärt?|1111|1110|10000|1101
+12|Vilket decimaltal motsvarar F i hexadecimala talsystemet?|15|16|14|10
+12|Vilket decimaltal motsvarar 10 i hexadecimala talsystemet?|16|10|8|20
+12|Räkna ut svaret på 2 upphöjt till 16.|65536|32768|131072|16384
+12|Hur mycket är 2 upphöjt till 20?|1048576|1000000|524288|2097152
+12|Vad blir 12 fakultet?|479001600|39916800|3628800|6227020800
+12|Vad är resultatet av 9 fakultet?|362880|40320|3628800|720720
+12|Vilket svar får man på 10 fakultet?|3628800|362880|39916800|40320
+12|Vilket decimaltal motsvarar bråket 1/8?|0,125|0,18|0,0125|0,8
+12|Vilket decimaltal motsvarar bråket 3/8?|0,375|0,35|0,3|0,425
+12|Räkna ut svaret på 37 gånger 43.|1591|1581|1601|1491
+12|Hur mycket är 99 gånger 99?|9801|9899|9791|9901
+12|Vad blir 101 gånger 101?|10201|10101|10001|11001
+12|Fortsätt talföljden 1, 2, 5, 14, 42, ...|132|84|126|120
+13|Vad är resultatet av summan av alla heltal från 1 till 1000?|500500|500050|501500|499500
+13|Hur många nollor står sist i talet 10 fakultet?|2|1|3|10
+13|Hur många nollor står sist i talet 25 fakultet?|6|5|4|7
+13|Vilket är det femtonde primtalet?|47|43|53|41
+13|Vilket är det tjugonde primtalet?|71|67|73|61
+13|Vilket är det tolfte Fibonaccitalet om följden börjar 1, 1, 2, 3?|144|89|233|121
+13|Vilket svar får man på 7 upphöjt till 4?|2401|343|1681|2041
+13|Räkna ut svaret på 6 upphöjt till 5.|7776|1296|46656|7766
+13|Hur mycket är 11 upphöjt till 3?|1331|1221|1111|1441
+13|Vad blir kvadratroten ur 2025?|45|35|55|47
+13|Vad är resultatet av kubikroten ur 1728?|12|14|11|16
+13|Hur många olika bokstavskombinationer kan man bilda av bokstäverna i ordet MAMMA?|10|20|120|60
+13|På hur många sätt kan man välja två kort ur en kortlek med 52 kort?|1326|1352|2652|1225
+13|Vilket svar får man på 25 upphöjt till 3?|15625|12525|16625|15265
+14|Räkna ut svaret på 20 fakultet delat med 18 fakultet.|380|360|400|342
+14|Hur mycket är 2 upphöjt till 30?|1073741824|1048576|2147483648|536870912
+14|På hur många sätt kan man välja 3 saker ur 10?|120|720|90|60
+14|På hur många sätt kan man välja 4 saker ur 8?|70|56|84|64
+14|Vad blir 1 i kvadrat plus 2 i kvadrat och så vidare upp till 10 i kvadrat?|385|355|405|440
+14|Vad är resultatet av 15 upphöjt till 3?|3375|2375|3125|3575
+14|Vilket svar får man på 17 upphöjt till 3?|4913|4813|5913|4193
+14|Vilket är det 25:e primtalet?|97|89|101|93
+14|Vilket är det 30:e primtalet?|113|109|127|131
+14|Hur många primtal finns det mellan 1 och 100?|25|20|30|26
+14|Vilket är det största tresiffriga primtalet?|997|999|991|993
+14|Vilket tal kommer härnäst i följden 6, 28, 496?|8128|1024|2048|4096
+14|Hur många sidoytor har en dodekaeder?|Tolv|Tjugo|Trettio|Tio
+14|Räkna ut svaret på 13 fakultet delat med 11 fakultet.|156|143|132|169
+14|Hur mycket är 111 gånger 111?|12321|12221|11211|12331
+15|På hur många sätt kan man välja 5 saker ur 12?|792|720|924|495
+15|På hur många sätt kan man välja 2 saker ur 20?|190|380|200|210
+15|På hur många sätt kan man välja 3 saker ur 7?|35|21|42|28
+15|Vad blir 1 + 2 + 4 + 8 och så vidare med tio termer upp till 512?|1023|1024|1000|1022
+15|Vilket är det 40:e primtalet?|173|167|179|181
+15|Vilket är det 50:e primtalet?|229|227|233|223
+15|Hur många primtal finns det under 1000?|168|160|172|143
+15|Vilket är det femtonde Fibonaccitalet om följden börjar 1, 1, 2, 3?|610|377|987|233
+15|Vilket är det tjugonde Fibonaccitalet om följden börjar 1, 1, 2, 3?|6765|4181|10946|2584
+15|Vad är resultatet av 13 fakultet?|6227020800|479001600|87178291200|3628800
+15|Vilket svar får man på 14 fakultet?|87178291200|6227020800|1307674368000|479001600
+15|Räkna ut svaret på 3 upphöjt till 10.|59049|19683|177147|6561
+15|Hur mycket är 2 upphöjt till 24?|16777216|8388608|33554432|4194304
+15|Vad blir 5 upphöjt till 6?|15625|3125|78125|12500
+15|Vad är resultatet av 7 upphöjt till 5?|16807|2401|117649|14641

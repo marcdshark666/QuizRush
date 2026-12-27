@@ -1,0 +1,137 @@
+1|Vilket djur är Pelle Svanslös?|Katt|Hund|Mus|Kanin
+1|Vilket djur är Lassie?|Hund|Katt|Häst|Räv
+1|Vilket yrke har Brandman Sam?|Brandman|Polis|Lärare|Läkare
+1|Vilken sorts varelse är Mumintrollet?|Troll|Människa|Nisse|Älva
+1|Vilket djur är Hello Kitty?|Katt|Hund|Kanin|Björn
+1|I vilken världsdel utspelar sig Lejonkungen?|Afrika|Asien|Europa|Sydamerika
+1|Vilket djur är Dory i Hitta Nemo?|Fisk|Haj|Sköldpadda|Delfin
+1|Vilken pojke är Nalle Puhs vän?|Christopher Robin|Peter Pan|Mowgli|Harry Potter
+1|Vad heter Disneys prinsessa i filmen Rapunzel med gyllene hår?|Rapunzel|Merida|Tiana|Mulan
+2|Vad heter Pippi Långstrumps hus?|Villa Villekulla|Villa Kullerbytta|Kaj Kajsa|Hemsö gård
+2|Vem är Mickeys långa hundkompis som säger Gawrsh?|Långben|Pluto|Knase|Björnligan
+2|Vilken färg är Elsas klänning i Frost?|Isblå|Röd|Gul|Grön
+2|Vem är skurk i Frost 2013, med tjuvaktiga ärenden som prins?|Hans|Kristoff|Olaf|Sven
+2|Vad kallas människan som skapar monster i berättelsen av Mary Shelley?|Frankenstein|Dracula|Jekyll|Hyde
+2|Vem är kung i djurriket i Lejonkungen från början?|Mufasa|Scar|Simba|Zazu
+2|Vilken film handlar om en pojke som får brev från Hogwarts?|Harry Potter och De Vises Sten|Sagan om ringen|Percy Jackson|Narnia
+2|Vilken färg har Pippi Långstrumps strumpor?|En brun och en svart|Båda röda|Båda gröna|Vita
+2|Vilken färg är Stålmannens cape?|Röd|Blå|Svart|Gul
+2|Vilken färg har Spindelmannens kostym delvis?|Röd och blå|Grön och gul|Svart och vit|Lila
+2|Vilken färg har Batmans dräkt vanligtvis?|Svart|Rosa|Gul|Grön
+2|Vilken färg har Iron Mans rustning?|Röd och guld|Blå och vit|Grön och svart|Svart och silver
+2|Vilken film handlar om en pojke som cyklar med en utomjording i en korg?|E.T.|Alf|Stitch|Gremlins
+2|Vem är lilla gröna monstret med ett öga i Monsters, Inc.?|Mike Wazowski|Sulley|Boo|Randall
+2|Vilket land är Pippi Långstrump född i?|Sverige|Danmark|Norge|England
+3|Vilken fiktiv stad räddas av Stålmannen?|Metropolis|Gotham City|Springfield|Bedrock
+3|Hur många filmer ingår i Sagan om ringen-trilogin?|Tre|Två|Fyra|Fem
+3|Vad är ingången till Narnia i den första boken och filmen?|En garderob|En spegel|En brunn|En dörr i en vägg
+3|Vem skrev Pippi Långstrump?|Astrid Lindgren|Selma Lagerlöf|Tove Jansson|Elsa Beskow
+3|Vem skrev om Karlsson på taket?|Astrid Lindgren|Gösta Knutsson|Tove Jansson|Sven Nordqvist
+3|Vem skapade Mumintrollen?|Tove Jansson|Astrid Lindgren|Elsa Beskow|Maria Gripe
+3|Vad heter pojken som har en liten man med propeller på ryggen i Astrid Lindgrens bok?|Lillebror|Emil|Pelle|Nils
+3|Vem spelar Professor Xavier i originalfilmerna med X-Men?|Patrick Stewart|Ian McKellen|James McAvoy|Anthony Hopkins
+3|Vem skapade Frankensteins monster?|Doktor Frankenstein|Doktor Jekyll|Doktor Watson|Doktor House
+4|Vilket år sjönk Titanic i verkligheten?|1912|1905|1920|1931
+4|Vilken stad utspelar sig filmen Notting Hill i?|London|Paris|Dublin|Manchester
+4|Vilket årtionde hade första Star Wars-filmen premiär?|1970-talet|1960-talet|1980-talet|1990-talet
+4|Vem skrev Charlie och chokladfabriken?|Roald Dahl|J.K. Rowling|C.S. Lewis|A.A. Milne
+4|Vilken stad är Wallander polis i?|Ystad|Malmö|Lund|Kristianstad
+4|Vilken stad ligger Rocky Balboas trappa vid museet i?|Philadelphia|Boston|Chicago|New York
+4|Vilket land är regissören Hayao Miyazaki från?|Japan|Kina|Sydkorea|Taiwan
+4|Vem skrev Twilight-böckerna?|Stephenie Meyer|Suzanne Collins|J.K. Rowling|Veronica Roth
+4|Vem skrev om Nalle Puh?|A.A. Milne|Roald Dahl|Lewis Carroll|C.S. Lewis
+4|Hur många Hobbit-filmer gjorde Peter Jackson?|Tre|Två|Fyra|Fem
+4|Vilken filmstjärna är känd som Dirty Harry?|Clint Eastwood|Charles Bronson|Burt Reynolds|Steve McQueen
+4|Vilken skådespelare spelade Zorro i filmen The Mask of Zorro från 1998?|Antonio Banderas|Tom Cruise|Brad Pitt|Hugh Jackman
+5|Vad heter Pippis pappa som blivit kung på en söderhavsö?|Efraim Långstrump|Nils Långstrump|Karl Långstrump|Olof Långstrump
+5|Vilken författare skrev Sagan om ringen?|J.R.R. Tolkien|C.S. Lewis|Terry Pratchett|George R.R. Martin
+5|Vilken stad utspelar sig Ghostbusters i?|New York|Chicago|Boston|Los Angeles
+5|Vilket årtionde hade Disneys Snövit premiär?|1930-talet|1920-talet|1940-talet|1950-talet
+5|Vad heter Pelle Svanslös elake fiende?|Elaka Måns|Mjausse|Karlsson|Skuggan
+5|Vad heter Kapten Efraims hav, vilket djur är Herr Nilsson?|Apa|Hund|Kanin|Papegoja
+5|Vilket yrke har Walter White från början i Breaking Bad?|Kemilärare|Läkare|Polis|Advokat
+5|Vad heter pojken som blir vän med en utomjording och en cykel i E.T.?|Elliott|Eliot|Edward|Ethan
+5|Vilka två djur är Tom och Jerry?|Katt och mus|Hund och katt|Räv och hare|Mus och fågel
+5|Vem spelar mannen med hatt och piska, Indiana Jones, i fjärde filmen från 2008?|Harrison Ford|Sean Connery|Mark Hamill|Kevin Costner
+5|Vem spelar Sam Gamgi i Sagan om ringen?|Sean Astin|Elijah Wood|Dominic Monaghan|Billy Boyd
+5|Vem spelar Legolas?|Orlando Bloom|Viggo Mortensen|Sean Bean|Elijah Wood
+6|Vilket yrke har Mary Poppins?|Barnflicka|Sjuksköterska|Lärare|Kokerska
+6|Vem spelar Rey i den nya Star Wars-trilogin?|Daisy Ridley|Keira Knightley|Natalie Portman|Felicity Jones
+6|Vem spelar Kylo Ren?|Adam Driver|Oscar Isaac|John Boyega|Mark Hamill
+6|Vem spelade Anakin Skywalker som vuxen i Star Wars-prequelfilmerna?|Hayden Christensen|Ewan McGregor|Jake Lloyd|Liam Neeson
+6|Vem spelade Obi-Wan Kenobi i prequelfilmerna?|Ewan McGregor|Alec Guinness|Liam Neeson|Hayden Christensen
+6|Vem spelade Padmé Amidala?|Natalie Portman|Keira Knightley|Daisy Ridley|Carrie Fisher
+6|Vem spelade Prinsessan Leia i originalfilmerna?|Carrie Fisher|Natalie Portman|Daisy Ridley|Sigourney Weaver
+6|Vem spelade Han Solo i originalfilmerna?|Harrison Ford|Mark Hamill|Alec Guinness|Billy Dee Williams
+6|Vem spelade Luke Skywalker i originalfilmerna?|Mark Hamill|Harrison Ford|Carrie Fisher|Alec Guinness
+6|Vem spelade Lando Calrissian i originalfilmerna?|Billy Dee Williams|Samuel L. Jackson|Morgan Freeman|Danny Glover
+6|I vilket land spelades Sagan om ringen-filmerna in?|Nya Zeeland|Kanada|Irland|Australien
+6|Vem spelar löjtnant Dan i Forrest Gump?|Gary Sinise|Tom Hanks|Kevin Costner|Mykelti Williamson
+6|Vem spelar Jenny i Forrest Gump?|Robin Wright|Sally Field|Julia Roberts|Meg Ryan
+6|Vilken film har skeppet Black Pearl?|Pirates of the Caribbean|Titanic|Treasure Island|Hook
+7|Vilket år hade första Star Wars-filmen premiär?|1977|1971|1980|1983
+7|Hur många filmer ingår i Skywalker-sagan i Star Wars?|Nio|Sex|Sju|Tolv
+7|Hur många filmer finns det i Hungerspelen-serien?|Fyra|Tre|Fem|Sex
+7|Vem skrev Dracula?|Bram Stoker|Mary Shelley|Edgar Allan Poe|H.P. Lovecraft
+7|Vem skrev Sagan om Narnia?|C.S. Lewis|J.R.R. Tolkien|Roald Dahl|Philip Pullman
+7|Vilken stad är Gotham City ursprungligen inspirerad av?|New York|Chicago|Boston|San Francisco
+7|Vem spelade Moses i Tio Guds bud från 1956?|Charlton Heston|Kirk Douglas|Yul Brynner|Burt Lancaster
+8|Vilken kroatisk stad användes för King's Landing i Game of Thrones?|Dubrovnik|Split|Zagreb|Zadar
+8|Vilken fiktiv ö utspelar sig Hajen på?|Amity Island|Sunset Island|Shutter Island|Treasure Island
+8|Vem spelade Cleopatras älskare Marcus Antonius i filmen från 1963?|Richard Burton|Rex Harrison|Kirk Douglas|Charlton Heston
+8|Vem spelade Ben-Hur?|Charlton Heston|Kirk Douglas|Burt Lancaster|Yul Brynner
+9|Vilken italiensk skådespelerska vann Oscar för Två kvinnor?|Sophia Loren|Gina Lollobrigida|Claudia Cardinale|Monica Vitti
+9|Vem spelade den första Tarzan med klassiskt Tarzanvrål och var olympisk simmare?|Johnny Weissmuller|Buster Crabbe|Lex Barker|Ron Ely
+9|Vem spelade Dracula i filmen från 1931?|Bela Lugosi|Boris Karloff|Christopher Lee|Lon Chaney
+9|Vem spelade Frankensteins monster i filmen från 1931?|Boris Karloff|Bela Lugosi|Lon Chaney|Vincent Price
+9|Vem spelade Dracula i Hammer-filmerna?|Christopher Lee|Vincent Price|Peter Cushing|Bela Lugosi
+9|Vem spelade doktor Van Helsing i Hammer-filmerna?|Peter Cushing|Christopher Lee|Vincent Price|Boris Karloff
+9|Vilken Elvis-film utspelar sig på Hawaii och kom 1961?|Blue Hawaii|Jailhouse Rock|Viva Las Vegas|King Creole
+9|Vem spelade Marcello i La Dolce Vita?|Marcello Mastroianni|Alberto Sordi|Vittorio Gassman|Gian Maria Volonté
+10|Vilken filmstjärna var känd som Hollywoods kärlekspar med Humphrey Bogart och spelade i Att ha och inte ha?|Lauren Bacall|Katharine Hepburn|Rita Hayworth|Bette Davis
+10|Vilken amerikansk skådespelerska var känd som America's Sweetheart i stumfilmen?|Mary Pickford|Lillian Gish|Clara Bow|Gloria Swanson
+10|Vilken skådespelare var stumfilmens stora hjärtekrossare i The Sheik från 1921?|Rudolph Valentino|Douglas Fairbanks|Ramon Novarro|John Gilbert
+10|Vilken skådespelare hängde från visaren på en klocka i Safety Last! från 1923?|Harold Lloyd|Buster Keaton|Charlie Chaplin|Stan Laurel
+10|Vilken skådespelare är känd som stumfilmens mannen utan ett leende, med filmen Generalen från 1926?|Buster Keaton|Harold Lloyd|Charlie Chaplin|Stan Laurel
+10|Vilken skådespelerska spelade Scarlett O'Hara?|Vivien Leigh|Bette Davis|Katharine Hepburn|Joan Crawford
+10|Vilken skådespelare spelade Rhett Butler?|Clark Gable|Humphrey Bogart|Cary Grant|James Stewart
+10|Vem sjöng titelmelodin Live and Let Die?|Paul McCartney och Wings|Elton John|Nancy Sinatra|Tom Jones
+10|Vem sjöng titelmelodin till Goldfinger?|Shirley Bassey|Dionne Warwick|Matt Monro|Nancy Sinatra
+10|Vem sjöng titelmelodin till Skyfall?|Adele|Sam Smith|Madonna|Alicia Keys
+10|Vem sjöng titelmelodin till No Time to Die?|Billie Eilish|Adele|Lady Gaga|Sam Smith
+10|Vem sjöng titelmelodin till Die Another Day?|Madonna|Garbage|Sheryl Crow|Tina Turner
+11|Vem sjunger titelmelodin till Thunderball?|Tom Jones|Matt Monro|Louis Armstrong|Lulu
+11|Vem sjöng titelmelodin till You Only Live Twice?|Nancy Sinatra|Shirley Bassey|Dionne Warwick|Carly Simon
+11|Vem sjöng titelmelodin Nobody Does It Better?|Carly Simon|Sheena Easton|Rita Coolidge|Gladys Knight
+11|Vilket band sjöng titelmelodin till A View to a Kill?|Duran Duran|a-ha|Wham!|Spandau Ballet
+11|Vilket norskt band sjöng titelmelodin till The Living Daylights?|a-ha|Roxette|Mew|Secret Garden
+11|Vem sjöng titelmelodin till GoldenEye?|Tina Turner|Sheryl Crow|Garbage|Madonna
+13|Vem sjöng titelmelodin till For Your Eyes Only?|Sheena Easton|Rita Coolidge|Madonna|Carly Simon
+14|Vem sjöng titelmelodin till Octopussy, All Time High?|Rita Coolidge|Sheena Easton|Carly Simon|Gladys Knight
+15|Vem sjöng titelmelodin till License to Kill?|Gladys Knight|Sheena Easton|Tina Turner|Dionne Warwick
+15|Vem sjöng We Have All the Time in the World i On Her Majesty's Secret Service?|Louis Armstrong|Frank Sinatra|Tom Jones|Matt Monro
+13|Hur många Oscar vann Schindler's List?|Sju|Fem|Nio|Elva
+13|Hur många Oscar vann Gudfadern?|Tre|Fem|Sju|Elva
+13|För vilken kategori vann Stanley Kubrick sin enda Oscar?|Specialeffekter|Regi|Manus|Klippning
+14|Hur många gånger nominerades Alfred Hitchcock till Oscar för bästa regi?|Fem|Tre|Sju|Nio
+14|Vilka Bergmanfilmer gav fotografen Sven Nykvist Oscar för foto?|Viskningar och rop och Fanny och Alexander|Persona och Smultronstället|Jungfrukällan och Såsom i en spegel|Tystnaden och Nattvardsgästerna
+14|Vilken Spielbergfilm fick elva Oscarnomineringar men ingen statyett?|Purpurfärgen|Rädda menige Ryan|Jurassic Park|Raiders of the Lost Ark
+14|Vilken film delar rekordet 14 Oscarsnomineringar med Titanic och All About Eve?|La La Land|Forrest Gump|Gudfadern|Gandhi
+14|Hur många Oscars vann West Side Story från 1961?|Tio|Sju|Fem|Elva
+14|Vilken musikal vann alla nio Oscar den var nominerad till 1958?|Gigi|Oklahoma|Mary Poppins|My Fair Lady
+14|Vilken amerikansk regissör fick Irving G. Thalberg Memorial Award 1968?|Alfred Hitchcock|Orson Welles|John Ford|Billy Wilder
+14|Vilken svensk regissör fick Irving G. Thalberg Memorial Award 1971?|Ingmar Bergman|Jan Troell|Bo Widerberg|Lasse Hallström
+14|Vilken film gav Walt Disney en hedersstatyett med en stor och sju små statyetter?|Snövit och de sju dvärgarna|Fantasia|Bambi|Pinocchio
+14|Vem var först med att vinna Oscar för bästa manliga huvudroll?|Emil Jannings|Charlie Chaplin|Douglas Fairbanks|Rudolph Valentino
+14|Vilken film var den första fullängdsfilmen i treremsfärgsprocessen Technicolor?|Becky Sharp|Borta med vinden|Snövit|Trollkarlen från Oz
+14|Vilken tecknad kortfilm var först med att vinna en Oscar i kategorin för bästa tecknade kortfilm?|Flowers and Trees|Steamboat Willie|Three Little Pigs|The Tortoise and the Hare
+15|Vilken svensk film delade Grand Prix i Cannes 1951?|Fröken Julie|Det sjunde inseglet|Smultronstället|Hon dansade en sommar
+15|Vilken filmskapare regisserade Fröken Julie från 1951?|Alf Sjöberg|Ingmar Bergman|Gustaf Molander|Arne Mattsson
+15|Vilken svensk skådespelerska spelade Fröken Julie 1951?|Anita Björk|Ingrid Thulin|Harriet Andersson|Eva Dahlbeck
+15|Vilken film var först med att vinna Oscar för bästa animerade långfilm?|Shrek|Hitta Nemo|Monsters, Inc.|Spirited Away
+15|Vilken film utsågs till bästa film på Oscarsgalan för 1930 års filmer?|Intet nytt från västfronten|Cimarron|Grand Hotel|Skippy
+15|Vilken film tog hem Oscar för bästa film för 1935 års filmer?|Myteriet på Bounty|The Informer|Ruggles of Red Gap|Top Hat
+15|Vilken film vann Oscar för bästa film för 1936 års filmer?|The Great Ziegfeld|Mr. Deeds Goes to Town|Dodsworth|Libeled Lady
+15|Vilken film utsågs till bästa film på Oscarsgalan för 1932 års filmer?|Grand Hotel|Cavalcade|A Farewell to Arms|Shanghai Express
+15|Vem vann Oscar för bästa regi för Borta med vinden?|Victor Fleming|George Cukor|Sam Wood|David O. Selznick
+13|Vilken film vann åtta Oscar men förlorade bästa film till Gudfadern?|Cabaret|Deliverance|Sounder|Nicholas och Alexandra

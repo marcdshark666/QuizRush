@@ -1,0 +1,33 @@
+9|Vilken stad är Nigerias största?|Lagos|Abuja|Kano|Ibadan
+9|Vad heter Nigerias huvudstad?|Abuja|Lagos|Kano|Port Harcourt
+9|Vad heter Kenyas huvudstad?|Nairobi|Mombasa|Kisumu|Nakuru
+9|Vad heter Indonesiens största stad?|Jakarta|Surabaya|Bandung|Medan
+9|Vad heter Kazakstans största stad?|Almaty|Astana|Karaganda|Shymkent
+9|Vad heter Sri Lankas största stad?|Colombo|Kandy|Galle|Jaffna
+9|Vilket EU-organ består av regeringschefer och möts i toppmöten?|Europeiska rådet|Ministerrådet|Europaparlamentet|Revisionsrätten
+9|Hur ofta hålls val till Europaparlamentet?|Vart femte år|Vart fjärde år|Vart sjätte år|Varje år
+9|Vilket språk har flest modersmålstalare i världen?|Mandarin|Engelska|Spanska|Hindi
+9|Vilket språk talas i Brasilien?|Portugisiska|Spanska|Engelska|Franska
+9|Vilket språk talas i Argentina?|Spanska|Portugisiska|Italienska|Engelska
+9|Vilket språk talas i Iran?|Persiska|Arabiska|Turkiska|Urdu
+9|Vilket språk talas i Pakistan förutom engelska som officiellt språk?|Urdu|Hindi|Arabiska|Persiska
+9|Vilket språk talas i Indonesien officiellt?|Indonesiska|Malajiska enbart|Javanesiska|Thai
+9|Vilket är det officiella språket i Egypten?|Arabiska|Franska|Engelska|Koptiska
+9|Vilket språk talas i Österrike?|Tyska|Ungerska|Slovenska|Tjeckiska
+9|Vilket språk tillhör gruppen finsk-ugriska språk?|Ungerska|Rumänska|Bulgariska|Polska
+9|Vilket språk tillhör inte de indoeuropeiska?|Finska|Svenska|Polska|Grekiska
+9|Vilket land i Norden har Färöarna som självstyrande område?|Danmark|Norge|Island|Finland
+9|Vilket land i Norden har Grönland som självstyrande område?|Danmark|Norge|Island|Kanada
+9|Vilket finskt självstyrande område har svenska som enda officiella språk?|Åland|Gotland|Lappland|Karelen
+9|Vilken ö i Östersjön är Sveriges största?|Gotland|Öland|Orust|Tjörn
+9|Hur många landskap har Sverige?|25|21|24|26
+9|Hur många län finns i Sverige?|21|25|24|18
+9|Hur många kommuner finns i Sverige ungefär?|290|200|350|400
+9|Vilket län är Sveriges största till ytan?|Norrbotten|Västerbotten|Jämtland|Dalarna
+9|Vad heter Sveriges längsta älv i landet?|Klarälven-Göta älv|Torneälven|Ume älv|Dalälven
+9|Vilken svensk stad har Sveriges äldsta universitet?|Uppsala|Lund|Stockholm|Göteborg
+9|Vilket hus i Stockholm är platsen där Nobelbanketten hålls?|Stadshuset|Konserthuset|Operan|Kungliga slottet
+9|Vilken byggnad i Stockholm har Gyllene salen?|Stadshuset|Rådhuset|Riddarhuset|Slottet
+9|Vilket museum i Stockholm grundades av Artur Hazelius 1873?|Nordiska museet|Skansen|Historiska museet|Vasamuseet
+9|Vilket friluftsmuseum på Djurgården grundades 1891?|Skansen|Gröna Lund|Tivoli|Kolmården
+9|Vilket nöjesfält på Djurgården öppnade 1883?|Gröna Lund|Liseberg|Tivoli|Skansen

@@ -1,0 +1,83 @@
+5|Vad kallas det när båda spelarna har 40 poäng i ett game i tennis?|Deuce|Love|Ess|Tiebreak
+5|Hur många game krävs för att vinna ett set i tennis om det inte blir tiebreak?|Sex|Fyra|Fem|Sju
+6|Vem gjorde både Guds hand-målet och Århundradets mål mot England i VM 1986?|Diego Maradona|Jorge Valdano|Jorge Burruchaga|Claudio Caniggia
+6|Vem utvisades i VM-finalen 2006 efter en nick mot Marco Materazzi?|Zinedine Zidane|Thierry Henry|Patrick Vieira|Franck Ribéry
+6|Vilket land kommer Alexander Ovechkin ifrån?|Ryssland|Kanada|Tjeckien|Finland
+6|Hur många bases finns på ett baseballfält, inklusive home plate?|Fyra|Tre|Fem|Sex
+6|Hur många strikes behövs för att en slagman ska bli ut i baseboll?|Tre|Två|Fyra|Fem
+7|Vilket lag har flest segrar i Champions League/Europacupen genom tiderna?|Real Madrid|AC Milan|Liverpool|Bayern München
+7|Vilket lag har vunnit flest Allsvenskan-titlar genom tiderna?|Malmö FF|IFK Göteborg|AIK|Djurgården
+7|Vilket land vann OS-guld i herrishockey 2014 i Sotji?|Kanada|Sverige|Ryssland|Finland
+7|Vilket land vann ishockey-VM 2017 efter straffar mot Kanada?|Sverige|Finland|Ryssland|USA
+7|Hur många downs har ett lag på sig att avancera tio yards i amerikansk fotboll?|Fyra|Tre|Fem|Sex
+7|Vilken schackpjäs har en spetsig form som en biskopsmössa?|Löparen|Springaren|Tornet|Bonden
+7|Vilken fotbollsspelare bet Giorgio Chiellini i VM 2014?|Luis Suárez|Neymar|Mario Balotelli|Wayne Rooney
+8|Vilket land vann ishockey-VM 2018 genom att slå Schweiz efter straffar?|Sverige|Kanada|Finland|Ryssland
+8|Hur många poäng krävs minst för att vinna ett tiebreak i tennis?|Sju|Fem|Sex|Tio
+8|Hur många Premier League-titlar har Manchester United vunnit?|13|8|20|11
+8|Vilken av dessa golfturneringar är inte en major?|The Players Championship|The Masters|PGA Championship|US Open
+8|Hur många balls ger en walk i baseboll?|Fyra|Tre|Fem|Sex
+8|Hur många personliga fouls krävs för att bli utesluten i NBA?|Sex|Fem|Fyra|Sju
+8|Hur många olika första drag har vit i schack?|20|16|24|32
+8|Vad kallas det kortaste möjliga mattpartiet i schack?|Narrmatt|Gambit|Rockad|Remi
+8|Hur många drag krävs för narrmatt?|Två|Tre|Fyra|Ett
+8|Vilket land vann OS-guld i damfotboll 2020 i Tokyo efter straffar mot Sverige?|Kanada|USA|Tyskland|Brasilien
+8|Vilket spel var det första där Mario dök upp?|Donkey Kong|Super Mario Bros|Mario Kart|Pac-Man
+8|Vilket år släpptes The Legend of Zelda första gången?|1986|1979|1992|2001
+8|Vilket år kom de första Pokémon-spelen till Game Boy?|1996|1989|1999|2003
+8|Vilket år släpptes datorspelet The Sims?|2000|1995|1998|2004
+9|Vilket land vann ishockey-VM 2013 i Stockholm?|Sverige|Schweiz|Finland|Kanada
+9|Vilket NHL-lag har vunnit Stanley Cup flest gånger?|Montreal Canadiens|Toronto Maple Leafs|Detroit Red Wings|Boston Bruins
+9|Vilket NHL-lag vann Alexander Ovechkin Stanley Cup med 2018?|Washington Capitals|Pittsburgh Penguins|Chicago Blackhawks|Boston Bruins
+9|Hur många gånger vann Jack Nicklaus Masters?|Sex|Fyra|Fem|Sju
+9|Vilket lag vann NBA-titeln när Michael Jordan hade sin sista titel 1998?|Chicago Bulls|Utah Jazz|Los Angeles Lakers|Boston Celtics
+9|Vilket lag mötte Chicago Bulls i NBA-finalen 1998?|Utah Jazz|Seattle SuperSonics|Phoenix Suns|Houston Rockets
+9|Vilket lag vann Champions League tre säsonger i rad 2016 till 2018?|Real Madrid|Barcelona|Bayern München|Liverpool
+9|Vilken amerikansk tennisspelare blev första svarta man att vinna Wimbledon 1975?|Arthur Ashe|Jimmy Connors|John McEnroe|Andre Agassi
+9|Vilken tennisspelare mötte Bobby Riggs i Battle of the Sexes 1973?|Billie Jean King|Margaret Court|Chris Evert|Martina Navrátilová
+9|Hur många OS-guld vann Michael Phelps totalt?|23|18|28|16
+9|Hur många OS-medaljer vann Michael Phelps totalt?|28|23|20|35
+9|Hur många gånger har Sydafrika vunnit rugby-VM för herrar till och med 2023?|Fyra|Två|Tre|Fem
+9|Vilken svensk skidåkare vann OS-guld i sprint i Pyeongchang 2018?|Stina Nilsson|Charlotte Kalla|Frida Karlsson|Ebba Andersson
+9|Vilket spelbolag skapade Doom?|id Software|Valve|Blizzard|Epic Games
+9|Vilket svenskt spelbolag står bakom Europa Universalis?|Paradox Interactive|Avalanche Studios|Starbreeze|DICE
+10|Vilken engelsk klubb vann Champions League 1999 i en dramatisk final på Camp Nou?|Manchester United|Arsenal|Chelsea|Liverpool
+10|Vilket lag vann Champions League-finalen 2012 på straffar mot Bayern München på Allianz Arena?|Chelsea|Real Madrid|Barcelona|Arsenal
+10|Vilket lag vann Champions League 2019 genom att besegra Tottenham i Madrid?|Liverpool|Manchester City|Real Madrid|Barcelona
+10|Vilket lag vann ishockey-VM 2006 i Riga mot Tjeckien?|Sverige|Finland|Ryssland|Kanada
+10|Vilken svensk tränare vann Uefa-cupen med IFK Göteborg 1982 och senare tränade England?|Sven-Göran Eriksson|Lars Lagerbäck|Tommy Svensson|Roy Hodgson
+10|Vilken svensk hockeyspelare blev först i Europa vald som etta i NHL-draften 1989?|Mats Sundin|Peter Forsberg|Börje Salming|Håkan Loob
+10|Vilken svensk löpare vann OS-guld på 100 meter häck i Atlanta 1996?|Ludmila Engquist|Susanna Kallur|Carolina Klüft|Kajsa Bergqvist
+10|Vilken svensk vann världsmästerskapet i rally 1984 med Audi?|Stig Blomqvist|Björn Waldegård|Per Eklund|Kenneth Eriksson
+10|Vilken sovjetisk målvakt är den ende som fått Ballon d'Or?|Lev Jasjin|Dino Zoff|Gordon Banks|Oliver Kahn
+10|Hur många gånger fick Johan Cruyff Ballon d'Or?|Tre|Två|Fyra|Fem
+10|Hur många NBA-titlar vann Bill Russell med Boston Celtics?|Elva|Åtta|Nio|Tretton
+10|Hur många poäng gjorde Kobe Bryant i matchen mot Toronto Raptors 2006?|81|71|91|100
+10|Vilken basketspelare gjorde 100 poäng i en NBA-match 1962?|Wilt Chamberlain|Bill Russell|Oscar Robertson|Elgin Baylor
+10|Vilken baseballspelare bröt färggränsen i Major League 1947?|Jackie Robinson|Babe Ruth|Hank Aaron|Willie Mays
+10|Hur gammal var Mike Tyson när han blev yngste tungviktsmästaren 1986?|20 år|18 år|22 år|25 år
+10|Hur många rundor har en proffsmatch i tungvikt om VM-titel (normalt)?|Tolv|Tio|Femton|Åtta
+10|Vilken man har vunnit flest guld i herrsimning vid OS?|Michael Phelps|Mark Spitz|Ian Thorpe|Matt Biondi
+10|Hur många OS-guld vann Carl Lewis totalt?|Nio|Sju|Elva|Fem
+10|Vilken etiopisk löpare vann maraton i Rom 1960 barfota?|Abebe Bikila|Haile Gebrselassie|Kenenisa Bekele|Mo Farah
+10|Vilken australisk löperska vann 400 meter vid OS i Sydney 2000?|Cathy Freeman|Debbie Flintoff-King|Shirley Strickland|Marion Jones
+10|Vid vilket OS fastställdes maratonsträckan till 42,195 kilometer?|London 1908|Aten 1896|Stockholm 1912|Paris 1900
+10|Hur tung är en kula för seniorherrar i friidrott?|7,26 kilo|5 kilo|6 kilo|8 kilo
+10|Vilka tre vapen används i fäktning?|Florett, värja och sabel|Florett, spjut och sabel|Värja, kniv och sabel|Florett, bajonett och värja
+10|Hur många poäng ger en träff i mitten i bågskytte?|Tio|Femton|Fem|Tjugo
+10|Vilken spelare vann ishockeyns Hart Trophy 2003 med Colorado?|Peter Forsberg|Markus Näslund|Mats Sundin|Nicklas Lidström
+10|Hur många Stanley Cup-titlar vann Peter Forsberg?|Två|Tre|Fyra|En
+10|Hur stort är ett handbollsmål?|Tre meter brett och två meter högt|Fyra meter brett och två meter högt|Tre meter brett och tre meter högt|Två meter brett och två meter högt
+10|Hur många redskap tävlar damer i artistisk gymnastik på?|Fyra|Tre|Fem|Sex
+10|Vad kallas den högsta rangen inom sumobrottning?|Yokozuna|Ozeki|Sekiwake|Maegashira
+10|Vilken beteckning används för svart bälte i judo och karate (grad)?|Dan|Kyu|Ippon|Waza
+10|Hur lång simsträcka har en Ironman-tävling?|3,86 kilometer|1,5 kilometer|2 kilometer|5 kilometer
+10|Vilket cykellopp kallas Helvetet i norr?|Paris–Roubaix|Milano–Sanremo|Flandern runt|Lombardiet runt
+10|Vilken cyklist kallades Kannibalen?|Eddy Merckx|Bernard Hinault|Miguel Indurain|Fausto Coppi
+10|Hur många gånger vann Pete Sampras Grand Slam-titlar?|14|12|16|11
+10|Vem grundade golfens Ryder Cup och donerade pokalen?|Samuel Ryder|Walter Hagen|Bobby Jones|Old Tom Morris
+10|Vilken schackspelare var världsmästare 1985 till 2000?|Garri Kasparov|Anatolij Karpov|Vladimir Kramnik|Viswanathan Anand
+10|Vilken öppning börjar med dragen 1. d4 d5 2. c4?|Damgambit|Spanskt parti|Sicilianskt|Italienskt parti
+10|Hur många drag utan slag eller bondedrag ger enligt reglerna möjlighet att kräva remi?|Femtio|Trettio|Tjugo|Hundra
+10|Hur gammal var Magnus Carlsen när han blev stormästare?|13 år|18 år|21 år|10 år
+10|Vilket år släpptes arkadspelet Donkey Kong?|1981|1975|1990|1985

@@ -1,0 +1,289 @@
+1|Ligger Sverige på norra eller södra halvklotet?|Norra|Södra|Östra|Västra
+1|Vilken färg har kors-motivet i Finlands flagga?|Blå|Röd|Gul|Grön
+1|Vilken färg har korset i Danmarks flagga?|Vitt|Blått|Gult|Grönt
+1|Vilken form har den schweiziska flaggan?|Kvadrat|Cirkel|Triangel|Rektangel
+1|Vilken färg har den mellersta randen i Frankrikes flagga?|Vit|Blå|Röd|Gul
+1|Vilken färg har den översta randen i Tysklands flagga?|Svart|Röd|Guld|Vit
+1|På vilken kontinent ligger Indien?|Asien|Europa|Afrika|Australien
+1|På vilken kontinent ligger Nigeria?|Afrika|Asien|Europa|Sydamerika
+1|På vilken kontinent ligger Mexiko?|Nordamerika|Sydamerika|Europa|Asien
+1|På vilken kontinent ligger Peru?|Sydamerika|Nordamerika|Afrika|Europa
+1|I vilket land ligger Las Vegas?|USA|Kanada|Mexiko|Australien
+1|I vilket land ligger Dublin?|Irland|Skottland|Wales|Norge
+1|Vilken svensk stad ligger längst i norr av dessa?|Kiruna|Malmö|Göteborg|Örebro
+1|Vilken svensk stad ligger längst i söder av dessa?|Malmö|Stockholm|Umeå|Luleå
+1|Vilket land har huvudstaden Madrid?|Spanien|Portugal|Italien|Mexiko
+2|Vilket halvklot ligger Australien på?|Södra|Norra|Västra|Polära
+2|Vad kallas en landtunga som sticker ut i havet?|Udde|Delta|Fjord|Atoll
+2|Vad kallas öppningen längst upp på en vulkan?|Krater|Delta|Fjord|Dal
+2|Vilket fenomen ger gröna ljus på natthimlen i norr?|Norrsken|Midnattssol|Regnbåge|Dimma
+2|Vad kallas solen som syns hela natten norr om polcirkeln?|Midnattssol|Norrsken|Solförmörkelse|Skymning
+2|Vilken bro förbinder Sverige och Danmark?|Öresundsbron|Ölandsbron|Tjörnbron|Svinesundsbron
+2|I vilket land ligger Edinburgh?|Skottland|Irland|Wales|Norge
+2|I vilket land ligger Miami?|USA|Kanada|Mexiko|Kuba
+2|Vilket hav ligger mellan Sverige och Baltikum?|Östersjön|Nordsjön|Medelhavet|Atlanten
+2|Vilken av dessa städer ligger i Italien?|Turin|Lyon|Valencia|Porto
+2|Vilken av dessa städer ligger i Nederländerna?|Utrecht|Antwerpen|Gent|Hannover
+2|Vilken av dessa städer ligger i Belgien?|Gent|Utrecht|Lyon|Köln
+2|I vilket land ligger staden Oxford?|England|Irland|Skottland|Norge
+3|Hur många delstater har USA?|50|48|52|45
+3|Vilken bro förbinder fastlandet med Öland?|Ölandsbron|Öresundsbron|Tjörnbron|Svinesundsbron
+3|I vilket land ligger Cardiff?|Wales|Skottland|Irland|England
+3|Vilken sjö ligger Jönköping vid?|Vättern|Vänern|Mälaren|Hjälmaren
+3|Vilken sjö ligger Karlstad vid?|Vänern|Vättern|Mälaren|Hjälmaren
+3|Vilket nordiskt lands flagga är röd med ett blått kors kantat av vitt?|Norge|Danmark|Island|Finland
+3|I vilket land ligger Pompeji?|Italien|Grekland|Turkiet|Egypten
+3|I vilket land ligger slottet Versailles?|Frankrike|Belgien|Italien|Tyskland
+3|Vilken är USA:s näst största stad?|Los Angeles|Chicago|Houston|Miami
+4|Vilken sjö ligger Västerås vid?|Mälaren|Vänern|Vättern|Hjälmaren
+4|Vilket av dessa länder ligger helt på södra halvklotet?|Australien|Indien|Mexiko|Thailand
+4|Vilket av dessa länder ligger delvis norr om polcirkeln?|Finland|Danmark|Polen|Tyskland
+4|Vilken vik ligger söder om USA och öster om Mexiko?|Mexikanska golfen|Persiska viken|Biscayabukten|Bengaliska viken
+4|Vilken bergskedja löper genom västra USA och Kanada?|Klippiga bergen|Appalacherna|Alperna|Anderna
+4|Vilken stor landmassa saknar permanent befolkning och ligger vid Sydpolen?|Antarktis|Grönland|Island|Tasmanien
+4|I vilket land ligger Versailles?|Frankrike|Italien|Spanien|Schweiz
+5|Landvetter flygplats ligger nära vilken stad?|Göteborg|Borås|Jönköping|Halmstad
+5|Vilken sjö ligger Örebro nära?|Hjälmaren|Vänern|Vättern|Mälaren
+5|I vilket land ligger slottet Schönbrunn?|Österrike|Tyskland|Ungern|Tjeckien
+5|Vilken är Europas största ö?|Storbritannien|Island|Irland|Sicilien
+5|Vilken amerikansk delstat kallas Sunshine State?|Florida|Kalifornien|Texas|Arizona
+5|Vilken amerikansk delstat kallas Lone Star State?|Texas|Florida|Alaska|Oklahoma
+5|Vilken amerikansk delstat kallas Golden State?|Kalifornien|Nevada|Oregon|Colorado
+5|Vilken bergskedja skiljer Frankrike från Spanien?|Pyrenéerna|Alperna|Apenninerna|Karpaterna
+5|Vilken bergskedja löper längs gränsen mellan Sverige och Norge?|Skanderna|Alperna|Uralbergen|Karpaterna
+5|Vilken vik ligger mellan Finland och Estland?|Finska viken|Rigabukten|Bottenviken|Bottenhavet
+5|Vilken flod mynnar i Mexikanska golfen vid New Orleans?|Mississippi|Colorado|Hudson|Missouri
+5|Vilken svensk stad vid Vättern är känd för tändstickor?|Jönköping|Motala|Hjo|Vadstena
+5|Vilken är Sveriges största skärgård?|Stockholms skärgård|Göteborgs skärgård|Bohusläns skärgård|Blekinges skärgård
+5|Hur många länder består Storbritannien av?|Fyra|Två|Tre|Fem
+5|Vilken är Danmarks näst största stad?|Aarhus|Odense|Aalborg|Esbjerg
+5|Vilken är Portugals näst största stad?|Porto|Coimbra|Faro|Braga
+5|Vilken är Kanadas näst största stad?|Montréal|Vancouver|Calgary|Ottawa
+5|Vilken är Egyptens näst största stad?|Alexandria|Giza|Luxor|Port Said
+5|Vilken är Pakistans största stad?|Karachi|Lahore|Islamabad|Peshawar
+5|Vilket lands flagga är röd med en stor gul stjärna och fyra mindre gula stjärnor?|Kina|Vietnam|Marocko|Turkiet
+5|Vilket lands flagga är röd med en vit halvmåne och en vit stjärna?|Turkiet|Egypten|Irak|Syrien
+6|Vilken bergskedja skiljer Europa från Asien i Ryssland?|Uralbergen|Kaukasus|Karpaterna|Alperna
+6|Vilken bergskedja löper längs hela Italiens ryggrad?|Apenninerna|Alperna|Pyrenéerna|Karpaterna
+6|Vilken är Polens längsta flod?|Wisła|Oder|Warta|Bug
+6|Vilken amerikansk delstat kallas Empire State?|New York|Texas|Kalifornien|Pennsylvania
+6|Vilket europeiskt lands flagga är grön, vit och orange i lodräta fält?|Irland|Italien|Ungern|Bulgarien
+6|Vilket lands flagga har en blå cirkel med stjärnor på en gul romb mot grön bakgrund?|Brasilien|Argentina|Bolivia|Colombia
+6|Vilken kanal går mellan Sjötorp vid Vänern och Mem vid Östersjön?|Göta kanal|Trollhätte kanal|Dalslands kanal|Södertälje kanal
+6|Vilken är Tysklands näst största stad?|Hamburg|München|Köln|Frankfurt
+6|Vilken är Turkiets näst största stad?|Ankara|Izmir|Bursa|Antalya
+6|Vilken är Finlands näst största stad?|Esbo|Tammerfors|Vanda|Åbo
+6|Vilken är Norges tredje största stad?|Trondheim|Stavanger|Tromsø|Drammen
+6|Vilken är Irlands näst största stad?|Cork|Galway|Limerick|Waterford
+6|Vilken är Skottlands största stad?|Glasgow|Edinburgh|Aberdeen|Dundee
+6|Vilken är Frankrikes näst största stad?|Marseille|Lyon|Toulouse|Nice
+7|Vilket land har världens enda icke-rektangulära nationsflagga?|Nepal|Schweiz|Bhutan|Sri Lanka
+7|Vilket lands flagga har en örn som sitter på en kaktus och håller en orm?|Mexiko|Peru|Bolivia|Argentina
+7|Vilken bergskedja ligger i nordvästra Afrika?|Atlasbergen|Drakensberg|Ruwenzori|Tibesti
+7|Vilken bergskedja löper i en båge genom Rumänien och Ukraina?|Karpaterna|Alperna|Pyrenéerna|Kaukasus
+7|Vilken bergskedja löper mellan Svarta havet och Kaspiska havet?|Kaukasus|Karpaterna|Uralbergen|Balkanbergen
+7|Vilken bergskedja ligger i östra USA?|Appalacherna|Klippiga bergen|Sierra Nevada|Cascade Range
+7|Vilken vik ligger mellan Frankrikes västkust och Spaniens nordkust?|Biscayabukten|Finska viken|Persiska viken|Rigabukten
+7|Vilken stor vik ligger i norra Kanada?|Hudson Bay|Baffin Bay|Chesapeake Bay|Fundybukten
+7|Vilken kanal går förbi Trollhättan och Vänersborg?|Trollhätte kanal|Göta kanal|Dalslands kanal|Södertälje kanal
+7|Vilken bro går över Ångermanälven vid Höga Kusten?|Högakustenbron|Älvsborgsbron|Öresundsbron|Tjörnbron
+7|Vilken ort ligger precis norr om norra polcirkeln i Sverige?|Jokkmokk|Östersund|Umeå|Sundsvall
+7|Vilken ort är känd för sin gamla silvergruva i Västmanland?|Sala|Fagersta|Hallstahammar|Arboga
+7|Hur många landskap har Sverige?|25|21|29|32
+7|Hur många länder gränsar Norge till?|Tre|Två|Fyra|Fem
+7|Hur många delstater har Australien?|Sex|Fem|Sju|Åtta
+7|Vilken är Asiens längsta flod?|Yangtze|Gula floden|Mekong|Ganges
+7|Vilken är Italiens längsta flod?|Po|Tibern|Arno|Adige
+7|Vilken är Storbritanniens näst största stad?|Birmingham|Manchester|Glasgow|Liverpool
+7|Vilken är USA:s näst största delstat till ytan?|Texas|Kalifornien|Montana|Alaska
+7|Vilken är Greklands näst största stad?|Thessaloniki|Patras|Heraklion|Larissa
+7|Vilken är Italiens näst största stad?|Milano|Neapel|Turin|Palermo
+7|Vilken är Polens näst största stad?|Kraków|Łódź|Wrocław|Poznań
+8|Vilket hav ligger mellan Japan och Koreahalvön?|Japanska havet|Sydkinesiska havet|Gula havet|Ochotska havet
+8|Vilket hav ligger mellan Kina och Filippinerna?|Sydkinesiska havet|Japanska havet|Javasjön|Arafurahavet
+8|Vilken bergskedja finns i Sydafrika och Lesotho?|Drakensberg|Atlasbergen|Ruwenzori|Tibesti
+8|Vilken bergskedja ger namn åt Balkanhalvön?|Balkanbergen|Karpaterna|Dinariska alperna|Rodopi
+8|Vilken bro går över Idefjorden mellan Sverige och Norge?|Svinesundsbron|Älvsborgsbron|Öresundsbron|Högakustenbron
+8|Vilken småländsk ort är känd för sitt glasbruk?|Kosta|Nybro|Älmhult|Eksjö
+8|Vilken stad är känd för vapen- och stålföretaget Bofors?|Karlskoga|Eskilstuna|Mariestad|Hallsberg
+8|Hur många län har Sverige?|21|25|18|29
+8|Hur många delstater har Tyskland?|16|13|10|19
+8|Hur många provinser har Kanada?|Tio|Sju|Tolv|Åtta
+8|Hur många förbundsländer har Österrike?|Nio|Sex|Sju|Tolv
+8|Vilken är Afrikas näst längsta flod?|Kongofloden|Niger|Zambezi|Nilen
+8|Vilken är Frankrikes längsta flod?|Loire|Seine|Rhône|Garonne
+8|Vilken är Storbritanniens längsta flod?|Severn|Themsen|Trent|Mersey
+8|Vilken är Europas näst längsta flod?|Donau|Dnepr|Rhen|Ural
+8|Vilket är Europas största land utan kust?|Belarus|Serbien|Österrike|Ungern
+8|Vilken är USA:s minsta delstat till ytan?|Rhode Island|Delaware|Connecticut|Hawaii
+8|Vilken amerikansk delstat kallas Peach State?|Georgia|Florida|Alabama|South Carolina
+8|Genom vilket land går Stenbockens vändkrets?|Australien|Mexiko|Egypten|Indien
+8|Genom vilket land går Kräftans vändkrets?|Mexiko|Australien|Brasilien|Argentina
+8|Vilken är Saudiarabiens näst största stad?|Jeddah|Mecka|Medina|Dammam
+8|Vilken är Frankrikes högsta berg?|Mont Blanc|Barre des Écrins|Vignemale|Mont Ventoux
+9|Vilken vik ligger mellan Lettland och Estland?|Rigabukten|Finska viken|Bottenviken|Gdańskbukten
+9|Vilka berg ligger i södra Spanien och har Mulhacén som högsta topp?|Sierra Nevada|Pyrenéerna|Kantabriska bergen|Sierra Morena
+9|Vilken bergskedja ligger på Nya Zeelands Sydön?|Sydalperna|Great Dividing Range|Drakensberg|Atlasbergen
+9|Vilken flod rinner genom New York och mynnar i Atlanten?|Hudson|Potomac|Delaware|Connecticut
+9|Vilken ort i Dalarna är känd för tillverkningen av dalahästar?|Nusnäs|Falun|Leksand|Rättvik
+9|Vilken bro i Göteborg går över Göta älv och är en hängbro?|Älvsborgsbron|Tingstadsbron|Götaälvbron|Hisingsbron
+9|Vilken kanal förbinder Mälaren med Östersjön i Södertälje?|Södertälje kanal|Göta kanal|Dalslands kanal|Hjälmare kanal
+9|Vilken är Wales största stad?|Cardiff|Swansea|Newport|Wrexham
+9|Vilken amerikansk delstat har minst invånare?|Wyoming|Vermont|Alaska|North Dakota
+9|Vilken är Irlands längsta flod?|Shannon|Liffey|Lee|Boyne
+9|Vilken är Europas näst största ö?|Island|Irland|Sicilien|Sardinien
+9|Vilken är Medelhavets tredje största ö?|Cypern|Korsika|Kreta|Malta
+9|Hur många länder gränsar Schweiz till?|Fem|Tre|Fyra|Sex
+9|Hur många länder gränsar Luxemburg till?|Tre|Två|Fyra|Fem
+9|Hur många länder gränsar Estland till?|Två|Tre|Ett|Fyra
+9|Hur många länder gränsar Belgien till?|Fyra|Tre|Fem|Sex
+9|Hur många regioner har Italien?|20|15|18|25
+9|Vilken är Spaniens tredje största stad?|Valencia|Sevilla|Zaragoza|Málaga
+9|Vilken är Tysklands tredje största stad?|München|Köln|Frankfurt|Stuttgart
+9|Vilken är Tjeckiens näst största stad?|Brno|Ostrava|Pilsen|Olomouc
+9|Vilken delstat i USA har Indianapolis som huvudstad?|Indiana|Illinois|Ohio|Michigan
+9|Vilket lands flagga är röd med en vit drake?|Bhutan|Kina|Japan|Nepal
+10|Vilken bergskedja i Centralasien har berget K2?|Karakoram|Pamir|Tian Shan|Altaj
+10|Vilka berg skiljer Frankrike från Schweiz?|Jura|Vogeserna|Pyrenéerna|Karpaterna
+10|Vilken bergskedja löper längs Australiens östkust?|Great Dividing Range|Sierra Nevada|Drakensberg|Tatrabergen
+10|Vilket hav ligger mellan Australien och Timor?|Timorhavet|Korallhavet|Tasmanhavet|Beringshavet
+10|Vilket hav ligger öster om Australien?|Korallhavet|Timorhavet|Arafurahavet|Javasjön
+10|Vilken kanal förbinder Vänern med Dalsland och Värmland?|Dalslands kanal|Göta kanal|Trollhätte kanal|Södertälje kanal
+10|Vilken stad ligger vid Göta kanals östra del nära Slätbaken?|Söderköping|Vadstena|Hjo|Askersund
+10|Vilken stad vid Vänern är känd för sitt porslin Rörstrand?|Lidköping|Mariestad|Vänersborg|Åmål
+10|Vilken är Europas tredje största ö?|Irland|Sicilien|Sardinien|Korsika
+10|Vilken är Iberiska halvöns längsta flod?|Tajo|Ebro|Douro|Guadiana
+10|Vilken flod rinner genom Phnom Penh?|Mekong|Irrawaddy|Chao Phraya|Salween
+10|Vilket är världens folkrikaste land utan kust?|Etiopien|Kazakstan|Uganda|Tchad
+10|Vilket är världens största land utan kust till ytan?|Kazakstan|Mongoliet|Tchad|Niger
+10|Hur många länder gränsar Tyskland till?|Nio|Sju|Åtta|Tio
+10|Hur många länder gränsar Grekland till?|Fyra|Tre|Fem|Sex
+10|Hur många kantoner har Schweiz?|26|20|23|30
+10|Vilket lands flagga har en cedertall?|Libanon|Cypern|Jordanien|Syrien
+10|Vilket europeiskt furstendöme har en flagga nästan identisk med Indonesiens?|Monaco|Liechtenstein|Andorra|Luxemburg
+10|Vilken amerikansk delstat kallas Evergreen State?|Washington|Oregon|Idaho|Montana
+10|Vilken amerikansk delstat kallas The Last Frontier?|Alaska|Montana|Wyoming|Idaho
+10|Vilken amerikansk delstat är den tredje största till ytan?|Kalifornien|Montana|New Mexico|Arizona
+10|Vilken delstat i USA har Oklahoma City som huvudstad?|Oklahoma|Kansas|Arkansas|Texas
+10|Vilken delstat i USA har Des Moines som huvudstad?|Iowa|Illinois|Nebraska|Minnesota
+10|Vilken delstat i USA har Madison som huvudstad?|Wisconsin|Michigan|Minnesota|Indiana
+10|Vilken delstat i USA har Providence som huvudstad?|Rhode Island|Connecticut|Massachusetts|Maine
+10|Vilken delstat i USA har Richmond som huvudstad?|Virginia|Maryland|North Carolina|West Virginia
+10|Vilken delstat i USA har Raleigh som huvudstad?|North Carolina|South Carolina|Virginia|Georgia
+10|Vilken är Österrikes näst största stad?|Graz|Salzburg|Linz|Innsbruck
+10|Vilken är Schweiz näst största stad?|Genève|Basel|Bern|Lausanne
+10|Vilken är Ungerns näst största stad?|Debrecen|Szeged|Miskolc|Pécs
+10|Vilken är Bulgariens näst största stad?|Plovdiv|Varna|Burgas|Ruse
+10|Vilken är Kroatiens näst största stad?|Split|Rijeka|Osijek|Dubrovnik
+11|Vilken bukt ligger mellan Grönland och Kanada?|Baffinbukten|Labradorhavet|Beauforthavet|Hudson Bay
+11|Vilken ort ligger vid Göta kanals västra ände vid Vänern?|Sjötorp|Lidköping|Mariestad|Kristinehamn
+11|Vilken stad vid Vättern har en berömd långvågssändare från 1927?|Motala|Hjo|Vadstena|Jönköping
+11|Hur många kommuner har Sverige?|290|250|310|340
+11|Hur många länder gränsar Österrike till?|Åtta|Sex|Sju|Nio
+11|Hur många länder gränsar Tjeckien till?|Fyra|Tre|Fem|Sex
+11|Hur många regioner har Danmark?|Fem|Tre|Sju|Nio
+11|Hur många autonoma regioner har Spanien?|17|12|15|20
+11|Vilket lands flagga innehåller en gul karta över landet?|Cypern|Malta|Kroatien|Montenegro
+11|Vilket afrikanskt land har en flagga som nästan är identisk med Rumäniens?|Tchad|Mali|Guinea|Elfenbenskusten
+11|Vilken amerikansk delstat kallas Bluegrass State?|Kentucky|Tennessee|Virginia|Ohio
+11|Vilken amerikansk delstat kallas Keystone State?|Pennsylvania|Ohio|New Jersey|Maryland
+11|Vilken delstat i USA har Hartford som huvudstad?|Connecticut|Massachusetts|Rhode Island|New Hampshire
+11|Vilken delstat i USA har Little Rock som huvudstad?|Arkansas|Louisiana|Mississippi|Missouri
+11|Vilka berg skiljer Frankrike från Tyskland i Elsass?|Vogeserna|Jura|Alperna|Pyrenéerna
+11|Vilka berg löper längs Spaniens nordkust?|Kantabriska bergen|Sierra Nevada|Pyrenéerna|Sierra Morena
+11|Vilken flod rinner genom Montréal?|Saint Lawrence|Ottawa|Hudson|Niagara
+11|Vilken är Kretas största stad?|Heraklion|Chania|Rethymno|Agios Nikolaos
+11|Vilken är Serbiens näst största stad?|Novi Sad|Niš|Kragujevac|Subotica
+11|Vilken är Irans näst största stad?|Mashhad|Isfahan|Shiraz|Tabriz
+11|Vilken är Bornholms största stad?|Rønne|Nexø|Svaneke|Allinge
+11|Vilken är Madeiras huvudstad?|Funchal|Machico|Santa Cruz|Câmara de Lobos
+12|Vilket hav ligger vid Antarktis söder om Sydamerika?|Weddellhavet|Rosshavet|Beringshavet|Tasmanhavet
+12|Vilket hav ligger vid Antarktis söder om Nya Zeeland?|Rosshavet|Weddellhavet|Beringshavet|Tasmanhavet
+12|Vilket hav ligger norr om Sibirien öster om Barents hav?|Karahavet|Laptevhavet|Ochotska havet|Vita havet
+12|Vilken bergskedja ligger i Tadzjikistan och Kirgizistan?|Pamir|Karakoram|Altaj|Hindukush
+12|Vilka berg dominerar de skotska högländerna?|Grampianbergen|Pennines|Cambrian Mountains|Cheviot Hills
+12|Vilken ort är känd för akvedukten över Dalslands kanal?|Håverud|Bengtsfors|Mellerud|Åmål
+12|Vilken kanal förbinder Mälaren och Hjälmaren?|Hjälmare kanal|Södertälje kanal|Göta kanal|Strömsholms kanal
+12|Vilken ort i Halland har en världsarvslistad radiostation från 1920-talet?|Grimeton|Varberg|Falkenberg|Kungsbacka
+12|Vilket är Afrikas största land utan kust till ytan?|Tchad|Niger|Mali|Etiopien
+12|Hur många länder gränsar Polen till?|Sju|Fem|Sex|Åtta
+12|Hur många länder gränsar Slovakien till?|Fem|Fyra|Sex|Sju
+12|Hur många länder gränsar Rumänien till?|Fem|Fyra|Sex|Sju
+12|Hur många länder gränsar Litauen till?|Fyra|Tre|Fem|Sex
+12|Hur många länder gränsar Italien till om man inte räknar enklaverna?|Fyra|Tre|Fem|Sex
+12|Hur många regioner har Frankrike på fastlandet?|13|10|18|22
+12|Vilket lands flagga har ett lejon med svärd?|Sri Lanka|Thailand|Nepal|Bhutan
+12|Vilket lands flagga har ett gevär med bajonett?|Moçambique|Angola|Sydafrika|Zimbabwe
+12|Vilken flod rinner genom Washington D.C.?|Potomac|Hudson|Delaware|Susquehanna
+12|Vilken flod rinner genom Ottawa?|Ottawafloden|Saint Lawrence|Niagara|Fraser
+12|Vilken flod rinner genom Seoul?|Han|Yalu|Taedong|Nakdong
+12|Vilken flod rinner genom Kolkata?|Hooghly|Yamuna|Brahmaputra|Indus
+12|Vilket är Wales högsta berg?|Snowdon|Ben Nevis|Scafell Pike|Slieve Donard
+12|Vilken amerikansk delstat kallas Beehive State?|Utah|Nevada|Idaho|Colorado
+12|Vilken amerikansk delstat kallas Buckeye State?|Ohio|Indiana|Michigan|Kentucky
+12|Vilken amerikansk delstat kallas Show Me State?|Missouri|Kansas|Arkansas|Iowa
+12|Vilken delstat i USA har Helena som huvudstad?|Montana|Idaho|Wyoming|North Dakota
+12|Vilken delstat i USA har Boise som huvudstad?|Idaho|Montana|Oregon|Utah
+12|Vilken delstat i USA har Cheyenne som huvudstad?|Wyoming|Colorado|Nebraska|South Dakota
+12|Vilken delstat i USA har Santa Fe som huvudstad?|New Mexico|Arizona|Colorado|Texas
+12|Vilken delstat i USA har Lincoln som huvudstad?|Nebraska|Kansas|Iowa|Missouri
+12|Vilken delstat i USA har Montgomery som huvudstad?|Alabama|Georgia|Mississippi|Tennessee
+12|Vilken delstat i USA har Jackson som huvudstad?|Mississippi|Alabama|Louisiana|Arkansas
+12|Vilken delstat i USA har Lansing som huvudstad?|Michigan|Ohio|Wisconsin|Indiana
+12|Vilken delstat i USA har Harrisburg som huvudstad?|Pennsylvania|Ohio|New Jersey|Maryland
+12|Vilken delstat i USA har Trenton som huvudstad?|New Jersey|Delaware|Connecticut|Pennsylvania
+12|Vilken delstat i USA har Dover som huvudstad?|Delaware|Maryland|New Jersey|Virginia
+12|Vilken delstat i USA har Annapolis som huvudstad?|Maryland|Delaware|Virginia|Pennsylvania
+12|Vilken delstat i USA har Columbia som huvudstad?|South Carolina|North Carolina|Georgia|Tennessee
+13|Vilken är Cyperns näst största stad?|Limassol|Larnaca|Paphos|Famagusta
+13|Vilken amerikansk delstat ligger längst söderut?|Hawaii|Florida|Texas|Louisiana
+13|Vilket lands flagga har en grön papegoja?|Dominica|Grenada|Jamaica|Barbados
+13|Vilket lands flagga har en fågel som symbol på en stjärna?|Zimbabwe|Zambia|Malawi|Uganda
+13|Vilken amerikansk delstat kallas Hoosier State?|Indiana|Illinois|Ohio|Kentucky
+13|Vilken amerikansk delstat kallas Granite State?|New Hampshire|Vermont|Maine|Connecticut
+13|Vilken amerikansk delstat kallas Magnolia State?|Mississippi|Louisiana|Alabama|Georgia
+13|Vilken amerikansk delstat kallas Sooner State?|Oklahoma|Kansas|Texas|Nebraska
+13|Vilken amerikansk delstat kallas Cornhusker State?|Nebraska|Iowa|Kansas|South Dakota
+13|Vilken delstat i USA har Montpelier som huvudstad?|Vermont|New Hampshire|Maine|Massachusetts
+13|Vilken delstat i USA har Concord som huvudstad?|New Hampshire|Vermont|Maine|Massachusetts
+13|Vilken delstat i USA har Augusta som huvudstad?|Maine|Vermont|New Hampshire|Georgia
+13|Vilken delstat i USA har Bismarck som huvudstad?|North Dakota|South Dakota|Montana|Minnesota
+13|Vilken delstat i USA har Topeka som huvudstad?|Kansas|Nebraska|Missouri|Oklahoma
+13|Vilken delstat i USA har Jefferson City som huvudstad?|Missouri|Kansas|Iowa|Arkansas
+13|Vilken delstat i USA har Charleston som huvudstad?|West Virginia|South Carolina|Virginia|Kentucky
+13|Vilken är Teneriffas huvudstad?|Santa Cruz de Tenerife|La Laguna|Puerto de la Cruz|Adeje
+13|Vilket är Englands högsta berg?|Scafell Pike|Snowdon|Ben Nevis|Helvellyn
+13|Vilket är Polens högsta berg?|Rysy|Śnieżka|Babia Góra|Giewont
+13|Vilket är Ukrainas högsta berg?|Hoverla|Pip Ivan|Petros|Rodnei
+13|Vilket är Sveriges högsta berg söder om Lappland, i Jämtland?|Helags|Sylarna|Åreskutan|Storsylen
+13|Hur många länder gränsar Ukraina till?|Sju|Fem|Sex|Åtta
+13|Vilket europeiskt land är dubbelt innelåst, det vill säga omgivet av länder utan kust?|Liechtenstein|Luxemburg|Andorra|San Marino
+13|Vilken är Sveriges största ö i Mälaren?|Selaön|Ekerö|Adelsö|Lovön
+14|Vilket asiatiskt land är dubbelt innelåst och gränsar bara till länder utan kust?|Uzbekistan|Kazakstan|Mongoliet|Afghanistan
+14|Vilken amerikansk delstat kallas Gem State?|Idaho|Montana|Utah|Nevada
+14|Vilken amerikansk delstat kallas Treasure State?|Montana|Idaho|Wyoming|Nevada
+14|Vilken delstat i USA har Pierre som huvudstad?|South Dakota|North Dakota|Nebraska|Montana
+14|Vilken delstat i USA har Frankfort som huvudstad?|Kentucky|Tennessee|West Virginia|Ohio
+14|Vilket är Sveriges näst högsta berg?|Sarektjåkkå|Helags|Kaskasapakte|Åreskutan
+14|Vilket är Grönlands högsta berg?|Gunnbjørn Fjeld|Mont Forel|Petermann Bjerg|Mount Evans
+14|Vilket är Svalbards högsta berg?|Newtontoppen|Perriertoppen|Hornsundtind|Galdhøpiggen
+14|Vad heter den aktiva vulkanen på Jan Mayen?|Beerenberg|Hekla|Katla|Krafla
+14|Vilket är Portugals högsta berg, beläget på Azorerna?|Pico|Teide|Etna|Beerenberg
+14|Vilket är Rumäniens högsta berg?|Moldoveanu|Negoiu|Omu|Parâng
+14|Vilket är Ungerns högsta berg?|Kékes|Gerecse|Bükk|Pilis
+14|Vilket är Nederländernas högsta punkt på fastlandet?|Vaalserberg|Gelderse Heuvelrug|Veluwe|Texelse Duin
+14|Vilken ö bildades 1963 genom ett vulkanutbrott söder om Island?|Surtsey|Heimaey|Grímsey|Flatey
+14|Vilken stad är Azorernas största?|Ponta Delgada|Angra do Heroísmo|Horta|Praia da Vitória
+14|Vilken stad ligger vid Titicacasjön på den peruanska sidan?|Puno|Cusco|Arequipa|Lima
+14|Vilken är Sveriges största ö i Vänern?|Kållandsö|Brommö|Hunneberg|Lurö
+14|Vilken är Sveriges största ö i Vättern?|Visingsö|Ven|Ekerö|Orust
+15|Vilket land är det enda som ligger i alla fyra hemisfärer?|Kiribati|Indonesien|Fiji|Ecuador
+15|Vilket är Nordirlands högsta berg?|Slieve Donard|Carrauntoohil|Snowdon|Ben Nevis
+15|Vilket är Kroatiens högsta berg?|Dinara|Velebit|Biokovo|Risnjak
+15|Vilket är Bosnien och Hercegovinas högsta berg?|Maglić|Dinara|Trebević|Romanija
+15|Vilket är Belgiens högsta punkt?|Signal de Botrange|Baraque Michel|Mont Saint-Aubert|Kemmelberg
+15|Vilket är Estlands högsta punkt?|Suur Munamägi|Emumägi|Kuutsemägi|Halliste
+15|Vilket är Lettlands högsta punkt?|Gaiziņkalns|Lielais Liepu|Mazais Munamägi|Suur
+15|Vilket är Cyperns högsta berg i Troodosbergen?|Olympos|Pentadaktylos|Kykkos|Stavrovouni
+15|Vilken stad ligger vid Titicacasjön på den bolivianska sidan?|Copacabana|La Paz|Oruro|Potosí
+15|Vilken vulkan på Heimaey på Island utbröt 1973?|Eldfell|Hekla|Katla|Surtsey

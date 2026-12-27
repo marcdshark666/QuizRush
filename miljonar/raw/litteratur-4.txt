@@ -1,0 +1,215 @@
+1|Vilket djur är Tigger i böckerna om Nalle Puh?|Tiger|Kanin|Räv|Lejon
+1|Vilket djur är Ior i böckerna om Nalle Puh?|Åsna|Häst|Get|Ko
+1|Vilket djur är Nasse i böckerna om Nalle Puh?|Gris|Hund|Mus|Fågel
+1|Vem delar ut julklappar enligt svensk tradition?|Tomten|Påsken|Trollet|Kungen
+1|Vad är motsatsen till stor?|Liten|Hög|Bred|Lång
+1|Vad är motsatsen till het?|Kall|Varm|Torr|Blöt
+1|Vilket ord rimmar på hus?|Mus|Bil|Båt|Sol
+1|Vilket ord rimmar på katt?|Hatt|Hund|Bok|Stol
+1|Vilket ord rimmar på sol?|Stol|Hus|Månad|Bil
+1|Vad heter Jesu mamma enligt Bibeln?|Maria|Eva|Sara|Marta
+1|Vilken högtid firar att Jesus uppstod från de döda?|Påsk|Jul|Midsommar|Pingst
+1|Vem räddar Rödluvan och hennes mormor ur vargens mage?|Jägaren|Prinsen|Kungen|Bonden
+1|Vad kallas det när ord slutar med samma ljud, som sol och stol?|Rim|Strof|Titel|Kapitel
+1|Vad klättrar Imse vimse spindel upp för i barnvisan?|Vattenpipan|Trädet|Väggen|Stegen
+1|Vilken saga handlar om en docka av trä som blir en riktig pojke?|Pinocchio|Pippi Långstrump|Nalle Puh|Peter Pan
+1|Vad kallas ett stort hus där en kung eller drottning bor?|Slott|Stuga|Koja|Skjul
+1|Vad kallas en bild som man ritar med penna?|Teckning|Skulptur|Fotografi|Karta
+1|Vad kallas en person som läser en bok?|Läsare|Författare|Tecknare|Förläggare
+2|I vilken stad föddes Jesus enligt Bibeln?|Betlehem|Nasaret|Jerusalem|Jeriko
+2|Vem är Asterix bäste vän, som bär på stora stenar?|Obelix|Idefix|Panoramix|Getafix
+2|Vilka två delar består den kristna Bibeln av?|Gamla och Nya testamentet|Evangelierna och breven|Lagen och profeterna|Psaltaren och Predikaren
+2|Vad gjorde enligt Bibeln Jesus på Genesarets sjö?|Han gick på vattnet|Han simmade över|Han seglade en båt|Han fiskade ensam
+2|Vad kallas ett konstverk som formas av lera, sten eller metall?|Skulptur|Teckning|Fotografi|Vävnad
+2|Vilken planet är uppkallad efter krigets gud?|Mars|Venus|Jupiter|Saturnus
+2|Vilket språk talas i Ryssland?|Ryska|Ukrainska|Polska|Bulgariska
+2|Vilket språk talas i Kina?|Kinesiska|Japanska|Koreanska|Thailändska
+2|Vilket språk talas i Island?|Isländska|Norska|Färöiska|Grönländska
+2|Vad kallas en sagovarelse som är hälften kvinna och hälften fisk?|Sjöjungfru|Nymf|Älva|Troll
+2|Vad bygger de tre små grisarna sina hus av?|Halm, pinnar och tegel|Sten, trä och glas|Is, snö och lera|Plåt, tyg och papper
+2|Vem är världens starkaste flicka i Astrid Lindgrens böcker?|Pippi Långstrump|Madicken|Lotta|Ronja
+2|Vilken trollkarl med grått skägg guidar Frodo i Sagan om Ringen?|Gandalf|Merlin|Dumbledore|Saruman
+2|Vad heter Harry Potters bästa väninna?|Hermione Granger|Luna Lovegood|Ginny Weasley|Cho Chang
+2|Vilket djur drar tomtens släde i sagorna?|Renar|Hästar|Hundar|Älgar
+2|Vad kallas en längre berättelse i bokform?|Roman|Dikt|Ramsa|Artikel
+2|Vad kallas en bok med många dikter?|Diktsamling|Atlas|Kokbok|Ordbok
+2|Vilket språk talades i antikens Rom?|Latin|Grekiska|Italienska|Hebreiska
+2|Vilken stad ligger Eiffeltornet i?|Paris|Rom|Madrid|Berlin
+2|Vilken stad står Big Ben i?|London|Dublin|Edinburgh|Manchester
+2|Vilket land har de berömda pyramiderna i Giza?|Egypten|Mexiko|Peru|Indien
+3|Vilken planet är uppkallad efter kärlekens gudinna?|Venus|Mars|Saturnus|Merkurius
+3|Vilken planet är uppkallad efter gudarnas kung?|Jupiter|Mars|Neptunus|Uranus
+3|Vilken planet är uppkallad efter havets gud hos romarna?|Neptunus|Jupiter|Saturnus|Mars
+3|Vilket djur red Jesus enligt Bibeln in i Jerusalem på?|En åsna|En häst|En kamel|En elefant
+3|Hur många dagar tog skapelsen enligt Första Moseboken innan Gud vilade?|Sex|Sju|Tre|Tio
+3|Vilken bok är världens mest utgivna?|Bibeln|Koranen|Harry Potter|Sagan om Ringen
+3|Vad kallas ett ord i flertal?|Plural|Singular|Presens|Preteritum
+3|Vad kallas ett ord som står för en person, plats eller sak?|Substantiv|Verb|Adjektiv|Adverb
+3|Vad kallas ett ord som säger vad någon gör?|Verb|Substantiv|Pronomen|Preposition
+3|Vilket land bor Asterix i enligt serien?|Gallien|Britannien|Germanien|Hispanien
+3|Vilken stad korsfästes Jesus i enligt Bibeln?|Jerusalem|Betlehem|Nasaret|Jeriko
+3|Vilken hobbit bär Härskarringen till Mordor?|Frodo|Bilbo|Pippin|Merry
+3|Vilket djur är Aslan i böckerna om Narnia?|Lejon|Tiger|Björn|Varg
+3|Vilken möbel leder barnen till Narnia?|En garderob|En säng|En byrå|Ett skåp med speglar
+3|Vad heter rektorn på Hogwarts i de första Harry Potter-böckerna?|Albus Dumbledore|Severus Snape|Rubeus Hagrid|Sirius Black
+3|Vad heter den sport som spelas på flygande kvastar i Harry Potter?|Quidditch|Fotboll|Ishockey|Basket
+3|Vad heter Peter Pans lilla älva?|Tingeling|Törnrosa|Ariel|Tulipanaros
+3|Vilka två bröder samlade tyska folksagor i början av 1800-talet?|Bröderna Grimm|Bröderna Lejonhjärta|Bröderna Karamazov|Bröderna Dalton
+3|Vad kallas en text som är skriven för att spelas på teater?|Pjäs|Roman|Dikt|Saga
+3|Vad kallas ett porträtt som konstnären målar av sig själv?|Självporträtt|Landskap|Stilleben|Karikatyr
+4|Vad heter planeten uppkallad efter gudarnas budbärare?|Merkurius|Mars|Venus|Saturnus
+4|Vad heter Odysseus trogna hustru i Odyssén?|Penelope|Helena|Kassandra|Andromache
+4|Vilken lärjunge ville enligt Bibeln se såren innan han trodde på uppståndelsen?|Tomas|Petrus|Johannes|Judas
+4|Vilken ordklass är ordet jag?|Pronomen|Verb|Adverb|Konjunktion
+4|Vad kallas ordens form för nutid, som i hon springer?|Presens|Preteritum|Futurum|Perfekt
+4|Vad kallas ordens form för dåtid, som i hon sprang?|Preteritum|Presens|Futurum|Supinum
+4|Vilka fyra syskon kommer först till Narnia?|Peter, Susan, Edmund och Lucy|Harry, Ron, Hermione och Neville|Jack, Anne, Philip och Dinah|Karl, Jonatan, Ronja och Birk
+4|Vad är Hermiones efternamn i Harry Potter?|Granger|Weasley|Longbottom|Malfoy
+4|I vilket land ligger Machu Picchu?|Peru|Mexiko|Bolivia|Chile
+4|Vad kallas en bok om en persons liv skriven av någon annan?|Biografi|Självbiografi|Roman|Novell
+4|Vad kallas en text som läsare skickar in till en tidning med sin åsikt?|Insändare|Ledare|Recension|Notis
+4|Vad kallas en målning av blommor, frukt och föremål?|Stilleben|Landskap|Porträtt|Fresk
+4|Vilken Shakespearepjäs handlar om en skotsk härförare och tre häxor?|Macbeth|Hamlet|Othello|Kung Lear
+4|Vilken Shakespearepjäs innehåller orden Att vara eller inte vara?|Hamlet|Macbeth|Othello|Stormen
+4|Vilken Shakespearepjäs handlar om mordet på en romersk härskare?|Julius Caesar|Macbeth|Othello|Romeo och Julia
+4|Vilken stad ligger Kreml i?|Moskva|Sankt Petersburg|Kiev|Minsk
+4|Vilken stad ligger Sagrada Família i?|Barcelona|Madrid|Sevilla|Valencia
+5|Vad kallas ordens form för framtid?|Futurum|Presens|Preteritum|Supinum
+5|Vem uppfann boktryckarkonsten i Europa på 1400-talet?|Johannes Gutenberg|Martin Luther|William Caxton|Albrecht Dürer
+5|Vilken gudinna är växtlighetens och skördens gudinna?|Demeter|Hera|Hestia|Athena
+5|Vem är Persefones make i grekisk mytologi?|Hades|Zeus|Poseidon|Ares
+5|Vilken grekisk gud är musikens och solens gud?|Apollon|Ares|Hermes|Dionysos
+5|Vilken härskare drabbades enligt Bibeln av tio plågor?|Farao|Nebukadnessar|Herodes|Saul
+5|Vilket berg fick Mose enligt Bibeln de tio budorden på?|Sinai|Ararat|Karmel|Sion
+5|Vilken flod döptes Jesus i enligt Bibeln?|Jordan|Nilen|Eufrat|Tigris
+5|Vad heter kullen utanför Jerusalem där Jesus korsfästes?|Golgata|Sion|Karmel|Olivberget
+5|Vad kallas en kortare prosaberättelse än en roman?|Novell|Epos|Ode|Ballad
+5|Vad kallas en person som granskar böcker i tidningen?|Recensent|Redaktör|Förläggare|Korrekturläsare
+5|Vad kallas ett konstverk gjort av urklippta bitar som klistras ihop?|Collage|Fresk|Mosaik|Relief
+5|Vad kallas en teckning som överdriver en persons drag?|Karikatyr|Porträtt|Stilleben|Skiss
+5|Vilket museum vid Blasieholmen visar Sveriges främsta konstsamling?|Nationalmuseum|Moderna museet|Vasamuseet|Historiska museet
+5|Vad hände enligt myten med allt kung Midas rörde vid?|Det blev guld|Det förstenades|Det försvann|Det frös
+5|Vem skrev Tom Sawyers äventyr?|Mark Twain|Charles Dickens|Jack London|Herman Melville
+5|Vem skrev Djungelboken?|Rudyard Kipling|Daniel Defoe|Mark Twain|Jack London
+5|Vilken Shakespearepjäs handlar om älvor i en skog midsommarnatten?|En midsommarnattsdröm|Stormen|Hamlet|Macbeth
+5|Vad hette teatern i London där Shakespeares pjäser spelades?|Globe Theatre|Royal Albert Hall|Old Vic|Covent Garden
+5|Vad heter draken i Tolkiens Hobbiten?|Smaug|Fafner|Glaurung|Ancalagon
+6|Vilket berg strandade Noas ark på enligt Bibeln?|Ararat|Sinai|Karmel|Sion
+6|Vem efterträdde Mose som ledare för israeliterna?|Josua|Aron|Kaleb|Gideon
+6|Vem är Sherlock Holmes ärkefiende?|Professor Moriarty|Doktor Watson|Inspektör Lestrade|Mycroft Holmes
+6|Vem översatte Bibeln till tyska på 1500-talet?|Martin Luther|Johannes Gutenberg|Erasmus|Jean Calvin
+6|Vem skrev böckerna om Sagan om Isfolket?|Margit Sandemo|Astrid Lindgren|Maria Gripe|Åsa Larsson
+6|Vem skrev böckerna om Sune?|Anders Jacobsson och Sören Olsson|Astrid Lindgren|Gösta Knutsson|Jan Lööf
+6|Vem skrev böckerna om Percy Jackson, där grekiska gudar lever i nutid?|Rick Riordan|J.K. Rowling|Suzanne Collins|Christopher Paolini
+6|Vem skrev fantasyromanen Eragon?|Christopher Paolini|Rick Riordan|Philip Pullman|Cornelia Funke
+6|Vem är den mörka herren bakom Härskarringen i Sagan om Ringen?|Sauron|Saruman|Gollum|Morgoth
+6|Vad heter den andra boken i Sagan om Ringen?|De två tornen|Ringens brödraskap|Konungens återkomst|Hobbiten
+6|Vilket språk skrevs större delen av Gamla testamentet på?|Hebreiska|Grekiska|Latin|Arameiska
+6|Vad heter Hamlets älskade i Shakespeares pjäs?|Ofelia|Julia|Desdemona|Cordelia
+6|Vilken Shakespearepjäs handlar om en kung som delar upp riket mellan sina döttrar?|Kung Lear|Macbeth|Hamlet|Othello
+6|Vad heter Macbeths hustru i Shakespeares pjäs?|Lady Macbeth|Lady Macduff|Desdemona|Ofelia
+6|Vem skrev Den oändliga historien om Bastian och Fantásien?|Michael Ende|Otfried Preussler|Erich Kästner|Cornelia Funke
+7|Vem gav enligt Bibeln Josef en mångfärgad kappa?|Jakob|Isak|Abraham|Juda
+7|Vilken lärjunge var tullindrivare innan han följde Jesus?|Matteus|Petrus|Johannes|Andreas
+7|Vilken sjö vandrade Jesus enligt Bibeln på?|Genesarets sjö|Döda havet|Röda havet|Medelhavet
+7|Vad kallas en grekisk skogsande med getben?|Satyr|Kentaur|Minotaur|Sirén
+7|Vilken fransk författare samlade sagor som Törnrosa och Mästerkatten på 1600-talet?|Charles Perrault|Jean de La Fontaine|Molière|Voltaire
+7|Vilken kvinna öppnade enligt myten en ask med alla världens olyckor?|Pandora|Penelope|Medea|Antigone
+7|Vad kallas en målning direkt på våt puts på en vägg?|Fresk|Collage|Akvarell|Gravyr
+7|Vilken lärjunge anses ha skrivit Uppenbarelseboken?|Johannes|Petrus|Matteus|Paulus
+7|Vem skrev Torka aldrig tårar utan handskar?|Jonas Gardell|Jan Guillou|Håkan Nesser|Henning Mankell
+7|Vem är Sherlock Holmes äldre bror?|Mycroft|Moriarty|Watson|Lestrade
+7|Vem skrev Lilla huset på prärien?|Laura Ingalls Wilder|Louisa May Alcott|L.M. Montgomery|Johanna Spyri
+7|Vilket språk skrevs Nya testamentet ursprungligen på?|Grekiska|Latin|Hebreiska|Arameiska
+7|Vad heter penninglånaren i Shakespeares Köpmannen i Venedig?|Shylock|Antonio|Bassanio|Iago
+7|Vad heter romanen om bröderna Dmitrij, Ivan och Aljosja av Dostojevskij?|Bröderna Karamazov|Idioten|Onda andar|Brott och straff
+8|Vem var Davids bäste vän enligt Bibeln?|Jonatan|Joab|Natan|Absalom
+8|Vem var Jakobs älskade hustru enligt Bibeln?|Rakel|Lea|Sara|Rebecka
+8|Vilken profet utmanade Baals profeter på berget Karmel?|Elia|Elisa|Jesaja|Jeremia
+8|Vem är Hercule Poirots vän och medhjälpare?|Kapten Hastings|Doktor Watson|Inspektör Japp|Mr Satterthwaite
+8|Vilket språk talade Jesus till vardags?|Arameiska|Hebreiska|Grekiska|Latin
+8|Vad kallas en kortare text där skribenten resonerar kring ett ämne?|Essä|Epos|Ode|Ballad
+8|Vad heter Othellos hustru i Shakespeares pjäs?|Desdemona|Cordelia|Ofelia|Julia
+8|Vad heter Kung Lears yngsta dotter?|Cordelia|Goneril|Regan|Ofelia
+8|Vilken stad föddes Shakespeare i?|Stratford-upon-Avon|London|Oxford|Cambridge
+9|Vem ritade kupolen på katedralen i Florens?|Filippo Brunelleschi|Michelangelo|Leonardo da Vinci|Donato Bramante
+9|Vem är älvornas kung i En midsommarnattsdröm?|Oberon|Puck|Titania|Lysander
+9|Vem lurar Othello att tro att Desdemona är otrogen?|Jago|Cassio|Rodrigo|Brabantio
+9|Vem mördade Hamlets far?|Claudius|Laertes|Polonius|Fortinbras
+9|Vem är magikern som styr över ön i Shakespeares Stormen?|Prospero|Caliban|Ariel|Antonio
+9|Vem dödar Macbeth i slutet av pjäsen?|Macduff|Banquo|Malcolm|Duncan
+9|Vem är Julias kusin som Romeo dödar i duell?|Tybalt|Mercutio|Paris|Benvolio
+9|Vem skrev Pollyanna?|Eleanor H. Porter|L.M. Montgomery|Louisa May Alcott|Frances Hodgson Burnett
+9|Vilken roman av Dostojevskij handlar om furst Mysjkin?|Idioten|Brott och straff|Onda andar|Bröderna Karamazov
+9|Vad heter Bilbos svärd i Hobbiten?|Sting|Glamdring|Orcrist|Narsil
+9|Vilken kvinna badade enligt Bibeln när kung David såg henne?|Batseba|Mikal|Abigail|Tamar
+9|Vem blev enligt Bibeln 969 år gammal?|Metusalem|Noa|Adam|Henok
+9|Vem begravde enligt evangelierna Jesus i sin egen grav?|Josef från Arimatea|Nikodemos|Petrus|Pontius Pilatus
+9|Vilket år föddes William Shakespeare?|1564|1514|1604|1664
+9|Hur många tecken har den yngre futharken?|16|24|29|32
+9|Vem är den vita häxan i Narnia?|Jadis|Morgana|Maleficent|Circe
+10|Vem är älvadrottningen i En midsommarnattsdröm?|Titania|Hermia|Helena|Hippolyta
+10|Vem är Romeos vän som dödas av Tybalt?|Mercutio|Benvolio|Paris|Balthasar
+10|Vem är Hamlets trogne vän?|Horatio|Laertes|Rosencrantz|Guildenstern
+10|Vad heter Hamlets mor?|Gertrud|Gonerill|Ofelia|Titania
+10|Vem sårar Hamlet dödligt med ett förgiftat svärd?|Laertes|Claudius|Polonius|Fortinbras
+10|Vem var enligt Bibeln den förste martyren?|Stefanus|Petrus|Paulus|Jakob
+10|Vem skrev romanen Fäder och söner?|Ivan Turgenjev|Lev Tolstoj|Nikolaj Gogol|Ivan Gontjarov
+10|Vem skrev Tao Te Ching enligt traditionen?|Laozi|Konfucius|Sun Tzu|Mencius
+10|Vilket verk samlar Konfucius uttalanden?|Analekterna|Tao Te Ching|I Ching|Dhammapada
+10|Vem skrev diktsamlingen Grässtrån?|Walt Whitman|Emily Dickinson|Edgar Allan Poe|Robert Frost
+10|Vem skrev romanen Rött och svart?|Stendhal|Gustave Flaubert|Honoré de Balzac|Émile Zola
+10|Vem skrev romanen Germinal?|Émile Zola|Victor Hugo|Gustave Flaubert|Guy de Maupassant
+10|Vem skrev diktsamlingen Ondskans blommor?|Charles Baudelaire|Arthur Rimbaud|Paul Verlaine|Victor Hugo
+10|Vem skrev fabler i vers på 1600-talet, som Gräshoppan och myran?|Jean de La Fontaine|Molière|Racine|Voltaire
+5|Vem skrev pjäsen Julius Caesar?|William Shakespeare|Christopher Marlowe|Ben Jonson|George Bernard Shaw
+11|Vem skrev Riddarna kring runda bordet, Le Morte d'Arthur?|Thomas Malory|Geoffrey Chaucer|William Langland|John Milton
+11|Vem skrev Gargantua och Pantagruel?|François Rabelais|Michel de Montaigne|Voltaire|Molière
+11|Vem skrev Essäer och gav genren dess namn?|Michel de Montaigne|Blaise Pascal|René Descartes|Voltaire
+11|Vem skrev Bekännelser på 400-talet?|Augustinus|Hieronymus|Ambrosius|Boëthius
+11|Vem skrev Det peloponnesiska kriget?|Thukydides|Herodotos|Xenofon|Plutarkos
+11|Vem skrev Uppenbarelser på 1300-talet och blev svensk helgon?|Birgitta Birgersdotter|Katarina av Vadstena|Ingrid Elofsdotter|Elisabet av Ungern
+11|Vem skrev Tolvskillingsoperan?|Bertolt Brecht|Friedrich Dürrenmatt|Max Frisch|Georg Büchner
+11|Hur många tecken har den äldre futharken?|24|16|29|32
+11|Vilken är Sveriges längsta runinskrift?|Rökstenen|Jellingestenen|Kensingtonstenen|Rosettastenen
+11|Vem skrev Hamlet-bearbetningen Rosencrantz and Guildenstern Are Dead?|Tom Stoppard|Harold Pinter|Samuel Beckett|Edward Albee
+11|Vem är Odysseus son som söker efter sin far?|Telemachos|Orestes|Hektor|Aias
+11|Vem skrev tragedin Antigone?|Sofokles|Euripides|Aiskhylos|Aristofanes
+11|Vem skrev Bacchanterna?|Euripides|Sofokles|Aiskhylos|Aristofanes
+11|Vem skrev komedin Molnen?|Aristofanes|Menander|Euripides|Sofokles
+12|Vem skrev Pensées?|Blaise Pascal|Michel de Montaigne|René Descartes|Voltaire
+12|Vem skrev komedin Misantropen?|Molière|Racine|Corneille|Voltaire
+12|Vem skrev Parallella levnadsbeskrivningar om grekiska och romerska män?|Plutarkos|Suetonius|Tacitus|Livius
+12|Vem skrev Annalerna om romerska kejsare?|Tacitus|Suetonius|Livius|Sallustius
+12|Vem skrev lantbruksdikten Georgica?|Vergilius|Horatius|Ovidius|Lucretius
+12|Vem skrev romanen Vanity Fair?|William Makepeace Thackeray|Charles Dickens|Anthony Trollope|George Eliot
+12|Vem skrev romanen Tom Jones?|Henry Fielding|Samuel Richardson|Daniel Defoe|Tobias Smollett
+12|Vem skrev romanen Vår tids hjälte?|Michail Lermontov|Aleksandr Pusjkin|Nikolaj Gogol|Ivan Turgenjev
+12|Vem skrev romanen Människans lott?|André Malraux|Albert Camus|Jean-Paul Sartre|Antoine de Saint-Exupéry
+12|Vem skrev dikten Kubla Khan?|Samuel Taylor Coleridge|William Wordsworth|Lord Byron|John Keats
+12|Vem skrev Childe Harolds pilgrimsfärd?|Lord Byron|Percy Shelley|John Keats|William Blake
+12|Vilken saga handlar om vikingaskalden Egil Skallagrimsson?|Egils saga|Njals saga|Laxdœla saga|Grettis saga
+12|Vem skrev Gesta Danorum, Danmarks historia?|Saxo Grammaticus|Snorre Sturlasson|Adam av Bremen|Sven Aggesen
+12|Vilket landskap står Rökstenen i?|Östergötland|Uppland|Småland|Gotland
+12|Vad kallas den medeltida handskrift som kallas Djävulsbibeln och finns i Stockholm?|Codex Gigas|Codex Argenteus|Codex Sinaiticus|Codex Aureus
+12|Vilken lagtext från omkring 1220 är den äldsta bevarade av betydande längd på svenska?|Västgötalagen|Upplandslagen|Östgötalagen|Landslagen
+13|Vem skrev tragedin Le Cid?|Pierre Corneille|Jean Racine|Molière|Voltaire
+13|Vem skrev tragedin Fedra?|Jean Racine|Pierre Corneille|Molière|Voltaire
+13|Vem skrev romanen Farliga förbindelser?|Choderlos de Laclos|Denis Diderot|Voltaire|Marquis de Sade
+13|Vem skrev eposet Den rasande Roland?|Ludovico Ariosto|Torquato Tasso|Dante Alighieri|Giovanni Boccaccio
+13|Vilket verk av Dante skildrar hans kärlek till Beatrice?|Vita Nuova|De vulgari eloquentia|Convivio|De monarchia
+13|Vem skrev det mystiska diktverket Masnavi?|Rumi|Hafez|Saadi|Omar Khayyam
+13|Vem tillskrivs enligt traditionen eposet Ramayana?|Valmiki|Vyasa|Kalidasa|Tulsidas
+13|Vilken isländsk saga skildrar Gunnar på Lidarende och Njal på Bergtorshvol?|Njals saga|Egils saga|Grettis saga|Laxdœla saga
+13|Vilken isländsk saga handlar om den fredlöse Grette?|Grettis saga|Njals saga|Egils saga|Eiriks saga röda
+13|Vilket år föddes Selma Lagerlöf?|1858|1848|1868|1878
+13|Vem skrev romanen Doktor Faustus från 1947?|Thomas Mann|Hermann Hesse|Günter Grass|Franz Kafka
+13|Vem skrev dikterna Duinoelegierna?|Rainer Maria Rilke|Hugo von Hofmannsthal|Stefan George|Paul Celan
+14|Vilka tre delar består Snorres Edda av?|Gylfaginning, Skáldskaparmál, Háttatal|Völuspá, Håvamål, Lokasenna|Ynglingasagan, Håkon, Olav|Njal, Egil, Grette
+14|Vilken saga handlar om Eirik den Röde och Grönlands bosättning?|Eiriks saga röda|Njals saga|Egils saga|Laxdœla saga
+14|Vem skrev Gesta Hammaburgensis med uppgifter om Uppsala tempel?|Adam av Bremen|Saxo Grammaticus|Snorre Sturlasson|Olaus Magnus
+14|Vilken saga handlar om Gudrun Osvifsdotter och hennes män?|Laxdœla saga|Njals saga|Egils saga|Grettis saga
+14|Vem skrev romanen Doktor Faustus om tonsättaren Adrian Leverkühn?|Thomas Mann|Hermann Hesse|Günter Grass|Robert Musil
+15|Vilka två isländska sagor berättar om vikingarnas resor till Vinland?|Grönlänningasagan och Eiriks saga röda|Njals saga och Egils saga|Laxdœla saga och Grettis saga|Völsungasagan och Heimskringla
+15|Vem anges som ristare av Rökstenen?|Varin|Ulf|Sigtrygg|Torgöt
+15|Till minne av vilken son reste Varin Rökstenen?|Vämod|Torbjörn|Erik|Ulf

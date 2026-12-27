@@ -1,0 +1,65 @@
+5|Vad betyder förkortningen SAS?|Scandinavian Airlines System|Svenska Allmänna Sjöfarten|Sveriges Allmänna Sparbank|Skandinaviska Aktie Samfundet
+5|Vad står förkortningen SJ för?|Statens Järnvägar|Svenska Järnvägar|Södra Järnvägen|Sveriges Järnväg
+5|Vad står förkortningen SCB för?|Statistiska centralbyrån|Svenska centralbanken|Sveriges civila beredskap|Statens civila byrå
+5|Vad står förkortningen WHO för?|Världshälsoorganisationen|Världshandelsorganisationen|Världsbanken|Världsmatprogrammet
+5|Vad står förkortningen WTO för?|Världshandelsorganisationen|Världshälsoorganisationen|Världsnaturfonden|Världsbanken
+5|Vad står förkortningen IMF för?|Internationella valutafonden|Internationella militärfonden|Internationella marknadsföreningen|Internationella miljöfonden
+5|Vad står förkortningen BNP för?|Bruttonationalprodukt|Bruttonettoproduktion|Bankernas nationella pris|Bidrag och nationella pengar
+5|Vad står förkortningen ILO för?|Internationella arbetsorganisationen|Internationella lagorganisationen|Internationella ligan för offer|Internationella läkarorganisationen
+5|Vad står förkortningen OPEC för?|Organisationen för oljeproducerande länder|Organisationen för oljeexporterande kooperativ|Organisationen för ekonomiskt politiskt samarbete|Organisationen för europeiska patent
+5|Vad är Kinas folkrikaste stad?|Shanghai|Peking|Hongkong|Guangzhou
+5|Vilken är Australiens största stad?|Sydney|Canberra|Perth|Brisbane
+5|Vilken är Turkiets största stad?|Istanbul|Ankara|Izmir|Bursa
+5|Vilken är Schweiz största stad?|Zürich|Bern|Genève|Basel
+5|Vilken är Kanadas största stad?|Toronto|Ottawa|Vancouver|Montreal
+5|Vilket land har flest invånare i Afrika?|Nigeria|Egypten|Sydafrika|Kenya
+5|Vilket land har flest invånare i Sydamerika?|Brasilien|Argentina|Colombia|Peru
+5|Vilket land har Nilen som sin livsnerv?|Egypten|Kenya|Marocko|Algeriet
+5|Vilket land ligger både i Europa och Asien och har Istanbul som största stad?|Turkiet|Grekland|Ryssland|Georgien
+5|Vilket hav ligger mellan Europa och Afrika i söder?|Medelhavet|Röda havet|Svarta havet|Kaspiska havet
+5|Vilken flod rinner genom Wien, Budapest och Belgrad?|Donau|Rhen|Elbe|Wisła
+5|Vilken flod rinner genom Köln och Düsseldorf?|Rhen|Donau|Elbe|Oder
+5|Vilken flod är längst i Europa?|Volga|Donau|Rhen|Dnepr
+5|Vilket berg är världens högsta?|Mount Everest|K2|Kilimanjaro|Mont Blanc
+5|Vilket land delar Mount Everest mellan Nepal och?|Kina|Indien|Bhutan|Pakistan
+5|Vad kallas EU:s domstol i Luxemburg?|EU-domstolen|Europadomstolen|Haagtribunalen|Internationella domstolen
+5|Vilken stad har Internationella domstolen sitt säte i?|Haag|Genève|Bryssel|Wien
+5|Vilket organ kan stifta lagar i Sverige?|Riksdagen|Regeringen enbart|Kungen|Högsta domstolen
+5|Vilket organ är Sveriges högsta domstol i civil- och brottmål?|Högsta domstolen|Hovrätten|Tingsrätten|Riksrätten
+5|Vilken myndighet driver åtal i brottmål i Sverige?|Åklagarmyndigheten|Polismyndigheten|Skatteverket|Tullverket
+5|Vilken myndighet tar emot skattedeklarationer i Sverige?|Skatteverket|Försäkringskassan|Tullverket|Kronofogden
+5|Vilken myndighet betalar ut sjukpenning och föräldrapenning?|Försäkringskassan|Skatteverket|Arbetsförmedlingen|Kronofogden
+5|Vilken svensk myndighet driver in skulder?|Kronofogdemyndigheten|Skatteverket|Länsstyrelsen|Boverket
+5|Vad heter Sveriges centralbank, grundad 1668?|Riksbanken|Nordea|Swedbank|Handelsbanken
+5|Vilken är världens äldsta centralbank som verkar än i dag?|Riksbanken|Bank of England|Banque de France|Federal Reserve
+5|Vad kallas kronans värdeminskning mot andra valutor?|Depreciering|Inflation|Deflation|Konjunktur
+5|Vad kallas en generell prisökning i samhället?|Inflation|Deflation|Recession|Revalvering
+5|Vad kallas en period av nedgång i ekonomin med minskad produktion?|Recession|Boom|Inflation|Revalvering
+5|Vad kallas en marknad med bara en säljare?|Monopol|Oligopol|Kartell|Duopol
+5|Vem skrev Förmögenheternas natur och orsak år 1776?|Adam Smith|David Ricardo|John Locke|Karl Marx
+5|Vilken ekonom förknippas med keynesianism?|John Maynard Keynes|Milton Friedman|Friedrich Hayek|Adam Smith
+5|Vilken svensk släkt är känd för stor ägarmakt i näringslivet och investmentbolaget Investor?|Wallenberg|Bonnier|Persson|Kamprad
+5|Vilken svensk familj äger Bonnierkoncernen?|Bonnier|Wallenberg|Kamprad|Rausing
+5|Vilken grekisk filosof var lärare till Alexander den store?|Aristoteles|Platon|Sokrates|Epikuros
+5|Vilken grekisk filosof sägs ha bott i en tunna?|Diogenes|Sokrates|Heraklit|Demokritos
+5|Vilken filosof skrev Kritik av det rena förnuftet?|Immanuel Kant|Hegel|Schopenhauer|Nietzsche
+5|Vilken fransk filosof skrev Jag tänker, alltså finns jag?|René Descartes|Voltaire|Rousseau|Pascal
+5|Vilken fransk upplysningsfilosof skrev Du contrat social?|Jean-Jacques Rousseau|Voltaire|Montesquieu|Denis Diderot
+5|Vilken engelsk filosof skrev Leviathan?|Thomas Hobbes|John Locke|David Hume|Francis Bacon
+5|Vilken fransk författare och filosof skrev Främlingen och Pesten?|Albert Camus|Jean-Paul Sartre|Simone de Beauvoir|Victor Hugo
+5|Vilken fransk filosof skrev Det andra könet?|Simone de Beauvoir|Hannah Arendt|Marie Curie|George Sand
+5|Vem utvecklade begreppet det kollektiva omedvetna?|Carl Gustav Jung|Sigmund Freud|Alfred Adler|Erik Erikson
+5|Vem upptäckte den klassiska betingningen med hundar?|Ivan Pavlov|B.F. Skinner|Sigmund Freud|Jean Piaget
+5|Vilken schweizisk psykolog är känd för sin teori om barns kognitiva utveckling?|Jean Piaget|Carl Jung|Lev Vygotskij|Erik Erikson
+5|Vilken psykolog skapade en behovstrappa med fysiologiska behov längst ned?|Abraham Maslow|Carl Rogers|Sigmund Freud|Albert Bandura
+5|Vad heter den svenska traditionen att äta kräftor?|Kräftskiva|Surströmmingsfest|Julbord|Smörgåsbord
+5|Vilket ord betyder i Sverige en ledig dag mellan helgdag och helg?|Klämdag|Lovdag|Fridag|Halvdag
+5|Vilket svenskt ord betyder en mindre måltid eller fika på eftermiddagen?|Fika|Lagom|Mys|Tjej
+5|Vilken symbol har den svenska Svanenmärkningen?|Svan|Hjort|Örn|Kråka
+5|Vilket djur finns i Finlands vapen?|Lejon|Björn|Varg|Örn
+5|Vilket djur finns på Norges kungliga vapen?|Lejon|Örn|Varg|Björn
+5|Vilken färg har den norska flaggans kors, innerst?|Blå|Röd|Vit|Gul
+5|Vilken färg är bakgrunden på Finlands flagga?|Vit|Blå|Röd|Gul
+5|Vilken färg har Italiens flagga i mitten?|Vit|Röd|Grön|Blå
+5|Vilka tre färger har Tysklands flagga?|Svart, rött och guld|Röd, vitt och blått|Grönt, vitt och rött|Svart, vitt och rött
+5|Vilka färger har den franska trikoloren?|Blå, vit och röd|Röd, vit och grön|Svart, röd och gul|Blå, gul och röd

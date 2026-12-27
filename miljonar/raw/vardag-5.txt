@@ -1,0 +1,178 @@
+9|Vem skapade dockan Barbie?|Ruth Handler|Margaret Steiff|Rose O'Neill|Madame Alexander
+9|I vilket land ligger staden Gruyères som gett namn åt en ost?|Schweiz|Frankrike|Österrike|Italien
+9|Vilken italiensk stad är känd för sin balsamvinäger?|Modena|Parma|Bologna|Florens
+9|Vilken tysk stad är känd för sin lebkuchen?|Nürnberg|Hamburg|Dresden|Köln
+9|Vilken tysk stad är världsberömd för sin marsipan?|Lübeck|Bremen|Hannover|Kiel
+9|Vilket landskap förknippas med saffranspannkaka?|Gotland|Skåne|Dalarna|Lappland
+9|Vilken svensk stad är känd för sin löjrom?|Kalix|Karlstad|Falun|Visby
+9|Vilket land firas högtiden Chuseok i?|Sydkorea|Japan|Kina|Thailand
+9|Vilket land firas Tết, nyårsfestivalen, i?|Vietnam|Laos|Kambodja|Burma
+9|Vilken högtid firar judar som nyår?|Rosh Hashanah|Yom Kippur|Hanukka|Purim
+9|Vilken muslimsk högtid firar offerfesten?|Eid al-Adha|Eid al-Fitr|Mawlid|Ashura
+9|Vilken religion firas högtiden Vesak inom?|Buddhismen|Hinduismen|Islam|Judendomen
+9|Vilken säsongsövergång firar det persiska nyåret Nowruz?|Vårdagjämningen|Midsommar|Höstdagjämningen|Midvinter
+9|Vilket år brändes den första Gävlebocken ned?|1966|1986|1976|1996
+9|Vilket land är fugu, blåsfisk, en delikatess i?|Japan|Kina|Korea|Thailand
+9|Vem grundade modehuset Gucci i Florens?|Guccio Gucci|Giorgio Armani|Mario Prada|Gianni Versace
+9|Vem grundade modehuset Burberry?|Thomas Burberry|John Barbour|Charles Macintosh|Louis Vuitton
+9|Vem grundade företaget Bang & Olufsen?|Peter Bang och Svend Olufsen|Hans Bang och Jens Olufsen|Niels Bang och Poul Olufsen|Carl Bang och Jørn Olufsen
+9|Vem grundade elföretaget Philips?|Gerard och Anton Philips|Frits och Gerard Philips|Anton Philips och Jan Tinbergen|Anton och Hendrik Philips
+9|Vem grundade chokladföretaget Hershey?|Milton Hershey|Frank Mars|John Cadbury|William Wrigley
+9|Vem grundade chokladföretaget Cadbury?|John Cadbury|Joseph Fry|Milton Hershey|Rodolphe Lindt
+9|Vad kallas den italienska skinkkorven från Bologna?|Mortadella|Chorizo|Salami milano|Lardo
+9|Vilken typ av djur ger mjölk till pecorino?|Får|Ko|Get|Buffel
+9|Vilket land är manchego-osten från?|Spanien|Portugal|Italien|Frankrike
+9|Vilken italiensk stad förknippas med panettone?|Milano|Rom|Neapel|Venedig
+9|Vad kallas en fylld friterad risboll från Sicilien?|Arancini|Cannoli|Gnocchi|Ravioli
+9|Vilken stad är känd för sin bouillabaisse?|Marseille|Lyon|Bordeaux|Toulouse
+9|Vilken fransk region är quiche Lorraine från?|Lorraine|Alsace|Bretagne|Normandie
+9|Vilken italiensk region är pesto genovese från?|Ligurien|Sicilien|Toscana|Piemonte
+10|Vilket modehus började som tillverkare av seldon i Paris 1837?|Hermès|Chanel|Dior|Louis Vuitton
+10|Vilken italiensk region ligger Parma i?|Emilia-Romagna|Toscana|Piemonte|Lombardiet
+10|Vilket landskap är den skånska spettekakan förknippad med?|Skåne|Dalarna|Gotland|Blekinge
+10|Vilken ort tillverkas Västerbottensost i?|Burträsk|Umeå|Skellefteå|Lycksele
+10|Vilket land är smalahove, ett kokt fårhuvud, en traditionell rätt i?|Norge|Danmark|Island|Finland
+10|Vilket land firas Loy Krathong, ljusfestivalen på vatten, i?|Thailand|Vietnam|Indien|Kambodja
+10|Vilket land firas högtiden Obon, de dödas fest, i?|Japan|Kina|Korea|Mongoliet
+10|Vilket djurs mjölk görs Roquefort på?|Får|Ko|Get|Buffel
+10|Vilken italiensk region förknippas med mozzarella di bufala?|Kampanien|Veneto|Sardinien|Umbrien
+10|Vad är chiffong för typ av material?|Tunt genomskinligt tyg|Grovt ylletyg|Vattentätt tyg|Stickat bomullstyg
+10|Vad är kevlar?|Mycket stark syntetfiber|Ullblandning|Naturlig silke|Bomullstyg
+10|Vilket folkslag har gett namn åt kravatten?|Kroater|Serber|Tyskar|Turkar
+10|Vem grundade friluftsmärket Fjällräven?|Åke Nordin|Ingvar Kamprad|Erling Persson|Hans Rausing
+10|Vem grundade modehuset Prada?|Mario Prada|Guccio Gucci|Giorgio Armani|Gianni Versace
+10|Vem grundade tillverkaren av lyxbilar Lotus?|Colin Chapman|Bruce McLaren|Enzo Ferrari|Ferruccio Lamborghini
+10|Vem grundade sportbilsmärket Koenigsegg?|Christian von Koenigsegg|Lars Larsson|Gunnar Larsson|Kjell Qvale
+10|Vem uppfann säkerhetsrakhyveln i modern form?|King Camp Gillette|Alfred Nobel|Wilkinson|Thomas Edison
+10|Vilket år slog Pong-spelet från Atari igenom?|1972|1965|1985|1990
+10|Vilket företag skapade datorspelet Pac-Man?|Namco|Nintendo|Sega|Atari
+10|Vem skapade spelet Tetris?|Alexey Pajitnov|Shigeru Miyamoto|Nolan Bushnell|Gunpei Yokoi
+10|Vilket år började Volvo tillverka bilen med trepunktsbälte som standard?|1959|1949|1969|1979
+10|Vem grundade bilföretaget Volvo tillsammans med Gustaf Larson?|Assar Gabrielsson|Pehr G. Gyllenhammar|Ingvar Kamprad|Gunnar Engellau
+10|Vilket år grundades Tetra Pak?|1951|1931|1971|1991
+11|Vem fastställde den gregorianska kalendern 1582?|Påve Gregorius XIII|Julius Caesar|Karl den store|Napoleon
+11|Vem formgav den första Mini-modellen?|Alec Issigonis|Ferdinand Porsche|Colin Chapman|Ettore Bugatti
+11|Vilket år flög den första kommersiella Concorde-flygningen?|1976|1969|1985|1990
+11|Vem grundade leksaksföretaget Meccano?|Frank Hornby|Ole Kirk Christiansen|Märklin|Steiff
+11|Vilket år kom Duplo-klossarna ut?|1969|1959|1979|1989
+11|Vilket företag introducerade hula hoop-ringen i USA?|Wham-O|Mattel|Hasbro|Parker Brothers
+11|Vad är Barbies fullständiga namn?|Barbara Millicent Roberts|Barbara Jane Smith|Barbara Ann Walker|Barbara Lynn Taylor
+11|Vem skapade ursprungsspelet till Monopol, The Landlord's Game?|Elizabeth Magie|Charles Darrow|Parker Brothers|Milton Bradley
+11|Vem uppfann spelet Cluedo?|Anthony Pratt|Charles Darrow|Alfred Butts|Milton Bradley
+11|Vem skapade ordspelet Scrabble?|Alfred Butts|Charles Darrow|Anthony Pratt|Parker Brothers
+11|Vilket år öppnades den första Starbucks-butiken?|1971|1981|1991|1961
+11|Vilken amerikansk delstat tillverkas Tabasco-sås i?|Louisiana|Texas|Florida|Georgia
+11|Vilket företag lanserade Post-it-lapparna?|3M|IBM|Kodak|Xerox
+11|Vad har frisbeen fått sitt namn efter?|Ett pajbageri|En uppfinnare|En stad|En sportklubb
+11|Vem har gett namn åt trikåplagget leotard?|Jules Léotard|Charles Léotard|Pierre Léotard|Henri Léotard
+11|Vem har gett namn åt plagget bloomers?|Amelia Bloomer|Elizabeth Bloomer|Anna Bloomer|Mary Bloomer
+11|Vem har gett namn åt raglanärmen?|Lord Raglan|Lord Cardigan|Lord Byron|Lord Nelson
+11|Vem har gett namn åt desserten Peach Melba?|Nellie Melba|Maria Callas|Jenny Lind|Adelina Patti
+11|Vilken stad räknas som födelseplatsen för Caesarsalladen?|Tijuana|Rom|Los Angeles|Havanna
+11|Vilket land är världens största exportör av bananer?|Ecuador|Costa Rica|Filippinerna|Colombia
+11|Vilket språk kommer ordet tomat ifrån?|Nahuatl|Spanska|Latin|Quechua
+11|Vilket bilmärke tillverkar modellen Quattroporte?|Maserati|Ferrari|Alfa Romeo|Lancia
+11|Modellen Giulia tillhör vilket bilmärke?|Alfa Romeo|Lancia|Fiat|Maserati
+11|Vilket märke bygger bilen Esprit?|Lotus|Jaguar|TVR|Aston Martin
+11|Multipla är en bilmodell från vilket märke?|Fiat|Lancia|Alfa Romeo|Seat
+11|Vilket bilmärke tillverkar modellen Duett?|Volvo|Saab|Opel|Ford
+11|Modellen Countach tillhör vilket bilmärke?|Lamborghini|Ferrari|De Tomaso|Maserati
+11|Vilken svensk bil kallas Ursaab?|Saab 92|Volvo PV444|Saab 96|Volvo Amazon
+11|Hur lång är Transsibiriska järnvägen, ungefär?|9 300 km|5 000 km|3 000 km|12 500 km
+11|Vilken spårvidd har normalspår?|1435 mm|1000 mm|1520 mm|1676 mm
+11|Hur lång är en nautisk mil?|1852 meter|1609 meter|1000 meter|2000 meter
+11|Hur lång var en svensk aln, ungefär?|59 centimeter|30 centimeter|80 centimeter|100 centimeter
+11|Vilket år patenterades jeansen av Levi Strauss och Jacob Davis?|1873|1853|1893|1913
+11|Vad är organza?|Tunt genomskinligt stelt tyg|Tjockt ylletyg|Plastlaminerat tyg|Stickat bomullstyg
+11|Vad kallas en kvinnlig hatt som är cylindrisk och liten, kopplad till Jackie Kennedy?|Pillbox|Fedora|Bowler|Basker
+11|Vem grundade skoföretaget Converse?|Marquis Mills Converse|Adolf Dassler|Bill Bowerman|Charles Taylor
+11|Vem grundade friluftsmärket Helly Hansen?|Helly Juell Hansen|Hans Helly|Helge Hansen|Henrik Helly
+11|Vem grundade textilföretaget Marimekko?|Armi Ratia|Maija Isola|Aino Aalto|Tove Jansson
+11|Vem grundade elektronikföretaget Sony tillsammans med Akio Morita?|Masaru Ibuka|Konosuke Matsushita|Soichiro Honda|Kiichiro Toyoda
+11|Vem grundade matföretaget Maggi?|Julius Maggi|Henri Nestlé|Carl Knorr|Henry Heinz
+11|Vem grundade chokladföretaget Lindt tillsammans med Sprüngli?|Rodolphe Lindt|Jean Tobler|Daniel Peter|Philippe Suchard
+11|När lanserades Nutella?|1964|1944|1984|1954
+11|Vilken fransk stad är Michelin grundat i?|Clermont-Ferrand|Lyon|Paris|Toulouse
+11|Vilket år uppfann John Boyd Dunlop sitt luftfyllda däck?|1888|1858|1918|1868
+11|Vem grundade Opel som började tillverka symaskiner?|Adam Opel|Carl Opel|Fritz Opel|Wilhelm Opel
+11|Vad tillverkade Peugeot-familjen innan bilar?|Kaffekvarnar och sågblad|Cyklar|Klockor|Möbler
+11|Vad tillverkade BMW från början?|Flygmotorer|Cyklar|Skor|Symaskiner
+11|Vad betyder namnet Subaru?|Plejaderna|Tre stjärnor|Snabb vind|Berg
+11|Vad betyder namnet Mitsubishi?|Tre diamanter|Tre berg|Tre stjärnor|Tre bokstäver
+11|Vilken fransk stad är Bugatti grundat i?|Molsheim|Paris|Lyon|Nancy
+11|Vilket år infördes kronan som svensk valuta?|1873|1823|1923|1773
+11|Vad är cacio e pepe gjort på?|Pecorino och peppar|Tomat och basilika|Grädde och svamp|Ägg och bacon
+11|Vilken italiensk stad förknippas med osso buco?|Milano|Rom|Neapel|Venedig
+11|Vilken fransk region förknippas med choucroute?|Elsass|Provence|Bretagne|Normandie
+11|Vilken tysk region förknippas med spätzle?|Schwaben|Bayern|Sachsen|Hamburg
+11|Vilket land förknippas med Eton mess?|England|Skottland|Irland|Wales
+11|Vilken rätt förknippas med Neapel och är ett bakverk?|Sfogliatella|Cannolo|Panettone|Zeppole
+11|Vilket lands rätt är lahmacun?|Turkiet|Grekland|Libanon|Egypten
+11|Vilken rätt är xiaolongbao?|Ångade dumplings från Shanghai|Friterade nudlar|Risgröt|Stekt anka
+11|Vilket land kommer moqueca från?|Brasilien|Portugal|Argentina|Chile
+11|Från vilket land härstammar lomo saltado?|Peru|Bolivia|Chile|Ecuador
+11|I vilket land har pupusas sitt ursprung?|El Salvador|Mexiko|Kuba|Colombia
+11|Vilken mexikansk stad förknippas med mole poblano?|Puebla|Mexico City|Oaxaca|Guadalajara
+12|Hur många dagar saknades i Sverige när man gick över till gregorianska kalendern 1753?|11|10|12|13
+12|Vilken dag följde efter 4 oktober 1582 i de länder som först införde den nya kalendern?|15 oktober|5 oktober|10 oktober|14 oktober
+12|Vem uppfann säkerhetsnålen 1849?|Walter Hunt|Gideon Sundbäck|Elias Howe|Isaac Singer
+12|Vem uppfann den friktionständsticka som blev kommersiell 1826?|John Walker|Gustaf Erik Pasch|Alfred Nobel|Jöns Lundström
+12|Vilka bröder startade tändsticksfabriken i Jönköping 1845?|Johan Edvard och Carl Frans Lundström|Jonas och Carl Pasch|Alfred och Ludvig Nobel|Gustaf och Frans Lindqvist
+12|Vem skapade termosflaskans princip genom vakuumkärlet?|James Dewar|Thomas Edison|Percy Spencer|Reinhold Burger
+12|Vem upptäckte teflon 1938?|Roy Plunkett|Wallace Carothers|Leo Baekeland|Charles Goodyear
+12|Vem uppfann plåstret Band-Aid?|Earle Dickson|Alexander Fleming|Joseph Lister|John Pemberton
+12|Vem uppfann leksaken Slinky?|Richard James|Ruth Handler|Hans Beck|Rubik Ernő
+12|Vem uppfann bakeliten?|Leo Baekeland|Wallace Carothers|Charles Goodyear|Alexander Parkes
+12|Vem uppfann blixtlåsets föregångare Clasp locker 1893?|Whitcomb Judson|Gideon Sundbäck|Elias Howe|Walter Hunt
+12|Vem uppfann cornflakes?|Bröderna Kellogg|Bröderna Post|Bröderna Heinz|Bröderna Mars
+12|Vem skapade världsspråket esperanto?|L. L. Zamenhof|Giuseppe Peano|Johann Schleyer|Ferdinand de Saussure
+12|Vilket år gav Stockholms Banco ut Europas första sedlar?|1661|1561|1761|1861
+12|Vem konstruerade den första cykelliknande löpmaskinen 1817?|Karl Drais|John Starley|Pierre Michaux|Kirkpatrick Macmillan
+12|Vem uppfann torkaren för bilars vindrutor?|Mary Anderson|Charles Kettering|Bertha Benz|Florence Lawrence
+12|Vem grundade skoföretaget Bata i Zlín?|Tomáš Baťa|Adolf Dassler|Antonín Kudláček|Jan Kolben
+12|Vem uppfann den luftkuddsula som blev Dr. Martens?|Klaus Märtens|Hans Martens|Karl Doctor|Rolf Märten
+12|Vem grundade Matsushita, senare Panasonic?|Konosuke Matsushita|Akio Morita|Soichiro Honda|Masaru Ibuka
+12|Vem grundade matföretaget Knorr?|Carl Heinrich Knorr|Julius Maggi|Henri Nestlé|Henry Heinz
+12|Vem grundade matföretaget Kraft?|James L. Kraft|Milton Hershey|Henry Heinz|Frank Mars
+12|Vem grundade Mars-företaget?|Frank Mars|Milton Hershey|John Cadbury|Forrest Mars
+12|Vem startade chokladmärket Milka?|Philippe Suchard|Rodolphe Lindt|Jean Tobler|Daniel Peter
+12|Vilken stad grundades Märklin i?|Göppingen|Nürnberg|Stuttgart|Zirndorf
+12|Vilken stad grundades Steiff i?|Giengen|Nürnberg|Berlin|Köln
+12|Vilket år lanserades leksaksbilarna Hot Wheels?|1968|1958|1978|1988
+12|Vilket år lanserades G.I. Joe i USA?|1964|1954|1974|1984
+12|Vem skapade Mario, som först hette Jumpman?|Shigeru Miyamoto|Satoshi Tajiri|Gunpei Yokoi|Masahiro Sakurai
+12|Vem skapade Pokémon?|Satoshi Tajiri|Shigeru Miyamoto|Hideo Kojima|Yu Suzuki
+12|Vilken ursprunglig ungersk benämning hade Rubiks kub?|Bűvös kocka|Kocka|Rejtvény|Hatszög
+12|Vilket märke bygger bilen Corvair?|Chevrolet|Ford|Dodge|Plymouth
+12|Giulietta är en bilmodell från vilket märke?|Alfa Romeo|Fiat|Lancia|Maserati
+12|Vad står bokstäverna SEAT för?|Sociedad Española de Automóviles de Turismo|Sociedad Española de Autos Totales|Sistema Español de Automóviles Turísticos|Sociedad Estatal de Automóviles de Turismo
+12|Vilket språk kommer ordet ketchup ifrån?|Kinesiska|Engelska|Malajiska|Portugisiska
+12|Vilket språk kommer ordet bungalow ifrån?|Hindi|Engelska|Persiska|Arabiska
+12|Vilken frukt har gett namn åt marmelad?|Kvitten|Apelsin|Citron|Plommon
+12|namnet Dacia kommer ursprungligen från vilket land?|Rumänien|Moldavien|Bulgarien|Ungern
+12|Vad står namnet Mazda för?|Ahura Mazda, en gud|En stad|Ett djur|Ett berg
+12|Vad ligger bakom Ferraris springande häst?|Pilot Francesco Baracca|Pilot Manfred von Richthofen|Racerförare Tazio Nuvolari|Kung Viktor Emmanuel
+12|Vilket märke tillverkade först sidvagnar innan det blev Jaguar?|Swallow Sidecar Company|Triumph|Norton|Brough
+12|Vilket år slogs Scania ihop med Vabis?|1911|1891|1931|1951
+12|Vilka två personer grundade Aston Martin?|Lionel Martin och Robert Bamford|Frederick Aston och John Martin|Charles Aston och Henry Martin|Lionel Aston och Robert Martin
+12|Vilket märke tillverkar modellen Lexus LS?|Toyota|Honda|Nissan|Mazda
+12|Vad är seersucker?|Lätt bomullstyg med skrynklig randning|Grovt ylletyg|Plastlaminerat tyg|Stickad bomull
+12|Vad är gabardin?|Tätvävt tyg i kypert|Stickad ull|Skinnimitation|Genomskinlig siden
+12|Vilken stad är Currywurst uppfunnen i?|Berlin|Hamburg|München|Köln
+12|Vilket tyskt landskap förknippas med maultaschen?|Schwaben|Sachsen|Bayern|Holstein
+12|Vilken region förknippas med San Marzano-tomater?|Kampanien|Sicilien|Toscana|Emilia-Romagna
+12|Vilken italiensk stad förknippas med pandoro?|Verona|Milano|Neapel|Bologna
+12|Vilken spansk region förknippas med pimientos de Padrón?|Galicien|Katalonien|Baskien|Andalusien
+12|Vilket land räknas som ursprungsland för bara brith?|Wales|Skottland|Irland|England
+12|Vilket land kommer cullen skink från?|Skottland|Irland|Wales|England
+12|Från vilket land härstammar rätten kung pao chicken?|Kina|Thailand|Vietnam|Japan
+12|Vilken indisk region förknippas med vindaloo?|Goa|Punjab|Kerala|Kashmir
+12|I vilket land har rätten khinkali sitt ursprung?|Georgien|Armenien|Turkiet|Azerbajdzjan
+12|rätten bobotie kommer ursprungligen från vilket land?|Sydafrika|Etiopien|Egypten|Ghana
+12|Vilket lands rätt är doro wat?|Etiopien|Egypten|Sudan|Kenya
+12|Vilket land räknas som ursprungsland för hangi-matlagningen?|Nya Zeeland|Australien|Fiji|Samoa
+12|Vilket år startade Sveriges första TV-julkalender?|1960|1950|1970|1980
+12|Vilket år öppnades Sveriges första motorväg Malmö-Lund?|1953|1943|1963|1973
+12|Vilket år började Bromma flygplats användas?|1936|1926|1946|1956
+12|Vilket år startade Arlanda flygplats?|1962|1952|1972|1982
+12|Hur många meter är en svensk famn, ungefär?|1,8 meter|1 meter|2,5 meter|3 meter

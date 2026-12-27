@@ -1,0 +1,13 @@
+13|Vad heter Myanmars huvudstad sedan 2006?|Naypyidaw|Rangoon|Mandalay|Bago
+13|Vilket land har en valuta som heter leu och huvudstad Bukarest?|Rumänien|Bulgarien|Moldavien|Albanien
+13|Vad heter Bulgariens valuta?|Lev|Leu|Dinar|Forint
+13|Vad heter Ukrainas valuta?|Hryvnia|Rubel|Zloty|Lev
+13|Vad heter Georgiens valuta?|Lari|Dram|Manat|Lek
+13|Vad heter Armeniens valuta?|Dram|Lari|Manat|Som
+13|Vad heter Azerbajdzjans valuta?|Manat|Lari|Dram|Tenge
+13|Vad heter Kazakstans valuta?|Tenge|Som|Manat|Rubel
+13|Vad heter Vietnams valuta?|Dong|Baht|Kip|Riel
+13|Vad heter Laos valuta?|Kip|Dong|Baht|Riel
+13|Vad heter Kambodjas valuta?|Riel|Kip|Dong|Baht
+13|Vad heter Myanmars valuta?|Kyat|Baht|Kip|Riel
+13|Vad heter Malaysias valuta?|Ringgit|Rupiah|Baht|Dollar

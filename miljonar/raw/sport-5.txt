@@ -1,0 +1,99 @@
+5|Vilket fotbollslag har smeknamnet The Gunners?|Arsenal|Chelsea|Tottenham|West Ham
+5|Vilket lands fotbollslandslag kallas Oranje?|Nederländerna|Irland|Belgien|Danmark
+5|Vilket lands fotbollslandslag kallas Les Bleus?|Frankrike|Spanien|Portugal|Tyskland
+5|Vilket lands fotbollslandslag kallas Squadra Azzurra?|Italien|Frankrike|Spanien|Grekland
+5|Vilket lag har smeknamnet Los Blancos?|Real Madrid|FC Barcelona|Atlético Madrid|Sevilla
+5|I vilken stad ligger arenan Maracanã?|Rio de Janeiro|São Paulo|Brasília|Salvador
+5|I vilken stad ligger Wembley Stadium?|London|Manchester|Liverpool|Birmingham
+5|I vilken stad ligger Camp Nou?|Barcelona|Madrid|Valencia|Lissabon
+5|I vilken stad ligger Allianz Arena?|München|Berlin|Hamburg|Frankfurt
+5|I vilken stad ligger fotbollsarenan San Siro?|Milano|Rom|Turin|Neapel
+5|I vilket land hålls tjugofyratimmarsloppet Le Mans?|Frankrike|Italien|Belgien|Tyskland
+5|I vilken stad ligger Madison Square Garden?|New York|Chicago|Boston|Los Angeles
+5|I vilken stad låg det gamla Råsundastadion?|Solna|Uppsala|Malmö|Göteborg
+5|Vilken frukt förknippas traditionellt med Wimbledon?|Jordgubbar|Äpplen|Päron|Bananer
+5|Vilken schackpjäs rör sig bara diagonalt?|Löparen|Tornet|Springaren|Kungen
+5|Vilken schackpjäs rör sig bara rakt i rader och kolumner?|Tornet|Löparen|Springaren|Drottningen
+5|Hur många pjäser står på schackbrädet när partiet börjar?|32|16|24|64
+5|Vilken färg har den spelare som börjar i schack?|Vit|Svart|Röd|Grön
+5|Hur många kort får varje spelare i Texas hold'em på handen?|Två|Tre|Fem|Sju
+5|Vilken svensk tränare ledde Englands landslag 2001 till 2006?|Sven-Göran Eriksson|Lars Lagerbäck|Tommy Söderberg|Roy Hodgson
+5|Hur många käglor ställs upp i bowling?|Tio|Åtta|Nio|Tolv
+5|Hur många pilar kastar en spelare per omgång i dart?|Tre|Två|Fyra|Fem
+5|Vilket Grand Slam i tennis spelas först under året?|Australian Open|Franska öppna|Wimbledon|US Open
+5|Hur många gånger får laget röra bollen i volleyboll innan den ska över nätet?|Tre|Två|Fyra|Fem
+6|Vilket lag kallas Rossoneri?|AC Milan|Inter|Juventus|Roma
+6|Vilket lands landslag har smeknamnet La Roja?|Spanien|Italien|Chile|Portugal
+6|Vilket lands landslag kallas Seleção?|Brasilien|Spanien|Portugal|Argentina
+6|Vilket lands landslag kallas The Three Lions?|England|Skottland|Wales|Irland
+6|Vilket land kommer All Blacks från?|Nya Zeeland|Australien|Sydafrika|Irland
+6|Hur många klubbor får man högst ha i golfbagen?|14|10|12|18
+6|Hur många slag är par på en typisk full golfrunda på 18 hål?|72|60|80|90
+6|Vad kallas två slag under par på ett hål i golf?|Eagle|Birdie|Bogey|Par
+6|I vilket land ligger golfens St Andrews?|Skottland|England|Irland|Wales
+6|Hur många minuter varar en mindre utvisning i ishockey?|Två|Fem|Tre|Tio
+6|Vilket tröjnummer bar Wayne Gretzky?|99|66|10|87
+6|Vilket NHL-lag vann Peter Forsberg Stanley Cup med?|Colorado Avalanche|Detroit Red Wings|Boston Bruins|Chicago Blackhawks
+6|Vilket NHL-lag spelade Börje Salming för under större delen av karriären?|Toronto Maple Leafs|Boston Bruins|Montreal Canadiens|New York Rangers
+6|Vem var förbundskapten för Sveriges herrlandslag i fotboll vid VM 1994?|Tommy Svensson|Lars Lagerbäck|Olle Nordin|Sven-Göran Eriksson
+6|Hur många NBA-titlar vann Michael Jordan med Chicago Bulls?|Sex|Fyra|Fem|Åtta
+6|Vilket år spelade USA:s Dream Team i OS i Barcelona?|1992|1988|1996|1984
+6|Hur högt hänger basketkorgen?|3,05 meter|2,44 meter|2,75 meter|3,50 meter
+6|Hur många omgångar (innings) spelas normalt i en baseballmatch?|Nio|Sex|Sju|Elva
+6|Hur många grenar ingår i tiokamp?|Tio|Sju|Åtta|Tolv
+6|Hur många grenar ingår i sjukamp?|Sju|Fem|Åtta|Tio
+6|Hur många varv på en 400-metersbana är 10 000 meter?|25|10|40|50
+6|Vilken stad sprang Usain Bolt sitt första olympiska världsrekord på 100 meter 2008?|Peking|London|Rio de Janeiro|Aten
+6|Hur många guldmedaljer vann Jesse Owens vid OS i Berlin 1936?|Fyra|Två|Tre|Fem
+6|Vilket land bojkottade sommar-OS i Moskva 1980?|USA|Sverige|Storbritannien|Frankrike
+6|Vilket land kommer Formel 1-föraren Niki Lauda ifrån?|Österrike|Tyskland|Schweiz|Italien
+6|Vilken schackmästare besegrades av datorn Deep Blue 1997?|Garri Kasparov|Bobby Fischer|Anatolij Karpov|Magnus Carlsen
+6|Vad heter Marios dinosauriekompis i Nintendos spel?|Yoshi|Luigi|Toad|Wario
+6|Vad heter huvudpersonen i Minecraft i vanlig standardutseende?|Steve|Alex|Link|Sam
+6|Vilket spel handlar om bilar som spelar fotboll?|Rocket League|Gran Turismo|Need for Speed|FIFA Street
+6|Vilket år kom mobilspelet Pokémon Go?|2016|2010|2013|2019
+6|Vilket brädspel går ut på att lösa ett mord med gäster, vapen och rum?|Cluedo|Risk|Monopol|Fia med knuff
+6|Vilket brädspel går ut på att erövra världen med arméer?|Risk|Cluedo|Monopol|Backgammon
+6|Vilket spel går ut på att svara på frågor för att samla kilar?|Trivial Pursuit|Cluedo|Risk|Alfapet
+6|Vilket kortspel spelas av fyra personer i par med budgivning?|Bridge|Svarte Petter|Yatzy|Memory
+6|I vilket land ligger skidhoppsbacken Holmenkollen?|Norge|Sverige|Finland|Österrike
+6|I vilken stad startar och slutar Vätternrundan?|Motala|Jönköping|Vadstena|Hjo
+6|Vilken ort startar Vasaloppet i?|Sälen|Mora|Orsa|Rättvik
+6|Hur många gånger vann Mora-Nisse Vasaloppet?|Nio|Sex|Fem|Tolv
+6|Vilket år vann Sverige OS-guld i herrishockey första gången?|1994|1984|1988|2002
+6|Vilket år spelades fotbolls-VM för herrar i Sverige?|1958|1950|1962|1974
+7|Vilket land vann fotbolls-EM för herrar 2020 (spelat 2021)?|Italien|England|Spanien|Frankrike
+7|Vilket land vann fotbolls-EM för herrar 2000?|Frankrike|Italien|Nederländerna|Portugal
+7|Vilket land vann fotbolls-EM för herrar 1996?|Tyskland|England|Tjeckien|Frankrike
+7|Vilket land vann fotbolls-EM för herrar 1988?|Nederländerna|Sovjetunionen|Västtyskland|Italien
+7|Vilket lag mötte Sverige i VM-kvartsfinalen 2018?|England|Tyskland|Belgien|Brasilien
+7|Vilken stad var värd för sommar-OS 1968?|Mexico City|Rom|Tokyo|Montréal
+7|Vid vilket OS gjorde Tommie Smith och John Carlos sin berömda Black Power-gest?|Mexico City 1968|München 1972|Tokyo 1964|Rom 1960
+7|Vilket land vann flest guld vid sommar-OS 2008 i Peking?|Kina|USA|Ryssland|Storbritannien
+7|Vilken sport debuterade vid OS i Tokyo 2020?|Skateboard|Golf|Rugby sjumanna|Simhopp
+7|Vilken tennisspelare har vunnit Wimbledon åtta gånger?|Roger Federer|Pete Sampras|Björn Borg|Novak Djokovic
+7|Vilka två Grand Slam-turneringar spelas på hardcourt?|US Open och Australian Open|Wimbledon och Franska öppna|Wimbledon och US Open|Franska öppna och Australian Open
+7|Hur många poäng är den svarta bollen värd i snooker?|Sju|Fem|Sex|Åtta
+7|Hur många poäng är högsta möjliga break i snooker?|147|180|100|155
+7|Vilken sport tränar en spelare som kallas libero?|Volleyboll|Handboll|Basket|Ishockey
+7|Vilket land vann OS-guld i herrhandboll 2016?|Danmark|Frankrike|Sverige|Tyskland
+7|Vilken svensk förare vann Indianapolis 500 år 2022?|Marcus Ericsson|Felix Rosenqvist|Stefan Johansson|Kenny Bräck
+7|Vilken svensk bana var värd för F1:s Sveriges Grand Prix på 1970-talet?|Anderstorp|Karlskoga|Mantorp|Kinnekulle
+7|Hur många F1-titlar vann Ayrton Senna?|Tre|Två|Fyra|Fem
+7|Hur många F1-titlar vann Sebastian Vettel?|Fyra|Tre|Fem|Två
+7|Hur många Pokémon fanns i den första generationen?|151|100|251|386
+7|Vad heter Sonic the Hedgehogs ärkefiende?|Doktor Eggman|Bowser|Ganon|Wily
+7|Vilken stad utspelar sig Grand Theft Auto V i?|Los Santos|Vice City|Liberty City|San Fierro
+7|Vilket år släpptes Super Mario Bros till NES i Japan?|1985|1980|1990|1983
+7|Vilket spelbolag står bakom Fortnite?|Epic Games|Valve|Blizzard|Riot Games
+7|Hur många tärningar används i Yatzy?|Fem|Fyra|Sex|Sju
+7|Vilket spel kallas Sänka skepp på engelska?|Battleship|Dreadnought|Admiral|Armada
+7|Vilket underlag är det på US Open?|Hardcourt|Gräs|Grus|Parkett
+7|Vilken bana spelas Masters på i delstaten Georgia?|Augusta National|Pebble Beach|St Andrews|Pinehurst
+7|Vad heter pokalen som vinnaren av The Open Championship får?|Claret Jug|Green Jacket|Wanamaker Trophy|Ryder Cup
+7|Vilket evenemang är damernas motsvarighet till Ryder Cup i golf?|Solheim Cup|Curtis Cup|Fed Cup|Open Cup
+7|Hur många poäng ger ett fältmål i amerikansk fotboll?|Tre|Två|Fyra|Sex
+7|Hur lång är en amerikansk fotbollsplan mellan målzonerna?|100 yards|80 yards|120 yards|50 yards
+7|Vilken stad spelade Michael Jordan för i NBA?|Chicago|Boston|Los Angeles|New York
+7|Vilket landslag slogs ut av Sverige i playoff till VM 2018?|Italien|Nederländerna|Frankrike|Schweiz
+7|Vilket land vann OS-guld i herrishockey 2002 genom att slå USA i finalen?|Kanada|Sverige|Ryssland|Finland

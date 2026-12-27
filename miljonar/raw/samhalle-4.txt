@@ -1,0 +1,72 @@
+4|Vilken fransk marskalk blev svensk kung under namnet Karl XIV Johan?|Jean-Baptiste Bernadotte|Napoleon Bonaparte|Joachim Murat|Michel Ney
+4|Vilken drottning abdikerade 1654 och flyttade till Rom?|Kristina|Ulrika Eleonora|Hedvig Eleonora|Lovisa Ulrika
+4|Vem var Sveriges statsminister i många år på 1900-talet och kallades Landsfadern?|Tage Erlander|Olof Palme|Per Albin Hansson|Ingvar Carlsson
+4|Vilken svensk statsminister mördades 1986?|Olof Palme|Tage Erlander|Thorbjörn Fälldin|Ola Ullsten
+4|Vilken svensk utrikesminister mördades 2003?|Anna Lindh|Margot Wallström|Lena Hjelm-Wallén|Carl Bildt
+4|Vilken svensk FN-chef omkom i en flygolycka 1961?|Dag Hammarskjöld|Gunnar Jarring|Folke Bernadotte|Hans Blix
+4|Vilket år blev Sverige medlem i FN?|1946|1920|1995|1939
+4|Vilken svensk greve medlade i Palestina 1948 och mördades?|Folke Bernadotte|Dag Hammarskjöld|Raoul Wallenberg|Axel Oxenstierna
+4|Vilken svensk diplomat räddade tusentals judar i Budapest 1944?|Raoul Wallenberg|Folke Bernadotte|Per Anger|Gunnar Sträng
+4|Vilket år fick kvinnor rösträtt i Sverige för riksdagsval?|1921|1866|1945|1909
+4|Vilket år avskaffades dödsstraffet i fredstid i Sverige?|1921|1864|1950|1975
+4|Vilken sorts statsskick har Norge?|Konstitutionell monarki|Republik|Diktatur|Furstendöme
+4|Vilket land styrs av en kejsare med liten politisk makt?|Japan|Kina|Sydkorea|Thailand
+4|Vilket land är en federation av 50 delstater?|USA|Kanada|Mexiko|Brasilien
+4|Vilken stad är sätet för den amerikanska kongressen?|Washington D.C.|New York|Philadelphia|Boston
+4|Hur heter den amerikanska presidentens ämbetsbostad?|Vita huset|Capitolium|Pentagon|Fort Knox
+4|Hur många senatorer har varje delstat i USA?|Två|En|Tre|Fyra
+4|Vem blev USA:s förste president?|George Washington|Abraham Lincoln|Thomas Jefferson|John Adams
+4|Vilken amerikansk president avskaffade slaveriet under inbördeskriget?|Abraham Lincoln|George Washington|Theodore Roosevelt|Ulysses Grant
+4|Vilken sovjetisk ledare ledde Sovjetunionen under andra världskriget?|Josef Stalin|Lenin|Chrusjtjov|Brezjnev
+4|Vilken ledare byggde upp Nazityskland under 1930-talet?|Adolf Hitler|Otto von Bismarck|Wilhelm II|Paul von Hindenburg
+4|Vilket krig pågick 1939-1945?|Andra världskriget|Första världskriget|Kalla kriget|Trettioåriga kriget
+4|Vilket år började första världskriget?|1914|1905|1918|1939
+4|Vilket år föll Berlinmuren?|1989|1961|1975|1991
+4|Vilken stad delades av en mur mellan öst och väst under kalla kriget?|Berlin|Wien|Prag|Budapest
+4|Vilken organisation grundades 1949 som västlig försvarsallians?|NATO|Warszawapakten|EU|OECD
+4|Vilket år blev Finland medlem i EU?|1995|2004|1986|2007
+4|Vilket land lämnade EU år 2020?|Storbritannien|Irland|Norge|Schweiz
+4|Vilken valuta har Polen?|Zloty|Forint|Koruna|Lev
+4|Vilken valuta har Ungern?|Forint|Zloty|Koruna|Leu
+4|Vilken valuta har Tjeckien?|Koruna|Zloty|Forint|Lev
+4|Vilken valuta har Kina?|Yuan|Yen|Won|Rupie
+4|Vilken valuta har Indien?|Rupie|Rubel|Baht|Dinar
+4|Vilken valuta har Sydkorea?|Won|Yen|Yuan|Baht
+4|Vilken valuta har Mexiko?|Peso|Real|Dollar|Colón
+4|Vilken valuta har Brasilien?|Real|Peso|Dollar|Bolívar
+4|Vilken valuta har Turkiet?|Lira|Dinar|Pund|Rial
+4|Vilken valuta har Sydafrika?|Rand|Rupie|Pund|Shilling
+4|Vilket bolag grundades av Steve Jobs och Steve Wozniak?|Apple|Microsoft|IBM|Google
+4|Vem grundade Microsoft tillsammans med Paul Allen?|Bill Gates|Steve Jobs|Mark Zuckerberg|Elon Musk
+4|Vem grundade Facebook?|Mark Zuckerberg|Jeff Bezos|Larry Page|Jack Dorsey
+4|Vem grundade Amazon?|Jeff Bezos|Bill Gates|Elon Musk|Larry Ellison
+4|Vem uppfann telefonen enligt patentet 1876?|Alexander Graham Bell|Thomas Edison|Nikola Tesla|Guglielmo Marconi
+4|Vem uppfann tryckpressen med rörliga typer i Europa?|Johannes Gutenberg|Leonardo da Vinci|Galileo Galilei|Isaac Newton
+4|Vilken svensk uppfann separatorn?|Gustaf de Laval|Alfred Nobel|Lars Magnus Ericsson|Gustaf Dalén
+4|Vem är den svenske uppfinnaren bakom AGA-fyren?|Gustaf Dalén|Alfred Nobel|Anders Celsius|Carl Edvard Johansson
+4|Vilken svensk skapade temperaturskalan med 0 och 100 grader?|Anders Celsius|Carl von Linné|Jöns Jacob Berzelius|Anders Ångström
+4|Vilken svensk botaniker skapade systemet för namngivning av växter och djur?|Carl von Linné|Anders Celsius|Emanuel Swedenborg|Olof Rudbeck
+4|Vilken hinduisk gud har elefanthuvud?|Ganesha|Shiva|Vishnu|Brahma
+4|Vilken treenighet utgörs i kristendomen av Fadern, Sonen och den helige?|Ande|Profet|Ängel|Apostel
+4|Hur många apostlar hade Jesus enligt Bibeln?|Tolv|Sju|Tio|Fjorton
+4|Vilken bok är första i Bibeln?|Första Moseboken|Matteusevangeliet|Psaltaren|Uppenbarelseboken
+4|Vilken bok är sista i Bibeln?|Uppenbarelseboken|Psaltaren|Johannesevangeliet|Apostlagärningarna
+4|Hur många böner ber en muslim per dag enligt traditionen?|Fem|Tre|Sju|Två
+4|Hur många pelare har islam?|Fem|Tre|Sju|Tio
+4|Vilken stad är islams heligaste?|Mecka|Medina|Jerusalem|Kairo
+4|Vilken stad är helig för judar, kristna och muslimer?|Jerusalem|Bagdad|Istanbul|Kairo
+4|Vilken religion grundades av Siddhartha Gautama?|Buddhism|Hinduism|Taoism|Sikhism
+4|Vilken reformator spikade enligt traditionen upp 95 teser 1517?|Martin Luther|Johan Calvin|Ulrich Zwingli|Erasmus
+4|Vilken kyrka blev Sveriges statskyrka efter reformationen?|Lutherska kyrkan|Katolska kyrkan|Ortodoxa kyrkan|Anglikanska kyrkan
+4|Vilket år skildes Svenska kyrkan från staten?|2000|1950|1980|2010
+4|Vilken sorts organisation är Röda korset?|Hjälporganisation|Parti|Försvarsmakt|Bank
+4|Vilken organisation delar Nobels fredspris ut sedan 1901 i Norge?|Norska Nobelkommittén|Svenska Akademien|Karolinska institutet|FN
+4|Vem fick Nobels fredspris 1964 och var amerikansk medborgarrättsledare?|Martin Luther King|Nelson Mandela|Barack Obama|Malcolm X
+4|Vem fick Nobels fredspris 1979 för arbete bland fattiga i Calcutta?|Moder Teresa|Aung San Suu Kyi|Malala Yousafzai|Wangari Maathai
+4|Vem fick Nobels fredspris 1993 tillsammans med F.W. de Klerk?|Nelson Mandela|Desmond Tutu|Kofi Annan|Barack Obama
+4|Vilken svensk författare fick Nobelpriset i litteratur 1909?|Selma Lagerlöf|Verner von Heidenstam|Karin Boye|Pär Lagerkvist
+4|Vilken svensk fick Nobelpriset i litteratur 1974 tillsammans med Harry Martinson?|Eyvind Johnson|Pär Lagerkvist|Tomas Tranströmer|Vilhelm Moberg
+4|Vilken svensk poet fick Nobelpriset i litteratur 2011?|Tomas Tranströmer|Harry Martinson|Gunnar Ekelöf|Werner Aspenström
+4|Vem skrev romanen Utvandrarna?|Vilhelm Moberg|Eyvind Johnson|August Strindberg|Hjalmar Bergman
+4|Vem skrev pjäsen Fröken Julie?|August Strindberg|Henrik Ibsen|Hjalmar Söderberg|Pär Lagerkvist
+4|Vem skrev pjäsen Et dukkehjem?|Henrik Ibsen|August Strindberg|Bjørnstjerne Bjørnson|Knut Hamsun

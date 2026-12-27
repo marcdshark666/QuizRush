@@ -1,0 +1,221 @@
+2|Vilken orange grönsak växer under jorden och gillas av kaniner?|Morot|Gurka|Tomat|Majs
+2|Vem delar ut julklappar enligt svensk tradition?|Jultomten|Påskharen|Lucia|Tandfén
+2|Vilken årstid är det när löven faller av träden?|Hösten|Våren|Sommaren|Vintern
+2|Vilket redskap använder man för att vispa grädde?|Visp|Såg|Tång|Hammare
+2|Vad äter man ofta på bio?|Popcorn|Spaghetti|Soppa|Gröt
+2|Vilken mat steks tunn i panna av mjöl, mjölk och ägg?|Pannkaka|Köttbulle|Pizza|Korv
+2|Vilket djur ger oss ull?|Får|Ko|Gris|Höna
+2|Vilket bakverk är runt, sött och har hål i mitten och kommer från USA?|Donut|Kanelbulle|Våffla|Scone
+2|Vilken färg har mjölkchoklad?|Brun|Röd|Blå|Grön
+2|Vilket nöjesfält-åk går på räls med branta backar och loopar?|Berg-och-dalbana|Karusell|Spökhus|Radiobilar
+2|Vilken sädesart är popcorn gjort av?|Majs|Vete|Havre|Ris
+2|Vilken krydda sätter smak på kanelbullar?|Kanel|Peppar|Curry|Chili
+2|Vilket djur är Kalle Anka?|Anka|Gås|Svan|Höna
+2|Vad hänger man på väggen för att se vilken dag det är?|Kalender|Spegel|Tavla|Gardin
+2|Vilket redskap använder man för att måla väggar?|Målarrulle|Hammare|Såg|Spade
+2|Vilket djur är Musse Pigg?|Mus|Råtta|Kanin|Hamster
+2|Vilken stad har Eiffeltornet?|Paris|London|Rom|Madrid
+2|Vad har man på sig i simbassängen?|Badkläder|Skidoverall|Pälsmössa|Gummistövlar
+2|Vilken tropisk frukt har en krona av taggiga blad?|Ananas|Banan|Citron|Päron
+2|Vilket verktyg torkar man golvet med?|Mopp|Såg|Hammare|Kofot
+3|Vilket land kommer tacos från?|Mexiko|Spanien|Kuba|Argentina
+3|Vilken färg har brevlådor traditionellt i Sverige?|Gul|Röd|Blå|Grön
+3|Vilket verktyg skruvar man in en skruv med?|Skruvmejsel|Hammare|Tång|Såg
+3|Vilket verktyg sågar man trä med?|Såg|Sax|Borste|Penna
+3|Vilket klädesplagg är gjort av tjockt blått bomullstyg och har fickor på rumpan?|Jeans|Kjol|Slips|Mössa
+3|Vad kallas maten man tar med sig i en dosa till skolan eller jobbet?|Matlåda|Kakel|Jacka|Pennfodral
+3|Vilken sorts mat är lutfisk?|Fisk|Kött|Grönsak|Ost
+3|Vilken sorts potatis äts traditionellt på midsommar?|Färskpotatis|Pommes frites|Chips|Gratäng
+3|Vilket köksredskap öppnar en konservburk?|Konservöppnare|Hammare|Penna|Skruvmejsel
+3|Vilken dryck görs av mjölk och kakao?|Chokladmjölk|Cola|Saft|Kaffe
+3|Vilken sorts kött är en hamburgare oftast gjord av?|Nötkött|Fisk|Ost|Svamp
+3|Vilket djur är Musse Piggs vän Långben?|Hund|Katt|Mus|Anka
+3|Vilken färg har Sveriges flagga?|Blå och gul|Röd och vit|Grön och vit|Svart och gul
+3|Vilket fordon går på räls i stadens gator och drivs av el?|Spårvagn|Cykel|Lastbil|Ånglok
+3|Vilken sorts dryck är en smoothie?|Mixad frukt eller bär|Varm soppa|Alkoholfri öl|Vatten
+3|Vad är gröt oftast gjord av?|Havregryn|Pasta|Potatis|Ost
+3|Vilket land är känt för sina pyramider?|Egypten|Norge|Kanada|Irland
+3|Vad kallas dryck gjord av pressade apelsiner?|Apelsinjuice|Äppelmust|Choklad|Sodavatten
+3|Vilken sport spelas med en racket och en liten gul boll?|Tennis|Fotboll|Boxning|Simning
+3|Vilket tillbehör äts ofta med köttbullar i Sverige?|Lingonsylt|Honung|Marsipan|Vaniljsås
+3|Vad kallas den som kör en buss?|Busschaufför|Pilot|Lokförare|Kapten
+4|Vilken krydda är gul och används i curry?|Gurkmeja|Kanel|Paprika|Kryddpeppar
+4|Vad görs smör av?|Grädde|Äggvita|Olivolja|Potatis
+4|Vad görs ost av?|Mjölk|Ägg|Spannmål|Potatis
+4|Vad görs surkål av?|Vitkål|Rödkål|Spenat|Gurka
+4|Vilken veckodag är påskafton?|Lördag|Fredag|Söndag|Torsdag
+4|Vilken veckodag är påskdagen?|Söndag|Lördag|Måndag|Fredag
+4|Vilken veckodag infaller midsommarafton alltid på?|Fredag|Lördag|Torsdag|Söndag
+4|Vilket datum infaller valborgsmässoafton?|30 april|1 maj|31 mars|21 juni
+4|Hur många ljus tänds på fjärde advent i en adventsljusstake?|Fyra|Tre|Två|Sex
+4|Vilken dag äter svenskar traditionellt semla?|Fettisdagen|Skärtorsdagen|Nyårsdagen|Midsommarafton
+4|Vad kallas ett stort bord med många kalla och varma rätter där gästerna själva tar mat?|Smörgåsbord|Hörnsoffa|Matsal|Frukostbricka
+4|Vad betyder uttrycket att "ha is i magen"?|Att vara lugn|Att vara hungrig|Att vara förkyld|Att vara frusen
+4|Vad betyder uttrycket att "kasta in handduken"?|Att ge upp|Att börja städa|Att fira|Att duscha
+4|Vad betyder uttrycket att "hålla tummarna"?|Att önska lycka till|Att vara arg|Att sakna något|Att gömma något
+4|Vad betyder uttrycket att "sitta i klistret"?|Att vara i en knepig situation|Att pyssla|Att vara glad|Att vila
+4|Vad betyder uttrycket "att slå två flugor i en smäll"?|Klara två saker på en gång|Jaga insekter|Ha tur|Slå någon
+4|Hur många månader ingår i ett kvartal?|Tre|Fyra|Sex|Två
+4|Hur många år är ett decennium?|Tio|Hundra|Fem|Tjugo
+4|Hur många dagar är två veckor?|14|10|12|16
+4|Hur många sekunder har en timme?|3600|6000|360|1200
+4|Vilket bilmärke har ett lejon som logotyp?|Peugeot|Renault|Fiat|Opel
+4|Vilket bilmärke har en tjur som logotyp?|Lamborghini|Ferrari|Porsche|Maserati
+4|Från vilket land härstammar bilmärket Hyundai?|Sydkorea|Japan|Kina|Taiwan
+4|I vilket land har bilmärket Tesla sitt ursprung?|USA|Tyskland|Kanada|Sverige
+4|bilmärket Citroën kommer ursprungligen från vilket land?|Frankrike|Italien|Spanien|Belgien
+4|Vilket land räknas som ursprungsland för bilmärket Seat?|Spanien|Portugal|Italien|Mexiko
+4|Vad står bokstäverna SAS för i flygbolagets namn?|Scandinavian Airlines System|Swedish Air Service|Stockholm Air Shuttle|Southern Air Services
+4|Vilken stad ligger Heathrow flygplats vid?|London|Manchester|Dublin|Paris
+4|Vilken stad ligger Kastrup flygplats vid?|Köpenhamn|Oslo|Hamburg|Amsterdam
+4|Vilket land kommer snabbtåget TGV från?|Frankrike|Tyskland|Spanien|Italien
+4|Vilket lands snabbtåg kallas Shinkansen?|Japan|Kina|Sydkorea|Thailand
+4|Vilka brödrar byggde det första motorflygplanet som flög 1903?|Bröderna Wright|Bröderna Grimm|Bröderna Lumière|Bröderna Marx
+4|Vilket flygplan var överljudsplanet som flög mellan Europa och USA?|Concorde|Boeing 747|Airbus A380|Hercules
+4|Vilket flygplan kallas "Jumbojet"?|Boeing 747|Airbus A320|Concorde|Boeing 737
+4|Vad står "dl" för i ett recept?|Deciliter|Dekagram|Dagligen|Delikatess
+4|Vad står "msk" för i ett recept?|Matsked|Mjölsked|Mellansked|Mjölkskål
+4|Hur många milliliter är en deciliter?|100|10|1000|50
+4|Hur många teskedar går det på en matsked?|Tre|Två|Fem|Åtta
+4|Vilket land förknippas starkast med baskern som huvudbonad?|Frankrike|Mexiko|Kina|Kanada
+4|Vad kallas en stickad tröja som knäpps framtill?|Kofta|Slips|Fluga|Kavaj
+4|Vilket plagg bär man runt halsen när det är kallt?|Halsduk|Skärp|Handske|Strumpa
+4|Vilken leksaksfigur är Barbies pojkvän?|Ken|Max|Tom|Alex
+4|Hur många rutor har ett schackbräde?|64|32|100|81
+4|Hur många kort finns i en vanlig kortlek utan jokrar?|52|48|54|40
+4|Hur många tärningar används i spelet Yatzy?|Fem|Tre|Fyra|Sex
+4|Vad heter spelet där man ritar kryss och ringar på rutigt papper?|Luffarschack|Fia med knuff|Femkamp|Fyrtiotvå
+4|Vilket japanskt företag skapade Super Mario?|Nintendo|Sega|Sony|Atari
+4|Vilket spel handlar om fallande block och kommer från Sovjetunionen?|Tetris|Pong|Pac-Man|Snake
+4|Vad samlar en filatelist på?|Frimärken|Mynt|Fjärilar|Klockor
+4|Vad samlar en numismatiker på?|Mynt|Frimärken|Fjärilar|Vykort
+4|Vad studerar en ornitolog?|Fåglar|Fiskar|Insekter|Blommor
+4|Vad kallas skönskrift?|Kalligrafi|Stenografi|Typografi|Fotografi
+4|Vad kallas konsten att odla små träd i skålar?|Bonsai|Origami|Ikebana|Kalligrafi
+4|Vad kallas den japanska konsten att arrangera blommor?|Ikebana|Bonsai|Origami|Sudoku
+4|Vilket talpussel har ett rutnät med 9 gånger 9 rutor?|Sudoku|Korsord|Rebus|Tangram
+4|Vilket handarbete görs med två stickor?|Stickning|Virkning|Broderi|Vävning
+4|Vilket handarbete görs med en virknål?|Virkning|Stickning|Vävning|Tovning
+4|Från vilket land härstammar matrjoskadockorna?|Ryssland|Polen|Finland|Estland
+4|Vad kallas nudlar i soppa från Japan?|Ramen|Pad thai|Chow mein|Laksa
+4|Vad är tzatziki huvudsakligen gjord på?|Yoghurt och gurka|Äggvita|Tomat|Aubergine
+4|Vad är hummus huvudsakligen gjord på?|Kikärtor|Sojabönor|Linser|Havre
+4|Vad är guacamole huvudsakligen gjord på?|Avokado|Tomat|Gurka|Lök
+4|Vad kallas italiensk glass?|Gelato|Sorbet|Granita|Parfait
+4|Vad kallas den tunna italienska torkade skinkan som ofta serveras med melon?|Prosciutto|Salami|Chorizo|Bacon
+4|Vilken sorts korv är chorizo?|Spansk|Tysk|Svensk|Fransk
+4|Vilket ord är ett palindrom?|Rotor|Rutor|Kanon|Båtar
+4|Vad kallas ord som betyder ungefär samma sak?|Synonymer|Antonymer|Homonymer|Förkortningar
+5|Vilket datum firas Kanelbullens dag?|4 oktober|4 november|1 april|24 december
+5|Vilket datum firas Våffeldagen i Sverige?|25 mars|6 januari|1 maj|4 oktober
+5|Vilken veckodag har fått sitt namn efter guden Tor?|Torsdag|Tisdag|Onsdag|Lördag
+5|Vilken veckodag har fått sitt namn efter guden Oden?|Onsdag|Torsdag|Måndag|Fredag
+5|Vilken månad är uppkallad efter Julius Caesar?|Juli|Augusti|Juni|Januari
+5|Vilken månad är uppkallad efter kejsar Augustus?|Augusti|Juli|Mars|September
+5|Vilken månad är uppkallad efter den romerska krigsguden?|Mars|Maj|Juni|April
+5|Vilken månad är uppkallad efter den tvåansiktade guden Janus?|Januari|Juni|Juli|Mars
+5|Hur lång tid är en "fortnight" på engelska?|Två veckor|En vecka|Tre veckor|En månad
+5|Hur många år firar man med silverbröllop?|25|10|50|40
+5|Hur många år firar man med guldbröllop?|50|25|40|75
+5|I vilket land har osten gouda sitt ursprung?|Nederländerna|Schweiz|Italien|Spanien
+5|osten brie kommer ursprungligen från vilket land?|Frankrike|Danmark|Grekland|Norge
+5|Vilket land räknas som ursprungsland för osten gorgonzola?|Italien|England|Frankrike|Spanien
+5|Vilket land kommer osten emmentaler från?|Schweiz|Italien|Tyskland|Irland
+5|Vilket djur är Tony i flingreklamen för Frosties?|Tiger|Lejon|Björn|Räv
+5|Vilken figur är däckföretaget Michelins maskot?|Michelinmannen|Monopolmannen|Mr Peanut|Pillsbury Doughboy
+5|Vilken clown är maskot för McDonald's?|Ronald McDonald|Bozo|Pennywise|Krusty
+5|Vad är Apples logotyp?|Ett äpple med en tugga|Ett päron|Ett körsbär|En banan
+5|Vilket företag tillverkade Walkman?|Sony|Philips|Panasonic|Nokia
+5|Vilket företag introducerade kompaktkassetten 1963?|Philips|Sony|Apple|Kodak
+5|Från vilket land härstammar företaget Nokia?|Finland|Norge|Danmark|Estland
+5|I vilket land har leksaksföretaget Lego sitt ursprung?|Danmark|Sverige|Tyskland|Schweiz
+5|klädkedjan Zara kommer ursprungligen från vilket land?|Spanien|Italien|Frankrike|Portugal
+5|Vilket land räknas som ursprungsland för modehuset Gucci?|Italien|Frankrike|Spanien|Tyskland
+5|Vilket land kommer modehuset Hermès från?|Frankrike|Italien|Belgien|Schweiz
+5|Från vilket land härstammar regnrocksmärket Burberry?|Storbritannien|USA|Kanada|Irland
+5|I vilket land har klädkedjan Uniqlo sitt ursprung?|Japan|Kina|Sydkorea|Taiwan
+5|elektronikföretaget Samsung kommer ursprungligen från vilket land?|Sydkorea|Japan|Kina|Taiwan
+5|Vilket land räknas som ursprungsland för elektronikföretaget Philips?|Nederländerna|Belgien|Tyskland|Danmark
+5|Vilket land kommer livsmedelsföretaget Nestlé från?|Schweiz|Frankrike|Österrike|Belgien
+5|Från vilket land härstammar klockmärket Rolex?|Schweiz|Tyskland|Italien|Frankrike
+5|I vilket land har mönsterföretaget Marimekko sitt ursprung?|Finland|Sverige|Norge|Danmark
+5|godismärket Haribo kommer ursprungligen från vilket land?|Tyskland|Schweiz|Nederländerna|Danmark
+5|Vilket land räknas som ursprungsland för flygbolaget KLM?|Nederländerna|Belgien|Tyskland|Schweiz
+5|Vilket land kommer flygbolaget Qantas från?|Australien|Nya Zeeland|Sydafrika|Kanada
+5|Från vilket land härstammar flygbolaget Lufthansa?|Tyskland|Österrike|Schweiz|Nederländerna
+5|Vad betyder bokstäverna BMW i bilmärkets namn?|Bayerische Motoren Werke|Berliner Motor Werke|Bremer Motor Wagen|Baden Motor Werke
+5|Vad står Saab för i namnet?|Svenska Aeroplan Aktiebolaget|Sveriges Allmänna Automobil Bolag|Svensk Auto AB|Södra Aeroplan AB Bromma
+5|Vilken tunnel går Eurostar-tåget genom mellan London och Paris?|Kanaltunneln|Öresundstunneln|Mont Blanc-tunneln|Gotthardtunneln
+5|Vad kallas en stickad tröja på engelska som knäpps framtill?|Cardigan|Poncho|Kimono|Trenchcoat
+5|Vilket plagg är trenchcoat?|En lång vattentät rock med bälte|En stickad mössa|En sommarsandal|En badbyxa
+5|Vad kallas ull från merinofår?|Merinoull|Mohair|Alpacka|Angora
+5|Vilket klädesplagg är en lederhosen?|Läderbyxor från Bayern|En skotsk kjol|Japansk sandal|Indiskt sjal
+5|Vad kallas den skotska mönstrade rutiga väven?|Tartan|Paisley|Sammet|Tweed
+5|Hur många pjäser har varje spelare i början av ett schackparti?|16|12|20|8
+5|Vilken gul figur är den mest kända i Pokémon?|Pikachu|Eevee|Charmander|Bulbasaur
+5|I vilket land har Pokémon sitt ursprung?|Japan|USA|Sydkorea|Kina
+5|Vilken färg har Marios keps i Super Mario?|Röd|Grön|Blå|Gul
+5|Vem är teddybjörnen uppkallad efter?|Theodore Roosevelt|Abraham Lincoln|Winston Churchill|George Washington
+5|Vad kallas ord som stavas lika men har olika betydelse?|Homonymer|Synonymer|Antonymer|Anagram
+5|Vad betyder uttrycket att "gå som katten kring het gröt"?|Att tveka att komma till saken|Att skynda sig|Att fiska|Att laga mat
+5|Vad betyder uttrycket att "dra det kortaste strået"?|Att förlora eller få det sämsta|Att vinna|Att städa|Att plantera
+5|Vad kallas ord med motsatt betydelse?|Antonymer|Synonymer|Homonymer|Anagram
+5|Vilket djur är Pelle Svanslös?|Katt|Hund|Mus|Räv
+5|Vad kallas italienskt kaffe med mycket varm mjölk, ordagrant "mjölk" på italienska?|Caffè latte|Espresso|Ristretto|Lungo
+5|Vilket land är världens största kaffeproducent?|Brasilien|Colombia|Etiopien|Sverige
+5|Vilken mjuk ost är italiensk och ofta på pizza?|Mozzarella|Edamer|Cheddar|Brie
+6|Vilket djur ger ullen cashmere?|Get|Kanin|Lama|Får
+6|Vilket klädesmaterial kommer från silkesmaskar?|Siden|Bomull|Lin|Ull
+6|Vilket klädesmaterial kommer från linplantan?|Lin|Siden|Ull|Nylon
+6|Vilket land kommer fez-hatten ursprungligen ifrån, uppkallad efter staden?|Marocko|Spanien|Indien|Peru
+6|Vad heter den lilla väskan som bärs framför den skotska kilten?|Sporran|Plaid|Tartan|Brogue
+6|Hur många brickor ingår i ett vanligt dominospel upp till dubbel-sex?|28|36|24|32
+6|Vad betyder bilmärket Volvo på latin?|Jag rullar|Jag kör|Jag flyger|Jag vinner
+6|Vilken järnväg går mellan Moskva och Vladivostok?|Transsibiriska|Orientexpressen|Inlandsbanan|Blå tåget
+6|flygbolaget Emirates kommer ursprungligen från vilket land?|Förenade Arabemiraten|Saudiarabien|Qatar|Oman
+6|Vilket land räknas som ursprungsland för flygbolaget Ryanair?|Irland|England|Spanien|Polen
+6|Vilken svensk uppfann säkerhetständstickan 1844?|Gustaf Erik Pasch|Alfred Nobel|Lars Magnus Ericsson|Gideon Sundbäck
+6|Vilken svensk stad är känd för tändsticksindustrin?|Jönköping|Örebro|Borås|Karlstad
+6|Vilket landskap är Dalahästen från?|Dalarna|Skåne|Lappland|Gotland
+6|Vilket material är en klassisk dalahäst av?|Trä|Sten|Metall|Porslin
+6|Vilket område i Småland är känt för sina glasbruk?|Glasriket|Mälardalen|Bergslagen|Norrland
+6|Vilket finländskt porslinsmärke är känt för Moomin-muggar?|Arabia|Rörstrand|Gustavsberg|Royal Copenhagen
+6|Vilket land kommer Rubiks kub från?|Ungern|Polen|Tjeckien|Tyskland
+6|Vilket svenskt trätåg-märke ligger i Osby i Skåne?|Brio|Lego|Märklin|Playmobil
+6|Vilket företag tillverkar Hot Wheels-bilarna?|Mattel|Hasbro|Lego|Nintendo
+6|Vilken svensk uppfann dynamiten?|Alfred Nobel|Gustaf de Laval|Anders Celsius|Nils Bohlin
+6|Vilken svensk tillverkare uppfann trepunktsbältet för bilar?|Volvo|Saab|Scania|Ford
+6|Vilken ingenjör på Volvo utvecklade trepunktsbältet?|Nils Bohlin|Gideon Sundbäck|Sven Wingquist|Lars Magnus Ericsson
+6|Vad kallas den klädsel som skotska män bär kring midjan i rutigt tyg?|Kilt|Sarong|Kaftan|Toga
+6|Vilket land är hemland för kläderna dirndl och lederhosen i Alperna?|Tyskland och Österrike|Italien|Spanien|Frankrike
+6|Vilken krydda är världens dyraste och kommer från krokusblomma?|Saffran|Vanilj|Kanel|Ingefära
+6|Vilken ingrediens är den främsta i äkta marsipan?|Mandel|Hasselnöt|Valnöt|Pistage
+6|Vilken ingrediens är basen i pesto genovese tillsammans med olivolja?|Basilika|Persilja|Dill|Rosmarin
+6|Vilken ingrediens är den främsta i tofu?|Sojabönor|Ris|Mjölk|Vete
+6|Vilken sorts ris används ofta i risotto?|Arborioris|Jasminris|Basmatiris|Svartris
+6|Vilken är den främsta ingrediensen i japanska miso?|Fermenterade sojabönor|Ris|Fisk|Tång
+6|Vad kallas rå fisk serverad i tunna skivor i Japan utan ris?|Sashimi|Nigiri|Maki|Tempura
+6|Vad kallas friterade grönsaker och räkor i smet i Japan?|Tempura|Sashimi|Teriyaki|Miso
+6|Vilket grönt, starkt tillbehör serveras till sushi?|Wasabi|Senap|Pepparrot-sås|Ketchup
+6|Vilken ost används i en grekisk sallad?|Fetaost|Cheddar|Gouda|Edamer
+6|Vilken ost är traditionellt riven över Caesarsallad?|Parmesan|Cheddar|Feta|Brie
+6|Vilket land förknippas starkast med rätten moussaka?|Grekland|Italien|Spanien|Turkiet
+6|rätten gulasch är typiskt för vilket land?|Ungern|Polen|Tyskland|Rumänien
+6|Vilket land är känt för smörgåsen smørrebrød?|Danmark|Sverige|Finland|Island
+6|Vilket land förknippas starkast med rätten haggis?|Skottland|Irland|Wales|England
+6|rätten kimchi är typiskt för vilket land?|Sydkorea|Japan|Kina|Vietnam
+6|Vilket land är känt för rätten ceviche?|Peru|Spanien|Kuba|Italien
+6|Vilket land förknippas starkast med rätten pho?|Vietnam|Thailand|Kina|Korea
+6|belgiska våfflor är typiskt för vilket land?|Belgien|Nederländerna|Danmark|Norge
+6|Vilken stad är känd för sin Oktoberfest?|München|Hamburg|Berlin|Frankfurt
+6|Vilket land firar Diwali, ljusfestivalen?|Indien|Egypten|Japan|Brasilien
+6|Vilket land är känt för Día de Muertos, de dödas dag?|Mexiko|Spanien|Kuba|Chile
+6|Vilket datum firas Alla hjärtans dag?|14 februari|1 mars|8 mars|1 januari
+6|Vilket datum firas internationella kvinnodagen?|8 mars|14 februari|1 maj|21 juni
+6|Vilken sorts fisk görs gravad lax av?|Lax|Torsk|Sill|Gädda
+6|Vad kallas det tunna runda mjuka brödet som äts i Norrland och rullas ihop?|Tunnbröd|Fralla|Limpa|Ciabatta
+6|Vilken tidsenhet består av 100 år?|Sekel|Decennium|Millennium|Kvartal
+6|Vilken tidsenhet består av 1000 år?|Millennium|Sekel|Decennium|Generation
+6|Hur många dagar har ett skottår?|366|364|367|365
+6|Vilken dag infaller skottdagen?|29 februari|1 januari|31 december|28 februari
+6|Vilket namn har den kalender vi använder i dag?|Gregorianska kalendern|Julianska kalendern|Mayakalendern|Kinesiska kalendern

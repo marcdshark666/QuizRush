@@ -1,0 +1,52 @@
+5|Vilken sångerska sjöng I Wanna Dance with Somebody?|Whitney Houston|Mariah Carey|Janet Jackson|Paula Abdul
+5|Vilken sångare sjöng Take Me Home, Country Roads?|John Denver|Willie Nelson|Johnny Cash|Kenny Rogers
+5|Vilken gitarrist och sångare i Dire Straits sjöng Money for Nothing?|Mark Knopfler|Eric Clapton|Sting|Phil Collins
+5|Vilket band sjöng Don't Look Back in Anger?|Oasis|Blur|Pulp|Suede
+5|Vilket band sjöng Paranoid och leddes av Ozzy Osbourne?|Black Sabbath|Deep Purple|Judas Priest|Motörhead
+5|Vilken pojkgrupp sjöng Bye Bye Bye?|NSYNC|Backstreet Boys|98 Degrees|Boyzone
+5|Vilken sångerska sjöng Wrecking Ball?|Miley Cyrus|Katy Perry|Selena Gomez|Demi Lovato
+5|Vilken artist sjöng Dancing On My Own?|Robyn|Lykke Li|Tove Lo|Zara Larsson
+5|Vilken sångerska sjöng Bleeding Love?|Leona Lewis|Duffy|Adele|Rita Ora
+5|Vilken fransk sångerska sjöng La vie en rose?|Édith Piaf|Brigitte Bardot|Dalida|Mireille Mathieu
+5|Vilken sångare sjöng What a Wonderful World?|Louis Armstrong|Frank Sinatra|Nat King Cole|Ray Charles
+5|Vilket band sjöng (I Can't Get No) Satisfaction?|The Rolling Stones|The Beatles|The Kinks|The Who
+6|Vilket band sjöng Under the Bridge och Californication?|Red Hot Chili Peppers|Green Day|Blink-182|Weezer
+6|Vilket band sjöng Basket Case?|Green Day|Blink-182|The Offspring|Sum 41
+6|Vilket band sjöng Bring Me to Life?|Evanescence|Nightwish|Within Temptation|Lacuna Coil
+6|Vilken sångerska sjöng Girl on Fire?|Alicia Keys|Beyoncé|Rihanna|Jennifer Hudson
+6|Vilket instrument är den italienske instrumentmakaren Stradivarius mest berömd för?|Fioler|Gitarrer|Pianon|Flöjter
+6|Vilken musikepok tillhör Bach och Händel?|Barocken|Wienklassicismen|Romantiken|Impressionismen
+6|Vilken musikepok tillhör Mozart och Haydn?|Wienklassicismen|Barocken|Romantiken|Renässansen
+6|Vilken musikepok tillhör Chopin och Liszt?|Romantiken|Barocken|Wienklassicismen|Renässansen
+6|Vad kallas den lägsta kvinnliga sångrösten?|Alt|Sopran|Tenor|Baryton
+6|Vilket manligt röstläge ligger mellan tenor och bas?|Baryton|Alt|Sopran|Falsett
+6|Vilken svensk artist sjöng Habits och Talking Body?|Tove Lo|Robyn|Lykke Li|Zara Larsson
+6|Vilken italiensk tenor sjöng Con te partirò och Time to Say Goodbye?|Andrea Bocelli|Luciano Pavarotti|Plácido Domingo|José Carreras
+6|Vilket band sjöng Walk This Way tillsammans med Run-DMC?|Aerosmith|Kiss|Van Halen|Def Leppard
+6|Vilket band gjorde albumet The Wall?|Pink Floyd|Genesis|Yes|Rush
+6|Vem frontar Kiss och spelar bas med lång tunga?|Gene Simmons|Paul Stanley|Ace Frehley|Peter Criss
+6|Vem är sångare i Pearl Jam?|Eddie Vedder|Chris Cornell|Kurt Cobain|Scott Weiland
+6|Vem är sångare i Green Day?|Billie Joe Armstrong|Tom DeLonge|Mark Hoppus|Rivers Cuomo
+7|Vilket instrument spelar violinisten Itzhak Perlman?|Fiol|Cello|Piano|Flöjt
+7|Vem är sångare i Radiohead?|Thom Yorke|Damon Albarn|Chris Martin|Brandon Flowers
+7|Vem är sångare i Arctic Monkeys?|Alex Turner|Liam Gallagher|Alex Kapranos|Ian Brown
+7|Vem var sångare i The Smiths?|Morrissey|Robert Smith|Ian Curtis|Bono
+7|Vem är sångare i The Cure?|Robert Smith|Morrissey|Ian Curtis|Dave Gahan
+7|Vem var sångare i Linkin Park?|Chester Bennington|Chris Cornell|Scott Weiland|Layne Staley
+7|Vilket band sjöng In the End?|Linkin Park|Evanescence|Limp Bizkit|Papa Roach
+7|Vilket band sjöng Paint It Black?|The Rolling Stones|The Animals|The Kinks|The Beatles
+7|Vilket band gjorde albumet Wish You Were Here?|Pink Floyd|Yes|Genesis|Supertramp
+7|Vem sjöng Georgia on My Mind?|Ray Charles|Louis Armstrong|Nat King Cole|Sam Cooke
+7|Vilket album av Miles Davis från 1959 anses vara ett av jazzens mest älskade?|Kind of Blue|Bitches Brew|Birth of the Cool|Sketches of Spain
+7|Vilken sångerska kallades Lady Day?|Billie Holiday|Ella Fitzgerald|Nina Simone|Sarah Vaughan
+7|Vilken sångerska kallas First Lady of Song?|Ella Fitzgerald|Billie Holiday|Aretha Franklin|Dinah Washington
+7|Vilket band gjorde albumet Appetite for Destruction?|Guns N' Roses|Mötley Crüe|Poison|Def Leppard
+7|Vilket band gjorde albumet OK Computer?|Radiohead|Blur|Oasis|Muse
+7|Vilket band sjöng Losing My Religion?|R.E.M.|U2|The Cure|Pearl Jam
+7|Vilket band sjöng Karma Police?|Radiohead|Oasis|Coldplay|Muse
+7|Vilket band sjöng Do I Wanna Know?|Arctic Monkeys|The Strokes|Kasabian|Franz Ferdinand
+7|Vilket band sjöng My Generation?|The Who|The Kinks|The Rolling Stones|The Animals
+7|Vilket band sjöng Sweet Home Alabama?|Lynyrd Skynyrd|The Allman Brothers Band|ZZ Top|Creedence Clearwater Revival
+7|Vilken svensk artist sjöng I Follow Rivers?|Lykke Li|Robyn|Tove Lo|Zara Larsson
+7|Vilken svensk jazzsångerska spelade in Monicas vals?|Monica Zetterlund|Alice Babs|Lill Lindfors|Siw Malmkvist
+7|Vilken svensk tonsättare vann Oscar för musiken till Black Panther?|Ludwig Göransson|Hans Zimmer|Max Martin|Benny Andersson

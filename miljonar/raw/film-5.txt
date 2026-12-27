@@ -1,0 +1,204 @@
+1|Vem är Musse Piggs flickvän?|Mimmi Pigg|Kajsa Anka|Daisy Duck|Minnie Mouse
+1|Vad heter Kalle Ankas tre brorsöner tillsammans?|Knatte, Fnatte och Tjatte|Tick, Trick och Track|Pim, Pam och Pum|Kalle, Kajsa och Kurre
+1|Vad heter Kalle Ankas flickvän?|Kajsa Anka|Mimmi Pigg|Magica de Hex|Klarabella
+1|I vilken stad bor Kalle Anka?|Ankeborg|Gotham City|Springfield|Bikini Bottom
+1|Vad heter Pettsons katt?|Findus|Mackan|Pelle|Garfield
+1|Vem svingar sig fram i djungeln på lianer och ropar på sin apa?|Tarzan|Mowgli|Indiana Jones|Pinocchio
+1|Vad äter Bamse för att bli stark?|Dunderhonung|Spenat|Pannkakor|Vitlök
+1|Vilken Marvelhjälte har en hammare?|Thor|Iron Man|Hulken|Kapten Amerika
+1|Vilken färg har Grinchen?|Grön|Röd|Blå|Vit
+1|Vad är det för djur som biter Peter Parker så att han blir Spindelmannen?|En spindel|En orm|En fladdermus|En myra
+1|Vem är Spindelmannens vanliga namn?|Peter Parker|Clark Kent|Bruce Wayne|Tony Stark
+1|Vad heter Batmans vanliga namn?|Bruce Wayne|Peter Parker|Clark Kent|Steve Rogers
+1|Vilken kanin säger What's up, Doc?|Snurre Sprätt|Pelle Svanslös|Nalle Puh|Ior
+1|Vilken rörmokare med röd keps är hjälte i Super Mario?|Mario|Luigi|Wario|Toad
+1|Vilket djur är Scrat i Ice Age?|Ekorrliknande gnagare|Räv|Hund|Fågel
+1|Vilken figur ropar D'oh i TV-serien om en gul familj?|Homer Simpson|Fred Flinta|Peter Griffin|Stan Smith
+1|Vad heter pojken i Gunilla Bergströms böcker som bor med sin pappa och har en liten vän Mållgan?|Alfons Åberg|Pettson|Bamse|Emil
+1|Vad heter prinsessan i Star Wars?|Leia|Elsa|Jasmine|Aurora
+1|Vad kallas Jedis svärd?|Ljussvärd|Laserpistol|Lansen|Kraftspjutet
+1|Vilket föremål ska förstöras i Sagan om ringen?|Ringen|Kronan|Svärdet|Kristallen
+1|Vilken stor dinosaurie jagar människor i Jurassic Park?|Tyrannosaurus rex|Diplodocus|Stegosaurus|Triceratops
+1|Vad heter Batmans unga hjälpare?|Robin|Alfred|Nightwing|Joker
+1|Vad kallas en film där man ser tecknade bilder som rör sig?|Animerad film|Dokumentär|Nyhetssändning|Reklamfilm
+2|Vem är Marios bror i Super Mario?|Luigi|Bowser|Yoshi|Wario
+2|Vad heter Disneys fe med små vingar som följer Peter Pan?|Tinker Bell|Törnrosa|Merryweather|Fauna
+2|Vem är Peter Pans ärkefiende?|Kapten Krok|Jokern|Gargamel|Jafar
+2|Vad heter flickan i Peter Pan som följer med till Landet Ingenstans?|Wendy|Alice|Dorothy|Belle
+2|Vilken skurk i Askungen är Askungens elaka styvmor?|Lady Tremaine|Cruella de Vil|Ursula|Maleficent
+2|Vilket fordon förvandlas en pumpa till i Askungen?|En vagn|En båt|En bil|Ett flygplan
+2|Vilken saga handlar om en elak drottning som frågar en spegel vem som är vackrast?|Snövit|Törnrosa|Rapunzel|Askungen
+2|Vem är Robin Hood i Disneys film från 1973?|En räv|Ett lejon|En varg|En björn
+2|Vad jagar Scrat i Ice Age hela tiden?|En ekollon|En fisk|En ost|Ett ägg
+2|Vad heter prinsessan i Disneys Aladdin?|Jasmine|Belle|Ariel|Aurora
+2|Vad heter skurken i Aladdin som vill ha lampan?|Jafar|Scar|Hades|Gaston
+2|Vad heter robotarna som följer Luke Skywalker i Star Wars?|R2-D2 och C-3PO|WALL-E och EVE|HAL och Siri|Bender och Data
+2|Vilken planet kommer Stålmannen från?|Krypton|Mars|Tatooine|Pandora
+2|Vad heter Thors adopterade bror som är en bråkstake?|Loke|Odin|Heimdall|Balder
+2|Vad heter Iron Mans riktiga namn?|Tony Stark|Steve Rogers|Bruce Banner|Clint Barton
+2|Vad heter Hulkens riktiga namn?|Bruce Banner|Tony Stark|Peter Parker|Steve Rogers
+2|Vad heter Batmans butler?|Alfred|Jeeves|Robin|Gordon
+2|Vilket land kommer anime från?|Japan|Kina|Sydkorea|Thailand
+2|Vad kallas japanska serietidningar?|Manga|Anime|Comics|Kawaii
+2|Vilken ö bor Vaiana på?|Motunui|Atlantis|Neverland|Agrabah
+3|Vem är lejonungen Simbas farbror som tar över tronen?|Scar|Mufasa|Rafiki|Zazu
+3|Vad heter Simbas pappa i Lejonkungen?|Mufasa|Scar|Timon|Zazu
+3|Vilket djur är Pumbaa i Lejonkungen?|Vårtsvin|Hyena|Surikat|Apa
+3|Vad heter den kloka babianen i Lejonkungen?|Rafiki|Zazu|Timon|Pumbaa
+3|Vem är skurk i Den lilla sjöjungfrun med bläckfiskkropp?|Ursula|Maleficent|Hades|Jafar
+3|Vad heter Ariels fisk-vän?|Flounder|Nemo|Dory|Bruce
+3|Vad heter Geppettos lilla trädocka?|Pinocchio|Gepetto Jr|Marionette|Kasper
+3|Vem följer med Pinocchio som hans samvete?|Jiminy Cricket|Timothy Mouse|Bagheera|Baloo
+3|Vilken skurk i 101 dalmatiner vill göra en päls av valparna?|Cruella de Vil|Ursula|Lady Tremaine|Maleficent
+3|Vilken tiger är skurk i Djungelboken?|Shere Khan|Bagheera|Kaa|Baloo
+3|Vem är den svarta pantern i Djungelboken?|Bagheera|Baloo|Shere Khan|Kaa
+3|Vilket djur är Kaa i Djungelboken?|Orm|Panter|Tiger|Gorilla
+3|Vilket djur är Cheshirekatten från Alice i Underlandet känd för?|Ett stort leende|En röd hatt|Svarta fläckar|En blå svans
+3|Vem bor på ett slott i Notre Dame och är en puckelrygg som ringer i klockorna?|Quasimodo|Frollo|Phoebus|Esmeralda
+3|Vem är halvguden som hjälper Vaiana?|Maui|Hercules|Tarzan|Aladdin
+3|Vilka känslor styr Rileys huvud i Inside Out?|Glädje, ledsnad, ilska, rädsla och äckel|Kärlek, hat, avund och sorg|Hunger, trötthet och törst|Tur och otur
+3|Vad heter bärgningsbilen som är Blixten McQueens bästa vän i Bilar?|Bärgarn Mater|Doc Hudson|Sally|Luigi
+3|Vilket djur är Puss in Boots?|Katt|Hund|Räv|Kanin
+3|Vad heter draken i Så tränar du din drake?|Toothless|Smaug|Mushu|Falkor
+3|Vad heter pojken som tränar en drake i Så tränar du din drake?|Hiccup|Harry|Hans|Henry
+3|Vad är Gollum besatt av i Sagan om ringen?|Ringen|Guld|Fisk|Svärd
+3|Vilken stor skog bor ewokerna i Star Wars på?|Endor|Hoth|Tatooine|Naboo
+3|Vad heter pirat-skeppet i Peter Pan som Kapten Krok styr?|Jolly Roger|Black Pearl|Flying Dutchman|Queen Anne
+3|Vad kallas den som leder en filminspelning?|Regissör|Producent|Manusförfattare|Fotograf
+3|Vad kallas filmens text som rullar efter slutet?|Eftertexter|Förtexter|Rubriker|Undertexter
+3|Vad kallas en film utan ljud, som de äldsta filmerna?|Stumfilm|Ljudfilm|Animerad film|Dokumentär
+3|Vad kallas en film som visar verkliga händelser utan påhittad handling?|Dokumentär|Komedi|Thriller|Musikal
+3|Vilket land är Bollywood hemmahörande i?|Indien|Kina|Brasilien|Egypten
+4|Vem är skurk i Skönheten och Odjuret, en stor stark jägare?|Gaston|Jafar|Hades|Scar
+4|Vad heter ljusstaken i Skönheten och Odjuret?|Lumière|Cogsworth|Chip|Mrs Potts
+4|Vad heter den onda häxan som förbannar prinsessan i Törnrosa?|Maleficent|Ursula|Cruella|Lady Tremaine
+4|Vad heter draken som är Mulans lilla hjälpare?|Mushu|Toothless|Smaug|Falkor
+4|Vilket djur är Abu i Aladdin?|Apa|Papegoja|Tiger|Elefant
+4|Vilket djur är Iago i Aladdin?|Papegoja|Örn|Duva|Kråka
+4|Vilken gud är skurk i Disneys Hercules?|Hades|Poseidon|Zeus|Ares
+4|Vilken hästliknande varelse följer Hercules?|Pegasus|Trojanska hästen|Unicorn|Svarta Hingsten
+4|Vilket land hämtar Disneys Coco sin handling ifrån?|Mexiko|Spanien|Brasilien|Argentina
+4|Vilket land bor Disneys Merida i, med röd lockig hårman?|Skottland|Irland|England|Norge
+4|Vad heter hunden som pratar i Upp?|Dug|Max|Buddy|Rex
+4|Vad heter den gröna enögda monstret i Monsters, Inc.?|Mike Wazowski|Sulley|Randall|Boo
+4|Vad heter den stora blåa lurviga monstret i Monsters, Inc.?|Sulley|Mike|Boo|Randall
+4|Vad heter zebran i Madagaskar?|Marty|Alex|Melman|Gloria
+4|Vilket djur är Sid i Ice Age?|Sengångare|Elefant|Tiger|Mammut
+4|Vad heter Rapunzels kameleont?|Pascal|Flynn|Max|Maximus
+4|Vilket yrke har Elsas kompis Kristoff i Frost?|Isförsäljare|Soldat|Kock|Fiskare
+4|Vad heter Stålmannens fiende som är skallig affärsman?|Lex Luthor|Joker|Magneto|Thanos
+4|Vilket yrke har Clark Kent?|Journalist|Läkare|Polis|Advokat
+4|Vad heter Han Solos rymdskepp i Star Wars?|Millennium Falcon|Enterprise|Death Star|Nostromo
+4|Vilket land är Cannes ett filmfestivalnamn i?|Frankrike|Italien|Spanien|Schweiz
+4|Vad kallas Sveriges största filmpris?|Guldbaggen|Gyllene kameran|Guldbjörnen|Guldpalmen
+4|Vilket pris delas ut för bästa tv-program i USA?|Emmy|Oscar|Tony|Grammy
+4|Vad kallas en film som fortsätter en tidigare films handling?|Uppföljare|Förfilm|Remake|Dokumentär
+4|Vilken skådespelare kallas The Rock?|Dwayne Johnson|Vin Diesel|Jason Statham|Dolph Lundgren
+4|Vem spelar Ethan Hunt i Mission: Impossible?|Tom Cruise|Matt Damon|Brad Pitt|Keanu Reeves
+4|Vilken stad ligger Hollywood i?|Los Angeles|San Francisco|New York|Las Vegas
+5|Vem spelar Dominic Toretto i Fast and Furious?|Vin Diesel|Paul Walker|Dwayne Johnson|Jason Statham
+5|Vem spelar John Wick?|Keanu Reeves|Tom Cruise|Liam Neeson|Bruce Willis
+5|Vem spelar Deadpool i filmerna?|Ryan Reynolds|Hugh Jackman|Chris Evans|Ryan Gosling
+5|Vem spelar Doctor Strange?|Benedict Cumberbatch|Tom Hiddleston|Chris Hemsworth|Paul Bettany
+5|Vem spelar Loki i Marvelfilmerna?|Tom Hiddleston|Chris Hemsworth|Mark Ruffalo|Benedict Cumberbatch
+5|Vem spelar Nick Fury i Marvelfilmerna?|Samuel L. Jackson|Morgan Freeman|Denzel Washington|Idris Elba
+5|Vem spelar Spindelmannen i filmen från 2002?|Tobey Maguire|Andrew Garfield|Tom Holland|Jake Gyllenhaal
+5|Vem spelar Batman i The Dark Knight-trilogin?|Christian Bale|Ben Affleck|Robert Pattinson|George Clooney
+5|Vad heter Peter Parkers faster?|May|Rose|Betty|Susan
+5|Vad heter filmen om pojken Andys leksaker som får en ny rymdleksak?|Toy Story|Monsters Inc|Cars|Up
+5|Vem är Andys grannpojke som förstör leksaker i Toy Story?|Sid|Max|Ben|Tom
+5|Vad heter hajen i Hitta Nemo som sagt att fiskar är vänner, inte mat?|Bruce|Jaws|Tiger|Gill
+5|Vilken röst har Dory på originalspråk?|Ellen DeGeneres|Meryl Streep|Julia Roberts|Tina Fey
+5|Vad heter familjen i Pixars De otroliga?|Parr|Simpson|Flinta|Griffin
+5|Vad heter flickan med magi i Disneys Encanto?|Mirabel|Isabela|Luisa|Dolores
+5|Vilken sång blev stor hit från Encanto?|We Don't Talk About Bruno|Let It Go|How Far I'll Go|Colors of the Wind
+5|Vad heter pojken i Disneys Pocahontas som är en engelsk kapten?|John Smith|John Rolfe|Jack Sparrow|Will Turner
+5|Vem är kocken i Ratatouille som får hjälp av råttan?|Linguini|Gusteau|Skinner|Colette
+5|Vilket djur är Nick Wilde i Zootropolis?|Räv|Varg|Hund|Björn
+5|Vilket djur är Judy Hopps i Zootropolis?|Kanin|Hare|Katt|Mus
+5|Vilken sorts figur är Sonic?|Igelkott|Räv|Katt|Hund
+5|Vilket djur är Kung Fu Pandas mästare Shifu?|Röd panda|Mangust|Tiger|Apa
+5|Vilket djur är Gloria i Madagaskar?|Flodhäst|Giraff|Elefant|Noshörning
+5|Vilket djur är Melman i Madagaskar?|Giraff|Zebra|Hjort|Kamel
+5|I vilket land utspelar sig Mamma Mia?|Grekland|Italien|Spanien|Frankrike
+5|Vad kallas filmer som berättar om händelser före en tidigare film?|Prequel|Sequel|Remake|Spin-off
+5|Vad kallas ett svenskt filmpris som delas ut av Svenska Filminstitutet?|Guldbaggen|Gyllene Lejonet|Bronshästen|Guldpalmen
+5|Vad sägs traditionellt för att önska en skådespelare lycka till före premiär?|Hals- och benbrott|Lycka till|Krya på dig|Ta det lugnt
+5|Vilken teater ligger vid Nybroplan i Stockholm?|Dramaten|Operan|Stadsteatern|Cirkus
+5|Vad kallas en teaterföreställning med sång och dans?|Musikal|Monolog|Pantomim|Dokumentär
+6|Vem spelar Jason Bourne i filmerna?|Matt Damon|Tom Cruise|Daniel Craig|Mark Wahlberg
+6|Vem spelar Black Panther i filmen från 2018?|Chadwick Boseman|Michael B. Jordan|Idris Elba|Don Cheadle
+6|Vem spelar Hulken i The Avengers?|Mark Ruffalo|Edward Norton|Eric Bana|Bill Bixby
+6|Vem spelar Batman i filmen från 2022?|Robert Pattinson|Christian Bale|Ben Affleck|Michael Keaton
+6|Vem spelar Superman i filmen Man of Steel?|Henry Cavill|Brandon Routh|Christopher Reeve|Tom Welling
+6|Vem spelar Aquaman i filmerna?|Jason Momoa|Chris Hemsworth|Dave Bautista|Michael B. Jordan
+6|Vad kallas klappan som slås ihop framför kameran vid filminspelning?|Filmklappa|Klacka|Hammare|Tagningsslag
+6|Vad kallas personen som viskar repliker till skådespelare från scenens sidor?|Sufflör|Regissör|Scenmästare|Kostymör
+6|Vilket pris delas ut på Cannes filmfestival som högsta?|Guldpalmen|Guldlejonet|Guldbjörnen|Guldbaggen
+6|Vilket pris delas ut för bästa teaterpjäser i USA?|Tony|Emmy|Grammy|Oscar
+6|Vilken berömd gata i Los Angeles har stjärnor i trottoaren?|Hollywood Boulevard|Sunset Strip|Rodeo Drive|Wall Street
+6|Vilken rolig sak ropar Gollum om sin ring?|Min skatt|Min vän|Min ring|Min kung
+6|Vilken skådespelare spelar Gru?|Steve Carell|Jim Carrey|Will Ferrell|Mike Myers
+6|Vilka tre barn adopterar Gru?|Margo, Edith och Agnes|Lisa, Maggie och Bart|Anna, Elsa och Olaf|Kevin, Bob och Stuart
+6|Vad heter Harry Potters tryckta karta över Hogwarts?|Marodörernas karta|Skattkartan|Hogwarts atlas|Karta över Hogsmeade
+7|Vilken skådespelare spelar Star-Lord i Guardians of the Galaxy?|Chris Pratt|Chris Evans|Chris Hemsworth|Chris Pine
+7|Vem gör rösten till Groot i Guardians of the Galaxy på originalspråk?|Vin Diesel|Dwayne Johnson|Bradley Cooper|Sylvester Stallone
+7|Vilken skådespelare spelar skurken Thanos?|Josh Brolin|Thomas Haden Church|Mads Mikkelsen|Michael Keaton
+7|Vilken skådespelare spelar Hawkeye?|Jeremy Renner|Paul Rudd|Mark Ruffalo|Anthony Mackie
+7|Vilken skådespelare spelar Ant-Man?|Paul Rudd|Jeremy Renner|Chris Pratt|Ryan Reynolds
+7|Vilken skådespelerska spelar Gamora?|Zoe Saldana|Scarlett Johansson|Elizabeth Olsen|Karen Gillan
+7|Vilken skådespelerska spelar Scarlet Witch?|Elizabeth Olsen|Scarlett Johansson|Brie Larson|Natalie Portman
+7|Vilken skådespelerska spelar Pepper Potts?|Gwyneth Paltrow|Natalie Portman|Rachel McAdams|Jessica Alba
+7|Vilken skådespelare spelar Bane i The Dark Knight Rises?|Tom Hardy|Cillian Murphy|Christian Bale|Michael Caine
+7|Vilken skådespelerska spelar Catwoman i The Dark Knight Rises?|Anne Hathaway|Halle Berry|Michelle Pfeiffer|Zoë Kravitz
+7|Vilken skådespelare spelar Joker i Batman från 1989?|Jack Nicholson|Heath Ledger|Jared Leto|Mark Hamill
+7|Vilken skådespelare spelar Batman i Tim Burtons film från 1989?|Michael Keaton|Val Kilmer|George Clooney|Adam West
+7|Vilken regissör gjorde Batman från 1989?|Tim Burton|Christopher Nolan|Joel Schumacher|Zack Snyder
+7|Vilken kampsportsstjärna dog 1973 strax före premiären av Enter the Dragon?|Bruce Lee|Jackie Chan|Jet Li|Chuck Norris
+7|Vilken stad är Jackie Chan född i?|Hongkong|Peking|Shanghai|Tokyo
+7|Vilken stad hålls filmfestivalen Sundance i?|Park City i Utah|Austin i Texas|Toronto|San Francisco
+7|Vilken stad hålls Göteborg Film Festival?|Göteborg|Malmö|Stockholm|Uppsala
+7|Vilket pris delas ut på Berlins filmfestival?|Guldbjörnen|Guldpalmen|Guldlejonet|Guldbaggen
+7|Vad kallas en kort roll där en känd person dyker upp i en film?|Cameo|Stuntroll|Statist|Dubbel
+8|Vilket pris delas ut på filmfestivalen i Venedig?|Guldlejonet|Guldbjörnen|Guldpalmen|Bronshästen
+8|Vad kallas priset på Stockholms filmfestival?|Bronshästen|Guldbaggen|Gyllene Lejonet|Silverpalmen
+8|Vilket brittiskt filmpris delas ut av en akademi?|BAFTA|César|Goya|Guldbaggen
+8|Vilket franskt filmpris motsvarar Oscar?|César|BAFTA|Goya|David di Donatello
+8|Vilket pris delas ut för sämsta film i Hollywood?|Razzie|Emmy|Tony|Golden Globe
+8|Vilken stad är sammanknuten med Bollywood?|Mumbai|Delhi|Kolkata|Chennai
+8|Vad stod det på Hollywoodskylten från början 1923?|Hollywoodland|Hollywood Hills|Los Angeles|Filmstaden
+8|Hur många bilder per sekund är standarden för biofilm?|24|12|30|60
+8|Vilken stadsdel i Solna är känd för svensk filmhistoria?|Råsunda|Gärdet|Hammarby|Kista
+8|Vilket svenskt bolag grundades 1919 och byggde Råsundastudion?|Svensk Filmindustri|SVT|Sveriges Radio|Bonnier
+8|Vilken film från 1939 hade en gul tegelväg?|Trollkarlen från Oz|Borta med vinden|Pinocchio|Askungen
+8|Vem spelar Dorothy i Trollkarlen från Oz från 1939?|Judy Garland|Shirley Temple|Audrey Hepburn|Doris Day
+8|Vem spelar Maria von Trapp i The Sound of Music?|Julie Andrews|Audrey Hepburn|Doris Day|Natalie Wood
+8|I vilken stad utspelar sig Sound of Music?|Salzburg|Wien|Berlin|Zürich
+8|Vem skrev musiken till The Sound of Music tillsammans med Oscar Hammerstein?|Richard Rodgers|Leonard Bernstein|George Gershwin|Cole Porter
+8|Vilken sång i Sound of Music handlar om en blomma?|Edelweiss|Lilla Ros|Rosor|Tulpaner
+8|Vilken musikal bygger på Shakespeares Romeo och Julia och utspelar sig bland gängen Jets och Sharks?|West Side Story|Grease|Cabaret|Chicago
+8|Vilken musikal handlar om Sandy och Danny på high school?|Grease|Hair|Fame|Footloose
+8|Vilken musikal handlar om Eliza Doolittle?|My Fair Lady|Oliver|Annie|Evita
+8|Vilken musikal handlar om en föräldralös flicka med röda lockar?|Annie|Matilda|Oliver|Cats
+8|Vilken musikal handlar om en föräldralös pojke som ber om mer gröt?|Oliver|Annie|Les Misérables|Mary Poppins
+8|Vilken musikal är baserad på Victor Hugos roman och handlar om Jean Valjean?|Les Misérables|Phantom of the Opera|Chicago|Hair
+8|Vilken musikal bygger på T.S. Eliots dikter om katter?|Cats|Chess|Evita|Wicked
+8|Vilken musikal handlar om Eva Perón?|Evita|Chicago|Cabaret|Sunset Boulevard
+8|Vilken musikal handlar om Alexander Hamilton?|Hamilton|Rent|Wicked|Hair
+9|Vem skrev pjäsen Pygmalion som My Fair Lady bygger på?|George Bernard Shaw|Oscar Wilde|William Shakespeare|Harold Pinter
+9|Vilken amerikansk stad utspelar sig musikalen Chicago i?|Chicago|New York|Boston|Detroit
+9|Vilken musikal gjorde ABBA-medlemmarna Benny och Björn tillsammans med Tim Rice?|Chess|Cats|Evita|Rent
+9|Vilken sångerska spelar Sally Bowles i filmen Cabaret?|Liza Minnelli|Barbra Streisand|Judy Garland|Cher
+9|Vilken av dessa är Shakespeares pjäs om en dansk prins?|Hamlet|Othello|Macbeth|King Lear
+9|Vilken pjäs av Shakespeare handlar om en skotsk kung som mördar sin föregångare?|Macbeth|Hamlet|Othello|Richard III
+9|Vilken Shakespearepjäs handlar om en afrikansk general vars hustru Desdemona dör?|Othello|Hamlet|Macbeth|Romeo och Julia
+9|Vilken Shakespearepjäs innehåller älvorna Puck och Oberon?|En midsommarnattsdröm|Stormen|Hamlet|Köpmannen i Venedig
+9|Vilken familjs namn bär Romeo?|Montague|Capulet|Medici|Borgia
+9|Vilken familjs namn bär Julia?|Capulet|Montague|Borgia|Medici
+9|Vilken Shakespearepjäs innehåller karaktären Shylock?|Köpmannen i Venedig|Othello|Stormen|Henrik V
+9|Vilken Shakespearepjäs innehåller orden Et tu, Brute?|Julius Caesar|Hamlet|Macbeth|Richard III
+9|Vilken svensk skådespelare spelar Döden i Det sjunde inseglet?|Bengt Ekerot|Jarl Kulle|Gösta Ekman|Max von Sydow
+9|Vem skrev pjäsen Fröken Julie?|August Strindberg|Henrik Ibsen|Hjalmar Bergman|Lars Norén
+9|Vem skrev pjäsen Ett dockhem?|Henrik Ibsen|August Strindberg|Anton Tjechov|Bertolt Brecht
+9|Vem skrev pjäsen Måsen?|Anton Tjechov|Henrik Ibsen|Maxim Gorkij|Leo Tolstoj
+9|Vilket land är Les Misérables-författaren Victor Hugo från?|Frankrike|Belgien|Italien|Schweiz

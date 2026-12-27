@@ -1,0 +1,240 @@
+1|Vilket land består av en stor ö i Atlanten?|Island|Norge|Finland|Polen
+1|Hur många självständiga länder räknas till Norden?|Fem|Tre|Sju|Nio
+1|Vilken stad är känd för Kreml?|Moskva|Sankt Petersburg|Kyiv|Minsk
+1|Vilken stad är känd för sitt operahus med seglformade tak?|Sydney|Melbourne|Perth|Auckland
+1|Vilken stad är känd för Röda torget?|Moskva|Berlin|Prag|Warszawa
+1|I vilket land ligger Köpenhamn?|Danmark|Norge|Sverige|Tyskland
+1|I vilket land ligger Helsingfors?|Finland|Estland|Sverige|Norge
+1|I vilket land ligger Reykjavik?|Island|Grönland|Norge|Irland
+1|I vilket land ligger Tokyo?|Japan|Kina|Sydkorea|Thailand
+1|Vilket land ligger närmast norr om USA?|Kanada|Mexiko|Kuba|Island
+1|Vilket land ligger närmast söder om USA?|Mexiko|Kanada|Kuba|Brasilien
+1|Vilket hav ligger kring Nordpolen?|Norra ishavet|Atlanten|Stilla havet|Indiska oceanen
+1|I vilket land ligger berget Fuji?|Japan|Kina|Sydkorea|Indonesien
+1|I vilket land ligger Amazonas regnskog till största delen?|Brasilien|Kanada|Indien|Egypten
+1|I vilket land ligger Stockholm?|Sverige|Norge|Finland|Danmark
+1|I vilket land ligger Brandenburger Tor?|Tyskland|Österrike|Polen|Nederländerna
+2|Vilket land är känt för sina berg, sin choklad och sina klockor?|Schweiz|Österrike|Belgien|Tyskland
+2|Vilket land är känt för sina gejsrar och vulkaner mitt i Atlanten?|Island|Irland|Färöarna|Norge
+2|Vilket är Sydamerikas största land till ytan?|Brasilien|Argentina|Peru|Colombia
+2|Vilken av dessa städer ligger i Sverige?|Norrköping|Odense|Tampere|Bergen
+2|Vilken av dessa städer ligger i Norge?|Trondheim|Umeå|Aalborg|Oulu
+2|Vilken av dessa städer ligger i Tyskland?|München|Milano|Lyon|Porto
+2|Vilken av dessa städer ligger i Frankrike?|Marseille|Madrid|Neapel|Hamburg
+2|Vilken av dessa städer ligger i Spanien?|Sevilla|Lissabon|Porto|Genua
+2|Vilken av dessa städer ligger i USA?|Chicago|Toronto|Sydney|Manchester
+2|Vilken av dessa städer ligger i Kanada?|Toronto|Chicago|Boston|Seattle
+2|Vilken av dessa städer ligger i Storbritannien?|Manchester|Dublin|Lyon|Rotterdam
+2|Vilket hav ligger mellan Danmark och Storbritannien?|Nordsjön|Östersjön|Medelhavet|Atlanten
+2|Vilket hav ligger närmast Göteborg?|Kattegatt|Östersjön|Bottenhavet|Medelhavet
+2|Vilket land ligger öster om Norge?|Sverige|Island|Danmark|Irland
+2|Vilken svensk ö är känd för Almedalsveckan?|Gotland|Öland|Orust|Tjörn
+3|Vilket europeiskt land har en kvadratisk flagga med ett vitt kors på rött fält?|Schweiz|Danmark|England|Georgien
+3|Vilket lands flagga har ränderna svart, rött och guld?|Tyskland|Belgien|Estland|Ungern
+3|Vilket av dessa länder har en blå och gul flagga?|Ukraina|Rumänien|Litauen|Irland
+3|Vilket nordiskt lands flagga är röd med ett vitt kors?|Danmark|Finland|Sverige|Island
+3|Vilket nordiskt lands flagga är vit med ett blått kors?|Finland|Island|Norge|Danmark
+3|Vilket land har en flagga med tre lodräta fält i grönt, vitt och rött utan statsvapen?|Italien|Ungern|Bulgarien|Irland
+3|I vilket land ligger ögruppen Hawaii?|USA|Japan|Australien|Filippinerna
+3|I vilket land ligger Niagarafallen delvis?|Kanada|Mexiko|Brasilien|Kuba
+3|I vilket land ligger Neapel?|Italien|Grekland|Spanien|Portugal
+3|I vilket land ligger Prag?|Tjeckien|Slovakien|Polen|Österrike
+3|I vilket land ligger Budapest?|Ungern|Rumänien|Slovakien|Serbien
+3|I vilket land ligger staden Kiruna?|Sverige|Norge|Finland|Danmark
+3|I vilket land ligger staden Tromsø?|Norge|Sverige|Finland|Island
+3|I vilket land ligger staden Tampere?|Finland|Estland|Sverige|Norge
+3|I vilket land ligger staden Aarhus?|Danmark|Norge|Sverige|Tyskland
+3|I vilket land ligger staden Gdańsk?|Polen|Tyskland|Litauen|Ryssland
+4|Vilken är Frankrikes största stad?|Paris|Marseille|Lyon|Toulouse
+4|Vilken är Spaniens näst största stad?|Barcelona|Valencia|Sevilla|Bilbao
+4|Vilken är Italiens största stad?|Rom|Milano|Neapel|Turin
+4|Vilken är Tysklands största stad?|Berlin|Hamburg|München|Köln
+4|Vilken är USA:s största stad?|New York|Los Angeles|Chicago|Houston
+4|Vilken är Brasiliens största stad?|São Paulo|Rio de Janeiro|Brasília|Salvador
+4|Vilken är Kanadas största stad?|Toronto|Montréal|Vancouver|Ottawa
+4|Vilken är Schweiz största stad?|Zürich|Genève|Bern|Basel
+4|Vilken är Nederländernas största stad?|Amsterdam|Rotterdam|Haag|Utrecht
+4|Vilken är Polens största stad?|Warszawa|Kraków|Łódź|Gdańsk
+4|Vilken är Egyptens största stad?|Kairo|Alexandria|Giza|Luxor
+4|Vilken är Marockos största stad?|Casablanca|Rabat|Marrakech|Fès
+4|Vilken är Sydafrikas största stad?|Johannesburg|Kapstaden|Pretoria|Durban
+4|Vilken är Nigerias största stad?|Lagos|Abuja|Kano|Ibadan
+4|Vilken är Sveriges nordligaste stad?|Kiruna|Luleå|Haparanda|Gällivare
+4|Vilken är Norges största stad?|Oslo|Bergen|Trondheim|Stavanger
+5|Vilket nordiskt land saknar landgräns mot alla andra länder?|Island|Danmark|Finland|Norge
+5|Vilket nordiskt land har landgräns mot Tyskland?|Danmark|Sverige|Norge|Finland
+5|Vilket land ligger öster om Finland?|Ryssland|Estland|Norge|Sverige
+5|Vilket land ligger söder om Finland på andra sidan Finska viken?|Estland|Lettland|Litauen|Polen
+5|Vilket av dessa länder ligger vid Östersjön?|Lettland|Ungern|Tjeckien|Österrike
+5|Vilket av dessa länder saknar kust helt?|Schweiz|Portugal|Belgien|Irland
+5|Vilket av dessa länder saknar kust?|Österrike|Danmark|Grekland|Kroatien
+5|Vilket av dessa länder har kust mot Medelhavet?|Frankrike|Tyskland|Portugal|Schweiz
+5|Vilket av dessa länder har kust mot Svarta havet?|Bulgarien|Grekland|Serbien|Ungern
+5|Vilket av dessa länder har kust mot Adriatiska havet?|Kroatien|Rumänien|Bulgarien|Slovakien
+5|Vilket av dessa länder har kust mot Nordsjön?|Nederländerna|Polen|Finland|Estland
+5|Vilket av dessa länder har kust mot Kattegatt?|Danmark|Norge|Finland|Tyskland
+5|Vilket land gränsar till både Spanien och Frankrike?|Andorra|Monaco|Portugal|Italien
+5|Vilket av dessa länder har landgräns mot Sverige?|Finland|Danmark|Estland|Tyskland
+5|Vilket av dessa länder är en önation?|Japan|Danmark|Spanien|Thailand
+5|Vilken av dessa är en önation?|Filippinerna|Vietnam|Laos|Nepal
+6|Vilket av dessa länder har inte kust mot något hav?|Tjeckien|Estland|Polen|Slovenien
+6|Vilket av dessa sydamerikanska länder saknar kust?|Bolivia|Peru|Ecuador|Chile
+6|Vilket av dessa sydamerikanska länder saknar kust?|Paraguay|Uruguay|Venezuela|Guyana
+6|Vilket av dessa afrikanska länder saknar kust?|Tchad|Ghana|Kenya|Nigeria
+6|Vilket av dessa asiatiska länder saknar kust?|Mongoliet|Vietnam|Thailand|Sydkorea
+6|Vilket av dessa länder gränsar inte till Tyskland?|Spanien|Polen|Österrike|Danmark
+6|Vilket av dessa länder gränsar till Frankrike?|Schweiz|Österrike|Nederländerna|Portugal
+6|Vilket av dessa länder gränsar till Italien?|Slovenien|Kroatien|Ungern|Tyskland
+6|Vilket av dessa länder gränsar till Österrike?|Slovakien|Polen|Kroatien|Rumänien
+6|Vilket av dessa länder gränsar till Ungern?|Serbien|Bulgarien|Polen|Tjeckien
+6|Vilket av dessa länder gränsar till Polen?|Litauen|Lettland|Ungern|Rumänien
+6|Vilket av dessa länder gränsar till Norge?|Finland|Danmark|Island|Estland
+6|Vilket av dessa länder gränsar till USA?|Mexiko|Kuba|Guatemala|Bahamas
+6|Vilket av dessa länder gränsar till Kina?|Nepal|Thailand|Kambodja|Bangladesh
+6|Vilket av dessa länder gränsar till Brasilien?|Peru|Chile|Ecuador|Mexiko
+6|Vilket av dessa länder gränsar till Egypten?|Libyen|Tchad|Etiopien|Algeriet
+6|Vilket av dessa länder gränsar till Turkiet?|Grekland|Italien|Egypten|Saudiarabien
+7|Vilket är Afrikas största land till ytan?|Algeriet|Kongo-Kinshasa|Sudan|Libyen
+7|Vilket är Europas största land till ytan om Ryssland inte räknas?|Ukraina|Frankrike|Spanien|Sverige
+7|Vilket är det största landet i Sydostasien till ytan?|Indonesien|Thailand|Myanmar|Vietnam
+7|Vilket är det största landet i Mellanöstern till ytan?|Saudiarabien|Iran|Irak|Turkiet
+7|Vilket hav ligger mellan Grekland och Italien?|Joniska havet|Egeiska havet|Adriatiska havet|Svarta havet
+7|Vilken ö är Medelhavets näst största?|Sardinien|Cypern|Korsika|Kreta
+7|Vilket är Sydamerikas näst största land till ytan?|Argentina|Peru|Colombia|Bolivia
+7|Nicosia är huvudstad i vilket land?|Cypern|Malta|Grekland|Turkiet
+7|Riga är huvudstad i vilket land?|Lettland|Estland|Litauen|Finland
+7|Vilnius är huvudstad i vilket land?|Litauen|Lettland|Estland|Polen
+7|Minsk är huvudstad i vilket land?|Belarus|Ukraina|Litauen|Ryssland
+7|Sofia är huvudstad i vilket land?|Bulgarien|Rumänien|Serbien|Grekland
+7|Belgrad är huvudstad i vilket land?|Serbien|Kroatien|Montenegro|Slovenien
+8|Dhaka är huvudstad i vilket land?|Bangladesh|Pakistan|Indien|Nepal
+8|Kabul är huvudstad i vilket land?|Afghanistan|Pakistan|Iran|Uzbekistan
+8|Islamabad är huvudstad i vilket land?|Pakistan|Afghanistan|Indien|Iran
+8|Damaskus är huvudstad i vilket land?|Syrien|Libanon|Jordanien|Irak
+8|Beirut är huvudstad i vilket land?|Libanon|Syrien|Cypern|Jordanien
+8|Amman är huvudstad i vilket land?|Jordanien|Libanon|Syrien|Irak
+8|Muskat är huvudstad i vilket land?|Oman|Jemen|Qatar|Kuwait
+8|Doha är huvudstad i vilket land?|Qatar|Bahrain|Kuwait|Oman
+8|Manila är huvudstad i vilket land?|Filippinerna|Indonesien|Malaysia|Vietnam
+8|Bogotá är huvudstad i vilket land?|Colombia|Peru|Venezuela|Ecuador
+8|Kingston är huvudstad i vilket land?|Jamaica|Barbados|Bahamas|Haiti
+8|Panama City är huvudstad i vilket land?|Panama|Costa Rica|Colombia|Nicaragua
+8|Montevideo är huvudstad i vilket land?|Uruguay|Paraguay|Argentina|Chile
+8|Asunción är huvudstad i vilket land?|Paraguay|Uruguay|Bolivia|Peru
+8|Algier är huvudstad i vilket land?|Algeriet|Tunisien|Marocko|Libyen
+9|Vilken stad är Elfenbenskustens största?|Abidjan|Yamoussoukro|Bouaké|San-Pédro
+9|Vilken stad är Elfenbenskustens politiska huvudstad?|Yamoussoukro|Abidjan|Bouaké|Daloa
+9|Vilken är Tanzanias största stad?|Dar es Salaam|Dodoma|Arusha|Mwanza
+9|Vilken är Brasiliens näst största stad?|Rio de Janeiro|Brasília|Salvador|Belo Horizonte
+9|Vilken indisk stad är känd för filmindustrin Bollywood?|Mumbai|Delhi|Kolkata|Chennai
+9|Vilken amerikansk stad ligger vid Michigansjön?|Chicago|Detroit|Cleveland|Boston
+9|Vilken amerikansk stad är byggd vid Golden Gate-bron?|San Francisco|Seattle|Portland|San Diego
+9|Vilken amerikansk stad kallas Motor City?|Detroit|Chicago|Pittsburgh|Cleveland
+9|Vilken amerikansk stad räknas som jazzens vagga?|New Orleans|Memphis|Nashville|Atlanta
+9|Vilken amerikansk stad är känd som countrymusikens huvudstad?|Nashville|Memphis|Austin|Dallas
+9|Vilken stad i delstaten Nevada är känd som spelstad?|Las Vegas|Phoenix|Denver|Salt Lake City
+9|Vilken stad är huvudstad i den kanadensiska provinsen Québec?|Québec|Montréal|Ottawa|Toronto
+9|Vilken stad är huvudstad i den kanadensiska provinsen Ontario?|Toronto|Ottawa|Hamilton|London
+9|Vilken stad är huvudstad i den kanadensiska provinsen British Columbia?|Victoria|Vancouver|Kelowna|Prince George
+9|Vilken stad är huvudstad i den kanadensiska provinsen Alberta?|Edmonton|Calgary|Red Deer|Lethbridge
+9|Vilken stad är huvudstad i den australiska delstaten Victoria?|Melbourne|Sydney|Geelong|Ballarat
+9|Vilken stad är huvudstad i den australiska delstaten Queensland?|Brisbane|Cairns|Gold Coast|Townsville
+9|Vilken stad är huvudstad i Västra Australien?|Perth|Darwin|Adelaide|Fremantle
+10|Vilket land är Centralamerikas största till ytan?|Nicaragua|Guatemala|Honduras|Panama
+10|Vilket är Sydamerikas minsta självständiga land till ytan?|Surinam|Uruguay|Guyana|Paraguay
+10|Vilket är Asiens minsta land till ytan?|Maldiverna|Singapore|Bahrain|Brunei
+10|Vilket är Afrikas minsta land till ytan?|Seychellerna|Gambia|Comorerna|Mauritius
+10|Vilket är det näst största landet i Oceanien till ytan?|Papua Nya Guinea|Nya Zeeland|Fiji|Salomonöarna
+10|Vilken av dessa öar tillhör Grekland?|Rhodos|Malta|Cypern|Korsika
+10|Vilken av dessa öar tillhör Italien?|Sardinien|Mallorca|Korsika|Rhodos
+10|Vilken av dessa öar tillhör Kroatien?|Hvar|Korfu|Capri|Zakynthos
+10|Vilken av dessa öar tillhör Spanien?|Ibiza|Korfu|Malta|Capri
+10|Vilken av dessa öar tillhör Danmark?|Bornholm|Gotland|Öland|Åland
+10|Vilken av dessa öar tillhör Finland?|Åland|Gotland|Bornholm|Öland
+10|Vilken av dessa öar tillhör Estland?|Ösel|Gotland|Åland|Bornholm
+10|Vilken av dessa öar tillhör Tyskland?|Rügen|Bornholm|Gotland|Fårö
+10|Vilken av dessa öar tillhör Nederländerna?|Texel|Rügen|Bornholm|Wight
+10|Vilken av dessa öar tillhör Japan?|Okinawa|Hainan|Jeju|Sakhalin
+10|Vilken av dessa öar tillhör Kina?|Hainan|Okinawa|Jeju|Sakhalin
+11|Vilken fransk stad ligger vid floden Loire?|Orléans|Lyon|Rouen|Reims
+11|Vilken fransk stad ligger vid floden Seine nära Engelska kanalen?|Rouen|Lyon|Toulouse|Lille
+11|Vilken fransk stad ligger vid floden Garonne?|Toulouse|Nantes|Lyon|Marseille
+11|Vilken fransk stad ligger vid floden Rhône i Provence?|Avignon|Nice|Toulouse|Nantes
+11|Vilken tysk stad ligger vid floden Mosel?|Trier|Köln|Frankfurt|Hannover
+11|Vilken tysk stad ligger vid floden Neckar?|Heidelberg|Freiburg|München|Dresden
+11|Vilken tysk stad ligger vid floden Weser?|Bremen|Hamburg|Hannover|Köln
+11|Vilken polsk stad ligger vid floden Oder nära mynningen?|Szczecin|Gdańsk|Poznań|Łódź
+11|Vilken spansk stad ligger vid floden Tajo?|Toledo|Madrid|Salamanca|Córdoba
+11|Vilken italiensk stad ligger vid floden Arno?|Pisa|Siena|Bologna|Verona
+11|Vilken italiensk stad ligger vid floden Adige?|Verona|Padua|Parma|Bologna
+11|Vilken nederländsk stad ligger vid floden Maas?|Maastricht|Utrecht|Haag|Amsterdam
+11|Vilken belgisk stad ligger vid floden Maas?|Liège|Gent|Brygge|Mechelen
+11|Vilken irländsk stad ligger vid floden Liffey?|Dublin|Cork|Galway|Limerick
+11|Vilken skotsk stad ligger vid floden Clyde?|Glasgow|Edinburgh|Aberdeen|Dundee
+11|Vilken engelsk stad ligger vid floden Mersey?|Liverpool|Manchester|Leeds|Bristol
+11|Vilken engelsk stad ligger vid floden Tyne?|Newcastle|Leeds|Sheffield|Hull
+11|Vilken engelsk stad ligger vid floden Cam?|Cambridge|Oxford|Norwich|York
+12|Vilken är Sveriges fjärde största sjö?|Hjälmaren|Siljan|Storsjön|Torneträsk
+12|Vilken sjö i Dalarna ligger i ett gammalt meteoritnedslag?|Siljan|Orsasjön|Runn|Dellen
+12|Vilken sjö i Hälsingland har bildats av ett meteoritnedslag?|Dellen|Siljan|Runn|Orsasjön
+12|Vilken stad grundades 1621 av Gustav II Adolf vid Göta älv?|Göteborg|Karlstad|Kristianstad|Halmstad
+12|Vilken skånsk stad grundades av Kristian IV 1614?|Kristianstad|Karlskrona|Landskrona|Helsingborg
+12|Vilken svensk stad grundades 1680 som örlogsbas i Blekinge?|Karlskrona|Karlshamn|Ronneby|Kalmar
+12|Vilken svensk stad har landets största hamn?|Göteborg|Stockholm|Malmö|Helsingborg
+12|Vid vilken stad ligger rymdbasen Esrange?|Kiruna|Luleå|Gällivare|Arvidsjaur
+12|I vilken kommun ligger Ishotellet i Jukkasjärvi?|Kiruna|Gällivare|Jokkmokk|Pajala
+12|Vilken är Sveriges folkrikaste kommun efter Stockholm?|Göteborg|Malmö|Uppsala|Västerås
+12|Vilken stad är Volvos hemstad?|Göteborg|Trollhättan|Olofström|Linköping
+12|Vilken stad är känd för bilmärket Saab?|Trollhättan|Linköping|Eskilstuna|Södertälje
+12|Vilken stad är känd för lastbilstillverkaren Scania?|Södertälje|Eskilstuna|Karlstad|Borås
+12|I vilken stad öppnade IKEA sitt första varuhus?|Älmhult|Ljungby|Växjö|Alvesta
+13|Vilken öken ligger i norra Chile?|Atacama|Namib|Gobi|Kalahari
+13|Vilken öken ligger längs Namibias kust?|Namib|Kalahari|Sahara|Atacama
+13|Vilken öken ligger helt i västra Kina i Tarimbäckenet?|Taklamakan|Gobi|Thar|Karakum
+13|Vilken öken ligger i Indien och Pakistan?|Thar|Gobi|Taklamakan|Namib
+13|Vilken öken i Turkmenistan har en brinnande gaskrater?|Karakum|Kyzylkum|Gobi|Thar
+13|Vilken öken ligger i Botswana, Namibia och Sydafrika?|Kalahari|Namib|Sahara|Gobi
+13|Vilken öken ligger i sydvästra USA och norra Mexiko och är känd för saguarokaktusar?|Sonoranöknen|Mojaveöknen|Gobi|Atacama
+13|Vilken öken ligger i Mongoliet och norra Kina?|Gobi|Taklamakan|Thar|Karakum
+13|Vilken är Arabiska halvöns stora sandöken i söder?|Rub al-Khali|Negev|Namib|Thar
+13|Vilken halvö ligger i nordvästra Frankrike?|Bretagne|Sinai|Krim|Kola
+13|Vilken halvö ligger i nordvästra Ryssland vid Barents hav?|Kolahalvön|Krimhalvön|Jamal|Kamtjatka
+13|Vilken rysk halvö är känd för sina många vulkaner?|Kamtjatka|Kola|Krim|Tajmyr
+13|Vilken halvö ligger mellan Suezbukten och Aqababukten?|Sinai|Arabiska halvön|Anatolien|Krim
+13|Vilken halvö utgör Turkiets asiatiska del?|Anatolien|Krim|Sinai|Peloponnesos
+13|Vilken halvö utgör södra Grekland och skiljs från fastlandet av Korintkanalen?|Peloponnesos|Chalkidiki|Gallipoli|Kreta
+13|Vilken är världens största kalla öken?|Antarktis|Gobi|Patagonien|Tibet
+14|Vientiane är huvudstad i vilket land?|Laos|Kambodja|Vietnam|Thailand
+14|Naypyidaw är huvudstad i vilket land?|Myanmar|Thailand|Bangladesh|Laos
+14|Thimphu är huvudstad i vilket land?|Bhutan|Nepal|Bangladesh|Sri Lanka
+14|Malé är huvudstad i vilket land?|Maldiverna|Sri Lanka|Mauritius|Seychellerna
+14|Dili är huvudstad i vilket land?|Östtimor|Indonesien|Papua Nya Guinea|Filippinerna
+14|Port Moresby är huvudstad i vilket land?|Papua Nya Guinea|Salomonöarna|Vanuatu|Fiji
+14|Honiara är huvudstad i vilket land?|Salomonöarna|Vanuatu|Fiji|Samoa
+14|Port Vila är huvudstad i vilket land?|Vanuatu|Fiji|Samoa|Tonga
+14|Suva är huvudstad i vilket land?|Fiji|Samoa|Tonga|Vanuatu
+14|Apia är huvudstad i vilket land?|Samoa|Tonga|Fiji|Kiribati
+14|Nuku'alofa är huvudstad i vilket land?|Tonga|Samoa|Fiji|Tuvalu
+14|Majuro är huvudstad i vilket land?|Marshallöarna|Mikronesien|Palau|Tuvalu
+14|Palikir är huvudstad i vilket land?|Mikronesien|Marshallöarna|Palau|Kiribati
+14|Praia är huvudstad i vilket land?|Kap Verde|Guinea-Bissau|Senegal|Mauritius
+14|Moroni är huvudstad i vilket land?|Komorerna|Madagaskar|Mauritius|Seychellerna
+14|Port Louis är huvudstad i vilket land?|Mauritius|Seychellerna|Madagaskar|Komorerna
+14|Victoria är huvudstad i vilken önation i Indiska oceanen?|Seychellerna|Mauritius|Komorerna|Maldiverna
+14|São Tomé är huvudstad i vilket land?|São Tomé och Príncipe|Kap Verde|Angola|Gabon
+15|Roseau är huvudstad i vilket land?|Dominica|Saint Lucia|Grenada|Barbados
+15|Castries är huvudstad i vilket land?|Saint Lucia|Dominica|Grenada|Barbados
+15|Kingstown är huvudstad i vilket land?|Saint Vincent och Grenadinerna|Jamaica|Grenada|Dominica
+15|St. George's är huvudstad i vilket land?|Grenada|Barbados|Antigua och Barbuda|Saint Lucia
+15|Basseterre är huvudstad i vilket land?|Saint Kitts och Nevis|Antigua och Barbuda|Dominica|Grenada
+15|Paramaribo är huvudstad i vilket land?|Surinam|Guyana|Belize|Venezuela
+15|Belmopan är huvudstad i vilket land?|Belize|Guatemala|Honduras|El Salvador
+15|Funafuti är huvudstad i vilket land?|Tuvalu|Kiribati|Nauru|Samoa
+15|Vilken sjö ligger på gränsen mellan Estland och Ryssland?|Peipus|Ladoga|Onega|Võrtsjärv
+15|Vilken är Estlands största ö?|Ösel|Dagö|Muhu|Vormsi
+15|Vilken är Estlands näst största ö?|Dagö|Muhu|Vormsi|Ösel
+15|Vilken är Lettlands näst största stad?|Daugavpils|Liepāja|Jelgava|Jūrmala
+15|Vilken är Litauens näst största stad?|Kaunas|Klaipėda|Šiauliai|Panevėžys
+15|Vilken är Estlands näst största stad?|Tartu|Narva|Pärnu|Kohtla-Järve
+15|Vilken är Norges största sjö?|Mjøsa|Femunden|Røssvatnet|Tyrifjorden
+15|Vilken är Norges längsta älv?|Glomma|Lågen|Tana|Drammenselva

@@ -1,0 +1,70 @@
+3|Vilket land kommer Novak Djokovic ifrån?|Serbien|Kroatien|Bulgarien|Ryssland
+3|Vilket land kommer Sebastian Vettel ifrån?|Tyskland|Österrike|Schweiz|Nederländerna
+3|Vilket land kommer Kimi Räikkönen ifrån?|Finland|Sverige|Norge|Estland
+3|Vilket land kommer Michael Phelps ifrån?|USA|Australien|Kanada|Storbritannien
+3|Vilket land kommer Ayrton Senna ifrån?|Brasilien|Argentina|Portugal|Spanien
+3|Hur många hål har en full golfrunda?|18|12|16|20
+3|Vad kallas det i golf när man klarar ett hål på ett slag under par?|Birdie|Bogey|Eagle|Par
+3|Vilken stad är värd för tennisturneringen Wimbledon?|London|Manchester|Liverpool|Edinburgh
+3|Vilket land vann fotbolls-EM för herrar 2012?|Spanien|Italien|Tyskland|Portugal
+3|Vilket land vann fotbolls-EM för herrar 2008?|Spanien|Tyskland|Turkiet|Ryssland
+3|Vilket land vann fotbolls-EM för herrar 2004?|Grekland|Portugal|Tjeckien|Nederländerna
+3|Vilket land vann fotbolls-EM för herrar 1992?|Danmark|Tyskland|Sverige|Nederländerna
+3|Vilket land arrangerade fotbolls-VM 2014?|Brasilien|Argentina|Sydafrika|Tyskland
+3|Vilket land arrangerade fotbolls-VM 2010?|Sydafrika|Brasilien|Tyskland|Ryssland
+3|Vilket land arrangerade fotbolls-VM 2006?|Tyskland|Frankrike|Italien|England
+3|Vilket land arrangerade fotbolls-VM 2022?|Qatar|Saudiarabien|Förenade arabemiraten|Egypten
+3|Vilket land arrangerade fotbolls-VM 2002 tillsammans med Sydkorea?|Japan|Kina|Thailand|Australien
+3|Vilket land arrangerade fotbolls-VM 1994?|USA|Mexiko|Brasilien|Italien
+3|Vilket land arrangerade fotbolls-VM 1990?|Italien|Spanien|Frankrike|Västtyskland
+3|Vilket land arrangerade fotbolls-VM 1986?|Mexiko|Argentina|Spanien|USA
+3|Vilket land arrangerade fotbolls-VM 1982?|Spanien|Italien|Argentina|Frankrike
+3|Vilket land arrangerade fotbolls-VM 1978?|Argentina|Brasilien|Spanien|Mexiko
+3|Vilket land arrangerade fotbolls-VM 1970?|Mexiko|Brasilien|Chile|Italien
+3|Vilket land arrangerade fotbolls-VM 1958?|Sverige|Schweiz|Chile|Brasilien
+3|Vilket land arrangerade fotbolls-VM 1930, det allra första?|Uruguay|Argentina|Brasilien|Italien
+3|Vilket land vann det allra första fotbolls-VM 1930?|Uruguay|Argentina|Brasilien|Italien
+3|I vilket land började de antika olympiska spelen?|Grekland|Italien|Egypten|Turkiet
+3|Vilken medalj får tredjeplatsen i OS?|Brons|Silver|Koppar|Guld
+3|Hur ofta hålls sommar-OS?|Vart fjärde år|Vartannat år|Vart tredje år|Vart femte år
+3|Vilken sport är Tomas Brolin mest känd för?|Fotboll|Ishockey|Tennis|Golf
+3|Vilken sport är Shaquille O'Neal mest känd för?|Basket|Boxning|Fotboll|Golf
+3|Vilket schackbegrepp används när kungen hotas direkt?|Schack|Remi|Rockad|Patt
+3|Hur många bönder har varje spelare i schack vid partiets början?|Åtta|Sex|Tio|Tolv
+3|Vilken schackpjäs rör sig i en L-form?|Springaren|Tornet|Löparen|Kungen
+3|Vad heter prinsessan i många av Mario-spelen?|Peach|Zelda|Daisy|Leia
+3|Vad heter Marios bror i spelen?|Luigi|Wario|Yoshi|Toad
+3|Vad heter skurken som kidnappar prinsessan i Mario-spelen?|Bowser|Ganon|Eggman|Sephiroth
+3|Vilken gul elektrisk Pokémon är mest känd?|Pikachu|Charmander|Bulbasaur|Squirtle
+3|Vilket spel kallas Battle Royale och har bland annat byggande av konstruktioner?|Fortnite|Tetris|Pong|Zelda
+3|Vilket land kommer Nintendo ifrån?|Japan|USA|Sydkorea|Kina
+3|Vad heter den svenska versionen av brädspelet Scrabble?|Alfapet|Yatzy|Fia|Kalaha
+3|Hur många perioder är en ishockeymatch indelad i?|Tre|Två|Fyra|Sex
+3|Hur långa är perioderna i en ishockeymatch?|20 minuter|15 minuter|30 minuter|45 minuter
+3|Hur lång är varje halvlek i fotboll?|45 minuter|30 minuter|40 minuter|60 minuter
+3|Vilken inomhussport spelas med klubba och lätt plastboll med hål?|Innebandy|Bandy|Ishockey|Golf
+3|Hur ofta spelas fotbolls-VM för herrar?|Vart fjärde år|Vartannat år|Varje år|Vart femte år
+3|Vilken färg har kortet som visas för en varning i fotboll?|Gult|Rött|Blått|Grönt
+3|Vilken sport tävlar man i på Vasaloppet i Dalarna?|Längdskidåkning|Backhoppning|Skidskytte|Slalom
+3|Vilket land är värd för tävlingen Tour de France varje år?|Frankrike|Italien|Spanien|Belgien
+3|Hur många hjul har en cykel?|Två|Tre|Fyra|Ett
+3|Vilken sport spelas i den amerikanska ligan NFL?|Amerikansk fotboll|Baseboll|Basket|Ishockey
+3|Vilken sport spelas i den amerikanska ligan MLB?|Baseboll|Basket|Amerikansk fotboll|Ishockey
+3|Vilken sport är Anja Pärson och Pernilla Wiberg båda kända för?|Alpin skidåkning|Längdskidåkning|Skridskor|Skidskytte
+3|Vilket land är Real Madrid från?|Spanien|Italien|Portugal|Frankrike
+3|Vilket land är Juventus från?|Italien|Spanien|Frankrike|Portugal
+3|Vilket land är Bayern München från?|Tyskland|Österrike|Schweiz|Nederländerna
+3|Vilket land är Ajax från?|Nederländerna|Belgien|Tyskland|Danmark
+3|Vilket land är Benfica från?|Portugal|Spanien|Brasilien|Italien
+3|Vilket land är Celtic från?|Skottland|Irland|Wales|England
+3|Vilken stad är Manchester City från?|Manchester|Liverpool|London|Birmingham
+3|Vilken italiensk klubb har namnet Inter?|Internazionale|Napoli|Roma|Lazio
+3|Hur många perioder har en bandymatch?|Två halvlekar|Tre perioder|Fyra perioder|Fem perioder
+3|Vilket redskap använder man i bågskytte för att skjuta iväg pilen?|Båge|Gevär|Kastspjut|Slangbella
+3|Vilken sport spelas på en bana kallad pitch med wickets?|Cricket|Rugby|Golf|Baseboll
+3|Vilket land är cricketens hemland?|England|Indien|Australien|Sydafrika
+3|Vilket land är kampsporten karate från?|Japan|Kina|Korea|Thailand
+3|Vilken sport har termen "touchdown"?|Amerikansk fotboll|Basket|Golf|Ishockey
+3|Vilken sport har termen "home run"?|Baseboll|Cricket|Golf|Tennis
+3|Vilken sport har termen "slam dunk"?|Basket|Volleyboll|Handboll|Tennis
+3|Vilken sport har termen "knockout"?|Boxning|Tennis|Golf|Bowling

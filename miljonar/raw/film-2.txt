@@ -1,0 +1,266 @@
+1|Vilket djur är Dumbo?|Elefant|Noshörning|Flodhäst|Giraff
+1|Vilken Disneyfigur är en gul björn som älskar honung?|Nalle Puh|Baloo|Bamse|Mumin
+1|Vilken färg har Pikachu?|Gul|Röd|Blå|Grön
+1|Vad kallas filmerna där tecknade figurer rör sig?|Animerade filmer|Dokumentärer|Tystfilmer|Reklamfilmer
+1|Vad heter Bamses lilla vän som är en liten sköldpadda?|Skalman|Lille Skutt|Bumse|Brum
+2|Vem spelar Spindelmannen i filmerna från 2017 till 2021?|Tom Holland|Tobey Maguire|Andrew Garfield|Chris Pratt
+2|Vilken färg har Dorothys skor i filmen Trollkarlen från Oz från 1939?|Rubinröda|Gula|Blå|Gröna
+2|Vilken sång sjunger Judy Garland i Trollkarlen från Oz?|Over the Rainbow|My Way|Yesterday|Imagine
+2|Vad heter Elsas syster i Frost?|Anna|Belle|Jasmine|Aurora
+2|Vem spelar Black Widow i Marvelfilmerna?|Scarlett Johansson|Natalie Portman|Emma Stone|Zoe Saldana
+2|Vad heter hjälten i Disneys Aladdin som har en ande i en lampa som vän?|Aladdin|Hercules|Simba|Tarzan
+2|Vad heter dvärgen som alltid är sur i Snövit?|Butter|Glader|Blyger|Sover
+3|Vilken gammal komiker med hatt och käpp är känd som Vagabonden?|Charlie Chaplin|Buster Keaton|Stan Laurel|Harold Lloyd
+3|Vilka två komiker bildar paret Helan och Halvan?|Laurel och Hardy|Abbott och Costello|Hasse och Tage|Cheech och Chong
+4|Vem spelar huvudrollen som Maximus i Gladiator?|Russell Crowe|Mel Gibson|Brad Pitt|Gerard Butler
+4|Vilken svensk skådespelerska är känd för att ha vunnit tre Oscar?|Ingrid Bergman|Greta Garbo|Liv Ullmann|Anita Ekberg
+4|Vilken svensk skådespelerska och modell är känd för scenen i Fontana di Trevi i La Dolce Vita?|Anita Ekberg|Ingrid Bergman|Greta Garbo|Bibi Andersson
+4|Vilken stad är Broadway känd för sina teatrar i?|New York|Los Angeles|Chicago|London
+4|Vilket TV-program i SVT visas varje julafton klockan 15?|Kalle Anka och hans vänner önskar God Jul|Karl-Bertil Jonssons julafton|Tomtens julkalender|Sagostunden
+5|Vem spelade huvudrollen som Edward i Twilight-filmerna?|Robert Pattinson|Taylor Lautner|Zac Efron|Liam Hemsworth
+5|Vad heter ryssen Rocky Balboas motståndare i Rocky IV?|Ivan Drago|Apollo Creed|Clubber Lang|Mr T
+5|Vem spelar Dr. Watson i Sherlock-serien från 2010?|Martin Freeman|Jude Law|Benedict Cumberbatch|Ian McKellen
+5|Vem spelar Sherlock Holmes i BBC:s serie Sherlock från 2010?|Benedict Cumberbatch|Robert Downey Jr.|Martin Freeman|Tom Hiddleston
+6|Vilken regissör gjorde både Gladiator och Alien?|Ridley Scott|James Cameron|Tony Scott|David Fincher
+6|Vilken superhjälte hör hemma i Wakanda?|Black Panther|Hawkeye|Ant-Man|Doctor Strange
+6|Vem sjunger Bond-låten Skyfall?|Adele|Madonna|Sam Smith|Shirley Bassey
+6|Vilken film handlar om fångarna Andy Dufresne och Red i ett fängelse?|Nyckeln till frihet|Cell 211|Papillon|Alcatraz
+6|Vilken filmserie handlar om en trollkarlsskola, ett förbjudet skogsparti och ett uppdrag att besegra Voldemort?|Harry Potter|Narnia|Percy Jackson|Sagan om ringen
+7|Vilket år hade den första Harry Potter-filmen biopremiär?|2001|1999|2003|2005
+7|Vem låg bakom regin till Låt den rätte komma in från 2008?|Tomas Alfredson|Lukas Moodysson|Roy Andersson|Ruben Östlund
+7|Vem spelar Saga Norén i TV-serien Bron?|Sofia Helin|Malin Crépin|Lena Endre|Sanna Persson
+7|Vilken film med Tom Hanks vann Oscar för bästa film för 1994 års filmer?|Forrest Gump|Pulp Fiction|Lejonkungen|Titanic
+7|I vilket land ligger staden Casablanca?|Marocko|Egypten|Algeriet|Tunisien
+7|Vem spelade James Bond i den första Bond-filmen Dr. No från 1962?|Sean Connery|Roger Moore|George Lazenby|Timothy Dalton
+7|Vem komponerade musiken till de första sex Star Wars-filmerna?|John Williams|Hans Zimmer|Ennio Morricone|Howard Shore
+7|Vem komponerade musiken till filmerna om Sagan om ringen?|Howard Shore|John Williams|Hans Zimmer|James Horner
+7|Vilken sång i Lejonkungen från 1994 sjungs i början av filmen?|Circle of Life|Hakuna Matata|Be Prepared|Under the Sea
+7|Vem skrev musiken till Disneys Lejonkungen tillsammans med textförfattaren Tim Rice?|Elton John|Phil Collins|Sting|Billy Joel
+7|Vem sjöng och skrev sånger till Disneys Tarzan från 1999?|Phil Collins|Elton John|Peter Gabriel|Michael Jackson
+7|Vem gör rösten till Woody i Toy Story?|Tom Hanks|Tim Allen|Billy Crystal|Robin Williams
+7|Vem gör rösten till Buzz Lightyear i originalversionen av Toy Story?|Tim Allen|Tom Hanks|Jim Carrey|Steve Carell
+7|Vilken svensk film vann Guldpalmen i Cannes 2017?|The Square|Turist|Force Majeure|Borg
+7|Vilken filmskapare regisserade The Square?|Ruben Östlund|Roy Andersson|Lukas Moodysson|Tomas Alfredson
+7|Vilken TV-serie handlar om maffiabossen Tony Soprano?|The Sopranos|The Wire|Boardwalk Empire|Narcos
+7|Vilken amerikansk TV-serie handlar om kemiläraren Walter White som börjar tillverka droger?|Breaking Bad|Better Call Saul|Ozark|Dexter
+7|Vem skapade TV-serien The Simpsons?|Matt Groening|Seth MacFarlane|Trey Parker|Mike Judge
+7|Vilket kafé hänger vännerna i Friends ofta på?|Central Perk|Cheers|Moe's|Monk's
+7|Vilken skådespelerska spelar Rachel i Friends?|Jennifer Aniston|Courteney Cox|Lisa Kudrow|Reese Witherspoon
+7|Vilken film med Jim Carrey handlar om en man vars hela liv sänds som TV-program?|The Truman Show|Liar Liar|The Mask|Bruce Almighty
+7|Vad heter draken i Hobbit-filmerna?|Smaug|Glaurung|Drogon|Toothless
+7|Vem spelar rollen som Gollum i Sagan om ringen?|Andy Serkis|Ian McKellen|Hugo Weaving|Elijah Wood
+7|Vad heter Daniel Craigs första Bond-film?|Casino Royale|Skyfall|Quantum of Solace|Spectre
+8|Vem regisserade Taxi Driver från 1976?|Martin Scorsese|Francis Ford Coppola|Brian De Palma|Sidney Lumet
+8|Vem spelar Travis Bickle i Taxi Driver?|Robert De Niro|Al Pacino|Dustin Hoffman|Jack Nicholson
+8|Vem spelar Don Vito Corleone i Gudfadern från 1972?|Marlon Brando|Robert De Niro|Al Pacino|James Caan
+8|Vilken regissör står bakom Gudfadern?|Francis Ford Coppola|Martin Scorsese|Sergio Leone|Brian De Palma
+8|Vem skrev romanen Gudfadern som filmen bygger på?|Mario Puzo|Don DeLillo|Elmore Leonard|Truman Capote
+8|Vilken film innehåller repliken Here's looking at you, kid?|Casablanca|Gone with the Wind|Citizen Kane|Vertigo
+8|Vem spelar Rick Blaine i Casablanca?|Humphrey Bogart|Cary Grant|Gary Cooper|James Stewart
+8|Vem spelar Ilsa Lund i Casablanca?|Ingrid Bergman|Greta Garbo|Rita Hayworth|Lauren Bacall
+8|Vilken film från 1939 innehåller karaktären Scarlett O'Hara?|Borta med vinden|Casablanca|Rebecca|Dr Zjivago
+8|Vilket ord är det sista som Charles Foster Kane säger i Citizen Kane?|Rosebud|Xanadu|Mother|Sleigh
+8|Vem spelar huvudrollen och regisserar Citizen Kane?|Orson Welles|Alfred Hitchcock|John Huston|Humphrey Bogart
+8|Vilken Charlie Chaplin-film parodierar Hitler?|Diktatorn|Moderna tider|Cirkus|Guldfebern
+8|Vem spelar Norman Bates i Psycho från 1960?|Anthony Perkins|James Stewart|Cary Grant|Gregory Peck
+8|Vem spelar Hannibal Lecter i Lammen tystnar?|Anthony Hopkins|Ralph Fiennes|Gary Oldman|Brian Cox
+8|Vem spelar FBI-eleven Clarice Starling i Lammen tystnar?|Jodie Foster|Sigourney Weaver|Julia Roberts|Meryl Streep
+8|Vem låg bakom regin till Inception?|Christopher Nolan|Denis Villeneuve|Darren Aronofsky|David Fincher
+8|Vilken filmskapare regisserade Blade Runner från 1982?|Ridley Scott|James Cameron|Steven Spielberg|John Carpenter
+8|Vem spelar Ellen Ripley i Alien?|Sigourney Weaver|Linda Hamilton|Jamie Lee Curtis|Geena Davis
+8|Vem regisserade Tillbaka till framtiden från 1985?|Robert Zemeckis|Steven Spielberg|Joe Dante|Ron Howard
+8|Vilken sorts bil är tidsmaskinen i Tillbaka till framtiden?|DeLorean|Ford Mustang|Chevrolet Corvette|Cadillac
+8|Vem spelar Neo i Matrix?|Keanu Reeves|Brad Pitt|Hugo Weaving|Tom Cruise
+8|Vem spelar Mikael Blomkvist i de svenska filmerna om Millennium-trilogin?|Michael Nyqvist|Rolf Lassgård|Peter Haber|Joel Kinnaman
+8|Vem spelar Lisbeth Salander i de svenska filmerna om Millennium-trilogin?|Noomi Rapace|Rooney Mara|Alicia Vikander|Lena Endre
+8|Vem spelar Gunvald Larsson i TV-serien Beck?|Mikael Persbrandt|Peter Haber|Jakob Eklund|Rolf Lassgård
+8|Vem spelar Martin Beck i TV-serien Beck från 1997 och framåt?|Peter Haber|Mikael Persbrandt|Krister Henriksson|Gösta Ekman
+8|Vilken svensk film från 1985 nominerades till Oscar för bästa regi?|Mitt liv som hund|Tillsammans|Elvira Madigan|Jalla! Jalla!
+9|Vem vann Oscar för bästa regi för Schindler's List?|Steven Spielberg|Martin Scorsese|Robert Zemeckis|Oliver Stone
+9|Vilken film fick elva Oscars 1998?|Titanic|Gudfadern|Forrest Gump|Gladiator
+9|Vilken regissör anses ha skapat Psycho och Vertigo men fick aldrig Oscar för bästa regi?|Alfred Hitchcock|Steven Spielberg|Stanley Kubrick|Billy Wilder
+9|Vem spelar Jack Torrance i Ondskans hotell The Shining?|Jack Nicholson|Robert De Niro|Al Pacino|Jack Lemmon
+9|Vem skrev romanen The Shining?|Stephen King|Dean Koontz|Anne Rice|Clive Barker
+9|Vem skrev romanen Fight Club?|Chuck Palahniuk|Bret Easton Ellis|Irvine Welsh|Don DeLillo
+9|Vem skrev romanen Jurassic Park?|Michael Crichton|Isaac Asimov|Arthur C. Clarke|Tom Clancy
+9|Vem skrev romanen Hajen som filmen bygger på?|Peter Benchley|Michael Crichton|Stephen King|John Grisham
+9|Vem skrev böckerna om Hungerspelen?|Suzanne Collins|Veronica Roth|Stephenie Meyer|J.K. Rowling
+9|Vem skrev berättelsen om Mary Poppins?|P.L. Travers|Roald Dahl|Enid Blyton|A.A. Milne
+9|Vem skrev Djungelboken?|Rudyard Kipling|Jack London|Mark Twain|Robert Louis Stevenson
+9|Vem skrev Peter Pan?|J.M. Barrie|Lewis Carroll|A.A. Milne|Roald Dahl
+9|Vem skrev sagan om Pinocchio?|Carlo Collodi|Hans Christian Andersen|Bröderna Grimm|Selma Lagerlöf
+9|Vem skrev Alice i Underlandet?|Lewis Carroll|J.M. Barrie|C.S. Lewis|Roald Dahl
+9|Vem skrev sagan Den lilla sjöjungfrun?|H.C. Andersen|Bröderna Grimm|Astrid Lindgren|Selma Lagerlöf
+9|Vem spelade Bond i filmen GoldenEye från 1995?|Pierce Brosnan|Timothy Dalton|Roger Moore|Daniel Craig
+9|Vem spelade Bond i Live and Let Die från 1973?|Roger Moore|Sean Connery|Timothy Dalton|George Lazenby
+9|Vilken skådespelare spelade Bond endast en gång, i På hemligt uppdrag för hennes majestät?|George Lazenby|Timothy Dalton|David Niven|Sean Connery
+9|Vem spelar Aragorn i Sagan om ringen-filmerna?|Viggo Mortensen|Orlando Bloom|Sean Bean|Christopher Lee
+9|Vem spelar Gandalf i Sagan om ringen?|Ian McKellen|Ian Holm|Christopher Lee|Patrick Stewart
+9|Vem spelar Severus Snape i Harry Potter-filmerna?|Alan Rickman|Gary Oldman|Ralph Fiennes|Michael Gambon
+9|Vem spelar Hagrid i Harry Potter-filmerna?|Robbie Coltrane|Timothy Spall|Brendan Gleeson|Jim Broadbent
+9|Vem spelar Voldemort i Harry Potter-filmerna?|Ralph Fiennes|Alan Rickman|Jason Isaacs|Gary Oldman
+9|Vilken regissör står bakom de två första Harry Potter-filmerna?|Chris Columbus|Alfonso Cuarón|David Yates|Mike Newell
+9|Vem spelar Thor i Marvelfilmerna?|Chris Hemsworth|Chris Evans|Chris Pratt|Liam Hemsworth
+9|Vem skapade Spindelmannen tillsammans med Steve Ditko?|Stan Lee|Jack Kirby|Bob Kane|Walt Disney
+10|Vem spelar Alexander i Ingmar Bergmans Fanny och Alexander?|Bertil Guve|Jan Malmsjö|Börje Ahlstedt|Erland Josephson
+10|Vilket år hade Fanny och Alexander biopremiär i Sverige?|1982|1979|1985|1988
+10|Vem spelar biskop Vergerus i Fanny och Alexander?|Jan Malmsjö|Max von Sydow|Erland Josephson|Gunnar Björnstrand
+10|På vilken ö bodde Ingmar Bergman under sina senare år?|Fårö|Gotland|Öland|Ven
+10|Vem spelar riddaren Antonius Block i Det sjunde inseglet?|Max von Sydow|Gunnar Björnstrand|Erland Josephson|Bengt Ekerot
+10|Vilken svensk regissör gjorde Elvira Madigan från 1967?|Bo Widerberg|Jan Troell|Vilgot Sjöman|Mai Zetterling
+10|Vem låg bakom regin till Utvandrarna från 1971?|Jan Troell|Bo Widerberg|Ingmar Bergman|Vilgot Sjöman
+10|Vem skrev romanen Utvandrarna som Jan Troells film bygger på?|Vilhelm Moberg|Harry Martinson|Eyvind Johnson|Pär Lagerkvist
+10|Vilken skådespelerska spelar Kristina i Utvandrarna?|Liv Ullmann|Bibi Andersson|Ingrid Thulin|Harriet Andersson
+10|Vilken filmskapare regisserade Jag är nyfiken gul?|Vilgot Sjöman|Bo Widerberg|Ingmar Bergman|Jan Troell
+10|Vem regisserade Fucking Åmål?|Lukas Moodysson|Josef Fares|Roy Andersson|Lasse Hallström
+10|Vilken svensk regissör vann Guldpalmen både för The Square och Triangle of Sadness?|Ruben Östlund|Roy Andersson|Tomas Alfredson|Lukas Moodysson
+10|Vilken regissör står bakom Så som i himmelen från 2004?|Kay Pollak|Colin Nutley|Lasse Hallström|Josef Fares
+10|Vem spelar dirigenten Daniel Daréus i Så som i himmelen?|Michael Nyqvist|Rolf Lassgård|Mikael Persbrandt|Peter Stormare
+10|Vilken svensk regissör gjorde En duva satt på en gren och funderade på tillvaron?|Roy Andersson|Ruben Östlund|Lasse Hallström|Jan Troell
+10|Vem skrev romanen Låt den rätte komma in?|John Ajvide Lindqvist|Stieg Larsson|Henning Mankell|Jonas Jonasson
+10|Vem låg bakom regin till filmen Pelle Erövraren från 1987?|Bille August|Lars von Trier|Thomas Vinterberg|Gabriel Axel
+10|Vilken filmskapare regisserade Festen från 1998?|Thomas Vinterberg|Lars von Trier|Bille August|Susanne Bier
+10|Vem regisserade Dancer in the Dark från 2000?|Lars von Trier|Thomas Vinterberg|Nicolas Winding Refn|Bille August
+10|Vem spelar huvudrollen i Dancer in the Dark?|Björk|Emily Watson|Nicole Kidman|Penélope Cruz
+10|Vilken regissör står bakom Parasite?|Bong Joon-ho|Park Chan-wook|Ang Lee|Hirokazu Kore-eda
+10|Vem låg bakom regin till Spirited Away?|Hayao Miyazaki|Akira Kurosawa|Satoshi Kon|Makoto Shinkai
+10|Vilken filmskapare regisserade De sju samurajerna?|Akira Kurosawa|Hayao Miyazaki|Yasujiro Ozu|Takeshi Kitano
+10|Vem regisserade Den gode, den onde och den fule?|Sergio Leone|Sergio Corbucci|Clint Eastwood|Federico Fellini
+10|Vem komponerade musiken till Den gode, den onde och den fule?|Ennio Morricone|Nino Rota|Henry Mancini|John Barry
+11|Vilken regissör gjorde 8½ från 1963?|Federico Fellini|Michelangelo Antonioni|Luchino Visconti|Vittorio De Sica
+11|Vilken regissör gjorde Cykeltjuven från 1948?|Vittorio De Sica|Federico Fellini|Roberto Rossellini|Pier Paolo Pasolini
+11|Vilken regissör gjorde Nosferatu från 1922?|F.W. Murnau|Fritz Lang|Robert Wiene|G.W. Pabst
+11|Vilken regissör står bakom Metropolis från 1927?|Fritz Lang|F.W. Murnau|Robert Wiene|Ernst Lubitsch
+11|Vem låg bakom regin till Pansarkryssaren Potemkin?|Sergej Eisenstein|Dziga Vertov|Andrej Tarkovskij|Sergej Bondartjuk
+11|Vilken filmskapare regisserade Cinema Paradiso?|Giuseppe Tornatore|Roberto Benigni|Gabriele Salvatores|Bernardo Bertolucci
+11|Vem regisserade Amélie från Montmartre?|Jean-Pierre Jeunet|Luc Besson|François Truffaut|Jean-Luc Godard
+11|Vilken regissör står bakom Babettes gästabud?|Gabriel Axel|Bille August|Carl Th. Dreyer|Lars von Trier
+11|Vem låg bakom regin till Pans labyrint?|Guillermo del Toro|Alfonso Cuarón|Pedro Almodóvar|Alejandro González Iñárritu
+11|Vilken filmskapare regisserade Gravity från 2013?|Alfonso Cuarón|Guillermo del Toro|Christopher Nolan|Denis Villeneuve
+11|Vem regisserade Apocalypse Now?|Francis Ford Coppola|Oliver Stone|Stanley Kubrick|Michael Cimino
+11|Vilken regissör står bakom Deer Hunter?|Michael Cimino|Oliver Stone|Sidney Lumet|Francis Ford Coppola
+11|Vem låg bakom regin till Chinatown från 1974?|Roman Polanski|Alan J. Pakula|William Friedkin|Sydney Pollack
+11|Vilken filmskapare regisserade Gökboet från 1975?|Miloš Forman|Roman Polanski|Hal Ashby|Sidney Lumet
+11|Vem regisserade Mannen utan förflutet?|Aki Kaurismäki|Roy Andersson|Lasse Hallström|Joachim Trier
+11|Vilken regissör står bakom Graduate från 1967?|Mike Nichols|Arthur Penn|Robert Altman|Peter Bogdanovich
+11|Vem låg bakom regin till Annie Hall?|Woody Allen|Mel Brooks|Neil Simon|Rob Reiner
+11|Vilken filmskapare regisserade Platoon?|Oliver Stone|Francis Ford Coppola|Stanley Kubrick|Brian De Palma
+11|Vem regisserade Rain Man?|Barry Levinson|Ron Howard|Rob Reiner|Sydney Pollack
+11|Vilken regissör står bakom Dansar med vargar?|Kevin Costner|Clint Eastwood|Mel Gibson|Robert Redford
+11|Vem låg bakom regin till American Beauty?|Sam Mendes|David Fincher|Spike Jonze|Paul Thomas Anderson
+11|Vilken filmskapare regisserade Fargo från 1996?|Bröderna Coen|Bröderna Wachowski|Bröderna Farrelly|Bröderna Russo
+11|Vem spelar The Dude i The Big Lebowski?|Jeff Bridges|John Goodman|Steve Buscemi|Bill Murray
+11|Vem regisserade Moonlight?|Barry Jenkins|Spike Lee|Ryan Coogler|Steve McQueen
+11|Vilken regissör står bakom Nomadland?|Chloé Zhao|Kathryn Bigelow|Greta Gerwig|Jane Campion
+11|Vem låg bakom regin till La La Land?|Damien Chazelle|Ryan Gosling|Tom Hooper|Barry Jenkins
+11|Vilken filmskapare regisserade Lost in Translation?|Sofia Coppola|Greta Gerwig|Kathryn Bigelow|Nancy Meyers
+11|Vem regisserade Ghostbusters från 1984?|Ivan Reitman|Harold Ramis|Rob Reiner|Joel Schumacher
+11|Vilken regissör står bakom Hem ensam från 1990?|Chris Columbus|Joe Johnston|John Hughes|Robert Zemeckis
+11|Vem låg bakom regin till Die Hard från 1988?|John McTiernan|John Woo|Paul Verhoeven|Michael Bay
+11|Vilken filmskapare regisserade Top Gun från 1986?|Tony Scott|Ridley Scott|Michael Bay|Joseph Kosinski
+11|Vem regisserade Pretty Woman?|Garry Marshall|Nora Ephron|Rob Reiner|Nancy Meyers
+12|Vem komponerade musiken till Psycho från 1960?|Bernard Herrmann|John Williams|Jerry Goldsmith|Henry Mancini
+12|Vem komponerade musiken till Gudfadern?|Nino Rota|Ennio Morricone|Henry Mancini|Lalo Schifrin
+12|Vem komponerade filmmusiken till Chariots of Fire?|Vangelis|Jean-Michel Jarre|Brian Eno|Mike Oldfield
+12|Vem komponerade musiken till Titanic från 1997?|James Horner|John Williams|Hans Zimmer|Alan Silvestri
+12|Vem komponerade musiken till Schindler's List?|John Williams|James Horner|Ennio Morricone|Thomas Newman
+12|Vem komponerade Moon River från Frukost på Tiffany's?|Henry Mancini|Burt Bacharach|Nelson Riddle|Leonard Bernstein
+12|Vem gjorde Star Trek-signaturen från 1966?|Alexander Courage|John Williams|Jerry Goldsmith|Dennis McCarthy
+12|Vem sjöng I Will Always Love You i filmen The Bodyguard?|Whitney Houston|Mariah Carey|Dolly Parton|Aretha Franklin
+12|Vilket band sjunger Eye of the Tiger i Rocky III?|Survivor|Journey|Foreigner|Toto
+12|Vem sjunger Take My Breath Away i Top Gun?|Berlin|Foreigner|Heart|Starship
+12|Vem sjunger Danger Zone i Top Gun?|Kenny Loggins|Bryan Adams|Huey Lewis|Jon Bon Jovi
+12|Vem sjunger titelmelodin till Ghostbusters från 1984?|Ray Parker Jr.|Huey Lewis|Michael Jackson|Lionel Richie
+12|Vilket band sjunger Don't You (Forget About Me) i The Breakfast Club?|Simple Minds|The Cure|Duran Duran|Depeche Mode
+12|Vilka två sjunger The Time of My Life i Dirty Dancing?|Bill Medley och Jennifer Warnes|Kenny Loggins och Stevie Nicks|Peter Cetera och Amy Grant|Lionel Richie och Diana Ross
+12|Vilket band sjunger Stayin' Alive i Saturday Night Fever?|Bee Gees|ABBA|The Jackson 5|Earth, Wind and Fire
+12|Vem sjunger Lose Yourself i filmen 8 Mile?|Eminem|Dr. Dre|50 Cent|Jay-Z
+12|Vem skrev musiken till Pocahontas och Skönheten och Odjuret?|Alan Menken|Hans Zimmer|Randy Newman|Danny Elfman
+12|Vem skrev musiken till Toy Story-filmernas sånger, bland annat You've Got a Friend in Me?|Randy Newman|Alan Menken|Elton John|Phil Collins
+12|Vem skrev sången When You Wish Upon a Star till Pinocchio?|Leigh Harline och Ned Washington|Alan Menken|Richard Rodgers|Harold Arlen
+12|Vem skrev Over the Rainbow?|Harold Arlen|Irving Berlin|Cole Porter|George Gershwin
+12|Vilka bröder skrev sångerna till Mary Poppins?|Bröderna Sherman|Bröderna Gibb|Bröderna Everly|Bröderna Coen
+12|Vem komponerade Dr. No-melodin James Bond Theme enligt krediterna?|Monty Norman|John Barry|Henry Mancini|Lalo Schifrin
+12|Vilken regissör står bakom Lawrence av Arabien?|David Lean|Carol Reed|Richard Attenborough|Alfred Hitchcock
+12|Vem spelade huvudrollen i Lawrence av Arabien?|Peter O'Toole|Richard Burton|Omar Sharif|Alec Guinness
+12|Vem låg bakom regin till Borta med vinden och även Trollkarlen från Oz?|Victor Fleming|Michael Curtiz|William Wyler|George Cukor
+12|Vilken filmskapare regisserade Casablanca?|Michael Curtiz|John Huston|Howard Hawks|William Wyler
+12|Vem regisserade Ben-Hur från 1959?|William Wyler|David Lean|Cecil B. DeMille|Victor Fleming
+12|Vilken regissör står bakom Sound of Music från 1965?|Robert Wise|Vincente Minnelli|George Cukor|Stanley Donen
+12|Vilka två regisserade Singin' in the Rain?|Gene Kelly och Stanley Donen|Fred Astaire och George Sidney|Vincente Minnelli och Gene Kelly|Busby Berkeley och Stanley Donen
+12|Vem låg bakom regin till Dr. No från 1962?|Terence Young|Guy Hamilton|Lewis Gilbert|John Glen
+12|Vilken filmskapare regisserade Goldfinger?|Guy Hamilton|Terence Young|Lewis Gilbert|Martin Campbell
+12|Vem regisserade Mary Poppins från 1964?|Robert Stevenson|Walt Disney|Wolfgang Reitherman|Ben Sharpsteen
+12|Vem spelar Bert i Mary Poppins?|Dick Van Dyke|Gene Kelly|Fred Astaire|Bing Crosby
+13|Vilken film vann den allra första Oscarn för bästa film?|Wings|Sunrise|Ben-Hur|The Jazz Singer
+13|Vilken regissör står bakom Wings, som vann den första Oscarn för bästa film?|William A. Wellman|D.W. Griffith|Cecil B. DeMille|John Ford
+13|Vilket år hölls den första Oscarsgalan?|1929|1925|1935|1940
+13|Vilket år köpte Steve Jobs det som blev Pixar från Lucasfilm?|1986|1979|1991|1995
+13|Vilket år köpte Disney Pixar?|2006|1999|2003|2010
+13|Vilket år köpte Disney Marvel?|2009|2005|2012|2015
+13|Vilket år köpte Disney Lucasfilm?|2012|2006|2009|2016
+13|Vilket år debuterade Musse Pigg i Steamboat Willie?|1928|1923|1934|1937
+13|Vilket år öppnade Disneyland i Kalifornien?|1955|1948|1961|1971
+13|Vilket år hade Bergmans Persona premiär?|1966|1958|1972|1978
+13|Vilka två skådespelerskor spelar huvudrollerna i Persona?|Bibi Andersson och Liv Ullmann|Ingrid Thulin och Harriet Andersson|Gunnel Lindblom och Bibi Andersson|Ingrid Bergman och Liv Ullmann
+13|Vem spelar professor Isak Borg i Smultronstället?|Victor Sjöström|Gunnar Björnstrand|Max von Sydow|Erland Josephson
+13|Vem är kamerafotograf för många av Bergmans filmer och fick Oscar för Viskningar och rop?|Sven Nykvist|Gunnar Fischer|Jörgen Persson|Jan Troell
+13|Vilket par spelar huvudrollerna i TV-serien Scener ur ett äktenskap?|Liv Ullmann och Erland Josephson|Bibi Andersson och Max von Sydow|Ingrid Thulin och Gunnar Björnstrand|Harriet Andersson och Börje Ahlstedt
+13|Vilket års film var Ingmar Bergmans Trollflöjten?|1975|1968|1982|1990
+13|Vilken svensk skådespelerska spelar mot Liv Ullmann i Höstsonaten från 1978?|Ingrid Bergman|Bibi Andersson|Harriet Andersson|Ingrid Thulin
+13|Vem upptäckte och regisserade Greta Garbo i Gösta Berlings saga från 1924?|Mauritz Stiller|Victor Sjöström|Gustaf Molander|Alf Sjöberg
+13|Vilken Garbo-film från 1939 hade sloganen Garbo laughs?|Ninotchka|Camille|Anna Karenina|Queen Christina
+13|Vilket år lämnade Greta Garbo filmen efter sin sista film?|1941|1935|1950|1960
+13|Vilket år startade SVT:s TV2?|1969|1956|1975|1982
+13|Vilket år invigdes det nuvarande Dramatenhuset i Stockholm?|1908|1881|1925|1950
+13|Vilket år grundades Kungliga Operan i Stockholm av Gustav III?|1773|1680|1850|1898
+13|Vilken Verdi-opera bygger på mordet på Gustav III på Operan 1792?|Maskeradbalen|Aida|La Traviata|Rigoletto
+13|Vilket år började Londons Globe Theatre byggas för Shakespeares sällskap?|1599|1564|1642|1666
+13|Vilket år skrevs Strindbergs Fröken Julie?|1888|1879|1901|1910
+13|Vilket Ibsen-drama handlar om Nora?|Ett dockhem|Hedda Gabler|Peer Gynt|Vildanden
+13|Vilket Strindberg-drama kallas Spöksonaten?|Spöksonaten|Dödsdansen|Ett drömspel|Gustav Vasa
+13|Vem skrev Vi väntar på Godot?|Samuel Beckett|Harold Pinter|Eugene Ionesco|Tom Stoppard
+13|Vem skrev En handelsresandes död?|Arthur Miller|Tennessee Williams|Eugene O'Neill|Edward Albee
+13|Vem skrev musiken till The Phantom of the Opera?|Andrew Lloyd Webber|Stephen Sondheim|Claude-Michel Schönberg|Leonard Bernstein
+13|Vem skrev musiken till West Side Story?|Leonard Bernstein|Richard Rodgers|Stephen Sondheim|George Gershwin
+13|Vem skrev sångtexterna till West Side Story?|Stephen Sondheim|Oscar Hammerstein|Alan Jay Lerner|Tim Rice
+13|Vilka skrev musiken till musikalen Chess tillsammans med Tim Rice?|Benny Andersson och Björn Ulvaeus|Benny Andersson och Per Gessle|Björn Ulvaeus och Andrew Lloyd Webber|Stikkan Anderson och Benny Andersson
+13|Vilken roman av Vilhelm Moberg ligger till grund för musikalen Kristina från Duvemåla?|Utvandrarna|Raskens|Soldat med brutet gevär|Din stund på jorden
+14|Vilken amerikansk regissör är känd för att ha vunnit Oscar för The Departed?|Martin Scorsese|Quentin Tarantino|Michael Mann|Oliver Stone
+14|Vilken film var den första fullängdsfilmen med synkroniserat tal?|Jazzsångaren|Wings|Metropolis|Nosferatu
+14|Vem spelar huvudrollen i Jazzsångaren från 1927?|Al Jolson|Rudolph Valentino|Charlie Chaplin|Douglas Fairbanks
+14|Vilka bröder höll den första offentliga filmvisningen i Paris 1895?|Bröderna Lumière|Bröderna Pathé|Bröderna Warner|Bröderna Skladanowsky
+14|Vilken fransk regissör gjorde Resan till månen från 1902?|Georges Méliès|Louis Lumière|Abel Gance|Jean Renoir
+14|Vem låg bakom regin till Födelsen av en nation från 1915?|D.W. Griffith|Cecil B. DeMille|Charlie Chaplin|Erich von Stroheim
+14|Vilken filmskapare regisserade Jeanne d'Arcs lidande från 1928?|Carl Th. Dreyer|Fritz Lang|Sergej Eisenstein|Jean Renoir
+14|Vem regisserade Den stora illusionen från 1937?|Jean Renoir|Marcel Carné|René Clair|Jean Vigo
+14|Vilken regissör står bakom Den tredje mannen från 1949?|Carol Reed|Orson Welles|Alfred Hitchcock|David Lean
+14|Vilket instrument spelar Anton Karas i musiken till Den tredje mannen?|Cittra|Fiol|Dragspel|Piano
+14|Vem låg bakom regin till Rashomon från 1950?|Akira Kurosawa|Kenji Mizoguchi|Yasujiro Ozu|Hiroshi Teshigahara
+14|Vilken filmskapare regisserade Ran från 1985?|Akira Kurosawa|Yasujiro Ozu|Nagisa Oshima|Takeshi Kitano
+14|Vem regisserade La Strada?|Federico Fellini|Michelangelo Antonioni|Luchino Visconti|Pier Paolo Pasolini
+14|Vilken regissör står bakom Till sista andetaget från 1960?|Jean-Luc Godard|François Truffaut|Éric Rohmer|Claude Chabrol
+14|Vem låg bakom regin till Sista tangon i Paris?|Bernardo Bertolucci|Luchino Visconti|Pier Paolo Pasolini|Dario Argento
+14|Vilken filmskapare regisserade Stalker från 1979?|Andrej Tarkovskij|Sergej Eisenstein|Nikita Michalkov|Elem Klimov
+14|Vilken film vann Guldpalmen 1994?|Pulp Fiction|Forrest Gump|Fyra bröllop och en begravning|Leon
+14|Vilken film vann Guldpalmen 1976?|Taxi Driver|Rocky|Network|Carrie
+14|Vilken svensk film vann Guldpalmen 1992 genom en dansk regissör?|Den goda viljan|Pelle Erövraren|Fanny och Alexander|Såsom i en spegel
+14|Vilken svensk film vann Oscar för bästa utländska film vid galan 1961?|Jungfrukällan|Det sjunde inseglet|Smultronstället|Persona
+14|Vilken Bergmanfilm vann Oscar för bästa utländska film vid galan 1962?|Såsom i en spegel|Jungfrukällan|Nattvardsgästerna|Tystnaden
+14|Vilken svensk skådespelare spelar Karl Oskar i Utvandrarna?|Max von Sydow|Gunnar Björnstrand|Erland Josephson|Thommy Berggren
+14|Vilken svensk skådespelerska spelar titelrollen i Jag är nyfiken gul?|Lena Nyman|Bibi Andersson|Harriet Andersson|Mai Zetterling
+14|Vilken tecknad karaktär skapades av Rune Andréasson?|Bamse|Pelle Svanslös|Alfons Åberg|Pettson
+14|Vem skapade Pelle Svanslös?|Gösta Knutsson|Rune Andréasson|Sven Nordqvist|Gunilla Bergström
+14|Vem skapade Pettson och Findus?|Sven Nordqvist|Gunilla Bergström|Elsa Beskow|Tove Jansson
+14|Vem skapade Alfons Åberg?|Gunilla Bergström|Sven Nordqvist|Inger och Lasse Sandberg|Rune Andréasson
+14|Vem regisserade den svenska filmatiseringen av Ronja Rövardotter från 1984?|Tage Danielsson|Olle Hellbom|Hasse Alfredson|Lasse Hallström
+14|Vilken regissör står bakom Pippi Långstrump-serien och Emil-filmerna?|Olle Hellbom|Tage Danielsson|Lasse Hallström|Vilgot Sjöman
+15|Vem var först med att vinna Oscar för bästa kvinnliga biroll som svart skådespelare, för Borta med vinden?|Hattie McDaniel|Dorothy Dandridge|Lena Horne|Ethel Waters
+15|Vem blev första svarta skådespelare att vinna Oscar för bästa manliga huvudroll, för Liljor på marken?|Sidney Poitier|Denzel Washington|Morgan Freeman|Harry Belafonte
+15|Vilken skådespelerska har flest Oscar för skådespeleri, fyra stycken?|Katharine Hepburn|Meryl Streep|Ingrid Bergman|Bette Davis
+15|Vilken skådespelare har tre Oscars för bästa manliga huvudroll?|Daniel Day-Lewis|Tom Hanks|Jack Nicholson|Marlon Brando
+15|Vem är den första kvinnan som vunnit Oscar för bästa regi?|Kathryn Bigelow|Jane Campion|Sofia Coppola|Chloé Zhao
+15|Vilken film var den första icke-engelskspråkiga som vann Oscar för bästa film?|Parasite|Roma|Life Is Beautiful|Crouching Tiger, Hidden Dragon
+15|Vem har vunnit flest Oscars genom tiderna med 22 konkurrerande statyetter?|Walt Disney|Alfred Hitchcock|Steven Spielberg|Cedric Gibbons
+15|Vilken film vann Oscar för bästa film för 1960 års filmer och var regisserad av Billy Wilder?|Lägenheten|Sunset Boulevard|Some Like It Hot|Irma la Douce
+15|Vem låg bakom regin till Lägenheten från 1960?|Billy Wilder|Howard Hawks|Frank Capra|Preston Sturges

@@ -1,0 +1,162 @@
+1|Vilket djur säger "mjau"?|Katten|Hunden|Kon|Hästen
+1|Vilket djur säger "vov"?|Hunden|Katten|Fisken|Kon
+1|Vilket djur har en lång snabel?|Elefanten|Giraffen|Noshörningen|Flodhästen
+1|Vilket djur säger "mu"?|Kon|Hunden|Grisen|Hästen
+1|Vilket djur ger oss mjölk på mjölkgården?|Kon|Grisen|Hönan|Kaninen
+1|Vilket djur har svarta och vita ränder?|Zebran|Giraffen|Kamelen|Hjorten
+1|Vilket djur har en väldigt lång hals?|Giraffen|Pingvinen|Björnen|Räven
+1|Vilket djur kallas ofta "djungelns konung"?|Lejonet|Musen|Haren|Kråkan
+1|Vilket djur har en pung på magen där ungen sitter?|Kängurun|Sköldpaddan|Ödlan|Ugglan
+1|Vilket djur säger "nöff"?|Grisen|Hästen|Kon|Katten
+1|Vilket djur har långa öron och hoppar?|Kaninen|Katten|Hunden|Kon
+1|Vilket djur har vit päls och bor vid Nordpolen?|Isbjörnen|Pingvinen|Kamelen|Kängurun
+1|Vilket djur gnäggar?|Hästen|Kon|Hunden|Grisen
+1|Vilket litet djur äter gärna ost i sagorna?|Musen|Älgen|Elefanten|Hästen
+1|Vilket djur samlar nötter och har en yvig svans?|Ekorren|Älgen|Vargen|Kon
+1|Vilket djur vaktar huset och skäller på främlingar?|Hunden|Katten|Kaninen|Guldfisken
+2|Vilket är det största landdjuret?|Elefanten|Giraffen|Noshörningen|Flodhästen
+2|Vilket djur har taggar och rullar ihop sig till en boll?|Igelkotten|Haren|Ekorren|Räven
+2|Vilket är Sveriges största landdjur?|Älgen|Björnen|Hjorten|Vildsvinet
+2|Vilket djur har pucklar och lever i öknen?|Kamelen|Hästen|Åsnan|Geten
+2|Vilket djur äter bambu och är svartvitt?|Pandan|Isbjörnen|Koalan|Lejonet
+2|Vilket djur drar tomtens släde i sagorna?|Renen|Älgen|Hästen|Hunden
+2|Vilket djur hänger upp och ner när det sover i grottor?|Fladdermusen|Kon|Hunden|Katten
+2|Vilket djur är orange med svarta ränder och är en stor katt?|Tigern|Lejonet|Geparden|Leoparden
+2|Vilket havsdjur hoppar högt ur vattnet och är mycket intelligent?|Delfinen|Hajen|Torsken|Krabban
+2|Vilket djur sover i ide under vintern i de svenska skogarna?|Björnen|Hunden|Katten|Hästen
+2|Vilket djur ger oss ull?|Fåret|Kon|Hönan|Grisen
+2|Vilket husdjur fångar ofta möss?|Katten|Hunden|Hästen|Kon
+2|Vilket djur är stort och grått och har betar?|Elefanten|Grisen|Hästen|Kon
+3|Vad kallas en hundunge?|Valp|Kattunge|Föl|Kalv
+3|Vad kallas en hästunge?|Föl|Kid|Lamm|Kalv
+3|Vad kallas en kounge?|Kalv|Lamm|Gris|Kid
+3|Vad kallas en fårunge?|Lamm|Kid|Kalv|Föl
+3|Vilket är det största djuret på jorden?|Blåvalen|Elefanten|Hajen|Kaskeloten
+3|Vad kallas hanen hos kor?|Tjur|Galt|Bagge|Bock
+3|Vilket av dessa djur är ett däggdjur?|Delfinen|Hajen|Laxen|Sköldpaddan
+3|Vilket djur har ett horn på nosen och väger flera ton?|Noshörningen|Elefanten|Kon|Giraffen
+3|Vilket djur har betar och bor vid Arktis i havet?|Valrossen|Pingvinen|Kamelen|Hästen
+3|Vilket djur klättrar i träd och är släkt med människan?|Schimpansen|Hunden|Katten|Grisen
+3|Vilket stort djur har en mun så stor att den kan gapa mycket vitt och bor i afrikanska floder?|Flodhästen|Giraffen|Zebran|Gasellen
+3|Vilket djur har en puckel eller två och kallas öknens skepp?|Kamelen|Hästen|Åsnan|Geten
+3|Vilket djur hör man tjuta i skogen i fullmånens sken i sagorna?|Vargen|Kon|Grisen|Kaninen
+3|Vad kallas hona hos kor?|Ko|Tjur|Galt|Oxe
+3|Vilket djur är rosa och har ringlande svans och lever på en bondgård?|Grisen|Hästen|Kon|Fåret
+4|Vilket landdjur är snabbast?|Geparden|Lejonet|Antilopen|Hästen
+4|Vilket är Sveriges största rovdjur?|Björnen|Vargen|Lodjuret|Järven
+4|Vad kallas ett djur som bara äter växter?|Växtätare|Köttätare|Allätare|Asätare
+4|Vad kallas ett djur som äter både växter och kött?|Allätare|Växtätare|Köttätare|Nektarätare
+4|Vad kallas ett djur som bara äter kött?|Köttätare|Växtätare|Allätare|Fruktätare
+4|Vad kallas honan hos hästar?|Sto|Hingst|Valack|Föl
+4|Vilken är den snabbaste gångarten hos en häst?|Galopp|Skritt|Trav|Tölt
+4|Vilket havsdjur är ett däggdjur och andas luft?|Valen|Hajen|Laxen|Sillen
+4|Vilket djur har ett bälte av benplattor och kan rulla ihop sig?|Bältdjuret|Sengångaren|Lamadjuret|Pandan
+4|Vilket djur är känt för sin långsamhet och bor i träd i Sydamerika?|Sengångaren|Giraffen|Geparden|Haren
+4|Vilket av dessa djur är en hundras?|Taxen|Siamesen|Perser|Dromedaren
+4|Vilket djur har pälsen gul med svarta fläckar och springer snabbast på savannen?|Geparden|Zebran|Elefanten|Noshörningen
+4|Vilket djur har yvig man och lever i flock på savannen?|Lejonet|Tigern|Leoparden|Geparden
+4|Vilket djur är symbol för WWF?|Jättepandan|Tigern|Isbjörnen|Elefanten
+4|Vilket djur bygger dammar av grenar och trädstammar?|Bävern|Haren|Rådjuret|Igelkotten
+5|Vilket är det enda däggdjuret som kan flyga på riktigt?|Fladdermusen|Flygekorren|Sockerflygaren|Kängurun
+5|Vad lagrar kamelens puckel?|Fett|Vatten|Luft|Sand
+5|Vad äter blåvalen huvudsakligen?|Krill|Hajar|Sälar|Tång
+5|Vad kallas hanen hos grisar?|Galt|Tjur|Bock|Vädur
+5|Vad kallas en geteunge?|Kid|Lamm|Föl|Kalv
+5|Vilket djur äter nästan bara eukalyptusblad?|Koalan|Pandan|Kängurun|Lemuren
+5|Vilket av dessa är ett pungdjur?|Kängurun|Hunden|Haren|Ekorren
+5|Vilket av dessa djur är inte ett däggdjur?|Hajen|Delfinen|Fladdermusen|Kon
+5|Vad kallas honan hos får?|Tacka|Sugga|Kviga|Sto
+5|Vilket av dessa djur bor i Antarktis och är ett däggdjur?|Sälen|Pingvinen|Albatrossen|Måsen
+5|Vilket djur har en dubbel puckel och används som lastdjur i Asien?|Trampeldjuret|Dromedaren|Lamadjuret|Zebun
+5|Vilka är Sveriges fyra stora rovdjur?|Björn, varg, lo och järv|Räv, utter, grävling och mård|Älg, ren, rådjur och hjort|Lo, räv, hermelin och iller
+5|Vilket djur har en lång tunga som kan nå öronen och äter blad från höga träd?|Giraffen|Kon|Hästen|Geten
+6|Vilket av dessa är inte en apa?|Lemuren|Babianen|Makaken|Mandrillen
+6|Vad kallas hanen hos getter?|Bock|Galt|Tjur|Tupp
+6|Vilken hundras kommer från Mexiko?|Chihuahua|Dalmatiner|Taxen|Boxer
+6|Vilket är Sveriges minsta hjortdjur?|Rådjuret|Älgen|Kronhjorten|Renen
+6|Vilken är den största nu levande aparten?|Gorillan|Orangutangen|Schimpansen|Gibbonen
+6|Vilket havsdäggdjur har en lång spiralformad tand?|Narvalen|Delfinen|Sälen|Blåvalen
+6|Vilket djur lever vilt i Australien och är en vild hund?|Dingon|Räven|Hyenan|Schakalen
+6|Vilket djur finns bara på Madagaskar?|Lemuren|Gorillan|Lejonet|Elefanten
+6|Hur många klövar har en ko på varje fot?|Två|En|Tre|Fyra
+6|Vilket djur bor i Sydamerikas Anderna och används för ull och som lastdjur?|Lamadjuret|Giraffen|Pandan|Zebran
+6|Vilket av dessa djur är en gnagare?|Bävern|Haren|Igelkotten|Fladdermusen
+6|Vilken är den största delfinen?|Späckhuggaren|Flasknosdelfinen|Tumlaren|Kaskeloten
+6|Vilket djur är känt för att kunna sprutta illaluktande vätska som försvar i Nordamerika?|Skunken|Pandan|Zebran|Hjorten
+6|Vilket djur lever i flockar och hävdar revir genom att tjuta?|Vargen|Haren|Igelkotten|Elefanten
+7|Vilken hundras är svensk?|Jämthund|Border collie|Golden retriever|Dobermann
+7|Vilken kattras kommer ursprungligen från Thailand?|Siames|Perser|Maine Coon|Sphynx
+7|Vad kallas hanen hos får?|Bagge|Galt|Tjur|Hingst
+7|Vilket djur är världens största gnagare?|Capybaran|Bävern|Piggsvinet|Haren
+7|Vilken är den största kattarten i världen?|Tigern|Lejonet|Jaguaren|Leoparden
+7|Vilket djur har kubformad avföring?|Vombaten|Koalan|Kängurun|Sengångaren
+7|Vilket djur är det enda hjortdjuret där både hanar och honor har horn?|Renen|Älgen|Kronhjorten|Rådjuret
+7|Vilket djur lever av blod?|Vampyrfladdermusen|Vargen|Hyenan|Lejonet
+7|Vilken är den största tandvalen?|Kaskeloten|Späckhuggaren|Vitvalen|Narvalen
+7|Vilket djur är den snabbaste hunden?|Greyhound|Taxen|Bulldoggen|Chihuahua
+7|Vilken är människans närmaste levande släkting?|Schimpansen och bonobon|Gorillan|Orangutangen|Gibboner
+7|Vad kallas ett djur som är aktivt på natten?|Nattaktivt|Dagaktivt|Vilande|Skymmande
+7|Vad kallas lodjur på kortare svenska?|Lo|Järv|Mård|Iller
+7|Vilket djur är Madagaskars största rovdjur?|Fossan|Lemuren|Tigern|Hyenan
+7|Vilket djur får man från ull som kallas kashmir?|Kashmirgeten|Fåret|Kaninen|Lamadjuret
+8|Hur länge är en elefants dräktighet ungefär?|Cirka 22 månader|Cirka 9 månader|Cirka 12 månader|Cirka 5 månader
+8|Vilket stort kattdjur kan inte dra tillbaka sina klor helt?|Geparden|Lejonet|Tigern|Jaguaren
+8|Vilken färg har huden under en isbjörns päls?|Svart|Vit|Rosa|Grå
+8|Vilket djur kallas "orang utan", ordagrant "skogens människa"?|Orangutangen|Gorillan|Schimpansen|Bonobon
+8|Vilket djur har kvar sina randar även som hud under pälsen?|Tigern|Lejonet|Leoparden|Geparden
+8|Vad är narvalens "horn" egentligen?|En förlängd tand|Ett horn av keratin|Ett ben från skallen|En fena
+8|Vilken grupp av däggdjur lägger ägg?|Kloakdjur|Pungdjur|Hovdjur|Gnagare
+8|Vilket djur lever i Anderna och är en art av ullproducerande kamelid som ger mycket fin ull?|Alpackan|Giraffen|Zebun|Gasellen
+8|Vilken hundras föds helt vit men får svarta prickar?|Dalmatiner|Labrador|Boxer|Taxen
+8|Vad kallas honan hos lejon?|Lejoninna|Tacka|Sugga|Hind
+8|Vad kallas hornen på ett hjortdjur som fälls varje år?|Gevir|Klövar|Betar|Taggar
+8|Vilket djur har sin päls vit på vintern men brun på sommaren i Sverige och är liten?|Hermelinen|Vildsvinet|Älgen|Rådjuret
+8|Vilken varelse är ett exempel på ett däggdjur som lägger ägg och lever i Australien?|Näbbdjuret|Kängurun|Koalan|Vombaten
+9|Hur många halskotor har en giraff?|Sju|Fem|Tolv|Tjugo
+9|Hur många tår har en häst på varje fot?|En|Två|Tre|Fyra
+9|Vilket landlevande djur är världens största rovdjur?|Isbjörnen|Lejonet|Tigern|Vargen
+9|Vilket djurs närmaste släkting är okapin?|Giraffen|Zebran|Hästen|Antilopen
+9|Vilket djur har fjäll över kroppen?|Pangolinen|Igelkotten|Bältdjuret|Näbbdjuret
+9|Vilket däggdjur har giftig sporre på bakbenen hos hanen?|Näbbdjuret|Myrpiggsvinet|Vombaten|Bävern
+9|Vilket djur finns bara vilt på Tasmanien?|Tasmanska djävulen|Dingon|Kängurun|Koalan
+9|Vilken gruppering tillhör haren?|Hardjur|Gnagare|Hovdjur|Rovdjur
+9|Vilket kattdjur har rosettmönster med prickar inuti rosetterna?|Jaguaren|Leoparden|Geparden|Lejonet
+9|Vilket djur har en lång mörk tunga som kan vara ungefär 45 cm lång?|Giraffen|Kon|Hästen|Hunden
+9|Vad skiljer horn från gevir hos hjortdjur?|Gevir fälls varje år|Horn fälls varje år|Gevir är av keratin|Horn har ingen benkärna
+9|Vilken svensk ponnyras finns på en stor ö i Östersjön?|Gotlandsruss|Fjordhäst|Shetlandsponny|Islandshäst
+9|Vad kallas hanen hos hjortarna kronhjort?|Hjort|Bock|Galt|Vädur
+10|Vilket djur är valars närmaste nu levande släkting?|Flodhästen|Sälen|Hajen|Elefanten
+10|Vilket djur är närmast släkt med manaten?|Elefanten|Sälen|Delfinen|Flodhästen
+10|Hur många tår har en noshörning på varje fot?|Tre|Fem|Två|Fyra
+10|Vilket djur är närmast släkt med den utdöda mammuten?|Asiatiska elefanten|Afrikanska elefanten|Noshörningen|Flodhästen
+10|Vilket djur har den största hjärnan av alla djur?|Kaskeloten|Elefanten|Människan|Blåvalen
+10|Vilket litet afrikanskt djur är elefantens släkting och lever bland klippor?|Klippgrävlingen|Marmoten|Grävlingen|Gophern
+10|Vad kallas de hornliknande utväxterna på en giraffs huvud?|Ossikoner|Betar|Klövar|Taggar
+10|Vilken björnart är den enda som lever i Sydamerika?|Glasögonbjörnen|Brunbjörnen|Svartbjörnen|Pandan
+10|Vilket kattdjur lever i Centralasiens berg och kallas "bergens spöke"?|Snöleoparden|Pumans|Lodjuret|Tigern
+10|Vilket djur har ett tunt långt långfinger för att peta ut larver ur trä?|Fingerdjuret|Lemuren|Fossan|Mangusten
+10|Vilket djur har den kortaste dräktigheten bland dessa?|Kaninen|Elefanten|Giraffen|Kon
+10|Vilken är den enda levande vilda hästarten i släktet Equus i Mongoliet?|Przewalskihäst|Mustang|Zebra|Åsna
+10|Vad kallas ordningen som innehåller elefanter?|Snabeldjur|Hovdjur|Rovdjur|Gnagare
+10|Vilket djur kan inte smaka sött och är ett kattdjur?|Katten|Hunden|Grisen|Hästen
+10|Vilken är den minsta björnarten?|Malajbjörnen|Pandan|Isbjörnen|Brunbjörnen
+11|Vilken val kan bli över 200 år gammal?|Grönlandsvalen|Blåvalen|Späckhuggaren|Knölvalen
+11|Vilket år dog den sista kända pungvargen i fångenskap?|1936|1856|1996|1906
+11|Vilket djur dyker djupast bland däggdjur, över 2900 meter?|Cuviers näbbval|Blåvalen|Späckhuggaren|Elefantsälen
+11|Vilket djur klarar Spegeltestet och är ett landlevande däggdjur bland dessa?|Asiatisk elefant|Hund|Katt|Häst
+11|Vilket afrikanskt djur kallas jordsvin?|Jordsvinet|Pangolinen|Vombaten|Bältdjuret
+11|Vilket djur har den längsta dräktigheten bland däggdjur?|Elefanten|Blåvalen|Giraffen|Noshörningen
+11|Vilket djur är det enda pungdjuret som lever vilt i Nordamerika?|Opossum|Koala|Känguru|Vombat
+11|Vilket djur har bevisat sig kunna hålla andan i över två timmar bland däggdjur?|Cuviers näbbval|Blåvalen|Späckhuggaren|Sälen
+11|Vilket stort rovdjur kan simma över 100 km i havet utan att vila?|Isbjörnen|Lejonet|Tigern|Vargen
+12|Vilket pungdjur har en pung som öppnar sig bakåt?|Vombaten|Koalan|Kängurun|Opossum
+12|Vilket däggdjur har den högsta pulsen, över 1000 slag per minut?|Etruskisk näbbmus|Blåvalen|Elefanten|Kon
+12|Vilken är den minsta nu levande hjortarten?|Pudu|Rådjur|Muntjak|Dovhjort
+12|Vilken är den största nu levande hjortarten?|Älgen|Kronhjorten|Renen|Dovhjorten
+12|Vilken ordning tillhör fladdermöss?|Handvingar|Gnagare|Insektsätare|Primater
+12|Vilken art är den enda nu levande arten i släktet Ailuropoda?|Jättepanda|Röd panda|Isbjörn|Koala
+12|Vilket djur är endemiskt för Australien och kallas ibland "världens gladaste djur"?|Quokkan|Vombaten|Koalan|Dingon
+12|Vilket stort rovdjur i Sydamerika är den största kattarten där?|Jaguaren|Pumans|Ozeloten|Jaguarundin
+13|Vilket enda levande släkte tillhör både vilda hästar och åsnor?|Equus|Panthera|Bos|Cervus
+13|Hur gamla blir elefanter vanligtvis i det vilda?|Cirka 60-70 år|Cirka 20 år|Cirka 40 år|Cirka 100 år
+13|Vilken är det vetenskapliga namnet på isbjörnen?|Ursus maritimus|Ursus arctos|Ursus americanus|Thalarctos minor

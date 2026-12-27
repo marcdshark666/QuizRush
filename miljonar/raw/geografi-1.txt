@@ -1,0 +1,250 @@
+1|Vilken är Sveriges huvudstad?|Stockholm|Göteborg|Malmö|Uppsala
+1|Vilket land har Rom som huvudstad?|Italien|Spanien|Grekland|Portugal
+1|Vilken kontinent ligger Egypten på?|Afrika|Asien|Europa|Sydamerika
+1|Vilken är världens största kontinent till ytan?|Asien|Afrika|Europa|Nordamerika
+1|Vilket land är känt för pyramiderna i Giza?|Egypten|Mexiko|Peru|Indien
+1|I vilket land ligger Eiffeltornet?|Frankrike|Italien|Spanien|Belgien
+1|Vilket hav är världens största?|Stilla havet|Atlanten|Indiska oceanen|Norra ishavet
+1|Vilket land är format som en känga i Sydeuropa?|Italien|Grekland|Portugal|Kroatien
+1|Vilken är Norges huvudstad?|Oslo|Bergen|Stavanger|Trondheim
+1|Vilken är Danmarks huvudstad?|Köpenhamn|Aarhus|Odense|Aalborg
+1|Vilken är Finlands huvudstad?|Helsingfors|Åbo|Tammerfors|Esbo
+1|Vilket land ligger väster om Sverige?|Norge|Finland|Danmark|Estland
+1|Vilken är USA:s huvudstad?|Washington D.C.|New York|Los Angeles|Chicago
+1|Vilken är Sveriges näst största stad?|Göteborg|Malmö|Uppsala|Linköping
+1|Vilken färg har korset på den svenska flaggan?|Gult|Vitt|Rött|Grönt
+1|Vilket land har en flagga med en röd cirkel på vit botten?|Japan|Kina|Thailand|Indien
+1|Vilken är Storbritanniens huvudstad?|London|Manchester|Edinburgh|Liverpool
+2|Vilken är Japans huvudstad?|Tokyo|Osaka|Kyoto|Kobe
+2|Vilket land har Ottawa som huvudstad?|Kanada|Australien|USA|Nya Zeeland
+2|Vilken är Australiens huvudstad?|Canberra|Sydney|Melbourne|Perth
+2|Vilken är Sveriges största sjö?|Vänern|Vättern|Mälaren|Hjälmaren
+2|Vilket är världens största land till ytan?|Ryssland|Kanada|Kina|USA
+2|Vilken flod rinner genom Paris?|Seine|Rhen|Loire|Themsen
+2|Vilken bergskedja har världens högsta berg?|Himalaya|Anderna|Alperna|Klippiga bergen
+2|Vilken ö är världens största om man inte räknar kontinenter?|Grönland|Madagaskar|Island|Borneo
+2|Vilken är Islands huvudstad?|Reykjavik|Akureyri|Keflavik|Selfoss
+2|Vilken är Kinas huvudstad?|Peking|Shanghai|Hongkong|Kanton
+2|Vilken kontinent ligger Brasilien på?|Sydamerika|Nordamerika|Afrika|Asien
+2|Vilket land delar landgräns med Sverige i väster?|Norge|Danmark|Tyskland|Estland
+2|Vilken är Spaniens huvudstad?|Madrid|Barcelona|Sevilla|Valencia
+2|Vilken är Tysklands huvudstad?|Berlin|München|Hamburg|Frankfurt
+2|Vilken svensk stad är känd för bron över Öresund till Danmark?|Malmö|Lund|Ystad|Trelleborg
+2|Vilket land har Moskva som huvudstad?|Ryssland|Ukraina|Polen|Vitryssland
+2|Vilken öken är världens största varma öken?|Sahara|Gobi|Kalahari|Arabiska öknen
+3|Vilken är Österrikes huvudstad?|Wien|Salzburg|Graz|Innsbruck
+3|Vilket land har huvudstaden Warszawa?|Polen|Tjeckien|Ungern|Litauen
+3|Vilken är Mexikos huvudstad?|Mexico City|Guadalajara|Cancún|Acapulco
+3|Vilken stad är Argentinas huvudstad?|Buenos Aires|Santiago|Montevideo|Lima
+3|Vilket land har huvudstaden Ankara?|Turkiet|Egypten|Iran|Irak
+3|Vilken är Schweiz huvudstad?|Bern|Zürich|Genève|Basel
+3|Vilken är Belgiens huvudstad?|Bryssel|Antwerpen|Gent|Brygge
+3|Vilken är Irlands huvudstad?|Dublin|Cork|Galway|Belfast
+3|Vilken är Indiens huvudstad?|New Delhi|Mumbai|Kolkata|Bangalore
+3|Vilket hav ligger mellan Europa och Nordamerika?|Atlanten|Stilla havet|Indiska oceanen|Medelhavet
+3|Vilken är Brasiliens huvudstad?|Brasília|Rio de Janeiro|São Paulo|Salvador
+3|Vilken är Sydkoreas huvudstad?|Seoul|Busan|Incheon|Pyongyang
+3|Vilken är Thailands huvudstad?|Bangkok|Phuket|Chiang Mai|Pattaya
+3|Vilken svensk stad ligger på Gotland?|Visby|Kalmar|Karlskrona|Nynäshamn
+3|Vilken är Sveriges största ö?|Gotland|Öland|Orust|Tjörn
+3|Vilken flod rinner genom Wien?|Donau|Rhen|Elbe|Wisła
+3|Vilket land är uppkallat efter ekvatorn?|Ecuador|Colombia|Peru|Bolivia
+4|Vilket är Sveriges högsta berg?|Kebnekaise|Åreskutan|Helags|Sylarna
+4|Vilket landskap ligger längst i söder i Sverige?|Skåne|Blekinge|Halland|Småland
+4|Vilket land har huvudstaden Kyiv?|Ukraina|Belarus|Moldavien|Polen
+4|Vilken är Estlands huvudstad?|Tallinn|Riga|Vilnius|Tartu
+4|Vilken är Tjeckiens huvudstad?|Prag|Brno|Ostrava|Pilsen
+4|Vilken är Ungerns huvudstad?|Budapest|Debrecen|Szeged|Pécs
+4|Vilken är Kubas huvudstad?|Havanna|Santiago de Cuba|Varadero|Santa Clara
+4|Vilken är Perus huvudstad?|Lima|Cusco|Quito|Bogotá
+4|Vilken är Kenyas huvudstad?|Nairobi|Mombasa|Kampala|Dar es Salaam
+4|Vilket hav ligger söder om Europa?|Medelhavet|Svarta havet|Kaspiska havet|Röda havet
+4|I vilket land ligger Machu Picchu?|Peru|Bolivia|Ecuador|Chile
+4|I vilket land ligger Taj Mahal?|Indien|Pakistan|Bangladesh|Nepal
+4|I vilket land ligger Tower Bridge?|Storbritannien|Irland|Australien|Kanada
+4|Vilken stad är känd för Gaudís Sagrada Família?|Barcelona|Madrid|Sevilla|Valencia
+4|Vilken svensk stad ligger norr om Stockholm och har ett av Nordens äldsta universitet?|Uppsala|Västerås|Örebro|Gävle
+4|Vilken är Sveriges tredje största sjö?|Mälaren|Hjälmaren|Siljan|Storsjön
+4|Vilken är Finlands största stad?|Helsingfors|Åbo|Tammerfors|Vanda
+4|Vilken svensk stad ligger vid Göta älvs utlopp i Kattegatt?|Göteborg|Halmstad|Uddevalla|Trollhättan
+4|Vilken är Portugals huvudstad?|Lissabon|Porto|Faro|Coimbra
+5|Vilken är Norges näst största stad?|Bergen|Trondheim|Stavanger|Tromsø
+5|Vilket är Sveriges största landskap till ytan?|Lappland|Norrbotten|Småland|Dalarna
+5|Vilken älv bildar delar av gränsen mellan Sverige och Finland?|Torneälven|Umeälven|Dalälven|Ångermanälven
+5|Vilken är världens näst största kontinent till ytan?|Afrika|Nordamerika|Sydamerika|Antarktis
+5|Vilken är världens största ö i Medelhavet?|Sicilien|Sardinien|Cypern|Korsika
+5|Vilken är Nya Zeelands huvudstad?|Wellington|Auckland|Christchurch|Queenstown
+5|Vilken är Marockos huvudstad?|Rabat|Casablanca|Marrakech|Fès
+5|Vilken är Chiles huvudstad?|Santiago|Valparaíso|Lima|Concepción
+5|Vilket land har Bukarest som huvudstad?|Rumänien|Bulgarien|Ungern|Serbien
+5|Vilken är Kroatiens huvudstad?|Zagreb|Split|Dubrovnik|Rijeka
+5|Vilken är Irans huvudstad?|Teheran|Isfahan|Shiraz|Tabriz
+5|Vilken flod rinner genom London?|Themsen|Severn|Mersey|Trent
+5|Vilken flod rinner genom Rom?|Tibern|Arno|Po|Rhône
+5|Vilken flod rinner genom Berlin?|Spree|Rhen|Elbe|Oder
+5|Vilken flod rinner genom Budapest?|Donau|Wisła|Elbe|Rhen
+5|Vilket land ligger Kilimanjaro i?|Tanzania|Kenya|Uganda|Etiopien
+5|Vilken flod rinner genom Kairo?|Nilen|Eufrat|Niger|Kongo
+6|Vilket land har flest invånare i Sydamerika?|Brasilien|Argentina|Colombia|Peru
+6|Vilken är Kanadas största provins till ytan?|Québec|Ontario|British Columbia|Alberta
+6|Vilken är Sveriges näst största sjö?|Vättern|Mälaren|Hjälmaren|Siljan
+6|Vilken är Danmarks största ö?|Själland|Fyn|Bornholm|Lolland
+6|Vilken är Turkiets största stad?|Istanbul|Ankara|Izmir|Bursa
+6|Vilken är Nigerias huvudstad?|Abuja|Lagos|Kano|Ibadan
+6|Vilken stad är Tanzanias officiella huvudstad?|Dodoma|Dar es Salaam|Arusha|Zanzibar
+6|I vilket land ligger Angel Falls, världens högsta vattenfall?|Venezuela|Brasilien|Colombia|Guyana
+6|Vilket vattenfall ligger på gränsen mellan Kanada och USA?|Niagarafallen|Victoriafallen|Iguazú|Gullfoss
+6|Vilket vattenfall ligger på gränsen mellan Zambia och Zimbabwe?|Victoriafallen|Niagarafallen|Iguazú|Angel Falls
+6|Vilket berg är Japans högsta?|Fuji|Everest|Kinabalu|Asama
+6|Vilket berg är Nordamerikas högsta?|Denali|Mount Whitney|Mount Logan|Pico de Orizaba
+6|Vilket berg är Sydamerikas högsta?|Aconcagua|Chimborazo|Huascarán|Illimani
+6|Vilken stor ö ligger söder om Indien?|Sri Lanka|Madagaskar|Borneo|Sumatra
+6|Vilken stor ö ligger utanför Afrikas sydöstra kust?|Madagaskar|Sri Lanka|Cypern|Sicilien
+6|Vilket land ligger staden Timbuktu i?|Mali|Niger|Tchad|Senegal
+7|Vilket land har huvudstaden Ulan Bator?|Mongoliet|Kazakstan|Kirgizistan|Nepal
+7|Vilken är Sydafrikas lagstiftande huvudstad?|Kapstaden|Pretoria|Bloemfontein|Johannesburg
+7|Vilken stor sjö ligger på gränsen mellan Kenya, Tanzania och Uganda?|Victoriasjön|Tanganyikasjön|Malawisjön|Tchadsjön
+7|Vilket land har huvudstaden Addis Abeba?|Etiopien|Eritrea|Somalia|Sudan
+7|Vilket sund skiljer Sverige från Själland?|Öresund|Bosporen|Gibraltar sund|Engelska kanalen
+7|Vilken är Färöarnas huvudstad?|Tórshavn|Klaksvík|Vágur|Runavík
+7|Vilket land tillhör Färöarna?|Danmark|Norge|Island|Storbritannien
+7|I vilket landskap ligger Visby?|Gotland|Öland|Uppland|Södermanland
+7|Vilken stad är residensstad i Dalarnas län?|Falun|Borlänge|Mora|Leksand
+7|Vilken stad är residensstad i Norrbottens län?|Luleå|Kiruna|Piteå|Boden
+7|Vilken stad är residensstad i Västerbottens län?|Umeå|Skellefteå|Lycksele|Örnsköldsvik
+7|Vilken stad är residensstad i Jämtlands län?|Östersund|Åre|Sundsvall|Härnösand
+7|Vid vilken sjö ligger Östersund?|Storsjön|Siljan|Vänern|Hjälmaren
+7|Vilken är Europas längsta flod?|Volga|Donau|Dnepr|Rhen
+7|Vilken sjö är världens djupaste?|Bajkalsjön|Tanganyikasjön|Kaspiska havet|Övre sjön
+7|Vilket land är världens minsta till ytan?|Vatikanstaten|Monaco|San Marino|Liechtenstein
+7|Vilket är Afrikas högsta berg?|Kilimanjaro|Mount Kenya|Toubkal|Ruwenzori
+8|Vilket land har huvudstaden Kampala?|Uganda|Rwanda|Kenya|Tanzania
+8|Vilken är Zambias huvudstad?|Lusaka|Harare|Lilongwe|Maputo
+8|Vilken är Senegals huvudstad?|Dakar|Bamako|Accra|Conakry
+8|Vilken är Ecuadors huvudstad?|Quito|Guayaquil|Cuenca|Lima
+8|Vilken är Bolivias konstitutionella huvudstad?|Sucre|La Paz|Santa Cruz|Cochabamba
+8|Vilken är Venezuelas huvudstad?|Caracas|Maracaibo|Valencia|Barquisimeto
+8|Vilket land har huvudstaden Bratislava?|Slovakien|Slovenien|Tjeckien|Kroatien
+8|Vilken är Sloveniens huvudstad?|Ljubljana|Maribor|Celje|Koper
+8|Vilken är Albaniens huvudstad?|Tirana|Durrës|Vlorë|Shkodër
+8|Vilken är Bosnien och Hercegovinas huvudstad?|Sarajevo|Mostar|Banja Luka|Tuzla
+8|Vilken är Georgiens huvudstad?|Tbilisi|Batumi|Jerevan|Baku
+8|Vilket land har huvudstaden Jerevan?|Armenien|Georgien|Azerbajdzjan|Iran
+8|Vilken är Azerbajdzjans huvudstad?|Baku|Gandja|Tbilisi|Jerevan
+8|Vilken är Malaysias huvudstad?|Kuala Lumpur|George Town|Johor Bahru|Malacka
+8|Vilken flod rinner genom Prag?|Vltava|Elbe|Donau|Oder
+8|Vilken flod rinner genom Köln?|Rhen|Elbe|Weser|Main
+8|Vilken flod rinner genom Hamburg?|Elbe|Rhen|Weser|Oder
+8|Vilken flod rinner genom Bagdad?|Tigris|Eufrat|Jordan|Nilen
+9|Vilken sjö är den största sötvattenssjön till ytan?|Övre sjön|Victoriasjön|Bajkalsjön|Huronsjön
+9|Vilket afrikanskt land har flest invånare?|Nigeria|Etiopien|Egypten|Kongo-Kinshasa
+9|Vilket land är världens näst minsta till ytan?|Monaco|San Marino|Nauru|Tuvalu
+9|Vilken flod rinner genom Warszawa?|Wisła|Oder|Dnepr|Njemen
+9|Vilken flod rinner genom Florens?|Arno|Tibern|Po|Adige
+9|Vilken är Burkina Fasos huvudstad?|Ouagadougou|Bamako|Niamey|Dakar
+9|Vilken är Malis huvudstad?|Bamako|Ouagadougou|Niamey|Timbuktu
+9|Vilken är Nigers huvudstad?|Niamey|Bamako|N'Djamena|Abuja
+9|Vilken är Tchads huvudstad?|N'Djamena|Niamey|Khartoum|Bangui
+9|Vilken är Sudans huvudstad?|Khartoum|Juba|Asmara|Omdurman
+9|Vilken är Angolas huvudstad?|Luanda|Maputo|Windhoek|Kinshasa
+9|Vilken är Namibias huvudstad?|Windhoek|Gaborone|Luanda|Walvis Bay
+9|Vilken är Botswanas huvudstad?|Gaborone|Windhoek|Lusaka|Maun
+9|Vilken är Madagaskars huvudstad?|Antananarivo|Toamasina|Port Louis|Maputo
+9|Vilken är Mozambiques huvudstad?|Maputo|Beira|Lusaka|Harare
+9|Vilken är Kambodjas huvudstad?|Phnom Penh|Siem Reap|Vientiane|Hanoi
+9|Vilken är Vietnams huvudstad?|Hanoi|Ho Chi Minh-staden|Da Nang|Hue
+9|Vilken är Saudiarabiens huvudstad?|Riyadh|Jeddah|Mecka|Medina
+10|Vilket berg är det högsta i Alperna?|Mont Blanc|Matterhorn|Eiger|Jungfrau
+10|Vilket land delar Matterhorn med Schweiz?|Italien|Frankrike|Österrike|Tyskland
+10|Vilket är Greklands högsta berg?|Olympos|Parnassos|Taygetos|Athos
+10|Vilket är Tysklands högsta berg?|Zugspitze|Watzmann|Feldberg|Brocken
+10|Vilket är Österrikes högsta berg?|Großglockner|Wildspitze|Zugspitze|Dachstein
+10|Vilket är Norges högsta berg?|Galdhøpiggen|Snøhetta|Store Skagastølstind|Kebnekaise
+10|Vilken ö är Italiens näst största?|Sardinien|Korsika|Elba|Capri
+10|Vilken ö hör till Frankrike och ligger norr om Sardinien?|Korsika|Elba|Malta|Kreta
+10|Vilken är Greklands största ö?|Kreta|Euboea|Rhodos|Korfu
+10|Vilken är den största av Balearerna?|Mallorca|Ibiza|Menorca|Formentera
+10|Vilken är den största av Kanarieöarna?|Teneriffa|Gran Canaria|Lanzarote|Fuerteventura
+10|Vilket land äger Madeira?|Portugal|Spanien|Marocko|Frankrike
+10|Vilket land äger Azorerna?|Portugal|Spanien|Irland|Island
+10|Vilket sund skiljer Sicilien från Italiens fastland?|Messinasundet|Otrantosundet|Bonifaciosundet|Bosporen
+10|Vilket sund skiljer Korsika från Sardinien?|Bonifaciosundet|Messinasundet|Otrantosundet|Dardanellerna
+10|Vilken stad ligger på båda sidor om Bosporen?|Istanbul|Ankara|Izmir|Aten
+11|Vilket hav ligger mellan Italien och Balkanhalvön?|Adriatiska havet|Joniska havet|Egeiska havet|Tyrrenska havet
+11|Vilket hav ligger mellan Grekland och Turkiet?|Egeiska havet|Joniska havet|Adriatiska havet|Kaspiska havet
+11|Vilket hav ligger väster om södra Italien och öster om Sardinien och Korsika?|Tyrrenska havet|Joniska havet|Adriatiska havet|Egeiska havet
+11|Vilket hav ligger norr om Norge och Ryssland och öster om Norska havet?|Barents hav|Vita havet|Karahavet|Östsibiriska havet
+11|Vilket hav ligger mellan Danmark och Sveriges västkust norr om Öresund?|Kattegatt|Skagerrak|Bottenhavet|Nordsjön
+11|Vilken är den nordligaste delen av Östersjön?|Bottenviken|Bottenhavet|Finska viken|Rigabukten
+11|Vilket hav ligger mellan Danmark och Norge?|Skagerrak|Kattegatt|Östersjön|Bottenhavet
+11|Vilken flod flyter ut i Svarta havet via ett delta i Rumänien?|Donau|Dnepr|Don|Rhen
+11|Vilken flod rinner genom Kyiv?|Dnepr|Don|Volga|Dnestr
+11|Vilken flod rinner genom Sankt Petersburg?|Neva|Volga|Don|Oka
+11|Vilken flod rinner genom Riga?|Daugava|Njemen|Narva|Gauja
+11|Vilken flod rinner genom Sevilla?|Guadalquivir|Tajo|Ebro|Duero
+11|Vilken flod rinner genom Lissabon?|Tajo|Douro|Guadiana|Minho
+11|Vilken flod rinner genom Porto?|Douro|Tajo|Guadiana|Minho
+11|Vilken flod rinner genom Zaragoza?|Ebro|Tajo|Duero|Júcar
+11|Vilken flod rinner genom Turin?|Po|Arno|Tibern|Adige
+12|Vilken flod rinner genom Lyon tillsammans med Saône?|Rhône|Loire|Seine|Garonne
+12|Vilken flod rinner genom Bordeaux?|Garonne|Loire|Dordogne|Seine
+12|Vilken flod rinner genom Nantes?|Loire|Seine|Garonne|Rhône
+12|Vilken flod rinner genom Strasbourg?|Rhen|Mosel|Seine|Maas
+12|Vilken flod rinner genom Dresden?|Elbe|Oder|Rhen|Main
+12|Vilken flod rinner genom Frankfurt am Main?|Main|Neckar|Mosel|Weser
+12|Vilken flod rinner samman med Rhen vid Koblenz?|Mosel|Main|Neckar|Ruhr
+12|Vilken flod rinner genom Bratislava?|Donau|Wisła|Elbe|Vltava
+12|Vilken flod möter Donau vid Belgrad?|Sava|Drina|Morava|Tisza
+12|Vilken flod rinner genom Kraków?|Wisła|Oder|Warta|Bug
+12|Vilken flod rinner genom Wrocław?|Oder|Wisła|Warta|Bug
+12|Vilken flod rinner genom Vilnius?|Neris|Njemen|Daugava|Wisła
+12|Vilken flod rinner genom Basel?|Rhen|Aare|Rhône|Inn
+12|Vilken flod rinner genom Bern?|Aare|Rhen|Rhône|Inn
+12|Vilken flod rinner genom Salzburg?|Salzach|Inn|Enns|Mur
+12|Vilken flod rinner genom Innsbruck?|Inn|Salzach|Drau|Mur
+12|Vilken flod rinner genom Graz?|Mur|Drau|Inn|Enns
+13|Vilket berg är Slovakiens och Karpaternas högsta?|Gerlachovský štít|Kriváň|Lomnický štít|Rysy
+13|Vilket berg är Bulgariens högsta?|Musala|Vihren|Botev|Midzjur
+13|Vilket berg är Sloveniens högsta?|Triglav|Jalovec|Škrlatica|Stol
+13|Vilket berg är Irlands högsta?|Carrauntoohil|Croagh Patrick|Slieve Donard|Mweelrea
+13|Vilket berg är Storbritanniens högsta?|Ben Nevis|Snowdon|Scafell Pike|Ben Macdui
+13|Vilket är Schweiz högsta berg, belägen på gränsen mot Italien?|Dufourspitze|Matterhorn|Dom|Eiger
+13|Vilket berg är Spaniens högsta om Kanarieöarna räknas med?|Teide|Mulhacén|Aneto|Veleta
+13|Vilket berg är högst på det spanska fastlandet?|Mulhacén|Aneto|Teide|Veleta
+13|Vilket berg är Pyrenéernas högsta?|Aneto|Mulhacén|Mont Perdu|Vignemale
+13|Vilken vulkan ligger vid Neapel?|Vesuvius|Etna|Stromboli|Vulcano
+13|Vilken är Europas högsta aktiva vulkan?|Etna|Vesuvius|Hekla|Stromboli
+13|Vilken isländsk vulkan störde flygtrafiken över Europa 2010?|Eyjafjallajökull|Hekla|Katla|Krafla
+13|Vilken är Europas största glaciär till volym, belägen på Island?|Vatnajökull|Langjökull|Hofsjökull|Mýrdalsjökull
+13|Vilken är Finlands största sjö?|Saimen|Päijänne|Oulujärvi|Inari
+13|Vilken är Europas största sjö till ytan?|Ladoga|Onega|Vänern|Peipus
+14|Vilken är Sveriges djupaste sjö?|Hornavan|Vättern|Torneträsk|Storuman
+14|Vilket är Sveriges högsta vattenfall?|Njupeskär|Tännforsen|Hällingsåfallet|Storforsen
+14|Vilken nationalpark ligger vid Höga Kusten?|Skuleskogen|Sarek|Tiveden|Abisko
+14|Vilken svensk nationalpark ligger på en ö i Östersjön norr om Gotland?|Gotska Sandön|Blå Jungfrun|Ängsö|Stenshuvud
+14|Vilken svensk nationalpark i Skåne ligger vid Hanöbukten och har ett berg vid havet?|Stenshuvud|Söderåsen|Dalby Söderskog|Garphyttan
+14|Vilken svensk nationalpark i Skåne är känd för sin djupa sprickdal i en horst?|Söderåsen|Stenshuvud|Tiveden|Hamra
+14|Vilken svensk nationalpark vid Torneträsk är känd för sin natur nära norska gränsen?|Abisko|Muddus|Padjelanta|Sarek
+14|Vilken är Sveriges till ytan största nationalpark?|Padjelanta|Sarek|Abisko|Muddus
+14|Vilken älv rinner ut i Bottenviken vid Luleå?|Luleälven|Piteälven|Kalixälven|Torneälven
+14|Vilken älv rinner genom Umeå?|Umeälven|Ångermanälven|Skellefteälven|Indalsälven
+14|Vilken älv mynnar i Vänern vid Karlstad?|Klarälven|Dalälven|Göta älv|Gullspångsälven
+14|Vilken älv rinner ut ur Vänern och mynnar vid Göteborg?|Göta älv|Klarälven|Dalälven|Motala ström
+14|Vilken ström rinner ut ur Vättern och mynnar i Östersjön vid Norrköping?|Motala ström|Göta älv|Dalälven|Nyköpingsån
+14|Vilken älv bildas av Österdalälven och Västerdalälven?|Dalälven|Klarälven|Ljusnan|Indalsälven
+14|Vilken ö i Vättern är känd för Visingsborg?|Visingsö|Ven|Ekerö|Orust
+14|Vilken ö i Öresund är känd för Tycho Brahes observatorium?|Ven|Saltholm|Amager|Visingsö
+15|I vilken kommun ligger Sveriges lägsta punkt under havsytan?|Kristianstad|Malmö|Trelleborg|Vellinge
+15|Vilken är Sveriges sydligaste punkt på fastlandet?|Smygehuk|Falsterbo|Kullen|Ystad
+15|Vilken av dessa kommuner är Sveriges nordligaste?|Kiruna|Pajala|Haparanda|Gällivare
+15|Vilken kommun är Sveriges största till ytan?|Kiruna|Jokkmokk|Gällivare|Arjeplog
+15|Vilken stad ligger vid Torneälvens mynning mitt emot finska Tornio?|Haparanda|Kalix|Boden|Övertorneå
+15|Vilken är Norges längsta fjord?|Sognefjorden|Hardangerfjorden|Trondheimsfjorden|Oslofjorden
+15|Vilken norsk fjord står på Unescos världsarvslista tillsammans med Nærøyfjorden?|Geirangerfjorden|Hardangerfjorden|Lysefjorden|Sognefjorden
+15|På vilken ö ligger Nordkap?|Magerøya|Senja|Hinnøya|Kvaløya
+15|Vilken är Norges största ö utanför Svalbard?|Hinnøya|Senja|Hitra|Magerøya
+15|Vilken är Svalbards största ö?|Spetsbergen|Nordaustlandet|Edgeøya|Barentsøya
+15|Vilken vulkanö i Norra ishavet tillhör Norge och ligger nordost om Island?|Jan Mayen|Bjørnøya|Svalbard|Färöarna
+15|Vilket är Islands högsta berg?|Hvannadalshnúkur|Hekla|Snæfell|Kerlingarfjöll
+15|Vilken ö i Östersjön tillhör Danmark och ligger söder om Skåne?|Bornholm|Gotland|Öland|Rügen
+15|Vilken är Ålands huvudstad?|Mariehamn|Jomala|Finström|Lemland

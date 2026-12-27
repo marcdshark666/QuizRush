@@ -1,0 +1,189 @@
+1|Vilket språk talas i Sverige?|Svenska|Danska|Norska|Finska
+1|Vad kallas en tidning med tecknade serier, som Kalle Anka?|Serietidning|Dagstidning|Veckotidning|Almanacka
+1|Vad heter huvudpersonen i Alice i Underlandet?|Alice|Dorothy|Wendy|Pippi
+1|Vad kallas en person som tecknar tecknade serier?|Serietecknare|Skulptör|Arkitekt|Poet
+2|Vilket land kom Tove Jansson ifrån?|Finland|Sverige|Norge|Danmark
+2|Vilken sagofigur äger en flygande matta och en ande i en lampa?|Aladdin|Ali Baba|Sinbad|Simson
+2|Vad heter landet som Dorothy hamnar i efter cyklonen?|Oz|Narnia|Underlandet|Landet Ingenstans
+3|På vilket språk skrev Tove Jansson Muminböckerna?|Svenska|Finska|Engelska|Tyska
+3|Vem grundade Nobelpriserna genom sitt testamente?|Alfred Nobel|Gustav Vasa|Carl von Linné|Anders Celsius
+3|Vilken fest bjuder Hattmakaren på i Alice i Underlandet?|Tekalas|Födelsedagsfest|Middag|Bal
+4|Vem skrev Alice i Underlandet?|Lewis Carroll|Roald Dahl|A.A. Milne|J.M. Barrie
+4|Hur många delar har Sagan om Ringen?|Tre|Två|Fyra|Fem
+4|Vilket elevhem på Hogwarts tillhör Harry Potter?|Gryffindor|Slytherin|Ravenclaw|Hufflepuff
+5|Vad heter världen där Tolkiens berättelser utspelar sig?|Midgård|Narnia|Fantásien|Oz
+5|Vem skrev romanen Alkemisten?|Paulo Coelho|Gabriel García Márquez|Isabel Allende|Jorge Amado
+5|Vem skrev Da Vinci-koden?|Dan Brown|Stephen King|John Grisham|Ken Follett
+6|Vad heter Pettsons granne i böckerna om Pettson och Findus?|Gustavsson|Pettersson|Andersson|Karlsson
+6|Vilket instrument spelar Snusmumriken?|Munspel|Gitarr|Flöjt|Fiol
+6|Hur gammal är Pippi Långstrump i böckerna?|Nio år|Tio år|Åtta år|Tolv år
+6|Vem blev Roms förste kejsare?|Augustus|Julius Caesar|Nero|Konstantin
+6|Vilken stad förstördes enligt Bibeln av eld och svavel tillsammans med Gomorra?|Sodom|Jeriko|Nineve|Babylon
+6|Vilka två män var främst bland dem som mördade Julius Caesar?|Brutus och Cassius|Antonius och Octavianus|Pompejus och Crassus|Cicero och Cato
+6|Vad kallas ett verb i sin grundform, som att springa?|Infinitiv|Presens|Supinum|Imperativ
+6|Vad kallas den lärdom som en fabel vill förmedla?|Moral|Epilog|Prolog|Titel
+6|Vad kallas ett avslutande kapitel som följer upp berättelsen?|Epilog|Prolog|Förord|Rubrik
+6|Vilken ö i Medelhavet är hemland för Minotauren i myten?|Kreta|Cypern|Sicilien|Malta
+6|Vem skrev Karl-Bertil Jonssons julafton?|Tage Danielsson|Hasse Alfredson|Gösta Knutsson|Olle Adolphson
+6|Vem är Harry Potters gudfader?|Sirius Black|Remus Lupin|Severus Snape|Albus Dumbledore
+6|Vem skrev romanen Hundraåringen som klev ut genom fönstret och försvann?|Jonas Jonasson|Fredrik Backman|Håkan Nesser|Jens Lapidus
+6|Vilken huselv i Harry Potter blir fri när han får en strumpa?|Dobby|Kreacher|Winky|Griphook
+7|Vem gav Theseus ett garnnystan så att han kunde ta sig ut ur labyrinten?|Ariadne|Penelope|Medea|Helena
+7|Vem skrev böckerna om Tarzan?|Edgar Rice Burroughs|Rudyard Kipling|Jack London|Jules Verne
+7|Vad hette Gollum innan Ringen tog över honom?|Sméagol|Déagol|Bilbo|Gríma
+7|Vilket år avled Astrid Lindgren?|2002|1992|2005|1999
+7|Vem skrev Den gamle och havet?|Ernest Hemingway|John Steinbeck|William Faulkner|Jack London
+7|Vem skrev Stjärnorna står i vårt ödes?|John Green|Suzanne Collins|Veronica Roth|Rainbow Rowell
+7|Vem var Jonatans far enligt Bibeln?|Saul|David|Samuel|Salomo
+7|Vad heter älvdrottningen i Lothlórien i Sagan om Ringen?|Galadriel|Arwen|Eowyn|Elbereth
+7|Vilket folk tillhör Gimli i Sagan om Ringen?|Dvärgarna|Alverna|Människorna|Hobbitarna
+7|Vilket folk tillhör Legolas i Sagan om Ringen?|Alverna|Dvärgarna|Människorna|Orcherna
+7|Vilket elevhem leds av professor Snape på Hogwarts?|Slytherin|Gryffindor|Ravenclaw|Hufflepuff
+7|Vad heter Frodos trogne trädgårdsmästare i Sagan om Ringen?|Sam|Merry|Pippin|Bilbo
+8|Vilken kung av Kreta lät bygga labyrinten åt Minotauren?|Minos|Aigeus|Priamos|Menelaos
+8|Vem byggde enligt myten labyrinten på Kreta?|Dädalos|Theseus|Hefaistos|Minos
+8|Vad heter berget i Mordor där Ringen förstörs?|Domedagsberget|Mount Fuji|Eldberget|Svartberget
+8|Vem översatte Bibeln till latin och skapade Vulgata?|Hieronymus|Augustinus|Ambrosius|Gregorius
+8|Vad heter litteraturpriset som instiftades till Astrid Lindgrens minne?|Astrid Lindgren Memorial Award|Nils Holgersson-plaketten|Augustpriset|Selma Lagerlöf-priset
+8|Vad heter det stora svenska litteraturpriset som delas ut i november av Svenska Förläggareföreningen?|Augustpriset|Stora priset|Aniarapriset|Dobloug-priset
+8|Vem skrev Pojken i randig pyjamas?|John Boyne|Markus Zusak|Khaled Hosseini|Yann Martel
+8|Vem skrev Bokstjuven?|Markus Zusak|John Boyne|John Green|Jonas Jonasson
+8|Vem skrev Flyga drake?|Khaled Hosseini|Salman Rushdie|Orhan Pamuk|Yann Martel
+8|Vem skrev Gone Girl?|Gillian Flynn|Paula Hawkins|Tana French|Liane Moriarty
+8|Vem skrev Kvinnan på tåget?|Paula Hawkins|Gillian Flynn|Camilla Läckberg|Tana French
+8|Vem skrev böckerna om kommissarie Van Veeteren?|Håkan Nesser|Henning Mankell|Arne Dahl|Stieg Larsson
+8|Vem skrev Hundra år av ensamhet?|Gabriel García Márquez|Mario Vargas Llosa|Julio Cortázar|Jorge Luis Borges
+8|Vem skrev Den store Gatsby?|F. Scott Fitzgerald|Ernest Hemingway|John Steinbeck|William Faulkner
+8|Vem skrev Vredens druvor?|John Steinbeck|Ernest Hemingway|Jack London|Sinclair Lewis
+8|Vem målade fresken Aten skola i Vatikanen?|Rafael|Michelangelo|Leonardo da Vinci|Tizian
+8|Vem skrev Den unge Werthers lidanden?|Johann Wolfgang von Goethe|Friedrich Schiller|Thomas Mann|Heinrich Heine
+9|Vad heter Gandalfs häst i Sagan om Ringen?|Skuggfax|Bill|Arod|Hasufel
+9|Vilken talande varelse nämns enligt Bibeln i berättelsen om Bileam?|En åsna|En orm|En korp|Ett lejon
+9|Vilka tre män kastades enligt Bibeln i den brinnande ugnen?|Sadrak, Mesak och Abed-Nego|Daniel, Josef och Jona|Petrus, Jakob och Johannes|Sem, Ham och Jafet
+9|Vilken är den sista romanen i Tove Janssons Muminserie?|Sent i november|Pappan och havet|Trollvinter|Farlig midsommar
+9|Vilken Muminbok utkom 1954?|Farlig midsommar|Trollkarlens hatt|Kometjakten|Sent i november
+9|Vilken bok av Tove Jansson handlar om flickan Sophia och hennes mormor på en ö?|Sommarboken|Bildhuggarens dotter|Det osynliga barnet|Pappan och havet
+9|Vem skrev Rosens namn?|Umberto Eco|Italo Calvino|Primo Levi|Alberto Moravia
+9|Vem skrev Parfymen?|Patrick Süskind|Günter Grass|Bernhard Schlink|Thomas Mann
+9|Vilka två svenska författare skrev böckerna om Martin Beck?|Maj Sjöwall och Per Wahlöö|Håkan Nesser och Åsa Larsson|Mari Jungstedt och Camilla Läckberg|Anders Roslund och Börge Hellström
+9|Vem skrev Pi:s liv?|Yann Martel|Khaled Hosseini|Salman Rushdie|Kazuo Ishiguro
+9|Vem fick Nobelpriset i litteratur 2011?|Tomas Tranströmer|Göran Tunström|Lars Norén|Kjell Espmark
+9|Vem skrev boken Bambi?|Felix Salten|Walt Disney|Hans Christian Andersen|Erich Kästner
+9|Vem skrev Den afrikanska farmen under pseudonymen Isak Dinesen?|Karen Blixen|Selma Lagerlöf|Sigrid Undset|Tove Ditlevsen
+9|Vem målade Mjölkpigan?|Johannes Vermeer|Rembrandt|Jan Steen|Frans Hals
+9|Vem skrev Meditationer och var romersk kejsare?|Marcus Aurelius|Hadrianus|Nero|Augustus
+9|Vilken arkitekt ritade Turning Torso i Malmö?|Santiago Calatrava|Norman Foster|Zaha Hadid|Renzo Piano
+10|Vem skrev Profeten?|Kahlil Gibran|Rumi|Rabindranath Tagore|Paulo Coelho
+10|Vem skrev romanen Läsaren?|Bernhard Schlink|Patrick Süskind|Günter Grass|Heinrich Böll
+10|Vem ritade Brooklynbron?|John A. Roebling|Gustave Eiffel|Isambard Brunel|Joseph Paxton
+10|Vilken brasiliansk arkitekt ritade huvudstaden Brasília?|Oscar Niemeyer|Lúcio Costa|Roberto Burle Marx|Paulo Mendes da Rocha
+10|Vem målade Kallelsen av Sankt Matteus?|Caravaggio|Rembrandt|Tizian|El Greco
+10|Vilket år delades Nobelpriset ut för första gången?|1901|1896|1905|1910
+10|Vilket år dog Alfred Nobel?|1896|1901|1888|1910
+10|Vilken var den första boken i Muminserien, utgiven 1945?|Småtrollen och den stora översvämningen|Kometjakten|Trollkarlens hatt|Pappan och havet
+10|Vem skrev Barnen från Frostmofjället?|Laura Fitinghoff|Anna Maria Roos|Elsa Beskow|Selma Lagerlöf
+10|Vem skrev Den allvarsamma leken?|Hjalmar Söderberg|August Strindberg|Bo Bergman|Per Hallström
+10|Vilken Ibsen-pjäs handlar om en tämjd vildand?|Vildanden|Rosmersholm|Gengångare|Hedda Gabler
+10|Vem skrev den grekiska tragedin Medea?|Euripides|Sofokles|Aiskhylos|Aristofanes
+11|Vilken självbiografisk roman skrev Harry Martinson 1935?|Nässlorna blomma|Vägen till Klockrike|Kap Farväl|Aniara
+11|Vilken bok skrev Ellen Key 1900?|Barnets århundrade|Kvinnan och samhället|Hemmets århundrade|Moderskapet
+11|Vilken Strindbergspjäs handlar om Indras dotter som kommer till jorden?|Ett drömspel|Spöksonaten|Fröken Julie|Dödsdansen
+11|Vem skrev novellen Babettes gästabud?|Karen Blixen|Tove Ditlevsen|Sigrid Undset|Selma Lagerlöf
+11|Vem skrev romanen Purpurfärgen?|Alice Walker|Toni Morrison|Maya Angelou|Zora Neale Hurston
+11|Vem målade Saturnus slukar sin son?|Francisco de Goya|Diego Velázquez|El Greco|Bartolomé Murillo
+11|Vem målade Den tredje maj 1808?|Francisco de Goya|Diego Velázquez|Pablo Picasso|El Greco
+11|Vem målade Venus från Urbino?|Tizian|Rafael|Botticelli|Giorgione
+11|Vilken finsk arkitekt ritade Finlandiahuset i Helsingfors?|Alvar Aalto|Eliel Saarinen|Eero Saarinen|Reima Pietilä
+11|Vilket år utkom Astrid Lindgrens Bröderna Lejonhjärta?|1973|1963|1983|1953
+11|Vilket år utkom Astrid Lindgrens Mio, min Mio?|1954|1944|1964|1974
+11|Vem såg enligt Bibeln skriften på väggen vid ett gästabud?|Belsassar|Nebukadnessar|Daniel|Darius
+11|Vem skrev Verk och dagar?|Hesiodos|Homeros|Pindaros|Sofokles
+11|Vilket verk av Snorre Sturlasson inleder Heimskringla med de äldsta kungarna?|Ynglingasagan|Egils saga|Njals saga|Gylfaginning
+11|Vem skrev Ars Amatoria, Kärlekens konst?|Ovidius|Vergilius|Horatius|Catullus
+11|Vem gjorde den första planen för nya Peterskyrkan i Rom?|Donato Bramante|Michelangelo|Gian Lorenzo Bernini|Carlo Maderno
+12|Vilket år utkom Ronja Rövardotter?|1981|1971|1991|1961
+12|Vilket år utkom Karlsson på taket?|1955|1945|1965|1975
+12|Vilket år utkom Emil i Lönneberga?|1963|1953|1973|1983
+12|Vilket år utkom Alla vi barn i Bullerbyn?|1947|1937|1957|1967
+12|Vilket år utkom Madicken?|1960|1950|1970|1980
+12|Vem skrev pjäsen Doktor Faustus på 1500-talet?|Christopher Marlowe|William Shakespeare|Ben Jonson|Thomas Kyd
+12|Vilken Ibsen-pjäs handlar om fru Alving och hennes son Osvald?|Gengångare|Vildanden|Ett dockhem|Brand
+12|Vilken Strindbergspjäs handlar om en svensk kung och hans galenskap?|Erik XIV|Gustav Vasa|Karl XII|Gustav Adolf
+12|Vilken novell av Pär Lagerkvist från 1920 heter Det eviga ...?|Leendet|Ljuset|Livet|Landet
+12|Vem skrev Godnatt, jord?|Ivar Lo-Johansson|Moa Martinson|Vilhelm Moberg|Eyvind Johnson
+12|Vilken debutsamling utgav Tomas Tranströmer 1954?|17 dikter|Hemligheter på vägen|Östersjöar|Klanger och spår
+12|Vem anses vara det danska och norska dramats fader och skrev Jeppe på berget?|Ludvig Holberg|H.C. Andersen|Henrik Ibsen|Søren Kierkegaard
+12|Vem skrev Konstnärernas liv, grunden för konsthistorien?|Giorgio Vasari|Giovanni Boccaccio|Cennino Cennini|Leon Battista Alberti
+12|Vem anlade parken vid slottet Versailles?|André Le Nôtre|Louis Le Vau|Jules Hardouin-Mansart|Claude Perrault
+12|Vem målade Ambassadörerna med den förvrängda dödskallen?|Hans Holbein d.y.|Albrecht Dürer|Lucas Cranach|Jan van Eyck
+12|Vem målade Judit och Holofernes med stor dramatik, som kvinnlig barockkonstnär?|Artemisia Gentileschi|Sofonisba Anguissola|Élisabeth Vigée Le Brun|Angelica Kauffman
+12|Vem målade Vandraren över dimhavet?|Caspar David Friedrich|J.M.W. Turner|John Constable|Eugène Delacroix
+13|Vem fick det första Nobelpriset i litteratur 1901?|Sully Prudhomme|Rudyard Kipling|Henrik Ibsen|Lev Tolstoj
+13|Vem skrev romanserien Fröknarna von Pahlen?|Agnes von Krusenstjerna|Karin Boye|Moa Martinson|Elin Wägner
+13|Vilken självbiografisk roman skrev Strindberg efter sin kris i Paris på 1890-talet?|Inferno|Giftas|Svarta fanor|Syndabocken
+13|Vilken diktsamling debuterade Karin Boye med 1922?|Moln|Hemland|Härdarna|Kris
+13|Vilken diktsamling debuterade Gunnar Ekelöf med 1932?|Sent på jorden|Färjesång|Non serviam|Dīwān
+13|Vem skrev diktsamlingen Mannen utan väg?|Erik Lindegren|Gunnar Ekelöf|Karl Vennberg|Stig Dagerman
+13|Vilken persisk skald skrev Diwan och kallas ofta Shirazs skald?|Hafez|Rumi|Saadi|Ferdousi
+13|Vilka två män utgav Svenska folkvisor 1814 till 1818?|Geijer och Afzelius|Hyltén-Cavallius och Stephens|Grimm och Grimm|Almqvist och Atterbom
+13|Vem skrev pjäsen Don Juan eller Stengästen?|Molière|Corneille|Racine|Marivaux
+13|Vem skrev Kejsare och galileer?|Henrik Ibsen|August Strindberg|Bjørnstjerne Bjørnson|Knut Hamsun
+13|Vem målade Dödens ö?|Arnold Böcklin|Caspar David Friedrich|Gustav Klimt|Edvard Munch
+13|Vem målade Höbilen?|John Constable|J.M.W. Turner|Thomas Gainsborough|William Blake
+13|Vem målade Stenkrossarna?|Gustave Courbet|Jean-François Millet|Honoré Daumier|Édouard Manet
+13|Vem målade Paradiset i dogepalatset i Venedig?|Tintoretto|Veronese|Tizian|Giorgione
+13|Vem målade Bröllopet i Kana med ett enormt festbord?|Paolo Veronese|Tintoretto|Tizian|Rafael
+13|Vem ritade Barcelonapaviljongen 1929?|Mies van der Rohe|Le Corbusier|Walter Gropius|Antoni Gaudí
+13|Vem ritade Kiasma i Helsingfors?|Steven Holl|Frank Gehry|Alvar Aalto|Juha Leiviskä
+13|Vem ritade Kulturhuset i Stockholm?|Peter Celsing|Sven Markelius|Gunnar Asplund|Sigurd Lewerentz
+13|Vem skrev pjäsen Reigen (Ringdansen)?|Arthur Schnitzler|Stefan Zweig|Hugo von Hofmannsthal|Franz Werfel
+13|Vem ritade Tempietto vid San Pietro in Montorio i Rom?|Donato Bramante|Michelangelo|Raffael|Andrea Palladio
+13|Vem skrev Nathan den vise?|Gotthold Ephraim Lessing|Friedrich Schiller|Johann Wolfgang von Goethe|Heinrich von Kleist
+13|Vem skrev romanen Effi Briest?|Theodor Fontane|Thomas Mann|Gerhart Hauptmann|Theodor Storm
+13|Vem skrev novellen Michael Kohlhaas?|Heinrich von Kleist|Friedrich Hölderlin|E.T.A. Hoffmann|Novalis
+13|Vem skrev tragedin Perserna?|Aiskhylos|Sofokles|Euripides|Herodotos
+13|Vem skrev Brev till Lucilius?|Seneca|Cicero|Marcus Aurelius|Plinius
+14|Vem skrev Filosofins tröst i fängelse före sin död?|Boëthius|Augustinus|Cassiodorus|Isidorus
+14|Vem skrev komedin Volpone?|Ben Jonson|Christopher Marlowe|William Shakespeare|John Webster
+14|Vilken romantrilogi av Eyvind Johnson handlar om Krilon?|Krilontrilogin|Olof-sviten|Strändernas svall|Romanen om Olof
+14|Vem skrev diktsamlingen Hårda sånger från 1922?|Elmer Diktonius|Gunnar Björling|Edith Södergran|Rabbe Enckell
+14|Vilken isländsk handskrift från 1200-talet är källan till Poetiska Eddan?|Codex Regius|Codex Gigas|Flateyjarbók|Hauksbók
+14|Vilka två forskare utgav Svenska folksagor och äfventyr 1844-1849?|Hyltén-Cavallius och Stephens|Geijer och Afzelius|Grimm och Grimm|Almqvist och Atterbom
+14|Vem skrev librettot till Mozarts Don Giovanni?|Lorenzo da Ponte|Emanuel Schikaneder|Pietro Metastasio|Giuseppe Verdi
+14|Vem skrev traktaten Om målarkonsten från 1435?|Leon Battista Alberti|Giorgio Vasari|Leonardo da Vinci|Cennino Cennini
+14|Vem skrev Fyra böcker om arkitektur (I quattro libri)?|Andrea Palladio|Vitruvius|Leon Battista Alberti|Sebastiano Serlio
+14|Vem ritade Vinterpalatset i Sankt Petersburg?|Bartolomeo Rastrelli|Carlo Rossi|Domenico Trezzini|Vasilij Bazjenov
+14|Vem ritade Louvrens östra kolonnad på 1600-talet?|Claude Perrault|Louis Le Vau|André Le Nôtre|François Mansart
+14|Vem ritade Karlskirche i Wien?|Johann Bernhard Fischer von Erlach|Johann Lukas von Hildebrandt|Otto Wagner|Adolf Loos
+14|Vem ritade Panthéon i Paris?|Jacques-Germain Soufflot|Claude Perrault|Charles Garnier|Gustave Eiffel
+14|Vem ritade Chrysler Building?|William Van Alen|Raymond Hood|Cass Gilbert|Ely Jacques Kahn
+14|Vem ritade Berlinfilharmonikernas konserthus?|Hans Scharoun|Mies van der Rohe|Walter Gropius|Erich Mendelsohn
+14|Vem ritade Göteborgs konserthus?|Nils Einar Eriksson|Gunnar Asplund|Sigurd Lewerentz|Ragnar Östberg
+14|Vem skrev komedin Pseudolus?|Plautus|Terentius|Seneca|Horatius
+14|Vem skrev satirer i Rom, där uttrycket bröd och skådespel förekommer?|Juvenalis|Martialis|Horatius|Persius
+14|Vem skrev En Swensk Cröneka under Gustav Vasas tid?|Olaus Petri|Laurentius Petri|Johannes Magnus|Peder Månsson
+14|Vem skrev Äventyrliga Simplicissimus?|Grimmelshausen|Sebastian Brant|Martin Opitz|Andreas Gryphius
+14|Vem skrev Narrenschiff, Narrskeppet från 1494?|Sebastian Brant|Erasmus|Ulrich von Hutten|Hans Sachs
+14|Vem skrev romanen Hyperion?|Friedrich Hölderlin|Novalis|Heinrich Heine|Friedrich Schiller
+14|Vem skrev romanen Heinrich von Ofterdingen?|Novalis|Friedrich Hölderlin|Ludwig Tieck|E.T.A. Hoffmann
+14|Vem skrev dramafragmentet Woyzeck?|Georg Büchner|Heinrich von Kleist|Friedrich Hebbel|Gerhart Hauptmann
+15|Vem skrev Roman de Troie på 1100-talet?|Benoît de Sainte-Maure|Chrétien de Troyes|Wace|Jean de Meun
+15|Vem skrev Historia Regum Britanniae, som spred Arturlegenden?|Geoffrey av Monmouth|Thomas Malory|Wace|Beda
+15|Vem skrev Íslendingabók, Islands äldsta historia?|Ari Frode|Snorre Sturlasson|Sturla Tordsson|Saxo Grammaticus
+15|Vem samlade de danska folkvisorna i Danmarks gamle Folkeviser?|Svend Grundtvig|N.F.S. Grundtvig|Adam Oehlenschläger|H.C. Andersen
+15|Vilka ingenjörer vid Eiffels företag tog fram den ursprungliga designen till Eiffeltornet?|Koechlin och Nouguier|Haussmann och Garnier|Viollet-le-Duc och Labrouste|Perret och Hennebique
+15|Vilken byrå ritade Empire State Building?|Shreve, Lamb & Harmon|Skidmore, Owings & Merrill|Burnham & Root|Adler & Sullivan
+15|Vem målade den romantiska Kyssen från 1859?|Francesco Hayez|Gustav Klimt|Auguste Rodin|Edvard Munch
+15|Vem skrev Kvinnornas stads bok (Livre de la Cité des Dames)?|Christine de Pizan|Marie de France|Louise Labé|Héloïse
+15|Vem skrev dikten Piers Plowman?|William Langland|Geoffrey Chaucer|John Gower|Thomas Malory
+15|Vem skrev komedin Adelphoe?|Terentius|Plautus|Seneca|Horatius
+15|Vem skrev komedin Dyskolos?|Menander|Aristofanes|Euripides|Sofokles
+15|Vem anses ha skrivit Sveriges första bevarade pjäs Tobie Comedia?|Olaus Petri|Laurentius Petri|Johannes Messenius|Georg Stiernhielm
+15|Vilka två bröder står bakom översättningen av Gustav Vasas bibel 1541?|Olaus och Laurentius Petri|Johannes och Olaus Magnus|Jöns och Jesper Svedberg|Nils och Erik Brahe
+15|Vem skrev novellen Peter Schlemihls underbara historia?|Adelbert von Chamisso|E.T.A. Hoffmann|Ludwig Tieck|Joseph von Eichendorff
+15|Vem skrev Den gröne Heinrich?|Gottfried Keller|Theodor Fontane|Adalbert Stifter|Conrad Ferdinand Meyer
+15|Vem skrev eposet Orlando innamorato?|Matteo Maria Boiardo|Ludovico Ariosto|Luigi Pulci|Torquato Tasso
+15|Vem skrev eposet Morgante?|Luigi Pulci|Matteo Maria Boiardo|Ludovico Ariosto|Torquato Tasso
+15|Vem skrev schelmromanen Guzmán de Alfarache?|Mateo Alemán|Miguel de Cervantes|Francisco de Quevedo|Lope de Vega
+15|Vilken fransk byggmästare ritade Uppsala domkyrka i gotisk stil?|Étienne de Bonneuil|Jean d'Orbais|Villard de Honnecourt|Pierre de Montreuil
+15|Vem ritade Blå moskén i Istanbul?|Sedefkâr Mehmed Ağa|Mimar Sinan|Davut Ağa|Kemaleddin

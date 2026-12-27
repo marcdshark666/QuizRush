@@ -1,0 +1,100 @@
+3|Vad heter jordens minsta kontinent?|Australien|Europa|Antarktis|Sydamerika
+4|Vilken vulkan begravde den romerska staden Pompeji år 79?|Vesuvius|Etna|Stromboli|Krakatau
+5|Vilken vulkan ligger på Sicilien?|Etna|Vesuvius|Hekla|Fuji
+5|Vilken är jordens näst största kontinent till ytan?|Afrika|Europa|Nordamerika|Sydamerika
+6|Hur stor del av luften är syre ungefär?|Cirka 21 procent|Cirka 5 procent|Cirka 50 procent|Cirka 78 procent
+6|Vilken vit fågel i fjällen byter från brun sommardräkt till vit vinterdräkt?|Fjällripan|Kråkan|Skatan|Tranan
+7|Vilken är den vanligaste gasen i jordens atmosfär?|Kväve|Syre|Koldioxid|Argon
+7|Vilket urkontinent bestod all landmassa av för cirka 250 miljoner år sedan?|Pangea|Gondwana|Laurasia|Atlantis
+7|Vilket svenskt rovdjur är kraftigt hotat och lever i fjällen?|Fjällräven|Räven|Vargen|Lodjuret
+7|Vilket stort hav ligger mellan Europa och Nordamerika?|Atlanten|Stilla havet|Indiska oceanen|Medelhavet
+7|Vilka val har barder istället för tänder?|Bardvalar|Tandvalar|Delfiner|Tumlare
+8|Vilken forskare föreslog teorin om kontinentaldrift?|Alfred Wegener|Charles Darwin|Isaac Newton|Carl von Linné
+8|Hur snabbt rör sig kontinentalplattorna ungefär?|Några centimeter per år|Några meter per år|Några kilometer per år|De står stilla
+8|Vilken öken är en av jordens torraste?|Atacama|Sahara|Gobi|Kalahari
+8|Vilken är världens största insjö till ytan?|Kaspiska havet|Bajkalsjön|Övre sjön|Victoriasjön
+8|Vilket land har flest sjöar?|Kanada|Sverige|Finland|Ryssland
+8|Vad kallas cellens kraftverk?|Mitokondrien|Cellkärnan|Ribosomen|Kloroplasten
+8|Vad kallas den del av växtcellen där fotosyntesen sker?|Kloroplasten|Mitokondrien|Cellkärnan|Ribosomen
+8|Vilken insektsgrupp tillhör nyckelpigan?|Skalbaggar|Fjärilar|Flugor|Steklar
+8|Vilken insektsgrupp har bara ett par vingar och tillhör flugorna?|Tvåvingar|Skalbaggar|Steklar|Fjärilar
+8|Vilket fenomen innebär att varmt vatten ansamlas i östra Stilla havet vid Sydamerika?|El Niño|Monsun|Golfströmmen|Tidvatten
+9|Vilken vulkan orsakade ett utbrott år 1883 som hördes tusentals kilometer bort?|Krakatau|Vesuvius|Etna|Fuji
+9|Vilket hav ligger inom Atlanten och saknar landkust?|Sargassohavet|Karibiska havet|Medelhavet|Östersjön
+9|Vilken ö levde dodon på?|Mauritius|Madagaskar|Kuba|Sri Lanka
+9|Vilket ämne är växters cellväggs huvudbeståndsdel?|Cellulosa|Kitin|Stärkelse|Protein
+9|Vilket ämne bildar insekters skelett utanpå kroppen?|Kitin|Cellulosa|Keratin|Kalk
+9|Vilken är världens största sötvattensjö till ytan?|Övre sjön|Bajkalsjön|Vänern|Victoriasjön
+9|Vilket grundämne finns i hemoglobinet och gör blodet rött?|Järn|Koppar|Magnesium|Kalcium
+9|Vilken av dessa insekter hör egentligen till skalbaggarna?|Eldflugan|Humlan|Myran|Geting
+9|Vilken val är känd för sin långa komplicerade sång?|Knölvalen|Blåvalen|Späckhuggaren|Kaskeloten
+9|Vilken stam tillhör musslor och snäckor?|Blötdjur|Leddjur|Tagghudingar|Nässeldjur
+9|Vilka vingar har trollsländor?|Två par|Ett par|Tre par|Inga
+10|Vilket år inrättades Sveriges första nationalparker?|1909|1809|1959|1989
+10|Vilken ö bildades vid ett vulkanutbrott utanför Island 1963?|Surtsey|Island|Färöarna|Jan Mayen
+10|Vilken kall havsström går längs Sydamerikas västkust?|Humboldtströmmen|Golfströmmen|Kuroshio|Labradorströmmen
+10|Hur många armar och tentakler har en tioarmad bläckfisk?|Åtta armar och två tentakler|Tio armar utan tentakler|Åtta armar utan tentakler|Tolv armar
+10|Vilken stam tillhör insekter och spindlar?|Leddjur|Blötdjur|Tagghudingar|Nässeldjur
+10|Vilka små djur med åtta ben tål vakuum och kallas björndjur?|Tardigrader|Skorpioner|Kvalster|Bönsyrsor
+10|Vilket spindeldjur lyser under UV-ljus?|Skorpionen|Korsspindeln|Fästingen|Kvalstret
+10|Vad kallas skalbaggars hårda främre vingar?|Täckvingar|Svävare|Fjäll|Antenner
+10|Vilken ordning av insekter tillhör bin, getingar och myror?|Steklar|Skalbaggar|Tvåvingar|Fjärilar
+10|Vad kallas en katts reflekterande hinna i ögat som hjälper den se i mörker?|Tapetum lucidum|Pupill|Näthinna|Hornhinna
+10|Hur kommunicerar elefanter över långa avstånd?|Med lågfrekvent infraljud|Med ultraljud|Med ljus|Med doft bara
+10|Hur hittar havssköldpaddor tillbaka till sin födelsestrand, delvis?|Med hjälp av jordens magnetfält|Med stjärnorna enbart|Genom att följa fartyg|Genom att fråga andra
+11|Vilken var den största fågeln på Nya Zeeland som dog ut på 1400-talet?|Moan|Kiwin|Takahen|Kakapon
+11|Vilken stor djurstam har flest arter?|Leddjur|Blötdjur|Ryggsträngsdjur|Nässeldjur
+11|Vilken är världens volymmässigt största sötvattenssjö?|Bajkalsjön|Övre sjön|Victoriasjön|Vänern
+11|Vilket är Sveriges högsta vattenfall?|Njupeskär|Tännforsen|Hallingsfallet|Trollhättan
+11|Vilka plantor fixerar kväve med hjälp av bakterier i rotknölar?|Baljväxter|Gräs|Barrträd|Mossor
+11|Vilken växtfamilj tillhör ärt och böna?|Ärtväxter|Rosväxter|Korsblommiga|Gräs
+11|Vilken växtfamilj tillhör gran och tall?|Tallväxter|Ekväxter|Rosväxter|Gräs
+11|Vilken plats hade den högsta officiellt uppmätta lufttemperaturen på jorden?|Death Valley|Sahara|Atacama|Gobi
+11|Hur stor är en nyfödd känguruunge ungefär?|Ungefär som en jordnöt|Som en katt|Som en hand|Som en boll
+11|Vilken fisk-organ känner vattenrörelser längs sidan?|Sidolinjen|Gälarna|Simblåsan|Fjällen
+11|Vilken fågel flyger tyst tack vare särskilda fjädrar?|Ugglan|Duvan|Örnen|Hackspetten
+11|Vilket sinne har fåglar som hjälper dem att navigera?|Magnetsinne|Elsinne|Smaksinne|Värmesinne
+11|Var kommer axolotlen ursprungligen ifrån?|Mexiko|Brasilien|Kina|Egypten
+11|Vilken är Linnés födelseår?|1707|1607|1807|1757
+12|Vilken växtfamilj tillhör rosen, äpplet och jordgubben?|Rosväxter|Ärtväxter|Korsblommiga|Gräs
+12|Vilken växtfamilj tillhör kål och raps?|Korsblommiga växter|Rosväxter|Ärtväxter|Liljeväxter
+12|Vilken växtfamilj tillhör maskros och solros?|Korgblommiga växter|Rosväxter|Ärtväxter|Gräs
+12|Vilken växtfamilj tillhör ek och bok?|Bokväxter|Björkväxter|Tallväxter|Rosväxter
+12|Vilken växtfamilj tillhör björk och al?|Björkväxter|Bokväxter|Tallväxter|Rosväxter
+12|Vilken djurfamilj tillhör ko, får och get?|Slidhornsdjur|Hjortdjur|Svindjur|Kamelidjur
+12|Vilket kopparhaltigt ämne gör bläckfiskens blod blått?|Hemocyanin|Hemoglobin|Klorofyll|Melanin
+12|Vilka pigment ger växtblad gula och orange höstfärger?|Karotenoider|Antocyaner|Klorofyll|Melanin
+12|Hur många ögon har ett bi?|Fem|Två|Åtta|Tio
+12|Vilket djur navigerar med hjälp av Vintergatan?|Dyngbaggen|Nyckelpigan|Fjärilen|Myran
+12|Vilket djur har den största artrikedomen bland däggdjur?|Gnagare|Primater|Rovdjur|Hovdjur
+12|Vilken är den längsta levande bland insekter?|Termitdrottningen|Biet|Fjärilen|Myran
+13|Var uppmättes Sveriges köldrekord på minus 52,6 grader?|Vuoggatjålme|Kiruna|Haparanda|Malung
+13|Vilken är Sveriges djupaste sjö?|Hornavan|Vättern|Vänern|Siljan
+13|Vilket grundämne finns i mitten av klorofyllmolekylen?|Magnesium|Järn|Koppar|Kalcium
+13|Vilka pigment färgar röda höstlöv?|Antocyaner|Karotenoider|Klorofyll|Melanin
+13|Vilken växtfamilj tillhör potatis, tomat och tobak?|Potatisväxter|Rosväxter|Ärtväxter|Korsblommiga
+13|Vilken växtfamilj tillhör citron och apelsin?|Vinruteväxter|Rosväxter|Ärtväxter|Gräs
+13|Vad kallas fettorganet i delfinens panna som fokuserar ljud?|Melon|Mage|Gälen|Näbb
+13|Vilket år dog den sista kända vandringsduvan?|1914|1814|1964|1714
+13|Vad hette den sista kända Pinta-jättesköldpaddan som dog 2012?|Lonesome George|Slow Joe|Old Tom|Mr Shell
+13|Vilket enzym fixerar koldioxid i Calvincykeln?|Rubisco|Amylas|Pepsin|Lipas
+13|Vilket latinskt namn har varg?|Canis lupus|Vulpes vulpes|Canis latrans|Ursus arctos
+14|Vilket organ hos hajar känner av elektriska fält?|Lorenzinis ampuller|Sidolinjen|Simblåsan|Gälbågar
+14|Vilken kraft gör att geckor kan klänga på släta väggar?|Van der Waals-kraften|Sugkraft|Klistrande slem|Magnetism
+14|Hur ser kamelens röda blodkroppar ut jämfört med andra däggdjur?|Ovala|Runda|Fyrkantiga|Saknar kärna och är taggiga
+14|Vilket latinskt namn har ren?|Rangifer tarandus|Alces alces|Cervus elaphus|Dama dama
+14|Vilket latinskt namn har järv?|Gulo gulo|Martes martes|Lutra lutra|Meles meles
+14|Vilket latinskt namn har lodjur?|Lynx lynx|Felis silvestris|Panthera pardus|Lynx rufus
+14|Vilket latinskt namn har skogsek?|Quercus robur|Fagus sylvatica|Betula pendula|Acer platanoides
+14|Vilket latinskt namn har gran?|Picea abies|Pinus sylvestris|Larix decidua|Abies alba
+14|Vilket latinskt namn har blåbär?|Vaccinium myrtillus|Vaccinium vitis-idaea|Rubus idaeus|Empetrum nigrum
+14|Vilken fågel utrotades 1844 på Eldey utanför Island?|Jättealkan|Dodon|Moan|Vandringsduvan
+14|Vilket vildboskap utrotades 1627 med den sista dödade i Polen?|Uroxen|Bisonen|Visenten|Vattenbufflen
+14|Vilket sjödjur utrotades cirka 27 år efter att det upptäcktes?|Stellers havskor|Pungvargen|Dugongen|Sjöelefanten
+15|Vilket latinskt namn har havsörn?|Haliaeetus albicilla|Aquila chrysaetos|Pandion haliaetus|Buteo buteo
+15|Vilket latinskt namn har berguv?|Bubo bubo|Strix aluco|Asio otus|Strix uralensis
+15|Vilket latinskt namn har vårtbjörk?|Betula pendula|Betula pubescens|Alnus glutinosa|Populus tremula
+15|Vilket latinskt namn har rönn?|Sorbus aucuparia|Prunus padus|Corylus avellana|Salix caprea
+15|Vilket latinskt namn har lingon?|Vaccinium vitis-idaea|Vaccinium myrtillus|Empetrum nigrum|Rubus idaeus
+15|Vilket latinskt namn har hjortron?|Rubus chamaemorus|Rubus idaeus|Fragaria vesca|Vaccinium oxycoccos
+15|Vilket latinskt namn har tranan?|Grus grus|Ardea cinerea|Ciconia ciconia|Cygnus cygnus

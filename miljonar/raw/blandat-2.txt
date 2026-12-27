@@ -1,0 +1,225 @@
+1|Vilken färg har snö?|Vit|Svart|Grön|Röd
+1|Vilket djur är Bamse?|Björn|Varg|Lejon|Hund
+1|Vilket djur säger vov?|Hund|Katt|Fågel|Häst
+1|Hur många öron har en människa?|Två|Ett|Tre|Fyra
+1|Vilken färg har en citron?|Gul|Blå|Lila|Röd
+1|Vilket djur har lång snabel?|Elefant|Giraff|Zebra|Lejon
+1|Vad tar man på fötterna innan man tar på sig skorna?|Strumpor|Handskar|Mössa|Halsduk
+1|Vilken är den kallaste årstiden?|Vintern|Sommaren|Våren|Hösten
+1|Hur många ögon har en människa?|Två|Ett|Tre|Fyra
+1|Vilken bokstav börjar ordet banan på?|B|A|N|K
+1|Vilket tal kommer efter nio?|Tio|Elva|Åtta|Sju
+1|Vilken färg har Rödluvans huva?|Röd|Blå|Grön|Gul
+1|Vilken färg har en gurka?|Grön|Röd|Lila|Vit
+1|Vad kallas en ung katt?|Kattunge|Valp|Kalv|Lamm
+1|Vilken färg har en brandbil vanligtvis i Sverige?|Röd|Blå|Grön|Gul
+2|Vilken färg har Smurfarna?|Blå|Grön|Röd|Gul
+2|Vad är motsatsen till ljus när det gäller färg?|Mörk|Tung|Hög|Lång
+2|Hur många tår har en människa på båda fötterna tillsammans?|Tio|Åtta|Tolv|Femton
+2|Vilket djur ger oss ull?|Får|Ko|Gris|Höna
+2|Vilket djur värper ägg på bondgården?|Höna|Ko|Gris|Häst
+2|Vilket tal är dubbelt så stort som 10?|20|15|25|30
+2|Vad heter Emil i Lönnebergas lillasyster?|Ida|Lina|Greta|Maja
+2|Hur många färger har en regnbåge enligt svensk tradition?|Sju|Fem|Tre|Nio
+2|Vad kallas ett ställe där man lånar böcker?|Bibliotek|Apotek|Bageri|Bensinstation
+2|Vilken färg har Kalle Ankas sjömansblus?|Blå|Röd|Grön|Svart
+2|Vad heter Musse Piggs hund?|Pluto|Snobben|Lady|Odie
+2|Vilket randigt djur lever på den afrikanska savannen?|Zebra|Giraff|Lejon|Noshörning
+2|I vilken månad firar vi jul?|December|November|Januari|Oktober
+2|Vilken färg har renen Rudolfs nos?|Röd|Blå|Grön|Gul
+2|Hur många kronor är hälften av 100 kronor?|50|25|20|75
+3|Vad har Karlsson på taket på ryggen?|En propeller|Vingar|Ett segel|Ett jetpack
+3|Vad heter pojken i Lönneberga som gör hyss?|Emil|Jonas|Mio|Lasse
+3|Vilket djur är symbol för WWF?|Jättepanda|Tiger|Elefant|Val
+3|Vad kallas rummet där man lagar mat?|Kök|Badrum|Sovrum|Hall
+3|Vad blir 10 gånger 10?|100|1000|20|110
+3|Vad heter Bamses vän haren?|Lille Skutt|Skalman|Krösus|Vargen
+3|Vilken färg får man om man blandar rött och gult?|Orange|Grönt|Lila|Brunt
+3|Vad är motsatsen till tyst?|Högljudd|Grov|Hård|Tung
+3|Vilka färger har Sveriges flagga?|Blå och gul|Röd och vit|Blå och vit|Gul och grön
+3|Vad heter Nalle Puhs tigervän?|Tigger|Tiger|Tigra|Tigerkalle
+3|Vilket djur är Nemo i filmen Hitta Nemo?|Clownfisk|Haj|Delfin|Sjöhäst
+3|Vilket djur är Simba i Lejonkungen?|Lejon|Tiger|Leopard|Hyena
+3|Vilken sport spelas med en puck?|Ishockey|Fotboll|Tennis|Golf
+3|Vilket tal motsvarar romerska siffran I?|1|5|10|50
+3|Vad tappar Askungen när hon flyr från balen?|En glasko|En krona|En handske|En fjäder
+4|Vad heter huvudstaden i Finland?|Helsingfors|Åbo|Tammerfors|Esbo
+4|Hur många centimeter är en meter?|100|10|1000|50
+4|Vad blir 9 gånger 9?|81|72|90|99
+4|Vad heter Sherlock Holmes trogne vän?|Doktor Watson|Doktor Jekyll|Hercule Poirot|Kapten Hastings
+4|I vilket land står det lutande tornet i Pisa?|Italien|Spanien|Frankrike|Grekland
+4|Vilken är världens största ocean?|Stilla havet|Atlanten|Indiska oceanen|Norra ishavet
+4|Vilket är världens snabbaste landdjur?|Gepard|Lejon|Antilop|Häst
+4|Vilket språk talas i Spanien?|Spanska|Portugisiska|Italienska|Franska
+4|Hur många spelare har ett basketlag på planen?|Fem|Sex|Sju|Tre
+4|Vilken gas andas vi in för att leva?|Syre|Kväve|Helium|Väte
+4|Vem har skrivit och tecknat böckerna om Pettson och Findus?|Sven Nordqvist|Jan Lööf|Gunilla Bergström|Tove Jansson
+4|Vad blir 100 delat med 4?|25|20|40|50
+4|Vilken planet ligger närmast efter jorden på väg utåt från solen?|Mars|Venus|Jupiter|Merkurius
+4|Hur många spelare har ett volleybollag på planen?|Sex|Fem|Sju|Åtta
+4|Vilken färg har en rubin?|Röd|Blå|Grön|Gul
+5|Vem är Mumintrollets flickvän?|Snorkfröken|Lilla My|Too-ticki|Mymlan
+5|Vilken svensk popgrupp sjunger Dancing Queen?|ABBA|Roxette|Ace of Base|Europe
+5|Vad kallas ett djur som äter både kött och växter?|Allätare|Växtätare|Köttätare|Asätare
+5|Hur många tangenter har ett vanligt piano?|88|76|66|100
+5|Vem var Sveriges kung på 1520- och 1530-talet och grundare av Vasaätten?|Gustav Vasa|Karl XII|Gustav II Adolf|Erik XIV
+5|Vad kallas ett djur som bara äter kött?|Köttätare|Växtätare|Allätare|Asätare
+5|Vilken färg har klorofyll i växter?|Grön|Röd|Blå|Gul
+5|Hur många sidor har en pentagon?|Fem|Sex|Fyra|Sju
+5|Vem har skrivit böckerna om Alfons Åberg?|Gunilla Bergström|Astrid Lindgren|Inger Sandberg|Elsa Beskow
+5|Vem skrev och illustrerade boken Tomtebobarnen?|Elsa Beskow|Astrid Lindgren|Maj Lindman|Tove Jansson
+5|Vad blir 12 gånger 12?|144|124|132|154
+5|Vad heter den grekiska gudinnan för kärlek?|Afrodite|Athena|Hera|Artemis
+5|Vilken sorts djur är en kobra?|Orm|Ödla|Groda|Fisk
+5|Vilken färg har Hulken?|Grön|Blå|Röd|Gul
+5|Vilket år blev Sverige medlem i EU?|1995|1990|2000|1992
+6|Vad heter den onde farbrodern i Lejonkungen?|Skar|Mufasa|Timon|Rafiki
+6|Vilket år började Sverige köra på höger sida av vägen?|1967|1955|1973|1980
+6|Vilket djur är symbol för operativsystemet Linux?|Pingvin|Räv|Örn|Katt
+6|Vilket företag grundades av Steve Jobs och Steve Wozniak?|Apple|Microsoft|Google|Intel
+6|Vem grundade Microsoft tillsammans med Paul Allen?|Bill Gates|Steve Jobs|Mark Zuckerberg|Jeff Bezos
+6|Vilket år lanserades den första iPhone?|2007|2004|2010|2001
+6|Vilken är världens minsta kontinent?|Australien|Antarktis|Europa|Sydamerika
+6|Vilken grekisk gud är gudarnas kung?|Zeus|Poseidon|Hades|Apollon
+6|Vem var krigsguden i romersk mytologi?|Mars|Jupiter|Merkurius|Neptunus
+6|Vad heter trollkarlen i Sagan om ringen?|Gandalf|Dumbledore|Merlin|Saruman
+6|Vad heter pojken som bor under trappan i böckerna av J.K. Rowling?|Harry Potter|Ron Weasley|Draco Malfoy|Neville Longbottom
+6|Vad kallas ett djur som går på två ben och har fjädrar?|Fågel|Reptil|Insekt|Däggdjur
+6|Vilken bokstav är vanligast i svenska texter?|E|A|O|I
+6|Vilken är Frankrikes valuta före euron?|Franc|Mark|Lira|Peseta
+7|Vad heter Tintins hund på engelska?|Snowy|Rover|Scout|Buddy
+7|Vilket år började Tintin publiceras första gången?|1929|1939|1919|1949
+7|Vilken finlandssvensk författare skapade Mumintrollen?|Tove Jansson|Astrid Lindgren|Selma Lagerlöf|Edith Södergran
+7|Vem skrev pjäsen Fröken Julie?|August Strindberg|Henrik Ibsen|Hjalmar Bergman|Vilhelm Moberg
+7|Vilken sort av dator var den första Macintosh från Apple?|Persondator|Stordator|Spelkonsol|Surfplatta
+7|Vem uppfann World Wide Web?|Tim Berners-Lee|Bill Gates|Vint Cerf|Steve Jobs
+7|Vilken bokstav följer efter X i alfabetet?|Y|Z|W|V
+7|Vilken är den femte bokstaven i det svenska alfabetet?|E|D|F|G
+7|Hur många bokstäver har det svenska alfabetet?|29|26|28|30
+7|Vilket romerskt tal är 90?|XC|LXL|XL|CX
+7|Vilket är det romerska talet för 1000?|M|D|C|L
+7|Hur många kanter har en tetraeder?|Sex|Fyra|Åtta|Tolv
+7|Vilket ord betyder samma som snabb?|Rask|Trög|Tung|Liten
+8|Fyll i ordspråket: Den som gräver en grop åt andra faller själv ...|däri|bort|ner|lätt
+8|Fyll i ordspråket: Borta bra men ... bäst.|hemma|billigt|ensam|sent
+8|Fyll i talesättet: Att gå som katten kring ...|het gröt|ett träd|en pöl|ett hus
+8|Fyll i ordspråket: Man ska inte ropa hej förrän man är ...|över bäcken|över ån|på toppen|hemma
+8|Fyll i ordspråket: Små grytor har också ...|öron|handtag|lock|bottnar
+8|Fyll i ordspråket: Ju fler kockar, desto sämre ...|soppa|bröd|kaka|kött
+8|Vad betyder talesättet att ta ut svängarna i förväg?|Vara för tidigt ute|Dansa mycket|Köra bil snabbt|Vara glad
+8|Vad betyder att prata i nattmössan?|Prata osammanhängande|Prata tyst|Prata länge|Prata högt
+8|Vilket ord betyder motsatsen till frikostig?|Snål|Rik|Vänlig|Glad
+8|Vilket ord betyder samma som gigantisk?|Enorm|Minimal|Medelstor|Smal
+8|Vilket ord är motsatsen till optimistisk?|Pessimistisk|Realistisk|Entusiastisk|Fridfull
+8|Vilket ord betyder samma som modig?|Tapper|Rädd|Blyg|Lat
+8|Vilket ord betyder samma som begåvad?|Talangfull|Dum|Trött|Lat
+8|Vilket ord är motsatsen till tillfällig?|Permanent|Kortvarig|Plötslig|Mjuk
+6|Vilken är Sveriges största ö?|Gotland|Öland|Orust|Tjörn
+7|Vem skrev sagan om Pinocchio?|Carlo Collodi|Hans Christian Andersen|Jules Verne|Lewis Carroll
+7|Vem skrev Alice i Underlandet?|Lewis Carroll|J.M. Barrie|Roald Dahl|A.A. Milne
+8|Fyll i ordspråket: Den som väntar på något gott väntar aldrig för ...|länge|kort|ofta|mycket
+9|Vilken svensk ledde ballongfärden mot Nordpolen 1897?|S.A. Andrée|Roald Amundsen|Sven Hedin|Adolf Erik Nordenskiöld
+9|Vem nådde som förste man Sydpolen 1911?|Roald Amundsen|Robert Scott|Ernest Shackleton|Fridtjof Nansen
+9|Vem var först med att flyga ensam non-stop över Atlanten 1927?|Charles Lindbergh|Amelia Earhart|Wilbur Wright|Howard Hughes
+9|Vilket år genomförde bröderna Wright sin första motorflygning?|1903|1895|1911|1919
+9|Vilket är världens högsta berg över havet?|Mount Everest|K2|Kangchenjunga|Mont Blanc
+9|Vad heter världens djupaste punkt i haven?|Marianergraven|Puerto Rico-graven|Tongagraven|Javagraven
+9|Vilken är världens längsta bergskedja?|Anderna|Himalaya|Klippiga bergen|Alperna
+9|Vilken är världens största sjö till ytan om man räknar med Kaspiska havet?|Kaspiska havet|Lake Superior|Victoriasjön|Bajkalsjön
+9|Vilken är världens djupaste sjö?|Bajkalsjön|Tanganyikasjön|Kaspiska havet|Titicacasjön
+9|Vem skapade Bamse?|Rune Andréasson|Jan Lööf|Gösta Knutsson|Sven Nordqvist
+9|Vem skapade Pelle Svanslös?|Gösta Knutsson|Rune Andréasson|Jan Lööf|Astrid Lindgren
+9|Vem skapade serien Fantomen?|Lee Falk|Stan Lee|Bob Kane|Jerry Siegel
+9|Vem skapade Batman?|Bob Kane|Stan Lee|Lee Falk|Joe Shuster
+9|Vem komponerade Fyra årstiderna?|Antonio Vivaldi|Johann Sebastian Bach|Georg Friedrich Händel|Claudio Monteverdi
+9|Vilket år grundades Wikipedia?|2001|1995|2005|1998
+9|Vilket år lanserades YouTube?|2005|2001|2008|2003
+9|Vilket år sköts Sputnik 1 upp?|1957|1961|1949|1969
+10|Fyll i ordspråket: Den som ger sig in i leken får ...|leken tåla|vinna|ångra sig|gå först
+10|Vad betyder uttrycket att ha en räv bakom örat?|Vara listig|Vara tjock|Vara glad|Vara rädd
+10|Från vilket språk kommer ordet tsunami?|Japanska|Kinesiska|Koreanska|Hawaiiska
+10|Från vilket språk kommer ordet robot?|Tjeckiska|Polska|Ryska|Tyska
+10|Vilket matematikområde har fått sitt namn från arabiskans al-jabr?|Algebra|Geometri|Trigonometri|Statistik
+10|Vem höll 1963 talet med frasen Jag har en dröm?|Martin Luther King|Malcolm X|John F. Kennedy|Nelson Mandela
+10|Vem sade 1963 Ich bin ein Berliner?|John F. Kennedy|Willy Brandt|Ronald Reagan|Konrad Adenauer
+10|Vem sade enligt traditionen Veni, vidi, vici?|Julius Caesar|Augustus|Alexander den store|Hannibal
+10|Vem ska enligt traditionen ha ropat Eureka?|Arkimedes|Pythagoras|Euklides|Aristoteles
+10|Vem sade att Gud inte spelar tärning?|Albert Einstein|Niels Bohr|Max Planck|Werner Heisenberg
+10|Vem sade Ett litet steg för en människa, ett jättekliv för mänskligheten?|Neil Armstrong|Buzz Aldrin|Jurij Gagarin|John Glenn
+10|Vem erbjöd 1940 folket blod, slit, tårar och svett?|Winston Churchill|Franklin Roosevelt|Neville Chamberlain|Charles de Gaulle
+10|Vilket år öppnades Eiffeltornet för allmänheten?|1889|1900|1875|1910
+10|Vilket land skänkte Frihetsgudinnan till USA?|Frankrike|Storbritannien|Spanien|Tyskland
+10|I vilket land ligger ruinstaden Chichén Itzá?|Mexiko|Peru|Guatemala|Honduras
+11|Vem ritade Operahuset i Sydney?|Jørn Utzon|Frank Lloyd Wright|Oscar Niemeyer|Norman Foster
+11|Vilket år invigdes Panamakanalen?|1914|1900|1925|1869
+11|Vilket år invigdes Suezkanalen?|1869|1914|1850|1885
+11|Vilket år öppnades Golden Gate Bridge för trafik?|1937|1925|1949|1933
+11|Vilket år invigdes Öresundsbron?|2000|1995|2004|1998
+11|Vilket är Sveriges högsta berg?|Kebnekaise|Sarektjåkkå|Åreskutan|Sylarna
+11|Vilket år började regelbundna tv-sändningar i Sverige?|1956|1948|1962|1970
+11|Vilket år började färg-tv sändas regelbundet i Sverige?|1970|1960|1980|1975
+11|Vem uppfann det självreglerande kullagret?|Sven Wingquist|Gustaf de Laval|Alfred Nobel|Lars Magnus Ericsson
+11|Vem grundade Ikea?|Ingvar Kamprad|Erling Persson|Stefan Persson|Anders Wall
+11|Vem grundade Hennes och Mauritz 1947?|Erling Persson|Ingvar Kamprad|Stefan Persson|Hans Rausing
+11|Vilket år grundades Ikea?|1943|1930|1956|1965
+11|Vem skapade förpackningen Tetra Pak?|Ruben Rausing|Gustaf Dalén|Ingvar Kamprad|Erik Wallenberg
+11|Vad betyder namnet Lego ursprungligen på danska?|Lek väl|Små klossar|Bygg och bygg|Plastlek
+11|Vilket år började Kalle Anka & C:o ges ut i Sverige?|1948|1938|1957|1965
+12|Vem sade att det enda vi har att frukta är rädslan själv?|Franklin D. Roosevelt|Winston Churchill|Abraham Lincoln|Woodrow Wilson
+12|Vem sade att kunskap är makt?|Francis Bacon|Isaac Newton|René Descartes|John Locke
+12|Vem sade enligt Platon att han visste att han ingenting visste?|Sokrates|Platon|Aristoteles|Diogenes
+12|Vem skrev Gud är död i verket Den glada vetenskapen?|Friedrich Nietzsche|Karl Marx|Søren Kierkegaard|Sigmund Freud
+12|Vilken president höll Gettysburgtalet 1863?|Abraham Lincoln|George Washington|Ulysses Grant|Andrew Jackson
+12|Vem införde den binära nomenklaturen för arter i Systema Naturae?|Carl von Linné|Charles Darwin|Georges Cuvier|Jean-Baptiste Lamarck
+12|Vilket år lade Mendelejev fram sitt periodiska system?|1869|1789|1905|1850
+12|Vem upptäckte röntgenstrålningen 1895?|Wilhelm Röntgen|Marie Curie|Henri Becquerel|Max von Laue
+12|Vem utvecklade det första vaccinet mot smittkoppor 1796?|Edward Jenner|Louis Pasteur|Robert Koch|Joseph Lister
+12|Vem införde antiseptisk kirurgi med karbolsyra på 1860-talet?|Joseph Lister|Ignaz Semmelweis|Florence Nightingale|Louis Pasteur
+12|Vem införde handtvätt för att minska barnsängsfeber på 1840-talet?|Ignaz Semmelweis|Joseph Lister|Edward Jenner|William Harvey
+12|Vem beskrev blodcirkulationen i verket från 1628?|William Harvey|Galenos|Andreas Vesalius|Hippokrates
+12|Vem upptäckte 1610 Jupiters fyra stora månar?|Galileo Galilei|Johannes Kepler|Tycho Brahe|Nikolaus Kopernikus
+12|Vem formulerade lagarna för planeternas rörelse kring solen?|Johannes Kepler|Galileo Galilei|Isaac Newton|Tycho Brahe
+12|Vem skrev Fursten?|Niccolò Machiavelli|Thomas Hobbes|Dante Alighieri|Erasmus av Rotterdam
+13|Vilket år grundades CERN?|1954|1945|1963|1971
+13|Vilket år sköts rymdteleskopet Hubble upp?|1990|1985|1995|1982
+13|Vilket år genomfördes den sista månlandningen i Apolloprogrammet?|1972|1969|1975|1970
+13|Vilken rymdsond blev först att lämna heliosfären?|Voyager 1|Pioneer 10|Voyager 2|New Horizons
+13|Vem skrev Candide?|Voltaire|Rousseau|Diderot|Montesquieu
+13|Vem skrev Den gudomliga komedin?|Dante Alighieri|Giovanni Boccaccio|Francesco Petrarca|Niccolò Machiavelli
+13|Vem skrev Leviathan?|Thomas Hobbes|John Locke|Jean-Jacques Rousseau|David Hume
+13|Vem skrev Om samhällsfördraget?|Jean-Jacques Rousseau|Montesquieu|Voltaire|Diderot
+13|Vem skrev Nationernas välstånd 1776?|Adam Smith|David Ricardo|John Stuart Mill|Karl Marx
+13|Vem skrev Utopia?|Thomas More|Erasmus av Rotterdam|Francis Bacon|Niccolò Machiavelli
+13|Vem skrev Robinson Crusoe?|Daniel Defoe|Jonathan Swift|Henry Fielding|Samuel Richardson
+13|Vem skrev Gullivers resor?|Jonathan Swift|Daniel Defoe|Laurence Sterne|Henry Fielding
+13|Vem komponerade Messias med Hallelujakören?|Georg Friedrich Händel|Johann Sebastian Bach|Joseph Haydn|Wolfgang Amadeus Mozart
+13|Vem komponerade oratoriet Skapelsen?|Joseph Haydn|Wolfgang Amadeus Mozart|Ludwig van Beethoven|Georg Friedrich Händel
+13|Vem skrev dramat Faust?|Johann Wolfgang von Goethe|Friedrich Schiller|Thomas Mann|Heinrich Heine
+14|Vem komponerade Mässan i h-moll?|Johann Sebastian Bach|Wolfgang Amadeus Mozart|Joseph Haydn|Georg Friedrich Händel
+14|Vem skrev dramat Rövarna 1781?|Friedrich Schiller|Johann Wolfgang von Goethe|Gotthold Ephraim Lessing|Heinrich von Kleist
+14|Vem skrev dramat Nathan den vise?|Gotthold Ephraim Lessing|Johann Wolfgang von Goethe|Friedrich Schiller|Johann Gottfried Herder
+14|Vem skrev komedin Tartuffe?|Molière|Jean Racine|Pierre Corneille|Voltaire
+14|Vem skrev romanen Les Misérables?|Victor Hugo|Alexandre Dumas|Honoré de Balzac|Gustave Flaubert
+14|Vem skrev romanen Madame Bovary?|Gustave Flaubert|Émile Zola|Stendhal|Victor Hugo
+14|Vem skrev romanerna Nana och Germinal?|Émile Zola|Guy de Maupassant|Marcel Proust|Stendhal
+14|Vem skrev På spaning efter den tid som flytt?|Marcel Proust|André Gide|Albert Camus|Jean-Paul Sartre
+14|Vem skrev romanen Främlingen?|Albert Camus|Jean-Paul Sartre|Simone de Beauvoir|André Malraux
+14|Vem skrev romanen Processen?|Franz Kafka|Hermann Hesse|Thomas Mann|Robert Musil
+14|Vem skrev Greven av Monte Cristo?|Alexandre Dumas|Victor Hugo|Jules Verne|Honoré de Balzac
+14|Vem skrev Krig och fred?|Lev Tolstoj|Fjodor Dostojevskij|Ivan Turgenjev|Anton Tjechov
+14|Vem skrev Döda själar?|Nikolaj Gogol|Lev Tolstoj|Ivan Gontjarov|Aleksandr Pusjkin
+14|Vem skrev Mästaren och Margarita?|Michail Bulgakov|Boris Pasternak|Vladimir Nabokov|Maksim Gorkij
+15|Vem skrev Tristram Shandy?|Laurence Sterne|Henry Fielding|Tobias Smollett|Samuel Johnson
+15|Vem skrev dikten Don Juan på 1800-talet?|Lord Byron|Percy Shelley|John Keats|William Wordsworth
+15|Vem skrev Det förlorade paradiset?|John Milton|John Donne|Alexander Pope|William Blake
+15|Vem skrev Canterbury Tales?|Geoffrey Chaucer|William Langland|Edmund Spenser|John Gower
+15|Vem skrev Decamerone?|Giovanni Boccaccio|Dante Alighieri|Francesco Petrarca|Ludovico Ariosto
+15|Vem skrev Fänrik Ståls sägner?|Johan Ludvig Runeberg|Esaias Tegnér|Carl Michael Bellman|Zacharias Topelius
+15|Vem skrev Fredmans epistlar?|Carl Michael Bellman|Lars Wivallius|Olof von Dalin|Gunnar Wennerberg
+15|Vem skrev Frithiofs saga?|Esaias Tegnér|Johan Ludvig Runeberg|Erik Gustaf Geijer|Per Daniel Amadeus Atterbom
+15|Vem skrev texten till Du gamla, du fria?|Richard Dybeck|Esaias Tegnér|Carl Snoilsky|Verner von Heidenstam
+15|Vilket år fick Pär Lagerkvist Nobelpriset i litteratur?|1951|1938|1966|1974
+15|Vilket år fick Harry Martinson och Eyvind Johnson Nobelpriset i litteratur?|1974|1966|1951|1980
+15|Vilket år fick Tomas Tranströmer Nobelpriset i litteratur?|2011|2004|1996|2016
+15|Vilket år fick Verner von Heidenstam Nobelpriset i litteratur?|1916|1909|1931|1951
+15|Vilket år fick Nelly Sachs Nobelpriset i litteratur?|1966|1951|1974|1982

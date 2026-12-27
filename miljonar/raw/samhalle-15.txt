@@ -1,0 +1,65 @@
+13|Hur många suror innehåller Koranen?|114|99|72|120
+13|Vad heter Koranens första sura?|Al-Fatiha|Al-Baqara|Al-Ikhlas|Yasin
+13|Hur många böcker ingår i den protestantiska Bibeln totalt?|66|73|39|27
+13|Hur många böcker har Nya testamentet?|27|39|66|12
+13|Vilken evangelist skrev även Apostlagärningarna?|Lukas|Markus|Matteus|Johannes
+13|Vilken judisk högtid kallas försoningsdagen?|Yom Kippur|Purim|Sukkot|Shavuot
+13|Vilken muslimsk högtid firas till minne av Ibrahims offervilja?|Eid al-Adha|Eid al-Fitr|Mawlid|Laylat al-Qadr
+13|Vilken händelse minns shiamuslimer under Ashura?|Imam Husayns död i Karbala|Muhammeds flykt till Medina|Koranens uppenbarelse|Slaget vid Badr
+13|Vilken bysantinsk kejsare lät bygga Hagia Sofia på 530-talet?|Justinianus I|Konstantin den store|Theodosius II|Herakleios
+13|Vilket år erövrade ottomanerna Konstantinopel?|1453|1204|1389|1517
+13|Vilken sultan ledde erövringen av Konstantinopel?|Mehmed II|Süleyman den store|Selim I|Murad II
+13|Vilken religionsfred 1555 slog fast att furstens religion avgör undersåtarnas?|Augsburgs religionsfred|Westfaliska freden|Nantesediktet|Speyers riksdag
+13|Vilken fransk kung utfärdade Nantesediktet 1598?|Henrik IV|Ludvig XIII|Henrik III|Frans I
+13|Vilken reformator verkade i Genève och lärde ut predestination?|Johannes Calvin|Ulrich Zwingli|Martin Luther|John Knox
+13|Vilken reformator skrev Augsburgska bekännelsen 1530?|Philipp Melanchthon|Martin Luther|Johannes Calvin|Thomas Cranmer
+13|Vem grundade Frälsningsarmén 1865?|William Booth|John Wesley|Charles Spurgeon|George Müller
+13|Vilken svensk pastor ledde Filadelfiaförsamlingen i Stockholm och pingströrelsen?|Lewi Pethrus|Nathan Söderblom|Gustaf Palmquist|Paul Peter Waldenström
+13|Vilken svensk ärkebiskop grundade den ekumeniska rörelsen Life and Work 1925?|Nathan Söderblom|Gustaf Aulén|Yngve Brilioth|Anders Nygren
+13|Vilken grekisk filosof ansåg att allt kommer från vatten?|Thales|Anaximenes|Heraklit|Empedokles
+13|Vilken grekisk filosof förknippas med uttrycket allt flyter?|Heraklit|Parmenides|Thales|Anaximander
+13|Vilken grekisk filosof utvecklade atomteorin tillsammans med Leukippos?|Demokritos|Epikuros|Aristoteles|Pythagoras
+13|Vilken engelsk filosof populariserade tanken att sinnet är ett oskrivet blad vid födseln?|John Locke|Thomas Hobbes|Francis Bacon|George Berkeley
+13|Vilken holländsk filosof skrev Etik framställd i geometrisk ordning?|Baruch Spinoza|René Descartes|Erasmus|Hugo Grotius
+13|Vilken tysk filosof och matematiker utvecklade läran om monader?|Gottfried Leibniz|Immanuel Kant|Christian Wolff|Georg Hegel
+13|Vilken fransk tänkare formulerade en vadslagning om Guds existens?|Blaise Pascal|René Descartes|Voltaire|Michel de Montaigne
+13|Vilken amerikansk filosof skrev En teori om rättvisa 1971?|John Rawls|Robert Nozick|Noam Chomsky|Richard Rorty
+13|Vilket begrepp använde Rawls för att beskriva ett rättvist utgångsläge?|Okunnighetens slöja|Den osynliga handen|Viljan till makt|Den kategoriska imperativen
+13|Vilken filosof lade fram falsifierbarhet som kriterium för vetenskap?|Karl Popper|Thomas Kuhn|Imre Lakatos|Paul Feyerabend
+13|Vilken vetenskapsfilosof skrev Den vetenskapliga revolutionens struktur?|Thomas Kuhn|Karl Popper|Willard Quine|Paul Feyerabend
+13|Vilken filosof skrev Tractatus Logico-Philosophicus?|Ludwig Wittgenstein|Bertrand Russell|Rudolf Carnap|Gottlob Frege
+13|Vilken tysk filosof skrev Varat och tiden 1927?|Martin Heidegger|Edmund Husserl|Karl Jaspers|Hans-Georg Gadamer
+13|Vilken filosof skrev Världen som vilja och föreställning?|Arthur Schopenhauer|Friedrich Nietzsche|Immanuel Kant|Johann Fichte
+13|Vilken skotsk filosof ifrågasatte induktionens giltighet?|David Hume|Adam Smith|Thomas Reid|John Locke
+13|Vilken filosof skrev Andens fenomenologi 1807?|Georg Hegel|Immanuel Kant|Friedrich Schelling|Johann Fichte
+13|Vilken kyrkofader skrev Bekännelser?|Augustinus|Thomas av Aquino|Ambrosius|Hieronymus
+13|Vilken medeltida teolog skrev Summa Theologica?|Thomas av Aquino|Augustinus|Anselm av Canterbury|Duns Scotus
+13|Vem grundade det första experimentella psykologiska laboratoriet i Leipzig 1879?|Wilhelm Wundt|William James|Hermann Ebbinghaus|Francis Galton
+13|Vem beskrev glömskekurvan efter självexperiment med nonsensstavelser?|Hermann Ebbinghaus|Wilhelm Wundt|Ivan Pavlov|George Miller
+13|Vem formulerade anknytningsteorin om barns band till vårdnadshavare?|John Bowlby|Jean Piaget|Erik Erikson|Lev Vygotskij
+13|Vem utförde experiment med rhesusapor och ersättningsmödrar av tråd och tyg?|Harry Harlow|John Bowlby|B.F. Skinner|Albert Bandura
+13|Vem utvecklade en teori om sex stadier i moralisk utveckling?|Lawrence Kohlberg|Jean Piaget|Carol Gilligan|Erik Erikson
+13|Vem beskrev åtta psykosociala utvecklingsstadier där ett är identitet mot rollförvirring?|Erik Erikson|Sigmund Freud|Jean Piaget|Abraham Maslow
+13|Vem lanserade teorin om multipla intelligenser?|Howard Gardner|Charles Spearman|Alfred Binet|Robert Sternberg
+13|Vem utvecklade tillsammans med Théodore Simon det första moderna intelligenstestet?|Alfred Binet|Charles Spearman|Lewis Terman|David Wechsler
+13|Vilken schweizisk psykiater skapade ett test med bläckfläckar?|Hermann Rorschach|Carl Jung|Eugen Bleuler|Jean Piaget
+13|Vilken ekonom formulerade teorin om komparativa fördelar?|David Ricardo|Adam Smith|Thomas Malthus|John Stuart Mill
+13|Vilken engelsk präst och ekonom varnade för att befolkningen växer snabbare än livsmedelsproduktionen?|Thomas Malthus|David Ricardo|Adam Smith|Jeremy Bentham
+13|Vilken italiensk statistiker skapade ett mått för inkomstfördelning?|Corrado Gini|Vilfredo Pareto|Enrico Fermi|Bruno de Finetti
+13|Vilken ekonom är känd för regeln att 80 procent av effekterna kommer från 20 procent av orsakerna?|Vilfredo Pareto|Corrado Gini|Arthur Laffer|Alfred Marshall
+13|Vilket år grundades Federal Reserve i USA?|1913|1929|1907|1944
+13|Vilket år grundades Bank of England?|1694|1668|1776|1800
+13|Vilket år grundades Volvo?|1927|1915|1945|1958
+13|Vilka två grundade Volvo 1927?|Assar Gabrielsson och Gustaf Larson|Gustaf Dalén och Sven Wingquist|Ruben Rausing och Erik Wallenberg|Lars Magnus Ericsson och Hemming Johansson
+13|Vilket år grundades IKEA?|1943|1926|1958|1965
+13|I vilken stad grundades H&M?|Västerås|Stockholm|Göteborg|Malmö
+13|Vilka två personer grundade Spotify?|Daniel Ek och Martin Lorentzon|Niklas Zennström och Janus Friis|Markus Persson och Jakob Porser|Ingvar Kamprad och Erling Persson
+13|Vilka två personer grundade Skype?|Niklas Zennström och Janus Friis|Daniel Ek och Martin Lorentzon|Jan Koum och Brian Acton|Pavel Durov och Nikolai Durov
+13|Vilken svensk entreprenör grundade Tetra Pak-koncernen i Lund?|Ruben Rausing|Hans Rausing|Gustaf de Laval|Marcus Wallenberg
+13|Vilket företag grundades som pappersbruk 1865 i Finland?|Nokia|Fiskars|Kone|Wärtsilä
+13|Vem grundade Lego i Billund?|Ole Kirk Christiansen|Godtfred Kirk Christiansen|Niels Bohr|Carl Jacobsen
+13|Vilken farmaceut skapade Coca-Cola 1886 i Atlanta?|John Pemberton|Asa Candler|Caleb Bradham|Charles Alderton
+13|Vilket år infördes euron som bokföringsvaluta?|1999|1992|2002|1995
+13|Vilka ekonomer fick det första Nobelpriset i ekonomi 1969?|Ragnar Frisch och Jan Tinbergen|Paul Samuelson och Milton Friedman|Gunnar Myrdal och Friedrich Hayek|Kenneth Arrow och John Hicks
+13|Vilken amerikansk president avslutade dollarns guldkonvertibilitet 1971?|Richard Nixon|Lyndon Johnson|Gerald Ford|Jimmy Carter
+13|Vilken händelse kallas Svarta onsdagen 1992 inom valutahistorien?|Pundets utträde ur växelkurssamarbetet ERM|Wall Street-kraschen|Sveriges räntechock|Dollarns guldlösen

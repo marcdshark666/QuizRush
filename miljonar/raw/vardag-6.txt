@@ -1,0 +1,158 @@
+8|Vilket land kommer osten Havarti från?|Danmark|Norge|Schweiz|Tyskland
+8|Från vilket land härstammar osten Stilton?|England|Skottland|Irland|Frankrike
+8|Vilket land är skyr ett traditionellt mejeriprodukt från?|Island|Norge|Finland|Danmark
+9|I vilken region i Frankrike kommer osten Camembert från?|Normandie|Bretagne|Provence|Alsace
+9|I vilket land har osten Appenzeller sitt ursprung?|Schweiz|Österrike|Tyskland|Italien
+9|kransekake kommer ursprungligen från vilket land?|Norge|Danmark|Sverige|Island
+10|Vilken tårta är uppkallad efter en ungersk konditor och har karamellglasyr?|Dobostorta|Sachertorte|Linzertorte|Esterházytorta
+10|Vilket år kom spelet Pac-Man ut?|1980|1975|1985|1990
+10|Vilket år introducerades Fiat Nuova 500?|1957|1947|1967|1977
+11|Vilka två personer uppfann absorptionskylskåpet som Electrolux köpte?|Von Platen och Munters|Nobel och Dalén|Ericsson och Celsius|Wenner-Gren och Gabrielsson
+11|Vem uppfann mikrovågsugnen i dess första form?|Percy Spencer|Thomas Edison|Nikola Tesla|Alexander Graham Bell
+11|Vad hette Volvos första bil, som tillverkades 1927?|ÖV4|PV444|PV36|P1800
+11|Vilket år tillverkades den sista Trabanten?|1991|1981|1971|2001
+11|Vilken engelsk by har gett namn åt en tårta med mandelfyllning?|Bakewell|Eton|Chelsea|Dundee
+11|Vilket land har en kalender med tretton månader?|Etiopien|Egypten|Indien|Iran
+11|Hur många veckor kan ett ISO-år maximalt ha?|53|52|54|51
+11|Hur stor yta har ett pappersark i storlek A0?|1 kvadratmeter|2 kvadratmeter|0,5 kvadratmeter|4 kvadratmeter
+11|Vilket år började Svenska Ostindiska Kompaniet?|1731|1631|1831|1531
+11|Hur länge är ett islamiskt år, ungefär?|354 dagar|365 dagar|300 dagar|400 dagar
+11|Hur många liter är en amerikansk gallon?|3,8|4,5|5,0|2,5
+11|Hur många liter går det på en brittisk gallon?|4,5|3,8|5,5|2,0
+11|Vad betyder italienska pomodoro bokstavligen?|Guldäpple|Röd frukt|Solbär|Rödrot
+12|Vilket år tillverkades den sista VW Bubblan?|2003|1993|1983|2013
+12|Vilket år tillverkades den sista Citroën 2CV?|1990|1980|1970|2000
+12|Vilket år lanserades Saab 99?|1968|1958|1978|1948
+12|Vilken stad grundades Opel i?|Rüsselsheim|Wolfsburg|Stuttgart|Hannover
+12|Vilken fransk ost kommer från Alsace och har samma namn som en tysk stad?|Munster|Cantal|Roquefort|Comté
+12|Vilket år startade KLM?|1919|1909|1929|1939
+12|Vilket år flög Airbus A380 första gången?|2005|1995|2010|2000
+12|Vilket tåg går mellan Adelaide och Darwin?|The Ghan|Indian Pacific|Orient Express|Rocky Mountaineer
+12|Vilken stad tillverkas Škoda bilar i?|Mladá Boleslav|Prag|Brno|Plzeň
+12|Vilken stad ligger Lamborghinis fabrik i?|Sant'Agata Bolognese|Maranello|Turin|Modena
+12|Vilken stad tillverkas Lada i?|Toljatti|Moskva|Sankt Petersburg|Kazan
+12|Vilken engelsk stad tillverkas Mini i?|Oxford|Coventry|Birmingham|Manchester
+12|Vilken stad är Koenigsegg baserat i?|Ängelholm|Göteborg|Trollhättan|Uddevalla
+12|Vad hette kiwifrukten tidigare i Nya Zeeland?|Kinesiskt krusbär|Gul plommon|Söt mango|Nya melon
+12|Vilken fruktsort hotades av Panamasjukan och ersattes av Cavendish?|Gros Michel|Lady Finger|Red banana|Plantain
+12|Vilken stad har gett namn åt tyget muslin?|Mosul|Mekka|Damaskus|Bagdad
+13|Vilket år skapades läsken Fanta?|1940|1920|1960|1980
+13|Vad hette Pepsi från början?|Brad's Drink|Pep Cola|Cola Max|Pemberton's Cola
+13|Vem uppfann Etch A Sketch?|André Cassagnes|Ole Kirk Christiansen|Hans Beck|Richard James
+13|Vad användes Play-Doh ursprungligen till?|Rengöring av tapeter|Pyssel i skolor|Täta fönster|Modellera tänder
+13|Vilken leksak blev den första som annonserades på TV 1952?|Mr Potato Head|Barbie|Slinky|Lego
+13|Vilket år grundades leksaksföretaget Brio?|1884|1934|1904|1954
+13|Vad står Qantas för?|Queensland and Northern Territory Aerial Services|Queens Air Network and Transport Australia Service|Quick Air Network To Australia South|Quality Air Network The Australian Skies
+13|Hur lång är Gotthardbasistunneln, ungefär?|57 km|35 km|20 km|80 km
+13|Vilken spårvidd har järnvägarna i Ryssland?|1520 mm|1435 mm|1676 mm|1000 mm
+13|Hur stor är ett svenskt tunnland, ungefär?|4936 kvadratmeter|10 000 kvadratmeter|1000 kvadratmeter|20 000 kvadratmeter
+13|Vad betyder ordet appelsien ursprungligen på holländska?|Äpple från Kina|Gul frukt|Solfrukt|Syrlig boll
+13|Vad var narezushi, den äldsta formen av sushi?|Fisk som fermenterats i ris|Rå fisk med soja|Stekt ris|Friterad fisk
+13|Hur många stycken är en mandel som räkneenhet?|15|12|20|10
+13|Hur många stycken är ett tjog?|20|12|15|24
+13|Hur många stycken är ett gross?|144|100|120|288
+13|Hur många stycken är ett great gross?|1728|1000|288|432
+13|Hur mycket vägde ett svenskt lispund?|8,5 kg|10 kg|5 kg|20 kg
+13|Vilken skotsk ögrupp tillverkas äkta Harris Tweed på?|Yttre Hebriderna|Orkneyöarna|Shetlandsöarna|Isle of Skye
+13|Vem uppfann cellofan?|Jacques Brandenberger|Leo Baekeland|Wallace Carothers|Roy Plunkett
+13|Vem uppfann den första brödrosten med automatisk uppsprättning 1919?|Charles Strite|Thomas Edison|Alan MacMasters|Percy Spencer
+13|Vem skapade emojis 1999?|Shigetaka Kurita|Shigeru Miyamoto|Satoshi Tajiri|Masayoshi Son
+13|Vem skapade nachos?|Ignacio Anaya|Pancho Villa|Carlos Santana|Enrique Iglesias
+13|Vilket år öppnades den första tyska motorvägsdelen Köln-Bonn?|1932|1922|1942|1952
+13|Vem uppfann kattögonen i vägbanan?|Percy Shaw|John Boyd Dunlop|Karl Benz|Charles Kettering
+13|Vilket år sattes de första trafikljusen upp i London?|1868|1818|1918|1968
+13|Vem utvecklade den moderna Safety-cykeln, Rover, 1885?|John Kemp Starley|Karl Drais|Pierre Lallement|John Boyd Dunlop
+13|Vem uppfann starter-motorn i bilar, introducerad hos Cadillac 1912?|Charles Kettering|Henry Ford|Karl Benz|Rudolf Diesel
+13|Vem fick patent på det luftfyllda däcket redan 1845?|Robert William Thomson|John Boyd Dunlop|Charles Goodyear|André Michelin
+13|Vilket år infördes gregorianska kalendern i Storbritannien?|1752|1582|1700|1800
+13|Vilket år infördes gregorianska kalendern i Sovjetryssland?|1918|1900|1930|1888
+13|Vad är bakgrunden till Saabs grip i logotypen?|Från Skånes landskapsvapen|Från Göteborgs stadsvapen|Från Trollhättans vapen|Från flygvapnets märke
+13|Vilket djur finns i Alfa Romeos logotyp?|Orm|Lejon|Häst|Örn
+13|Vad betyder namnet Hyundai på koreanska?|Modern tid|Tvärs över landet|Nordstjärnan|Stor bil
+13|Vilka två grundade Škoda, då under namnet Laurin & Klement?|Václav Laurin och Václav Klement|Jan Laurin och Karel Klement|Emil Škoda och Václav Klement|Josef Laurin och Tomáš Baťa
+13|Var skissade Maurice Wilks den första Land Rover-idén?|I sanden på en strand|På ett kafé i London|I en fabrik i Coventry|På en tågstation
+13|Vilket år började Volvo PV444 produceras?|1947|1944|1937|1957
+13|Vilket år kom Playmobil ut?|1974|1964|1984|1994
+13|Vem skapade Playmobil-figurerna?|Hans Beck|Ole Kirk Christiansen|Ernő Rubik|Frank Hornby
+13|Vilket år introducerades Lego-minifiguren?|1978|1968|1988|1998
+13|Vilket år fick Lego sitt namn?|1934|1932|1949|1958
+13|Vilket år kom Legos Automatic Binding Bricks?|1949|1939|1959|1969
+13|Vilket datum visades Barbie första gången på leksaksmässan i New York?|9 mars 1959|1 juni 1949|24 december 1960|1 januari 1950
+13|Vilket år patenterades kardborrebandet?|1955|1941|1965|1935
+13|Vem utvecklade blixtlåsets moderna form Hookless fastener 1913?|Gideon Sundbäck|Whitcomb Judson|Elias Howe|Walter Hunt
+13|Vem uppfann Post-it-lapparnas lim 1968?|Spencer Silver|Art Fry|Percy Spencer|Roy Plunkett
+13|Vilket år patenterades kulspetspennan av László Bíró?|1938|1918|1948|1958
+13|Vilken fransk region kommer osten Époisses från?|Bourgogne|Normandie|Alsace|Provence
+13|Vilken balearisk ö har gett namn åt osten Mahón?|Menorca|Mallorca|Ibiza|Formentera
+13|Vilken italiensk region är taleggio-osten från?|Lombardiet|Sicilien|Sardinien|Apulien
+13|Vilken italiensk region kommer 'nduja från?|Kalabrien|Toscana|Veneto|Piemonte
+13|Vilken stad kommer pastasåsen amatriciana från?|Amatrice|Rom|Neapel|Genua
+13|Vilken stad förknippas med bakverket babà?|Neapel|Palermo|Milano|Florens
+13|Vilken spansk region förknippas med fabada?|Asturien|Andalusien|Valencia|Katalonien
+13|Vilken spansk region förknippas med pulpo a la gallega?|Galicien|Baskien|Murcia|Navarra
+13|Vilket landskap i Spanien förknippas med grönsaksrätten pisto manchego?|La Mancha|Galicien|Katalonien|Andalusien
+13|Vilken fransk region förknippas med cassoulet?|Languedoc|Bretagne|Alsace|Normandie
+13|Vilken fransk stad förknippas med bakverket canelé?|Bordeaux|Lyon|Marseille|Nice
+13|Vilken tysk stad förknippas med rätten labskaus?|Hamburg och Bremen|München|Dresden|Frankfurt
+13|Vilket engelskt grevskap förknippas med stargazy pie?|Cornwall|Yorkshire|Kent|Devon
+13|Vilken malaysisk stad förknippas med char kway teow?|Penang|Kuala Lumpur|Malacka|Johor Bahru
+13|Vilken brasiliansk delstat förknippas med acarajé?|Bahia|São Paulo|Rio Grande do Sul|Pará
+13|Vilken mexikansk delstat förknippas med chiles en nogada?|Puebla|Yucatán|Oaxaca|Sonora
+13|Vilken sydafrikansk stad förknippas med bunny chow?|Durban|Kapstaden|Johannesburg|Pretoria
+13|Vilket land förknippas med thieboudienne?|Senegal|Ghana|Nigeria|Kamerun
+13|Vilket land förknippas med egusi-soppa?|Nigeria|Kenya|Etiopien|Marocko
+13|Vilken stad bygger Aston Martin sina bilar i?|Gaydon|Oxford|Crewe|Woking
+13|Vilken tysk stad tillverkades Wartburg-bilen i?|Eisenach|Zwickau|Dresden|Berlin
+13|Vilket år började kalendern Reiwa i Japan?|2019|1989|2009|1926
+13|Vilket år är det i Thailand 2026 enligt den buddhistiska tideräkningen?|2569|2026|2480|2800
+14|Hur mycket vägde ett svenskt skeppund?|170 kg|100 kg|85 kg|340 kg
+14|Hur stor var en svensk kanna, ungefär?|2,6 liter|1 liter|5 liter|0,5 liter
+14|Hur lång var en svensk mil före 1889?|10 688 meter|10 000 meter|6 000 meter|7 500 meter
+14|I vilken stad i Indiana formgavs Coca-Colas kontursflaska?|Terre Haute|Indianapolis|Fort Wayne|Evansville
+14|Vilket år började familjen McIlhenny tillverka Tabasco?|1868|1828|1908|1948
+14|Vilket flygbolag började som ett företag för besprutning av grödor?|Delta|United|Pan Am|American
+14|Vad betyder namnet Kia ungefär på koreanska?|Resa sig ur Asien|Nordliga stjärnan|Stor bil|Ny tid
+14|Vad betyder namnet Daewoo ungefär?|Det stora universum|Ny tid|Östliga stjärnor|Kraft och styrka
+14|I vilken stad tillverkas Tatra-lastbilar?|Kopřivnice|Brno|Plzeň|Ostrava
+14|Vilket år införde Grekland den gregorianska kalendern för civilt bruk?|1923|1823|1900|1946
+14|Vilket land använder tideräkningen Bikram Sambat?|Nepal|Bhutan|Sri Lanka|Bangladesh
+14|Vilket år sattes de första parkeringsmätarna upp i Oklahoma City?|1935|1905|1925|1955
+14|Vilken fransk plats fick den första cirkulationsplatsen, utformad av Eugène Hénard?|Place de l'Étoile|Place de la Concorde|Trocadéro|Place Vendôme
+14|Vilket år kom det första övergångsstället för fotgängare med zebra i Storbritannien?|1951|1921|1931|1971
+14|Vem tog patent på en penna med suddgummi 1858?|Hymen Lipman|Walter Hunt|László Bíró|Alonzo Cross
+14|Vad hette spelet Scrabble när det först skapades 1938?|Lexiko|Criss-Crosswords|Wordplay|Alfa
+14|Vilken stad är tarte Tatin från?|Lamotte-Beuvron|Paris|Nancy|Bordeaux
+14|Vilken stad förknippas med bakverket madeleine?|Commercy|Reims|Lille|Nantes
+14|Vilken stad förknippas med godiset calisson?|Aix-en-Provence|Marseille|Nice|Avignon
+14|Vilken italiensk dal förknippas med bresaola?|Valtellina|Aostadalen|Val Gardena|Valpolicella
+14|Vilket land förknippas med kycklingrätten moambe?|Kongo|Ghana|Elfenbenskusten|Senegal
+14|Vilken region är den baskiska osten idiazabal från?|Baskien|Galicien|La Mancha|Asturien
+14|Från vilket grekiskt ord kommer lasagne?|Laganon|Pasta|Spaghon|Lasanon
+14|Vilken stad har gett namn åt det svenska ordet kalkon?|Calicut|Kalkutta|Karachi|Cochin
+14|Vilken stad har gett namn åt tyget tyll?|Tulle|Lille|Troyes|Nantes
+14|Vilken stad har gett namn åt tyget arrasväv?|Arras|Lille|Rouen|Tours
+14|Vilken stad har gett namn åt tyget kambrik?|Cambrai|Calais|Caen|Cannes
+14|Vilken belgisk stad har gett namn åt tyget duffel?|Duffel|Ghent|Brügge|Bryssel
+14|Vilken engelsk by har gett namn åt tyget worsted?|Worstead|Wolverhampton|Wells|Wetherby
+14|Vilken stad har gett namn åt tyget damast?|Damaskus|Bagdad|Kairo|Istanbul
+14|Hur kom tyget tweed att få sitt namn?|Genom en felläsning av tweel och floden Tweed|Efter en skotsk stad|Efter en kung|Från ordet för två
+14|det svenska vapenföretaget Husqvarna grundades vilket år?|1689|1589|1789|1889
+14|När grundades Stora Kopparberg, känt som världens äldsta aktiebolag?|1288|1488|1088|1688
+14|Under vilket år bildades Bofors?|1646|1546|1746|1846
+14|Vilket år grundades Gustavsbergs porslinsfabrik?|1825|1725|1925|1625
+14|finska Fiskars grundades vilket år?|1649|1549|1749|1849
+14|När grundades finska Iittala?|1881|1781|1981|1681
+14|Vilket år öppnade Thomas Twining sitt tehus i London?|1706|1606|1806|1906
+14|Under vilket år bildades Fortnum & Mason?|1707|1607|1807|1907
+14|Vilket år blev Ellen Church den första flygvärdinnan?|1930|1920|1940|1950
+14|Vilket år införde Japan den gregorianska kalendern?|1873|1773|1923|1949
+14|Vilket år införde Turkiet den gregorianska kalendern?|1926|1876|1946|1966
+14|Vilket år införde Bulgarien den gregorianska kalendern?|1916|1816|1946|1976
+14|Vilket år införde Rumänien den gregorianska kalendern?|1919|1869|1939|1949
+14|Vilket område i Mumbai har gett namn åt tyget dungaree?|Dongri|Colaba|Bandra|Juhu
+14|Vilken ö förknippas med osten casu marzu?|Sardinien|Sicilien|Korsika|Malta
+14|Hur lång är en furlong, ungefär?|201 meter|100 meter|402 meter|20 meter
+14|Hur mycket väger en carat?|0,2 gram|1 gram|0,02 gram|2 gram
+14|Hur många kilogram är en stone, ungefär?|6,35|3,5|9|14
+14|Hur många liter går det på en oljefat, barrel?|159|100|200|50
+14|Hur stor är en fathom, ungefär?|1,83 meter|1 meter|2,5 meter|0,5 meter

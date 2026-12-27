@@ -1,0 +1,95 @@
+1|Vilken Disney-figur är en talande mus med runda öron?|Musse Pigg|Kalle Anka|Långben|Pluto
+1|Vad heter Pippi Långstrumps apa?|Herr Nilsson|Herr Karlsson|Lilla Gubben|Kapten Krok
+1|Vilket djur är Nemo i filmen Hitta Nemo?|Clownfisk|Haj|Delfin|Sjöhäst
+1|Vad heter lejonungen som blir kung i Disneys Lejonkungen?|Simba|Mowgli|Bambi|Dumbo
+1|Vilken färg har Shrek?|Grön|Blå|Röd|Gul
+1|Vilken Disneyfigur kan flyga med hjälp av sina stora öron?|Dumbo|Bambi|Baloo|Pluto
+1|Vad heter flickan som följer efter en vit kanin ner i ett kaninhål?|Alice|Elsa|Belle|Askungen
+1|Vilken prinsessa sjunger Let It Go i Frost?|Elsa|Anna|Rapunsel|Ariel
+1|Vilken Disneyfigur bär matrosblus och blir ofta arg?|Kalle Anka|Joakim von Anka|Alexander Lukas|Pluto
+1|Vad heter pojken som aldrig vill bli vuxen och bor i Landet Ingenstans?|Peter Pan|Tarzan|Mowgli|Pinocchio
+1|Vilken sagofigur får lång näsa när han ljuger?|Pinocchio|Dumbo|Aladdin|Peter Pan
+1|Hur många dvärgar bor hos Snövit?|Sju|Fem|Nio|Tolv
+1|Vilket djur är Bamse i serien om Bamse?|Björn|Hund|Lejon|Räv
+1|Vilket djur är Baloo i Djungelboken?|Björn|Panter|Tiger|Orm
+1|Var bor SvampBob Fyrkant?|I en ananas|I ett slott|I en grotta|I ett fyrtorn
+1|Vad heter Disneys prinsessa med fiskstjärt?|Ariel|Jasmine|Mulan|Moana
+1|Vad heter det lilla gula djuret i Pokémon som har röda kinder?|Pikachu|Bulbasaur|Charmander|Squirtle
+1|Vilken film handlar om leksaken cowboyen Woody?|Toy Story|Cars|Madagaskar|Monsters Inc
+2|Vem spelar Harry Potter i filmerna?|Daniel Radcliffe|Rupert Grint|Tom Felton|Elijah Wood
+2|Vad heter Harry Potters skola?|Hogwarts|Durmstrang|Beauxbatons|Eton
+2|Vilket skepp sjunker i James Camerons film från 1997?|Titanic|Lusitania|Bounty|Estonia
+2|Vad heter den lilla gröna Jedimästaren i Star Wars?|Yoda|Chewbacca|Lando|Jabba
+2|Vem är Luke Skywalkers pappa i Star Wars?|Darth Vader|Obi-Wan Kenobi|Han Solo|Yoda
+2|Vilken skådespelare spelar Jack Sparrow i Pirates of the Caribbean?|Johnny Depp|Orlando Bloom|Brad Pitt|Tom Cruise
+2|Vilken superhjälte klättrar på väggar och skjuter nät från handlederna?|Spindelmannen|Batman|Hulken|Thor
+2|Vad kallas Gru's små gula hjälpare?|Minioner|Smurfar|Trollen|Tomtenissar
+2|Vilken svensk figur skapad av Astrid Lindgren har röda flätor som står rakt ut?|Pippi Långstrump|Madicken|Ronja|Lotta
+2|Vem är Batmans ärkefiende med vitt ansikte och grönt hår?|Jokern|Pingvinen|Two-Face|Riddler
+2|Vilken prinsessa sover i hundra år i en saga?|Törnrosa|Snövit|Askungen|Ariel
+2|Vad heter ogern vars fru heter Fiona?|Shrek|Hulken|Grinchen|Gru
+2|Vilken Marvelhjälte bär en sköld med en stjärna?|Kapten Amerika|Iron Man|Thor|Hulken
+2|Vilket djur är Garfield?|Katt|Hund|Kanin|Mus
+2|Vad heter hunden som är Musse Piggs husdjur?|Pluto|Karo|Lassie|Scooby-Doo
+2|Vad heter huvudpersonen i Astrid Lindgrens bok och film om pojken från Lönneberga?|Emil|Lasse|Kalle|Nils
+2|Vem bor i Villa Villekulla?|Pippi Långstrump|Emil|Madicken|Karlsson på taket
+2|Vilket pris delas ut i USA till de bästa filmerna med en gyllene statyett?|Oscar|Emmy|Grammy|Tony
+3|Vem regisserade Jurassic Park från 1993?|Steven Spielberg|George Lucas|James Cameron|Ridley Scott
+3|Vilket nummer har agent James Bond?|007|006|009|001
+3|Vad heter trollkarlen med grå mantel i Sagan om ringen?|Gandalf|Saruman|Dumbledore|Merlin
+3|Vilken stor apa klättrar upp på Empire State Building i en klassisk film?|King Kong|Godzilla|Tarzan|Donkey Kong
+3|Vilken skådespelerska spelar Katniss i Hunger Games?|Jennifer Lawrence|Emma Watson|Kristen Stewart|Scarlett Johansson
+3|Vilket svenskt band har sin musik i filmen Mamma Mia!?|ABBA|Roxette|Europe|Ace of Base
+3|Vad heter Spielbergs utomjording från 1982?|E.T.|Alf|Yoda|Stitch
+3|Vem spelar Hermione Granger i Harry Potter-filmerna?|Emma Watson|Emma Stone|Keira Knightley|Natalie Portman
+3|Vad heter Tarzans älskade i berättelserna?|Jane|Cleo|Wendy|Belle
+3|Vilken filmserie handlar om Darth Vader och rymdkrig?|Star Wars|Star Trek|Matrix|Alien
+3|Vem skapade Musse Pigg?|Walt Disney|Steven Spielberg|Charlie Chaplin|George Lucas
+3|Vilken sorts figur är Mulan i Disneys film?|En kinesisk krigare|En fransk prinsessa|En indiansk hövding|En grekisk gudinna
+3|Vilken sorts djur är Bambi?|Hjort|Älg|Hare|Räv
+3|Vilken sorts varelse är Chewbacca i Star Wars?|Wookie|Ewok|Jawa|Hobbit
+3|Vilken karaktär spelas av Robert Downey Jr. i Marvelfilmerna?|Iron Man|Thor|Hulken|Hawkeye
+3|Vad heter pojken som lever med vargar i Djungelboken?|Mowgli|Tarzan|Bambi|Pelle
+3|I vilken stad bor Batman?|Gotham City|Metropolis|Springfield|Bikini Bottom
+3|Vilken färg har Hulken?|Grön|Röd|Blå|Orange
+3|Vem är tecknad gul familjefar i serien där familjen heter Simpson?|Homer|Peter|Fred|Stan
+4|Vilken regissör är känd för filmerna Hajen, E.T. och Schindler's List?|Steven Spielberg|Martin Scorsese|Francis Ford Coppola|Stanley Kubrick
+4|Vilken skådespelare spelar huvudrollen i Forrest Gump?|Tom Hanks|Tom Cruise|Kevin Costner|Bruce Willis
+4|Vad heter planeten där Luke Skywalker växer upp?|Tatooine|Hoth|Endor|Naboo
+4|Vad heter hemmet för de små varelserna i Sagan om ringen där Frodo bor?|Fylke|Rohan|Mordor|Gondor
+4|Vad heter Disneyfilmen om en liten robot som städar upp jorden?|WALL-E|Bolt|Big Hero 6|Cars
+4|Vilken svensk skådespelare spelar Stig-Helmer i Sällskapsresan?|Jon Skolmen|Lasse Åberg|Gösta Ekman|Magnus Härenstam
+4|Vilken svensk film heter Pelle Svanslös' hjälte? Vilket djur är Pelle Svanslös?|Katt|Hund|Kanin|Mus
+4|Vilken skådespelare spelar Indiana Jones i originalfilmerna?|Harrison Ford|Mark Hamill|Kevin Costner|Tom Selleck
+4|Vem spelar Jack i filmen Titanic?|Leonardo DiCaprio|Brad Pitt|Matt Damon|Tom Hanks
+4|Vem har gjort rösten till Kalle Anka på engelska under många år?|Clarence Nash|Mel Blanc|Walt Disney|Don Knotts
+4|Vilken svensk TV-serie handlar om kommissarie Beck?|Beck|Wallander|Bron|Rederiet
+4|Vem spelar kommissarie Kurt Wallander i den svenska TV-serien från 2005?|Krister Henriksson|Rolf Lassgård|Peter Haber|Mikael Persbrandt
+4|Vilket land kommer filmfiguren Mr Bean ifrån?|Storbritannien|USA|Frankrike|Australien
+5|Vilken regissör gjorde Dr Strangelove och 2001: Ett rymdäventyr?|Stanley Kubrick|Alfred Hitchcock|Orson Welles|Ridley Scott
+5|Vilken film från 1939 har Dorothy som reser till Oz?|Trollkarlen från Oz|Mary Poppins|Peter Pan|Alice i Underlandet
+5|Vilken skådespelerska spelar Mary Poppins i Disneyfilmen från 1964?|Julie Andrews|Audrey Hepburn|Grace Kelly|Doris Day
+5|Vem är regissören bakom Sagan om ringen-filmerna?|Peter Jackson|Tim Burton|Sam Raimi|Chris Columbus
+5|Vem är författaren bakom Harry Potter?|J.K. Rowling|J.R.R. Tolkien|C.S. Lewis|Roald Dahl
+5|Vilken svensk skådespelerska vann en Oscar för The Danish Girl?|Alicia Vikander|Noomi Rapace|Rebecca Ferguson|Malin Åkerman
+5|Vilken svensk regissör gjorde Det sjunde inseglet?|Ingmar Bergman|Bo Widerberg|Jan Troell|Lasse Hallström
+5|Vem spelar Wolverine i X-Men-filmerna?|Hugh Jackman|Chris Hemsworth|Ryan Reynolds|Christian Bale
+5|Vilken sång sjunger Celine Dion i Titanic?|My Heart Will Go On|I Will Always Love You|Unchained Melody|Let It Go
+5|Vilken svensk film handlar om två tonårsflickor i Åmål?|Fucking Åmål|Tillsammans|Jalla! Jalla!|Mitt liv som hund
+5|Vem spelar Rocky Balboa i filmerna om boxaren?|Sylvester Stallone|Arnold Schwarzenegger|Bruce Willis|Jean-Claude Van Damme
+5|Vilken amerikansk skådespelare är känd som The Terminator?|Arnold Schwarzenegger|Sylvester Stallone|Dolph Lundgren|Bruce Willis
+5|Vem sjunger i filmen Grease tillsammans med Olivia Newton-John?|John Travolta|Patrick Swayze|Richard Gere|Tom Cruise
+5|Vem är Superman när han inte flyger?|Clark Kent|Bruce Wayne|Peter Parker|Tony Stark
+6|Vilken film vann Oscar för bästa film 1998 och blev tidernas mest sedda då?|Titanic|Pulp Fiction|Avatar|Gladiator
+6|Vilken svensk regissör gjorde Mitt liv som hund?|Lasse Hallström|Roy Andersson|Ruben Östlund|Lukas Moodysson
+6|Vilken regissör står bakom Psycho från 1960?|Alfred Hitchcock|Stanley Kubrick|Orson Welles|Billy Wilder
+6|Vilken trilogi av Christopher Nolan handlar om Gotham City och hjälten Batman?|The Dark Knight-trilogin|Matrix-trilogin|Hobbit-trilogin|Bourne-trilogin
+6|Vem spelade Joker i The Dark Knight från 2008?|Heath Ledger|Jared Leto|Joaquin Phoenix|Jack Nicholson
+6|Vilken regissör står bakom Pulp Fiction?|Quentin Tarantino|Martin Scorsese|David Fincher|Guy Ritchie
+6|Vilken Pixarfilm handlar om en råtta som lagar mat i Paris?|Ratatouille|Coco|Upp|Luca
+6|Vilken svensk skådespelare spelar Sickan i Jönssonligan?|Gösta Ekman|Ulf Brunnberg|Magnus Uggla|Björn Gustafson
+6|Vilken författare skapade Sherlock Holmes?|Arthur Conan Doyle|Agatha Christie|Edgar Allan Poe|Charles Dickens
+6|Vilken författare skapade James Bond?|Ian Fleming|John le Carré|Arthur Conan Doyle|Graham Greene
+6|Vem spelade Bond i Skyfall (2012)?|Daniel Craig|Pierce Brosnan|Roger Moore|Sean Connery
+6|Vilken amerikansk regissör gjorde Avatar?|James Cameron|Steven Spielberg|Michael Bay|Peter Jackson
+6|Vilket svenskt band spelas i filmen Mamma Mia! som en musikal? Vilka två män i ABBA skrev musiken?|Benny Andersson och Björn Ulvaeus|Per Gessle och Marie Fredriksson|Stikkan Anderson och Benny|Björn Ulvaeus och Per Gessle

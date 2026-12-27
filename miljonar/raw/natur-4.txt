@@ -1,0 +1,121 @@
+1|Vilken färg har gräs vanligtvis?|Grön|Blå|Röd|Svart
+1|Vilken växt ger oss äpplen?|Äppelträdet|Granen|Tallen|Björken
+1|Vilken frukt är gul och böjd?|Banan|Äpple|Päron|Plommon
+1|Vilket träd används ofta som julgran?|Granen|Björken|Eken|Lönnen
+1|Vilken gul blomma växer ofta på gräsmattor?|Maskros|Ros|Tulpan|Sjögräs
+1|Vilket träd har ekollon?|Eken|Granen|Tallen|Björken
+1|Vad kan man så i jorden för att få en ny växt?|Frö|Sten|Sand|Is
+1|Vilken blomma har taggar på stjälken och är röd i kärlekens tecken?|Rosen|Tulpanen|Prästkragen|Maskrosen
+1|Vilken röd frukt växer på marken och är god med grädde?|Jordgubbe|Banan|Apelsin|Citron
+1|Vilken grönsak är orange och gillas av kaniner?|Morot|Gurka|Kål|Lök
+1|Vad behöver en växt för att växa?|Vatten och ljus|Bara socker|Bara is|Bara mörker
+1|Vilken årstid blommar tulpaner och påskliljor?|Våren|Hösten|Vintern|Natten
+1|Vilken frukt är röd, rund och har skaft och kärnor i mitten?|Äpple|Banan|Jordgubbe|Druva
+1|Vilken blå frukt kan man plocka i svenska skogar?|Blåbär|Banan|Citron|Apelsin
+2|Vilken del av en växt tar upp vatten ur jorden?|Roten|Bladet|Blomman|Frukten
+2|Vilken årstid fäller lövträden sina löv?|Hösten|Våren|Sommaren|Vintern
+2|Vilken växt har taggar och klarar torra öknar?|Kaktusen|Granen|Rosen|Tulpanen
+2|Vilket träd har vit bark och löv som darrar i vinden?|Björken|Granen|Eken|Tallen
+2|Vilken växt används för att göra pommes frites?|Potatis|Morot|Tomat|Gurka
+2|Vilket barrträd har långa nålar i par och orange bark i toppen?|Tallen|Granen|Björken|Eken
+2|Vilken svamp är gul och eftertraktad i skogen på hösten?|Kantarellen|Flugsvampen|Champinjonen|Trattkantarellen
+2|Vilken svamp är röd med vita prickar och giftig?|Röd flugsvamp|Kantarell|Champinjon|Stensopp
+2|Vilket djur hjälper blommor att få frön genom att flytta pollen?|Bin|Hunden|Kon|Haren
+2|Vad kallas ett stort område som är täckt av träd?|Skog|Äng|Ökens|Strand
+2|Vilken grönsak är röd och används ofta i sallad och på pizza?|Tomat|Kål|Lök|Morot
+2|Vilken växt ger oss pasta och bröd som malas till mjöl?|Vete|Potatis|Tomat|Gurka
+2|Vilken växt ger oss bomull?|Bomullsplantan|Potatisplantan|Granen|Tallen
+2|Vilket träd har blad med flikar och sirap kan göras av?|Lönnen|Granen|Tallen|Eken
+3|Vad kallas processen där växter gör energi av solljus?|Fotosyntes|Förbränning|Jäsning|Smältning
+3|Vilken gas släpper växter ut vid fotosyntesen?|Syre|Koldioxid|Kväve|Helium
+3|Vilken växt fångar flugor i sin gapande bladfälla?|Venusflugfällan|Rosen|Tulpanen|Kaktusen
+3|Vilket svenskt träd har rönnbär som fåglar älskar?|Rönn|Gran|Tall|Ek
+3|Vilken växt ger oss kaffe?|Kaffebusken|Teplantan|Kakaoträdet|Vete
+3|Vilken växt ger oss choklad?|Kakaoträdet|Kaffebusken|Sockerbetan|Vete
+3|Vilket kryp kallas växtens ovän på rosor och är grönt och litet?|Bladlusen|Bin|Fjärilen|Nyckelpigan
+3|Vilken sorts växt är ett träd med barr och kottar?|Barrträd|Lövträd|Palm|Ört
+3|Vilken växt som växer på myrar är rosa och har klibbiga blad som fångar insekter?|Sileshår|Rosen|Tulpanen|Kaktusen
+3|Vilken dryck görs på blad från en buske i Kina och Indien?|Te|Kaffe|Kakao|Saft
+3|Vilken svamp med röd hatt är en sagosvamp och giftig?|Röd flugsvamp|Kantarell|Stensopp|Champinjon
+3|Vilket fruktträd blommar vitrosa på våren och ger körsbär?|Körsbärsträdet|Granen|Tallen|Björken
+3|Vilket träd har ekollon och kan bli flera hundra år gammalt?|Eken|Granen|Björken|Tallen
+4|Vad kallas rätten att vistas i naturen i Sverige?|Allemansrätten|Fridlysningen|Jakträtten|Strandskyddet
+4|Vilket är Sveriges högsta berg?|Kebnekaise|Åreskutan|Sylarna|Sarek
+4|Vilken är Sveriges största sjö?|Vänern|Vättern|Mälaren|Hjälmaren
+4|Vilket hav är störst?|Stilla havet|Atlanten|Indiska oceanen|Norra ishavet
+4|Vilken är världens högsta berg?|Mount Everest|K2|Mont Blanc|Kebnekaise
+4|Vilken är världens största varma öken?|Sahara|Gobi|Kalahari|Arabiska öknen
+4|Vilken är världens största regnskog?|Amazonas|Kongo|Daintree|Borneo
+4|Vilken svamp kallas även Karl Johan?|Stensopp|Kantarell|Flugsvamp|Champinjon
+4|Vilken blomma är vit med gul mitt och växer på ängar?|Prästkrage|Ros|Tulpan|Maskros
+4|Vilken svensk växt har vita klockor och doftar i maj?|Liljekonvalj|Maskros|Rosen|Tulpanen
+4|Vad kallas insekter och andra djur som sprider pollen?|Pollinatörer|Nedbrytare|Rovdjur|Asätare
+4|Vilket träd bär kottar och har korta platta nålar som sitter ensamma?|Granen|Björken|Eken|Lönnen
+5|Vad kallas den heta smälta bergarten under jordytan?|Magma|Lava|Gnejs|Granit
+5|Vad kallas den heta smälta bergarten som rinner ut ur en vulkan?|Lava|Magma|Aska|Sand
+5|Vad orsakar tidvatten?|Månens dragningskraft|Vindar|Kräftor|Strömmar bara
+5|Vad mäter Richterskalan?|Jordbävningars styrka|Vindhastighet|Temperatur|Regnmängd
+5|Vilken är den största ön i Sverige?|Gotland|Öland|Orust|Tjörn
+5|Vilket hav ligger mellan Sverige och Finland?|Östersjön|Nordsjön|Medelhavet|Norra ishavet
+5|Vilken växt har sporer istället för frön?|Ormbunke|Gran|Ros|Tulpan
+5|Vad skapar en regnbåge?|Ljus som bryts i vattendroppar|Åska|Vind|Snö
+5|Vad kallas fossiliserad kåda från urtida träd som ofta hittas vid Östersjön?|Bärnsten|Granit|Kol|Flinta
+5|Vad kallas ljusfenomenet på natthimlen i norr som ser ut som gröna gardiner?|Norrsken|Regnbåge|Stjärnfall|Halo
+5|Vilken är Afrikas högsta berg?|Kilimanjaro|Kebnekaise|Mont Blanc|Everest
+5|Vilken växt som används till jeans är odlad stort i Indien och USA?|Bomull|Lin|Hampa|Jute
+6|Vilken växt ger oss linne?|Lin|Bomull|Hampa|Vete
+6|Vad kallas fenomenet när havsvågor orsakade av jordskalv slår mot kusten?|Tsunami|Orkan|Tidvatten|Flodvåg av vind
+6|Vilket är världens största ö (som inte är kontinent)?|Grönland|Madagaskar|Borneo|Nya Guinea
+6|Hur kan man se hur gammalt ett träd är?|Genom att räkna årsringar|Genom att mäta barken|Genom att väga det|Genom att räkna grenar
+6|Vad kallas organismer som bryter ned döda växter och djur?|Nedbrytare|Producenter|Rovdjur|Växtätare
+6|Vilken är producent i en näringskedja?|Gräs|Gräshoppa|Groda|Örn
+6|Vilken är världens kallaste öken som också är största?|Antarktis|Gobi|Sahara|Atacama
+6|Vad kallas ett område med mycket djur- och växtarter?|Biologisk mångfald|Monokultur|Betesmark|Åker
+6|Vilken är den lägsta landpunkten på jorden vid Döda havet?|Döda havet|Everest|Mont Blanc|Vänern
+6|Vilken svampart är giftig men ser ut som champinjon?|Lömsk flugsvamp|Kantarell|Stensopp|Karljohan
+7|Vilket träd lagrar vatten i sin tjocka stam i Afrika?|Baobab|Gran|Lönn|Björk
+7|Vilken växt är snabbast växande i världen?|Bambu|Gran|Ek|Kaktus
+7|Vad äter renar på vintern?|Renlav|Gräs|Löv|Svamp
+7|Vad kallas gränsen ovanför vilken träd inte kan växa i bergen?|Trädgräns|Snögräns|Havsgräns|Regngräns
+7|Vilket djur är en parasit som sticks i huden och kan sprida borrelia?|Fästingen|Bin|Humlan|Myran
+7|Vad kallas bergskedjan som delar Skandinavien?|Fjällkedjan|Alperna|Anderna|Karpaterna
+7|Vad kallas den strömmen som värmer Nordeuropas klimat?|Golfströmmen|Humboldtströmmen|Kuroshio|Peruströmmen
+7|Vilken är världens mest artrika biotop på land?|Regnskogen|Tundran|Öknen|Taigan
+7|Vad kallas ett frusen marklager som aldrig tinar helt?|Permafrost|Tjäle|Is|Snö
+7|Vilken svensk växt har klibbiga trådar som fångar insekter?|Sileshår|Liljekonvalj|Kaktus|Ros
+7|Vilket skyddar jorden mot farlig UV-strålning?|Ozonskiktet|Molnen|Vinden|Havet
+7|Vad kallas processen där vatten förångas från havet och bildar moln?|Avdunstning|Kondensation av is|Jäsning|Smältning
+7|Vilken gas bidrar mest till växthuseffekten av de nämnda?|Koldioxid|Syre|Kväve|Helium
+7|Vilken är den längsta bergskedjan ovan vatten på jorden?|Anderna|Himalaya|Alperna|Klippiga bergen
+8|Vad kallas samspel där båda arter gynnas?|Mutualism|Parasitism|Konkurrens|Predation
+8|Vilken växt är ett exempel på en invasiv art i Sverige som kan ge brännskador?|Jätteloka|Maskros|Ros|Blåklocka
+8|Vilka vindar bär regn till Sydasien på sommaren?|Monsunvindar|Passadvindar|Jetströmmar|Orkaner
+8|Vad kallas bältet av vulkaner och jordbävningar runt Stilla havet?|Eldringen|Kontinentalbältet|Havsryggen|Gravsänkan
+8|Vilken form har snökristaller?|Sexkantiga|Fyrkantiga|Runda|Femkantiga
+8|Vilken växt är en snylt och växer på träd, gul-grön med vita bär?|Mistel|Ek|Gran|Tall
+8|Vilken typ av ekosystem är taigan?|Barrskog|Savann|Öken|Regnskog
+8|Vilken typ av område är tundran?|Trädlös kall slätt|Tropisk skog|Öken|Savann
+8|Vilket träd släpper sina nålar på hösten trots att det är ett barrträd?|Lärk|Gran|Tall|Idegran
+9|Vilken typ av ekosystem är mangrove?|Kustskog i tropikerna|Barrskog|Öken|Tundra
+9|Vad kallas små öppningar på bladens undersida för gasutbyte?|Klyvöppningar|Rötter|Nerver|Taggar
+9|Vilken sjö är världens djupaste?|Bajkalsjön|Vänern|Titicaca|Victoriasjön
+9|Vilket vattenfall har världens högsta fria fall?|Angel Falls|Niagara|Victoria|Iguazú
+9|Vilket djurs återinförande i Yellowstone påverkade hela ekosystemet?|Vargen|Björnen|Bisonen|Hjorten
+9|Vilket berg är Sydamerikas högsta?|Aconcagua|Kilimanjaro|Everest|Mont Blanc
+9|Vilket är Nordamerikas högsta berg?|Denali|Aconcagua|Kilimanjaro|Rocky Mountain
+9|Vilken typ av växt är kaktus ursprungligen vilda i?|Amerika|Afrika|Europa|Asien
+9|Vad kallas de nedhängande droppstensformationerna i grottor?|Stalaktiter|Stalagmiter|Kristaller|Pelare
+9|Vilken växtsläkt är känd för att ge hjärtmedicinen digitalis?|Fingerborgsblomma|Ros|Tulpan|Prästkrage
+9|Vilken typ av pollinering sker hos hassel?|Vindpollinering|Fjärilspollinering|Biets pollinering|Fladdermuspollinering
+9|Vad kallas jordens yttre hårda skal?|Litosfären|Mantel|Kärnan|Atmosfären
+10|Vilken växt har världens största enskilda blomma?|Rafflesia|Solros|Tulpan|Lilja
+10|Vad kallas processen när träd tar upp vatten genom rötterna och släpper ut via blad?|Transpiration|Fotosyntes|Förbränning|Jäsning
+10|Vilken svamp är dödligt giftig och har orsakat många dödsfall?|Lömsk flugsvamp|Stensopp|Kantarell|Champinjon
+10|Vad kallas växter som växer på andra växter men inte snyltar, i tropiska skogar?|Epifyter|Parasiter|Alger|Svampar
+10|Vilken av följande är en nyckelart i ett ekosystem?|Havsutter i tångskogar|Mus i gräs|Lus i hår|Mygga i sumpmark
+10|Vilken är Antarktis högsta berg?|Vinson|Everest|Denali|Elbrus
+11|Vilken är världens högsta trädart?|Kustsekvoja|Jättesekvoja|Ek|Baobab
+11|Vilket träd är störst till volym?|Jättesekvoja|Kustsekvoja|Baobab|Ek
+11|Vilken typ av vävnad transporterar vatten uppåt i trädet?|Xylem|Floem|Kutikula|Kambium
+11|Vilken sort växtvävnad transporterar sockerlösning i växten?|Floem|Xylem|Kutikula|Rothår
+11|Vilket gigantiskt kluster av aspar i Utah är en enda individ?|Pando|Old Tjikko|General Sherman|Hyperion

@@ -1,0 +1,235 @@
+1|Vem är författaren till böckerna om Pippi Långstrump?|Astrid Lindgren|Selma Lagerlöf|Elsa Beskow|Tove Jansson
+1|Vad heter Pippi Långstrumps apa?|Herr Nilsson|Herr Karlsson|Herr Svensson|Herr Persson
+1|Vilken färg har Rödluvans huva?|Röd|Blå|Grön|Gul
+1|Hur många dvärgar bor tillsammans med Snövit?|Sju|Fem|Nio|Tre
+1|Vilken sagofigur får en lång näsa när den ljuger?|Pinocchio|Rödluvan|Peter Pan|Törnrosa
+1|Vilken konstnär målade Mona Lisa?|Leonardo da Vinci|Michelangelo|Rembrandt|Pablo Picasso
+1|Vem är gudarnas kung i grekisk mytologi?|Zeus|Poseidon|Hades|Apollon
+1|Vilken pojke vill aldrig bli vuxen och bor i Landet Ingenstans?|Peter Pan|Pinocchio|Nils Holgersson|Emil
+1|Vilken busig pojke från Småland blir ofta inlåst i snickerboden?|Emil i Lönneberga|Pelle Svanslös|Nils Holgersson|Kalle Blomkvist
+1|Vilken björn älskar honung och bor i Hundraåkerskogen?|Nalle Puh|Bamse|Paddington|Baloo
+1|Vilket språk talas i Frankrike?|Franska|Italienska|Spanska|Tyska
+1|Vilken bok handlar om en flicka som följer en vit kanin ner i ett hål?|Alice i Underlandet|Trollkarlen från Oz|Mary Poppins|Peter Pan
+1|Vem bor i pepparkaksstugan i sagan om Hans och Greta?|En häxa|Ett troll|En drake|En jätte
+1|Vem skrev sagan om Den fula ankungen?|H.C. Andersen|Astrid Lindgren|Bröderna Grimm|Jan Lööf
+1|Vad heter trollkarlsskolan i böckerna om Harry Potter?|Hogwarts|Durmstrang|Beauxbatons|Ilvermorny
+1|Vad släpper Rapunzel ner från tornet så att prinsen kan klättra upp?|Sitt hår|Ett rep|En stege|Ett lakan
+1|Vilken bokstav står sist i det svenska alfabetet?|Ö|Z|Å|Ä
+2|Vem skrev boken Nils Holgerssons underbara resa genom Sverige?|Selma Lagerlöf|Astrid Lindgren|Elsa Beskow|Anna Maria Roos
+2|Vilken nordisk gud bär hammaren Mjölner?|Tor|Oden|Frej|Balder
+2|Vem är enligt Bibeln den första människan?|Adam|Noa|Mose|Abraham
+2|Vem skapade Mumintrollen?|Tove Jansson|Astrid Lindgren|Maria Gripe|Elsa Beskow
+2|Vem är Peter Pans ärkefiende som har en hake istället för en hand?|Kapten Krok|Svartskägg|Kapten Haddock|Long John Silver
+2|Vem skrev Sagan om Ringen?|J.R.R. Tolkien|C.S. Lewis|J.K. Rowling|Roald Dahl
+2|Vad tappar Askungen när hon flyr från balen?|En sko|En krona|En ring|En handske
+2|Från vilket land kommer sagoförfattaren H.C. Andersen?|Danmark|Norge|Sverige|Tyskland
+2|Vilken konstnär målade Skriet?|Edvard Munch|Vincent van Gogh|Claude Monet|Salvador Dalí
+2|Vem skrev pjäsen Romeo och Julia?|William Shakespeare|Charles Dickens|Molière|Henrik Ibsen
+2|Vem byggde enligt Bibeln en stor ark före syndafloden?|Noa|Mose|Abraham|Josef
+2|Vem bor under bron i sagan om de tre bockarna Bruse?|Ett troll|En häxa|En jätte|En drake
+2|Hur många bokstäver har det svenska alfabetet?|29|26|28|30
+2|Vad heter huset där Pippi Långstrump bor?|Villa Villekulla|Villa Kakelugn|Villa Solgläntan|Villa Sjövik
+2|Vad heter Bamses lilla vän som är en kanin?|Lille Skutt|Skalman|Brummelisa|Vargen
+2|Vilken färg har Pippi Långstrumps hår?|Rött|Blont|Svart|Brunt
+3|Vilken nordisk gud förknippas med åska?|Tor|Frej|Balder|Njord
+3|Vad heter Odens åttabenta häst?|Sleipner|Grane|Gullfaxe|Skinfaxe
+3|Vilken grekisk gudinna är visdomens gudinna?|Athena|Afrodite|Artemis|Hera
+3|Vilken stad intogs genom en list med en stor trähäst?|Troja|Aten|Sparta|Korinth
+3|Vem blev enligt Bibeln uppslukad av en stor fisk?|Jona|Daniel|Job|Elia
+3|Vem kastades enligt Bibeln i lejongropen?|Daniel|Jona|Josef|David
+3|Vem besegrade enligt Bibeln jätten Goliat med en slunga?|David|Saul|Salomo|Simson
+3|Vad är Pelle Svanslös för slags djur?|Katt|Hund|Hare|Mus
+3|Hur länge sover Törnrosa i sagan?|Hundra år|Tio år|Femtio år|Tusen år
+3|Vad heter bröderna i Astrid Lindgrens bok Bröderna Lejonhjärta?|Karl och Jonatan|Kalle och Anders|Emil och Alfred|Mattis och Birk
+3|Vem skrev och tecknade böckerna om Alfons Åberg?|Gunilla Bergström|Astrid Lindgren|Inger Sandberg|Tove Jansson
+3|Vem skrev Peter Pan?|J.M. Barrie|Lewis Carroll|A.A. Milne|Roald Dahl
+3|Vem skrev Kalle och chokladfabriken?|Roald Dahl|Enid Blyton|J.K. Rowling|Astrid Lindgren
+3|Vilket land ligger det lutande tornet i Pisa i?|Italien|Spanien|Frankrike|Grekland
+3|Vilken konstnär målade Solrosor och Stjärnenatt?|Vincent van Gogh|Claude Monet|Edvard Munch|Paul Cézanne
+3|Vem är kärleksgudinna hos romarna?|Venus|Juno|Minerva|Diana
+4|Vad heter Ronjas vän i den andra rövarklanen i Ronja Rövardotter?|Birk|Mattis|Pelle|Jonatan
+4|Vilken grekisk gudinna föddes enligt myten ur havsskum?|Afrodite|Hera|Demeter|Artemis
+4|Vilken grekisk hjälte hade en sårbar häl?|Akilles|Odysseus|Herakles|Theseus
+4|Vem anses ha diktat Iliaden och Odyssén?|Homeros|Hesiodos|Vergilius|Sofokles
+4|Vem skrev Dr Jekyll och Mr Hyde?|Robert Louis Stevenson|Bram Stoker|Oscar Wilde|Charles Dickens
+4|På vilken gata bor Sherlock Holmes enligt böckerna?|Baker Street|Oxford Street|Downing Street|Fleet Street
+4|Vilken författare skapade Oliver Twist och Scrooge?|Charles Dickens|Mark Twain|Oscar Wilde|Thomas Hardy
+4|I vilket land är Hamlet prins?|Danmark|Norge|England|Skottland
+4|Vilken konstnär målade taket i Sixtinska kapellet?|Michelangelo|Rafael|Leonardo da Vinci|Sandro Botticelli
+4|Vad heter kaptenen som jagar den vita valen i Moby Dick?|Ahab|Nemo|Krok|Smollett
+4|Vilken svensk författare blev 1909 första kvinna med Nobelpriset i litteratur?|Selma Lagerlöf|Karin Boye|Astrid Lindgren|Elin Wägner
+4|Fortsätt ordspråket: Den som gräver en grop åt andra...|faller själv däri|blir aldrig rik|får alltid sällskap|bygger en bro
+4|Fortsätt ordspråket: Tala är silver, ... är guld|tiga|sjunga|skriva|skratta
+4|Fortsätt ordspråket: Äpplet faller inte långt från ...|trädet|huset|berget|gården
+4|Vilken romersk gud motsvarar den grekiske Zeus?|Jupiter|Mars|Neptunus|Saturnus
+4|Vem är havets gud i grekisk mytologi?|Poseidon|Hades|Ares|Hermes
+4|Vem är författare och tecknare till böckerna om Pettson och Findus?|Sven Nordqvist|Jan Lööf|Gunilla Bergström|Stefan Casta
+5|Vilken var Selma Lagerlöfs debutroman från 1891?|Gösta Berlings saga|Jerusalem|Kejsarn av Portugallien|Nils Holgersson
+5|Vilken svensk författare skrev Röda rummet?|August Strindberg|Hjalmar Söderberg|Verner von Heidenstam|Gustaf Fröding
+5|Vem skrev romanen Doktor Glas från 1905?|Hjalmar Söderberg|August Strindberg|Bo Bergman|Per Hallström
+5|Vilken författare skrev Utvandrarna om Karl Oskar och Kristina?|Vilhelm Moberg|Ivar Lo-Johansson|Eyvind Johnson|Harry Martinson
+5|Vad heter Odens två korpar?|Hugin och Munin|Geri och Freki|Sleipner och Grane|Ratatosk och Nidhögg
+5|Vilken nordisk gud är Midgårdsormens ärkefiende?|Tor|Oden|Frej|Tyr
+5|Vad heter gudarnas boning i nordisk mytologi?|Asgård|Midgård|Utgård|Jotunheim
+5|Vilken lärjunge förrådde enligt Bibeln Jesus?|Judas|Petrus|Johannes|Tomas
+5|Vem dödade enligt Bibeln sin bror Abel?|Kain|Set|Esau|Jakob
+5|Vilken svensk skald skrev Guitarr och dragharmonika?|Gustaf Fröding|Erik Axel Karlfeldt|Verner von Heidenstam|Esaias Tegnér
+5|Vem skrev Fredmans epistlar?|Carl Michael Bellman|Esaias Tegnér|Gustaf Fröding|Nils Ferlin
+5|Vilken nederländsk målare skapade Nattvakten?|Rembrandt|Johannes Vermeer|Vincent van Gogh|Peter Paul Rubens
+5|Vilken spansk konstnär målade Guernica?|Pablo Picasso|Salvador Dalí|Joan Miró|Francisco Goya
+5|Vem skrev Den lilla prinsen?|Antoine de Saint-Exupéry|Jules Verne|Victor Hugo|Albert Camus
+5|Vem förlorade enligt Bibeln sin styrka när Delila klippte hans hår?|Simson|Gideon|David|Josua
+5|Vilken ordklass är ordet snabbt i meningen: Hon springer snabbt?|Adverb|Substantiv|Verb|Preposition
+6|Vad kallas en dikt med fjorton rader?|Sonett|Haiku|Ballad|Epigram
+6|Från vilket land kommer den korta dikten haiku?|Japan|Kina|Korea|Indien
+6|Vem leder Dante genom Helvetet i Gudomliga komedin?|Vergilius|Homeros|Beatrice|Petrarca
+6|Vem skrev romanen Krig och fred?|Lev Tolstoj|Fjodor Dostojevskij|Ivan Turgenjev|Nikolaj Gogol
+6|Vad heter huvudpersonen i Dostojevskijs roman Brott och straff?|Raskolnikov|Zjivago|Oblomov|Karenin
+6|Vilken konstnär målade Kyssen med guld och ornament?|Gustav Klimt|Egon Schiele|Edvard Munch|Marc Chagall
+6|Vem skrev Stolthet och fördom?|Jane Austen|Charlotte Brontë|George Eliot|Virginia Woolf
+6|Vem skapade monstret i Mary Shelleys roman Frankenstein?|Victor Frankenstein|Henry Jekyll|Van Helsing|Dorian Gray
+6|I vilken region bor greve Dracula i Bram Stokers roman?|Transsylvanien|Bayern|Toscana|Provence
+6|Vilken arkitekt ritade Sagrada Família i Barcelona?|Antoni Gaudí|Le Corbusier|Frank Lloyd Wright|Norman Foster
+6|Vad heter Pippi Långstrumps pappa som blev kung på en söderhavsö?|Efraim Långstrump|Kapten Krok|Svartskägg|Herr Nilsson
+6|Vilken flod måste de döda enligt grekisk myt över i Karons båt?|Styx|Nilen|Tigris|Eufrat
+6|Vilken trehövdad hund vaktar ingången till underjorden i grekisk myt?|Kerberos|Fenrisulven|Argos|Pegasus
+6|Vad heter Odysseus hemö i Odyssén?|Ithaka|Kreta|Rhodos|Delos
+6|Vem ledde enligt Bibeln israeliterna ut ur Egypten?|Mose|Abraham|Josua|David
+7|Vad heter Karl Oskars hustru i Utvandrarna?|Kristina|Ulrika|Anna|Mina
+7|I vilken stad börjar och utspelar sig huvudsakligen Röda rummet?|Stockholm|Göteborg|Uppsala|Lund
+7|Hur många gårdar finns det i Barnen från Bullerbyn?|Tre|Två|Fyra|Fem
+7|Vilken svensk konstnär målade Midsommardans?|Anders Zorn|Carl Larsson|Bruno Liljefors|Ernst Josephson
+7|I vilken by i Dalarna ligger Carl Larssons hem Lilla Hyttnäs?|Sundborn|Rättvik|Leksand|Nusnäs
+7|Vilken konstnär målade Flickan med pärlörhänget?|Johannes Vermeer|Rembrandt|Frans Hals|Peter Paul Rubens
+7|Vem stal enligt myten elden från gudarna åt människorna?|Prometheus|Atlas|Hermes|Hades
+7|Vilken man från Troja bortförde enligt myten Helena?|Paris|Hektor|Aineias|Priamos
+7|Vilken kung var gift med den vackra Helena?|Menelaos|Agamemnon|Odysseus|Priamos
+7|Vilka varelser lockade sjömän med sin sång i Odyssén?|Sirenerna|Harpyorna|Furierna|Gorgonerna
+7|Vem skar enligt myten huvudet av Medusa?|Perseus|Theseus|Herakles|Jason
+7|Vem dödade Minotauren i labyrinten på Kreta?|Theseus|Perseus|Jason|Odysseus
+7|Vad sökte Jason och argonauterna?|Det gyllene skinnet|Den heliga gralen|Trojas skatt|Eldens hemlighet
+7|Vilken nordisk gud är en listig bråkstake som kan byta skepnad?|Loke|Tor|Njord|Tyr
+7|Vad kallas ett ord som stavas likadant framifrån och bakifrån?|Palindrom|Anagram|Akronym|Synonym
+7|Vilket är världens mest talade modersmål?|Mandarinkinesiska|Engelska|Spanska|Hindi
+8|Vilken författare skrev både 1984 och Djurfarmen?|George Orwell|Aldous Huxley|Ray Bradbury|H.G. Wells
+8|Vad förvandlas Gregor Samsa till i Kafkas novell Förvandlingen?|Ett insektsliknande kryp|En varg|En fågel|En sten
+8|Vem skrev romanen Främlingen från 1942?|Albert Camus|Jean-Paul Sartre|André Gide|Marcel Proust
+8|Vad heter huvudpersonen i Victor Hugos Samhällets olycksbarn som stal ett bröd?|Jean Valjean|Javert|Quasimodo|Cosette
+8|Vad heter den puckelryggige ringaren i Victor Hugos Notre-Dame i Paris?|Quasimodo|Javert|Fagin|Esmeralda
+8|Vad heter huvudpersonen i Greven av Monte Cristo?|Edmond Dantès|Athos|Jean Valjean|D'Artagnan
+8|Vem är kaptenen på ubåten Nautilus hos Jules Verne?|Kapten Nemo|Kapten Ahab|Kapten Krok|Kapten Haddock
+8|Vem skrev romanen Världarnas krig?|H.G. Wells|Jules Verne|Isaac Asimov|Arthur C. Clarke
+8|Vad heter Robinson Crusoes tjänare som han räddar från kannibaler?|Fredag|Måndag|Söndag|Lördag
+8|Vilket folk av småmänniskor möter Gulliver först i Swifts bok?|Lilliputtarna|Brobdingnagierna|Houyhnhnmerna|Yahoos
+8|Vilken fiskare kämpar mot en jättelik marlin i Hemingways novell?|Santiago|Ahab|Ismael|Nemo
+8|Vad heter advokaten i Harper Lees roman Dödssynden?|Atticus Finch|Jem Finch|Boo Radley|Tom Robinson
+8|Vilken flod flyter Huckleberry Finn nedför på sin flotte?|Mississippi|Hudson|Colorado|Potomac
+8|Vilken svensk konstnär anses ha målat några av de första abstrakta verken?|Hilma af Klint|Siri Derkert|Sigrid Hjertén|Vera Nilsson
+8|Vem skrev Anne på Grönkulla?|L.M. Montgomery|Louisa May Alcott|Johanna Spyri|Laura Ingalls Wilder
+9|Vilken svensk författare fick Nobelpriset i litteratur 1916?|Verner von Heidenstam|Gustaf Fröding|Erik Axel Karlfeldt|Bo Bergman
+9|Vem skrev romanen Barabbas från 1950?|Pär Lagerkvist|Eyvind Johnson|Vilhelm Moberg|Hjalmar Bergman
+9|Vilket yrke hade Tomas Tranströmer vid sidan av dikten?|Psykolog|Läkare|Präst|Lärare
+9|Vilket språk skrev Franz Kafka på?|Tyska|Tjeckiska|Jiddisch|Polska
+9|Vilken stad är kommissarie Wallander polis i?|Ystad|Malmö|Lund|Helsingborg
+9|Vad heter den begåvade hackern i Stieg Larssons Millennium-serie?|Lisbeth Salander|Erika Berger|Harriet Vanger|Mia Wallin
+9|Vilken författare skriver deckare som utspelar sig i Fjällbacka?|Camilla Läckberg|Liza Marklund|Mari Jungstedt|Anna Jansson
+9|Vilken nationalitet har Agatha Christies detektiv Hercule Poirot?|Belgisk|Fransk|Brittisk|Schweizisk
+9|Vem skrev Markurells i Wadköping?|Hjalmar Bergman|Hjalmar Söderberg|Per Hallström|Sigfrid Siwertz
+9|Vem skrev Kvinnor och äppelträd?|Moa Martinson|Karin Boye|Agnes von Krusenstjerna|Kerstin Ekman
+9|I vilket landskap ligger Selma Lagerlöfs hem Mårbacka?|Värmland|Dalarna|Småland|Skåne
+9|Vilken roman av Pär Lagerkvist berättas av en hovnarr i renässansens Italien?|Dvärgen|Bödeln|Barabbas|Sibyllan
+9|Vem skrev Fröken Julie?|August Strindberg|Henrik Ibsen|Hjalmar Bergman|Pär Lagerkvist
+9|Vem skrev Loranga, Masarin och Dartanjang?|Barbro Lindgren|Maria Gripe|Inger Brattström|Tove Jansson
+9|Vad heter Mios bäste vän i Astrid Lindgrens Mio, min Mio?|Jum-Jum|Kato|Lovis|Mattis
+10|Vilket år fick Selma Lagerlöf Nobelpriset i litteratur?|1909|1904|1914|1921
+10|Vilka var enligt nordisk mytologi de första människorna?|Ask och Embla|Adam och Eva|Lif och Lifthrasir|Bure och Borr
+10|Vem skrev dramat Körsbärsträdgården?|Anton Tjechov|Maxim Gorkij|Henrik Ibsen|August Strindberg
+10|Vem skrev versromanen Eugen Onegin?|Aleksandr Pusjkin|Michail Lermontov|Nikolaj Gogol|Ivan Turgenjev
+10|Vad heter huvudpersonen i Ibsens Ett dockhem som lämnar sin man?|Nora|Hedda|Rebecka|Solveig
+10|Vilken norsk författare fick Nobelpriset 1928 för Kristin Lavransdotter?|Sigrid Undset|Knut Hamsun|Bjørnstjerne Bjørnson|Cora Sandel
+10|Vilken dystopisk roman skrev Karin Boye 1940?|Kallocain|Aniara|Hemsöborna|Röda rummet
+10|Vilken finlandssvensk modernist skrev diktsamlingen Dikter (1916) och dog 1923?|Edith Södergran|Elmer Diktonius|Gunnar Björling|Rabbe Enckell
+10|Vad handlar Harry Martinsons Aniara om?|Ett rymdskepp på väg bort från jorden|En ubåt under havet|Ett skepp på Östersjön|Ett tåg genom Sverige
+10|Vem skrev diktsamlingen Färjesång från 1941?|Gunnar Ekelöf|Erik Axel Karlfeldt|Tomas Tranströmer|Erik Lindegren
+10|Vilken svensk konstnär är mest känd för sina djurmålningar som Havsörnar?|Bruno Liljefors|Anders Zorn|Carl Larsson|Prins Eugen
+10|Vilken prins var landskapsmålare och skapade Det stilla molnet?|Prins Eugen|Prins Wilhelm|Prins Gustaf Adolf|Prins Carl
+10|Vilken svensk skulptör skapade Guds hand vid Millesgården?|Carl Milles|Carl Eldh|Per Hasselberg|Christian Eriksson
+10|Vem ritade Stockholms stadshus?|Ragnar Östberg|Gunnar Asplund|Ferdinand Boberg|Sigurd Lewerentz
+10|Vem ritade Stockholms stadsbibliotek som invigdes 1928?|Gunnar Asplund|Ragnar Östberg|Sigurd Lewerentz|Ivar Tengbom
+10|Från vilket språk kommer ordet robot?|Tjeckiska|Ryska|Polska|Tyska
+11|Vilka två arkitekter ritade tillsammans Skogskyrkogården i Stockholm?|Asplund och Lewerentz|Östberg och Boberg|Tengbom och Cyrén|Aalto och Utzon
+11|Vilket år föddes August Strindberg?|1849|1839|1859|1869
+11|Vilken norsk tonsättare skrev musiken till Ibsens Peer Gynt?|Edvard Grieg|Jean Sibelius|Carl Nielsen|Hugo Alfvén
+11|Vem skrev Buddenbrooks?|Thomas Mann|Hermann Hesse|Günter Grass|Heinrich Böll
+11|Vem skrev Siddharta?|Hermann Hesse|Thomas Mann|Stefan Zweig|Rainer Maria Rilke
+11|Vem skrev Faust?|Johann Wolfgang von Goethe|Friedrich Schiller|Heinrich Heine|Gotthold Lessing
+11|Vem skrev dramat Wilhelm Tell?|Friedrich Schiller|Johann Wolfgang von Goethe|Heinrich Heine|Heinrich von Kleist
+11|Vad heter Odysseus hund som känner igen honom efter tjugo år?|Argos|Kerberos|Laelaps|Orthros
+11|Vem är Akilles närmaste vän som dödas av Hektor?|Patroklos|Aias|Diomedes|Nestor
+11|Vem flyr enligt Vergilius från brinnande Troja och blir stamfader till romarna?|Aeneas|Hektor|Paris|Priamos
+11|Vilket djur ammade enligt legenden Romulus och Remus?|En varg|En björn|En get|En ko
+11|Vilket verk av Ovidius handlar om förvandlingar?|Metamorfoser|Aeneiden|Iliaden|Georgica
+11|Vad betyder det latinska uttrycket carpe diem?|Gripa dagen|Kom ihåg döden|Tiden går|Fred åt de döda
+11|Hur många stavelser har traditionellt en haiku sammanlagt?|17|14|21|12
+11|Vilken jätte ur vars kropp världen skapades enligt nordisk mytologi?|Ymer|Surt|Utgårdaloke|Thjatse
+11|Vilken flod i underjorden fick de döda att glömma enligt grekisk myt?|Lethe|Styx|Acheron|Kokytos
+12|På vilket skriftsystem skrevs Gilgamesheposet ursprungligen?|Kilskrift|Hieroglyfer|Runor|Latinska alfabetet
+12|Vilket odjur dödar hjälten Beowulf först i eposet?|Grendel|Fafnir|Smaug|Hydra
+12|Vilket verk skrev Snorre Sturlasson om norska kungar?|Heimskringla|Poetiska Eddan|Völsungasagan|Egils saga
+12|Vilket är Finlands nationalepos?|Kalevala|Edda|Beowulf|Nibelungenlied
+12|Vilken finländsk nationalskald skrev Fänrik Ståls sägner?|Johan Ludvig Runeberg|Zacharias Topelius|Aleksis Kivi|Elias Lönnrot
+12|Vem skrev Sju bröder, den första romanen på finska?|Aleksis Kivi|Elias Lönnrot|Mika Waltari|Väinö Linna
+12|Vem skrev Sinuhe egyptiern?|Mika Waltari|Väinö Linna|Frans Eemil Sillanpää|Aleksis Kivi
+12|Vem dödar draken Fafner i Völsungasagan?|Sigurd|Beowulf|Roland|Tristan
+12|Vem älskar Tristan i den medeltida sagan?|Isolde|Gudrun|Brunhild|Ginevra
+12|Vad heter Kung Arturs svärd?|Excalibur|Durendal|Gram|Narsil
+12|Vem skrev Decamerone?|Giovanni Boccaccio|Dante Alighieri|Francesco Petrarca|Niccolò Machiavelli
+12|Vem skrev Canterbury-berättelser?|Geoffrey Chaucer|William Shakespeare|John Milton|Edmund Spenser
+12|Vem skrev Teogonin om gudarnas släkten?|Hesiodos|Homeros|Pindaros|Sofokles
+12|Vem skrev Orestien-trilogin?|Aiskhylos|Sofokles|Euripides|Aristofanes
+12|Vad hette Astrid Lindgren i flicknamn?|Ericsson|Andersson|Lindgren|Hultgren
+13|Vilken rysk författare tvingades avstå Nobelpriset 1958 under sovjetiskt tryck?|Boris Pasternak|Aleksandr Solzjenitsyn|Michail Sjolochov|Ivan Bunin
+13|Vilken fransk författare tackade nej till Nobelpriset i litteratur 1964?|Jean-Paul Sartre|Albert Camus|André Malraux|Samuel Beckett
+13|Vilken författare från Zanzibar fick Nobelpriset i litteratur 2021?|Abdulrazak Gurnah|Wole Soyinka|J.M. Coetzee|Ngũgĩ wa Thiong'o
+13|Vilken sydkoreansk författare fick Nobelpriset i litteratur 2024?|Han Kang|Haruki Murakami|Yi Mun-yol|Mo Yan
+13|Vilken norsk dramatiker och författare fick Nobelpriset i litteratur 2023?|Jon Fosse|Karl Ove Knausgård|Per Petterson|Dag Solstad
+13|Vilken belarusisk författare fick Nobelpriset i litteratur 2015?|Svetlana Aleksijevitj|Olga Tokarczuk|Herta Müller|Elfriede Jelinek
+13|Vilken polsk författare fick Nobelpriset för 2018, utdelat 2019?|Olga Tokarczuk|Wisława Szymborska|Czesław Miłosz|Stanisław Lem
+13|Vilken indisk poet fick Nobelpriset i litteratur 1913?|Rabindranath Tagore|Muhammad Iqbal|Sarojini Naidu|R.K. Narayan
+13|Vilken nigeriansk dramatiker blev 1986 förste afrikan med Nobelpriset i litteratur?|Wole Soyinka|Chinua Achebe|Naguib Mahfouz|Nadine Gordimer
+13|Vem skrev dystopin Vi, en förebild till Orwells 1984?|Jevgenij Zamjatin|Michail Bulgakov|Aleksandr Solzjenitsyn|Boris Pasternak
+13|Vilket versmått använde Homeros i Iliaden och Odyssén?|Daktylisk hexameter|Jambisk pentameter|Trokeisk tetrameter|Alexandrin
+13|Vilken svensk konstnär målade Tors strid med jättarna 1872?|Mårten Eskil Winge|Carl Larsson|Anders Zorn|Nils Blommér
+13|Vem skrev Hunger från 1890?|Knut Hamsun|Henrik Ibsen|Sigrid Undset|Jonas Lie
+13|Vilken romersk arkitekt skrev De architectura?|Vitruvius|Vergilius|Ovidius|Seneca
+13|Vilken nordisk gud äger spjutet Gungner?|Oden|Tor|Frej|Tyr
+14|Vem skrev Plåttrumman och fick Nobelpriset 1999?|Günter Grass|Max Frisch|Heinrich Böll|W.G. Sebald
+14|Vilken polsk poet fick Nobelpriset i litteratur 1996?|Wisława Szymborska|Czesław Miłosz|Zbigniew Herbert|Adam Zagajewski
+14|Vilken irländsk poet fick Nobelpriset i litteratur 1995?|Seamus Heaney|W.B. Yeats|Samuel Beckett|Patrick Kavanagh
+14|Vilken amerikansk författare blev 1993 första svarta kvinna med Nobelpriset i litteratur?|Toni Morrison|Alice Walker|Maya Angelou|Zora Neale Hurston
+14|Vilken bulgarskfödd författare som skrev på tyska fick Nobelpriset 1981?|Elias Canetti|Heinrich Böll|Max Frisch|Peter Weiss
+14|Vem skrev Flugornas herre och fick Nobelpriset 1983?|William Golding|Graham Greene|Anthony Burgess|Evelyn Waugh
+14|Vilken irländsk dramatiker, känd för Vänta på Godot, fick Nobelpriset 1969?|Samuel Beckett|James Joyce|W.B. Yeats|Brendan Behan
+14|Vilken fransk författare fick Nobelpriset i litteratur 1957?|Albert Camus|Jean-Paul Sartre|André Malraux|François Mauriac
+14|Vilket år fick Ernest Hemingway Nobelpriset i litteratur?|1954|1949|1958|1962
+14|Vad belönades Winston Churchill med i Nobelpriset i litteratur 1953?|Historieskrivning och oratorik|Romaner|Lyrik|Dramatik
+14|Vem skrev Det öde landet och fick Nobelpriset 1948?|T.S. Eliot|Ezra Pound|W.B. Yeats|W.H. Auden
+14|Vilket verk lyftes särskilt fram när Thomas Mann fick Nobelpriset 1929?|Buddenbrooks|Doktor Faustus|Trolldomsberget|Döden i Venedig
+14|Vilken irländsk dramatiker, känd för Pygmalion, fick Nobelpriset 1925?|George Bernard Shaw|Oscar Wilde|Samuel Beckett|Sean O'Casey
+14|Vilket versmått har Shakespeares sonetter?|Jambisk pentameter|Daktylisk hexameter|Trokeisk tetrameter|Alexandrin
+14|Vilken tysk arkitekt ritade Nationalmuseum i Stockholm?|Friedrich August Stüler|Ragnar Östberg|Fredrik Blom|Nicodemus Tessin
+15|Vem blev 1907 den yngste någonsin att få Nobelpriset i litteratur?|Rudyard Kipling|Albert Camus|Thomas Mann|Sully Prudhomme
+15|Vilken tysk historiker fick Nobelpriset i litteratur 1902 för Römische Geschichte?|Theodor Mommsen|Rudolf Eucken|Paul Heyse|Leopold von Ranke
+15|Vilken provensalsk skald delade Nobelpriset 1904 med José Echegaray?|Frédéric Mistral|Sully Prudhomme|Anatole France|Romain Rolland
+15|Vilken polsk författare fick Nobelpriset 1905 för Quo Vadis och andra verk?|Henryk Sienkiewicz|Władysław Reymont|Bolesław Prus|Stefan Żeromski
+15|Vilken polsk författare fick Nobelpriset 1924 för Bönderna?|Władysław Reymont|Henryk Sienkiewicz|Czesław Miłosz|Wisława Szymborska
+15|Vilken tyskfödd poet fick Nobelpriset 1966 tillsammans med S.Y. Agnon?|Nelly Sachs|Else Lasker-Schüler|Rose Ausländer|Hilde Domin
+15|Vem blev 1968 Japans förste Nobelpristagare i litteratur?|Yasunari Kawabata|Kenzaburo Oe|Haruki Murakami|Yukio Mishima
+15|Vem fick Nobelpriset 1994 som andre japan?|Kenzaburo Oe|Kazuo Ishiguro|Yasunari Kawabata|Mo Yan
+15|Vilken egyptisk författare blev 1988 förste arabiskspråkig Nobelpristagare i litteratur?|Naguib Mahfouz|Taha Hussein|Tayeb Salih|Adonis
+15|Vilken sydafrikansk författare fick Nobelpriset 2003 och skrev Vanära?|J.M. Coetzee|Nadine Gordimer|André Brink|Alan Paton
+15|Vilken ungersk författare och Auschwitz-överlevare fick Nobelpriset 2002?|Imre Kertész|Péter Esterházy|Sándor Márai|László Krasznahorkai
+15|Vilken turkisk författare fick Nobelpriset i litteratur 2006?|Orhan Pamuk|Yaşar Kemal|Nâzım Hikmet|Elif Shafak
+15|Vilken rumäniensfödd författare fick Nobelpriset 2009 och skrev Hjärtdjur?|Herta Müller|Elfriede Jelinek|Ana Blandiana|Doris Lessing
+15|Vilken mexikansk poet fick Nobelpriset i litteratur 1990?|Octavio Paz|Pablo Neruda|Carlos Fuentes|Jorge Luis Borges
+15|Vilken chilensk skald blev 1945 första latinamerikan med Nobelpriset i litteratur?|Gabriela Mistral|Pablo Neruda|Isabel Allende|Octavio Paz

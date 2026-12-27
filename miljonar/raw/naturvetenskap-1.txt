@@ -1,0 +1,201 @@
+1|Vilken gas behöver människor för att andas?|Syre|Helium|Metan|Neon
+1|Vad blir vatten när det fryser?|Is|Ånga|Rök|Sand
+1|Vilken himlakropp lyser på dagen?|Solen|Månen|Mars|Polstjärnan
+1|Hur många ben har en spindel?|Åtta|Sex|Fyra|Tio
+1|På vilken planet bor vi människor?|Jorden|Mars|Venus|Jupiter
+1|Vilken färg får man om man blandar blått och gult?|Grönt|Rött|Lila|Svart
+1|Hur många dagar har en vecka?|Sju|Fem|Sex|Åtta
+1|Vilket organ pumpar runt blodet i kroppen?|Hjärtat|Lungorna|Magen|Levern
+1|Vilket av dessa djur är ett däggdjur?|Hund|Haj|Padda|Örn
+1|Vilket instrument använder man för att se mycket små saker?|Mikroskop|Teleskop|Kikare|Kompass
+1|Vilket verktyg visar åt vilket håll norr är?|Kompass|Termometer|Våg|Klocka
+1|Vad mäter en termometer?|Temperatur|Vikt|Tid|Hastighet
+1|Hur många månader har ett år?|Tolv|Tio|Elva|Fjorton
+1|Vilken kroppsdel använder man främst för att höra?|Öronen|Näsan|Ögonen|Fingrarna
+1|Vad kallas det när vatten faller från himlen i små droppar?|Regn|Dimma|Dagg|Frost
+1|Vilket djur ger oss mjölk på bondgården?|Kon|Hönan|Grisen|Hunden
+2|Vilken planet kallas den röda planeten?|Mars|Venus|Saturnus|Merkurius
+2|Vilket av dessa djur lägger ägg?|Hönan|Katten|Hunden|Kon
+2|Hur många sinnen brukar man säga att människan har?|Fem|Tre|Sju|Nio
+2|Vilken planet har tydliga ringar runt sig?|Saturnus|Mars|Jorden|Merkurius
+2|Vad kallas färgbågen som syns när solen skiner genom regn?|Regnbåge|Norrsken|Åska|Dimma
+2|Vilket är det största landdjuret i dag?|Elefant|Noshörning|Flodhäst|Giraff
+2|Vilken gas ger bubblor i läsk?|Koldioxid|Syre|Helium|Väte
+2|Vilken årstid är kallast i Sverige?|Vintern|Sommaren|Våren|Hösten
+2|Hur många ben har en insekt?|Sex|Fyra|Åtta|Tio
+2|Vilket organ använder vi för att tänka?|Hjärnan|Magen|Levern|Njuren
+2|Vad heter jordens följeslagare på himlen?|Månen|Solen|Mars|Venus
+2|Vad tillverkar bin av nektar?|Honung|Mjölk|Silke|Ull
+2|Vad kallas en forskare som studerar stjärnor och planeter?|Astronom|Geolog|Biolog|Kemist
+2|Vilket djur kan ändra färg för att smälta in i omgivningen?|Kameleont|Hund|Hästen|Gris
+2|Vad drar växter upp ur marken med sina rötter?|Vatten|Ljus|Luft|Värme
+3|Hur många planeter finns det i vårt solsystem?|Åtta|Sju|Nio|Tio
+3|Vid hur många grader Celsius fryser vatten?|0|10|-10|100
+3|Vid hur många grader Celsius kokar vatten vid normalt lufttryck?|100|90|120|50
+3|Vilket organ använder vi för att andas?|Lungorna|Njurarna|Levern|Bukspottkörteln
+3|Vad kallas ett djur som äter både växter och kött?|Allätare|Köttätare|Växtätare|Insektsätare
+3|Vilken färg har klorofyll i växternas blad?|Grön|Röd|Blå|Gul
+3|Vilken enhet används för att mäta längd?|Meter|Kilogram|Liter|Sekund
+3|Vilken enhet används vanligen för att mäta vikt?|Kilogram|Meter|Liter|Grad
+3|Vilken av dessa är en förnybar energikälla?|Vindkraft|Kol|Olja|Naturgas
+3|Vilket program använder man för att surfa på internet?|Webbläsare|Skrivare|Tangentbord|Högtalare
+3|Vilken planet är störst i solsystemet?|Jupiter|Saturnus|Jorden|Neptunus
+3|Vilket ämne har den kemiska beteckningen H2O?|Vatten|Salt|Syre|Koldioxid
+3|Vilken planet ligger närmast solen?|Merkurius|Venus|Jorden|Mars
+3|Vad kallas det när en larv förvandlas inuti en puppa till en fjäril?|Metamorfos|Fotosyntes|Förmultning|Kondensering
+3|Vilket ljud hör man efter en blixt?|Åska|Eko|Brus|Pip
+4|Vilken gas utgör mest av luften vi andas?|Kväve|Syre|Koldioxid|Väte
+4|Vad heter galaxen som vårt solsystem ligger i?|Vintergatan|Andromeda|Triangelgalaxen|Magellans moln
+4|Vilket ämne består människokroppen mest av räknat i vikt?|Vatten|Fett|Protein|Kalcium
+4|Vilket grundämne har symbolen O?|Syre|Guld|Osmium|Olja
+4|Vilket grundämne har symbolen Au?|Guld|Silver|Aluminium|Argon
+4|Vad heter processen där växter använder solljus för att göra socker?|Fotosyntes|Förbränning|Jäsning|Matsmältning
+4|Hur många kromosomer finns det i en vanlig mänsklig kroppscell?|46|23|32|64
+4|Vilket djur är ett kräldjur?|Ödla|Groda|Delfin|Fladdermus
+4|Vad kallas den kraft som drar föremål mot jordens mitt?|Gravitation|Magnetism|Friktion|Statisk elektricitet
+4|Vilket material leder elektricitet bäst av dessa?|Koppar|Gummi|Trä|Glas
+4|Vilket är det största havet på jorden?|Stilla havet|Atlanten|Indiska oceanen|Norra ishavet
+4|Vad kallas ett djur som saknar ryggrad?|Ryggradslöst djur|Däggdjur|Kräldjur|Groddjur
+4|Vilken färg har ett ämne som är en bas när man testar med lackmuspapper?|Blå|Rött|Gult|Vitt
+4|Vilket instrument mäter lufttryck?|Barometer|Termometer|Hygrometer|Anemometer
+5|Vilken är den vanligaste gasen i solens sammansättning?|Väte|Syre|Kol|Järn
+5|Vad kallas ämnet som ger blod dess röda färg?|Hemoglobin|Klorofyll|Insulin|Keratin
+5|Vilken planet är känd som aftonstjärnan eller morgonstjärnan?|Venus|Mars|Jupiter|Uranus
+5|Vad heter vår närmaste stjärna?|Solen|Sirius|Polstjärnan|Proxima Centauri
+5|Hur många hjärtkammare har ett vanligt människohjärta?|Fyra|Två|Tre|Sex
+5|Vilken typ av bergart är granit?|Magmatisk bergart|Sedimentär bergart|Metamorf bergart|Organisk bergart
+5|Vilken enhet mäter hur snabbt något rör sig?|Meter per sekund|Newton|Joule|Volt
+5|Vilket djur andas med gälar hela sitt liv?|Fisk|Groda som vuxen|Delfin|Sköldpadda
+5|Vilken av dessa är en ädelgas?|Neon|Syre|Väte|Klor
+5|Vad heter det lager av gas som omger jorden?|Atmosfär|Litosfär|Hydrosfär|Biosfär
+5|Hur många kromosomer får ett barn från sin mamma?|23|46|12|92
+5|Vilket naturfenomen orsakar tidvatten främst?|Månens dragningskraft|Vindar|Havsströmmar|Jordens rotation ensam
+5|Vilken typ av energi har en bil som rullar?|Rörelseenergi|Lägesenergi|Värmeenergi|Kärnenergi
+5|Vad kallas jordens årliga rörelse runt solen?|Omloppsbana|Rotation|Lutning|Tidvatten
+6|Vilket tal är pi ungefär lika med?|3,14|2,72|1,62|4,13
+6|Hur många kanter har en kub?|12|8|6|10
+6|Vilket är det femte primtalet?|11|9|13|7
+6|Vilken är den kemiska formeln för koldioxid?|CO2|CO|C2O|O2C
+6|Vilket grundämne har symbolen Fe?|Järn|Fluor|Fosfor|Fermium
+6|Hur många sidor har en hexagon?|Sex|Fem|Sju|Åtta
+6|Vilken blodcellstyp bär syre?|Röda blodkroppar|Vita blodkroppar|Blodplättar|Plasma
+6|Vad kallas en sol som exploderar i slutet av sitt liv?|Supernova|Pulsar|Komet|Meteor
+6|Vilken är den längsta floden i Afrika?|Nilen|Kongofloden|Niger|Zambezi
+6|Vilket ämne har pH-värdet 7?|Rent vatten|Citronsaft|Såpa|Blekmedel
+6|Vad kallas en vetenskapsman som studerar fossil?|Paleontolog|Meteorolog|Arkeolog|Astronom
+6|Hur många år tar det ungefär för jorden att kretsa ett varv runt solen?|Ett år|Tio år|En månad|Ett dygn
+6|Vilket av dessa är en metall som är flytande vid rumstemperatur?|Kvicksilver|Aluminium|Zink|Koppar
+6|Vad heter den vetenskap som studerar vädret?|Meteorologi|Geologi|Astronomi|Zoologi
+6|Vilken uppfinning av Alexander Graham Bell gjorde det möjligt att tala över långa avstånd?|Telefonen|Radion|Teven|Glödlampan
+7|Vilken är ljusets ungefärliga hastighet?|300 000 km/s|30 000 km/s|3 000 km/s|3 000 000 km/s
+7|Vilket år landade människor första gången på månen?|1969|1959|1972|1965
+7|Vilken är den kemiska beteckningen för natrium?|Na|N|Ne|Sa
+7|Vem upptäckte gravitationslagen enligt traditionen med äpplet?|Isaac Newton|Galileo Galilei|Albert Einstein|Charles Darwin
+7|Hur många kromosompar har människan?|23|22|24|46
+7|Vilken är jordens största öken om man räknar polarområden?|Antarktis|Sahara|Gobi|Arabiska öknen
+7|Vilken del av cellen innehåller arvsmassan hos människan?|Cellkärnan|Cellväggen|Ribosomen|Cellmembranet
+7|Vad heter jordens inre varma centrum?|Kärnan|Skorpan|Atmosfären|Havsbottnen
+7|Vilket djur är världens snabbaste landdjur?|Gepard|Lejon|Hästen|Antilop
+7|Vad kallas en grupp av atomer som är bundna till varandra?|Molekyl|Kärna|Elektron|Proton
+7|Vilken är den kemiska formeln för vanligt bordssalt?|NaCl|KCl|CaCO3|NaOH
+7|Vilken typ av ljus kan inte människans öga se och används i fjärrkontroller?|Infrarött ljus|Grönt ljus|Blått ljus|Vitt ljus
+8|Vad heter den största månen i solsystemet?|Ganymedes|Titan|Europa|Callisto
+8|Vilket grundämne har atomnummer 1?|Väte|Helium|Litium|Syre
+8|Vilken enhet mäter elektrisk spänning?|Volt|Ampere|Ohm|Watt
+8|Vilken partikel i atomkärnan saknar elektrisk laddning?|Neutron|Proton|Elektron|Kvark med laddning
+8|Vilken är den kemiska beteckningen för kalium?|K|Ka|P|Kr
+8|Vad kallas övergången från fast form direkt till gas?|Sublimering|Kondensation|Smältning|Förångning över kokpunkt
+8|Vilken planet roterar åt motsatt håll mot de flesta planeter?|Venus|Mars|Jupiter|Saturnus
+8|Vilken typ av bergart bildas genom att avlagringar pressas ihop?|Sedimentär bergart|Magmatisk bergart|Metamorf bergart|Vulkanisk bergart
+8|Vem skapade periodiska systemet 1869?|Dmitrij Mendelejev|Antoine Lavoisier|John Dalton|Henry Moseley
+8|Vilket grundämne är mest förekommande i jordskorpan?|Syre|Kisel|Aluminium|Järn
+8|Hur många kvadratcentimeter är en kvadratmeter?|10 000|1 000|100|100 000
+8|Vilket organ bryter ned alkohol och giftiga ämnen i kroppen?|Levern|Njuren|Mjälten|Magsäcken
+8|Vilken typ av teknik använder en GPS-mottagare för att bestämma sin position?|Satelliter|Mobilmaster ensam|Radiosändare på marken|Kompassnål
+8|Hur många sekunder är en timme?|3 600|360|6 000|60 000
+9|Vilket är det kemiska namnet på vanligt bordssalt?|Natriumklorid|Kaliumklorid|Kalciumkarbonat|Natriumhydroxid
+9|Vilket grundämne har atomnummer 8?|Syre|Kväve|Kol|Fluor
+9|Vilken kemisk förening är vanlig kalksten?|Kalciumkarbonat|Natriumklorid|Kiseldioxid|Aluminiumoxid
+9|Vad kallas energin som lagras i en uppdragen fjäder?|Lägesenergi|Rörelseenergi|Strålningsenergi|Kärnenergi
+9|Vilken planet har Olympus Mons, solsystemets största vulkan?|Mars|Venus|Jorden|Merkurius
+9|Vilket är det vanligaste grundämnet i universum?|Väte|Helium|Syre|Kol
+9|Vad heter den vetenskapsman som formulerade relativitetsteorin?|Albert Einstein|Isaac Newton|Niels Bohr|Max Planck
+9|Vilken enhet mäter energi?|Joule|Newton|Watt|Pascal
+9|Vilket lager av atmosfären är närmast marken?|Troposfären|Stratosfären|Mesosfären|Termosfären
+9|Hur många protoner har en neutral kolatom?|6|12|8|4
+9|Vilket namn har kraften som motverkar rörelse mellan två ytor?|Friktion|Tyngd|Magnetism|Tröghet
+9|Vilket är ett exempel på en icke förnybar energikälla?|Uran|Solljus|Vind|Vattenkraft
+9|Vad är det vanliga namnet på sjukdomsframkallande små organismer som saknar cellkärna?|Bakterier|Svampar|Alger|Protozoer
+9|Vilket ämne är det huvudsakliga i kvarts?|Kiseldioxid|Kalciumoxid|Järnoxid|Aluminiumoxid
+10|Vilken partikel har negativ laddning och kretsar kring atomkärnan?|Elektron|Proton|Neutron|Foton
+10|Vilken enhet mäter elektrisk ström?|Ampere|Volt|Ohm|Watt
+10|Vad kallas den punkt under jordytan där en jordbävning startar?|Hypocentrum|Epicentrum|Magnitud|Förkastning
+10|Vilken enhet mäter frekvens?|Hertz|Newton|Joule|Pascal
+10|Vilket pH-värde har neutralt vatten vid 25 grader Celsius?|7|0|10|14
+10|Vilken typ av galax är Vintergatan?|Spiralgalax|Elliptisk galax|Oregelbunden galax|Ringgalax
+10|Vilken är solens närmaste granne bland stjärnorna?|Proxima Centauri|Sirius|Betelgeuse|Vega
+10|Vad kallas processen där en tung atomkärna delas i mindre delar?|Fission|Fusion|Sublimering|Konvektion
+10|Vilket grundämne har atomnummer 6?|Kol|Kväve|Syre|Bor
+10|Vem formulerade rörelselagarna och gravitationslagen på 1600-talet?|Isaac Newton|Galileo Galilei|Johannes Kepler|Robert Hooke
+10|Vilket instrument mäter jordbävningar?|Seismograf|Barometer|Spektrometer|Voltmeter
+10|Vad kallas en stjärnas kollapsade kärna som roterar snabbt och sänder pulser?|Pulsar|Kvasar|Nebulosa|Asteroid
+10|Vilken är den kemiska formeln för metan?|CH4|C2H6|CO2|NH3
+10|Hur många gram vatten motsvarar ungefär en liter vatten vid 4 grader Celsius?|1 000 gram|100 gram|10 000 gram|500 gram
+10|Vilken ljusfärg har längst våglängd i det synliga spektrumet?|Röd|Violett|Grön|Blå
+11|Vad är den kemiska formeln för ozon?|O3|O2|CO2|O4
+11|Vilken lag säger att tryck gånger volym är konstant för en gas vid konstant temperatur?|Boyles lag|Charles lag|Ohms lag|Hookes lag
+11|Vilken planet har högst medeltemperatur i solsystemet?|Venus|Merkurius|Mars|Jupiter
+11|Vilken är SI-enheten för kraft?|Newton|Joule|Watt|Pascal
+11|Vad heter skalan som rangordnar mineralers hårdhet från 1 till 10?|Mohs skala|Richterskalan|Kelvinskalan|Beaufortskalan
+11|Vilken astronom publicerade 1543 en modell med solen i centrum?|Nicolaus Copernicus|Tycho Brahe|Galileo Galilei|Johannes Kepler
+11|Vilken av dessa strålningar har kortast våglängd?|Röntgenstrålning|Infraröd strålning|Mikrovågor|Radiovågor
+11|Vilken planet har en rotationsaxel som lutar cirka 98 grader?|Uranus|Neptunus|Saturnus|Venus
+11|Vem utvecklade den allmänna relativitetsteorin?|Albert Einstein|Niels Bohr|Max Planck|Werner Heisenberg
+11|Vilken typ av bindning innebär att atomer delar elektroner?|Kovalent bindning|Jonbindning|Vätebindning|Dipolbindning
+11|Vilken era kallas dinosauriernas tidsålder?|Mesozoikum|Paleozoikum|Kenozoikum|Prekambrium
+11|Vilket grundämne har atomnummer 79?|Guld|Silver|Platina|Koppar
+11|Vem upptäckte 1928 att mögelsvampen penicillium dödar bakterier?|Alexander Fleming|Louis Pasteur|Robert Koch|Edward Jenner
+11|Vad kallas övergången från gas till vätska?|Kondensation|Sublimering|Smältning|Avdunstning
+12|Vilket grundämne har atomnummer 82?|Bly|Tenn|Kvicksilver|Vismut
+12|Vilken fysiker upptäckte röntgenstrålningen 1895?|Wilhelm Röntgen|Henri Becquerel|Marie Curie|Ernest Rutherford
+12|Vilket är det kemiska tecknet för wolfram?|W|Wo|Wf|V
+12|Vilken kraft håller ihop atomkärnans protoner trots deras elektriska repulsion?|Starka kärnkraften|Svaga kärnkraften|Gravitationen|Magnetiska kraften
+12|Vilken är det vanligaste ämnet i jordens atmosfär efter kväve?|Syre|Argon|Koldioxid|Neon
+12|Vilken är den tätaste planeten i solsystemet?|Jorden|Merkurius|Venus|Mars
+12|Vem upptäckte neutronen 1932?|James Chadwick|Ernest Rutherford|Enrico Fermi|Otto Hahn
+12|Vilken av Newtons lagar säger att kraft är lika med massa gånger acceleration?|Andra lagen|Första lagen|Tredje lagen|Gravitationslagen
+12|Vilket grundämne har den kemiska beteckningen Sn?|Tenn|Svavel|Natrium|Selen
+12|Vilket av dessa är en alkalimetall?|Cesium|Kalcium|Magnesium|Barium
+12|Vilken är Mohs hårdhet för kvarts?|7|5|9|3
+12|Vilken ordningstalet har uran i periodiska systemet?|92|82|94|88
+12|Vilket namn har det största asteroidbältet-objektet som också är en dvärgplanet?|Ceres|Vesta|Pallas|Hygiea
+13|Vilken partikel förmedlar den starka kraften mellan kvarkar?|Gluon|Foton|W-boson|Graviton
+13|Vilken var den första konstgjorda satelliten i omloppsbana runt jorden?|Sputnik 1|Explorer 1|Vanguard 1|Telstar 1
+13|Vem upptäckte elektronen 1897?|J.J. Thomson|Ernest Rutherford|Niels Bohr|James Chadwick
+13|Vilken fysiker upptäckte radioaktivitet 1896?|Henri Becquerel|Marie Curie|Wilhelm Röntgen|Ernest Rutherford
+13|Vilket rymdteleskop sändes upp 1990 och kretsar kring jorden?|Hubble|James Webb|Kepler|Spitzer
+13|Vilken svensk kemist införde de moderna kemiska tecknen som bokstavssymboler?|Jöns Jacob Berzelius|Carl Wilhelm Scheele|Svante Arrhenius|Anders Celsius
+13|Ungefär hur många solmassor är Chandrasekhar-gränsen?|1,4|0,5|3|8
+13|Vad är Avogadros tal ungefär?|6,02 x 10^23|3,00 x 10^8|6,67 x 10^-11|1,60 x 10^-19
+13|Vad kallas den teoretiska gränsen runt ett svart hål där inget kan återvända?|Händelsehorisont|Ljuskon|Korona|Akretionsskiva
+13|Vilken enhet har magnetisk flödestäthet i SI?|Tesla|Weber|Henry|Gauss
+13|Vilken enhet har kapacitans i SI?|Farad|Henry|Siemens|Coulomb
+13|Vilken partikel upptäcktes vid CERN 2012 och har kopplats till massans ursprung?|Higgsbosonen|Gravitonen|Tauonen|Axionen
+13|Vilket tal är ungefär Eulers tal e avrundat till två decimaler?|2,72|2,58|3,14|2,18
+14|Vilket grundämne är det mest elektronegativa?|Fluor|Syre|Klor|Kväve
+14|Vilket mineral har Mohs hårdhet 1?|Talk|Gips|Kalcit|Fluorit
+14|Vilket mineral har Mohs hårdhet 10?|Diamant|Korund|Topas|Kvarts
+14|Vad heter gränsen mellan jordskorpan och manteln?|Mohorovičić-diskontinuiteten|Gutenberg-diskontinuiteten|Lehmann-diskontinuiteten|Wiechert-diskontinuiteten
+14|Vilken är SI-enheten för absorberad stråldos?|Gray|Sievert|Becquerel|Joule
+14|Vilken SI-enhet mäter radioaktivt sönderfall per sekund?|Becquerel|Gray|Sievert|Tesla
+14|Hur lång är en astronomisk enhet ungefär?|150 miljoner km|1 miljon km|1 miljard km|15 miljoner km
+14|Vilken metall har den högsta smältpunkten?|Volfram|Platina|Titan|Krom
+14|Vilken matematiker bevisade Fermats stora sats och publicerade beviset 1995?|Andrew Wiles|Grigorij Perelman|Terence Tao|Paul Erdős
+14|Vilken geologisk period föregick den nuvarande kvartärperioden?|Neogen|Paleogen|Krita|Jura
+14|Vem fick Nobelpriset i kemi 1911 för upptäckten av radium och polonium?|Marie Curie|Irène Joliot-Curie|Lise Meitner|Dorothy Hodgkin
+14|Vilken lag beskriver att elektrisk ström är spänning delat med resistans?|Ohms lag|Faradays lag|Coulombs lag|Ampères lag
+14|Vilken är den första exoplaneten som upptäcktes runt en solliknande stjärna 1995?|51 Pegasi b|Kepler-22b|Gliese 581c|HD 209458 b
+14|Vilket grundämne ligger direkt före guld i periodiska systemet i atomnummer?|Platina|Iridium|Kvicksilver|Silver
+15|Vilket tal anger det gyllene snittet ungefär?|1,618|1,414|1,732|2,236
+15|Vem bevisade Poincarés förmodan med arbeten publicerade 2002 och 2003?|Grigorij Perelman|Andrew Wiles|Terence Tao|Michael Atiyah
+15|Vilken alkemist isolerade grundämnet fosfor år 1669?|Hennig Brand|Paracelsus|Jabir ibn Hayyan|Georgius Agricola

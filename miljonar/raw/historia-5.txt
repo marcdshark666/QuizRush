@@ -1,0 +1,64 @@
+4|Vilket år utbröt franska revolutionen?|1789|1776|1815|1848
+4|Vilken händelse i Sarajevo 1914 utlöste första världskriget?|Mordet på ärkehertig Franz Ferdinand|Sänkningen av Lusitania|Tysklands invasion av Polen|Attacken mot Pearl Harbor
+4|Vilket fredsavtal avslutade första världskriget med Tyskland 1919?|Versaillesfreden|Westfaliska freden|Wienkongressen|Parisfreden 1856
+4|Vilket år kom Adolf Hitler till makten som Tysklands kansler?|1933|1923|1939|1918
+4|Vilken amerikansk president beslutade att släppa atombomberna över Japan 1945?|Harry Truman|Franklin Roosevelt|Dwight Eisenhower|Herbert Hoover
+4|Vilken tysk stad hölls rättegångarna mot nazistledarna efter kriget?|Nürnberg|Berlin|München|Hamburg
+4|Vilket år blev Finland självständigt?|1917|1905|1944|1809
+4|Vem efterträdde Lenin som ledare för Sovjetunionen?|Stalin|Trotskij|Chrusjtjov|Brezjnev
+4|Vilken tysk kejsare abdikerade i slutet av första världskriget?|Wilhelm II|Fredrik den store|Wilhelm I|Franz Josef
+4|Vilket år öppnades Panamakanalen?|1914|1869|1900|1939
+4|Vilket land lämnade EU efter folkomröstning 2016, med utträde 2020?|Storbritannien|Frankrike|Danmark|Italien
+5|Vilken stad i Skåne var 1676 platsen för ett blodigt slag mellan Sverige och Danmark?|Lund|Malmö|Helsingborg|Landskrona
+5|Vilket fredsavtal 1648 avslutade trettioåriga kriget?|Westfaliska freden|Versaillesfreden|Freden i Roskilde|Freden i Nystad
+5|Vilken fred 1721 avslutade stora nordiska kriget mellan Sverige och Ryssland?|Freden i Nystad|Freden i Fredrikshamn|Freden i Brömsebro|Freden i Kiel
+5|Vilken fred 1814 tvingade Danmark att avträda Norge till Sverige?|Freden i Kiel|Freden i Nystad|Freden i Roskilde|Freden i Fredrikshamn
+5|Vilken fred 1809 gav Ryssland Finland?|Freden i Fredrikshamn|Freden i Kiel|Freden i Nystad|Freden i Stolbova
+5|Vilket svenskt helgon grundade Birgittinorden och Vadstena kloster?|Heliga Birgitta|Heliga Elisabet|Heliga Katarina|Heliga Ingrid
+5|Vilken sjukdom orsakade omkring 1350 stora dödstal i Sverige och resten av Europa?|Pest|Smittkoppor|Kolera|Tuberkulos
+5|Vilket krig mellan England och Frankrike varade i över 100 år på 1300- och 1400-talen?|Hundraåriga kriget|Trettioåriga kriget|Sjuårskriget|Krimkriget
+5|Vilka två engelska ätter krigade i Rosornas krig?|Lancaster och York|Tudor och Stuart|Windsor och Hannover|Plantagenet och Normandie
+5|Vilken ätt blev kungliga i England efter Rosornas krig med Henrik VII?|Tudor|Stuart|Hannover|York
+5|Vilken tysk guldsmed utvecklade boktryckarkonsten med rörliga typer omkring 1450?|Johannes Gutenberg|Martin Luther|Albrecht Dürer|Johannes Kepler
+5|Vilken stad var Gutenbergs hem och verkstad?|Mainz|Berlin|Wien|Nürnberg
+5|Vilken polsk astronom hävdade att solen och inte jorden är centrum?|Nikolaus Kopernikus|Galileo Galilei|Tycho Brahe|Johannes Kepler
+5|Vilken dansk astronom hade sitt observatorium på ön Ven?|Tycho Brahe|Ole Rømer|Niels Bohr|Johannes Kepler
+5|Vilken svensk skapade klassificeringen Systema Naturae 1735?|Carl von Linné|Anders Celsius|Olof Rudbeck|Emanuel Swedenborg
+5|Vilken skotte förbättrade ångmaskinen på 1700-talet?|James Watt|George Stephenson|Isaac Newton|Thomas Edison
+5|Vilken brittisk ingenjör byggde lokomotivet Rocket 1829?|George Stephenson|James Watt|Isambard Brunel|Richard Trevithick
+5|Vilken amerikan uppfann telegrafen och en kod med prickar och streck?|Samuel Morse|Alexander Bell|Thomas Edison|Guglielmo Marconi
+5|Vilken italienare gjorde de första radiosändningarna över långa avstånd?|Guglielmo Marconi|Nikola Tesla|Alessandro Volta|Enrico Fermi
+5|Vilken fransk bröderpar visade film för publik 1895?|Bröderna Lumière|Bröderna Wright|Bröderna Montgolfier|Bröderna Grimm
+5|Vilken skotsk forskare upptäckte penicillinet 1928?|Alexander Fleming|Louis Pasteur|Robert Koch|Joseph Lister
+5|Vilken engelsk läkare utvecklade vaccin mot smittkoppor på 1790-talet?|Edward Jenner|Louis Pasteur|Robert Koch|Alexander Fleming
+5|Vilken fransk forskare utvecklade vaccin mot rabies och pastöriserade?|Louis Pasteur|Edward Jenner|Marie Curie|Claude Bernard
+5|Vilket franskt monument invigdes för världsutställningen 1889?|Eiffeltornet|Triumfbågen|Notre-Dame|Louvrens pyramid
+5|Vilken tysk kansler enade Tyskland 1871 genom krigen mot Danmark, Österrike och Frankrike?|Otto von Bismarck|Konrad Adenauer|Helmuth von Moltke|Paul von Hindenburg
+5|Vilken italiensk frihetskämpe ledde de tusen rödskjortorna 1860?|Giuseppe Garibaldi|Camillo Cavour|Giuseppe Mazzini|Victor Emmanuel II
+5|Vilket år erkändes Italien som en enad kungadöme under Viktor Emanuel II?|1861|1815|1870|1900
+5|Vilken period i Japan började 1868 med modernisering under kejsaren?|Meijirestaurationen|Edoperioden|Heianperioden|Sengokuperioden
+5|Vilket krig 1839-1842 handlade om opium mellan Storbritannien och Kina?|Första opiumkriget|Boxarupproret|Taipingupproret|Krimkriget
+5|Vem ledde den kinesiska revolutionen 1911 som störtade kejsardömet?|Sun Yat-sen|Mao Zedong|Chiang Kai-shek|Deng Xiaoping
+5|Vem utropade Folkrepubliken Kina 1949?|Mao Zedong|Sun Yat-sen|Chiang Kai-shek|Zhou Enlai
+5|Vad hette den lång marsch som kommunisterna gjorde 1934-1935 i Kina?|Långa marschen|Saltmarschen|Dödsmarschen|Stora språnget
+5|Vilken protestaktion ledd av Gandhi 1930 riktade sig mot brittisk skatt på salt?|Saltmarschen|Stora språnget|Boston Tea Party|Mjölkstrejken
+5|Vilken sydafrikansk fängslades 27 år och blev sedan president 1994?|Nelson Mandela|Desmond Tutu|Jacob Zuma|F. W. de Klerk
+5|Vilken kris 1956 gällde kontrollen över en kanal i Egypten?|Suezkrisen|Kubakrisen|Berlinkrisen|Oljekrisen
+5|Vilken folkresning 1956 slogs ned av sovjetiska stridsvagnar i Budapest?|Ungernrevolten|Pragvåren|Solidaritet|Revolutionen i Rumänien
+5|Vad kallades reformrörelsen i Tjeckoslovakien 1968 som slogs ned av Warszawapakten?|Pragvåren|Samtyckesrevolutionen|Tulpanrevolutionen|Nejlikerevolutionen
+5|Vilken polsk fackförening ledd av Lech Walesa bidrog till kommunismens fall?|Solidaritet|Samarbete|Frihet|Enhet
+5|Vem var Storbritanniens premiärminister under Falklandskriget 1982?|Margaret Thatcher|James Callaghan|John Major|Tony Blair
+5|Vilket land invaderade Argentina 1982 i Falklandskriget?|Storbritannien|Chile|Brasilien|Spanien
+5|Vilken amerikansk president ledde USA 1981-1989 och mötte Gorbatjov?|Ronald Reagan|Jimmy Carter|George H. W. Bush|Richard Nixon
+5|Vilket folkmord skedde 1994 i ett land i centrala Afrika, där hutuer dödade tutsier?|Rwanda|Kongo|Uganda|Etiopien
+5|Vilken svensk drottning regerade 1632-1654 och abdikerade?|Kristina|Ulrika Eleonora|Lovisa Ulrika|Hedvig Eleonora
+5|Vilken fransk filosof bjöds till Stockholm av drottning Kristina och dog där 1650?|Descartes|Voltaire|Rousseau|Pascal
+5|Vilken svensk kung stupade vid Lützen och efterträddes av sin dotter?|Gustav II Adolf|Karl X Gustav|Karl IX|Johan III
+5|Vilket år brann det gamla Tre Kronor-slottet i Stockholm?|1697|1521|1809|1650
+5|Vilket svenskt skepp bärgades 1961 efter att ha legat i Stockholms hamn sedan 1628?|Vasa|Kronan|Gribshunden|Mars
+5|Vilken svensk förvaltare var Gustav II Adolfs rikskansler?|Axel Oxenstierna|Per Brahe|Magnus De la Gardie|Lennart Torstensson
+5|Vilken svensk fältherre erövrade Danmark över isen 1658?|Karl X Gustav|Karl XI|Karl XII|Gustav II Adolf
+5|Vilken svensk kung erövrade Polen och Sachsen i början av 1700-talet?|Karl XII|Karl XI|Gustav III|Gustav II Adolf
+5|Vilken svensk man ledde 1809 års militärkupp mot Gustav IV Adolf från Värmland?|Georg Adlersparre|Axel von Fersen|Hans Järta|Carl Johan Adlercreutz
+5|Vilket år invigdes Göta kanal?|1832|1809|1850|1900
+5|Vilken svensk skapade Svenska Akademien 1786?|Gustav III|Karl XIV Johan|Gustav IV Adolf|Karl XI

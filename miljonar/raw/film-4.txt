@@ -1,0 +1,260 @@
+10|Vilken skådespelare vann Oscar för bästa manliga huvudroll för Gladiator?|Russell Crowe|Tom Hanks|Ed Harris|Joaquin Phoenix
+10|Vem fick Oscar för bästa manliga huvudroll för att spela Ray Charles i Ray?|Jamie Foxx|Don Cheadle|Johnny Depp|Clint Eastwood
+10|Vem belönades med Oscar för bästa manliga huvudroll för Pianisten?|Adrien Brody|Jack Nicholson|Daniel Day-Lewis|Michael Caine
+10|Vilken manlig skådespelare tog hem Oscar för att spela Idi Amin i The Last King of Scotland?|Forest Whitaker|Will Smith|Peter O'Toole|Leonardo DiCaprio
+10|Vilken skådespelare vann Oscar för att spela kung Georg VI i The King's Speech?|Colin Firth|Jeff Bridges|James Franco|Javier Bardem
+10|Vem fick Oscar för bästa manliga huvudroll för att spela Stephen Hawking i The Theory of Everything?|Eddie Redmayne|Michael Keaton|Benedict Cumberbatch|Bradley Cooper
+10|Vilken skådespelare vann sin första Oscar för The Revenant?|Leonardo DiCaprio|Matt Damon|Michael Fassbender|Tom Hardy
+10|Vem belönades med Oscar för att spela Winston Churchill i Darkest Hour?|Gary Oldman|Daniel Day-Lewis|Denzel Washington|Timothée Chalamet
+10|Vilken manlig skådespelare tog hem Oscar för att spela Freddie Mercury i Bohemian Rhapsody?|Rami Malek|Christian Bale|Bradley Cooper|Willem Dafoe
+10|Vilken skådespelare vann Oscar för bästa manliga huvudroll för Joker från 2019?|Joaquin Phoenix|Adam Driver|Antonio Banderas|Brad Pitt
+10|Vilken skådespelerska vann Oscar för bästa kvinnliga huvudroll för Black Swan?|Natalie Portman|Annette Bening|Nicole Kidman|Jennifer Lawrence
+10|Vem fick Oscar för bästa kvinnliga huvudroll för La La Land?|Emma Stone|Natalie Portman|Isabelle Huppert|Ruth Negga
+10|Vem belönades med Oscar för att spela June Carter i Walk the Line?|Reese Witherspoon|Charlize Theron|Hilary Swank|Julia Roberts
+10|Vilken kvinnlig skådespelare tog hem Oscar för att spela seriemördaren Aileen Wuornos i Monster?|Charlize Theron|Nicole Kidman|Halle Berry|Kate Winslet
+10|Vilken skådespelerska vann Oscar för Silver Linings Playbook?|Jennifer Lawrence|Jessica Chastain|Emmanuelle Riva|Naomi Watts
+10|Vem fick Oscar för bästa kvinnliga huvudroll för Blue Jasmine?|Cate Blanchett|Sandra Bullock|Meryl Streep|Judi Dench
+10|Vem belönades med Oscar för att spela drottning Anne i The Favourite?|Olivia Colman|Glenn Close|Melissa McCarthy|Lady Gaga
+10|Vilken kvinnlig skådespelare tog hem Oscar för Three Billboards Outside Ebbing, Missouri?|Frances McDormand|Saoirse Ronan|Margot Robbie|Meryl Streep
+10|Vilken skådespelerska vann Oscar för att spela Judy Garland i Judy?|Renée Zellweger|Scarlett Johansson|Charlize Theron|Saoirse Ronan
+10|Vem fick Oscar för bästa kvinnliga huvudroll för Rummet (Room)?|Brie Larson|Cate Blanchett|Charlotte Rampling|Saoirse Ronan
+10|Vilken film utsågs till bästa film på Oscarsgalan för 2008 års filmer?|Slumdog Millionaire|Avatar|The Hurt Locker|Milk
+10|Vilken film tog hem Oscar för bästa film för 2010 års filmer?|The King's Speech|The Social Network|Black Swan|Inception
+10|Vilken film vann Oscar för bästa film för 2011 års filmer?|The Artist|The Descendants|Hugo|Moneyball
+10|Vilken film utsågs till bästa film på Oscarsgalan för 2006 års filmer?|The Departed|Babel|Little Miss Sunshine|The Queen
+10|Vilken regissör vann Oscar för bästa regi för Brokeback Mountain?|Ang Lee|Steven Spielberg|George Clooney|Paul Haggis
+10|Vem fick Oscar för bästa regi för Gravity?|Alfonso Cuarón|Steve McQueen|David O. Russell|Martin Scorsese
+10|Vem tog hem regipriset på Oscarsgalan för Birdman?|Alejandro González Iñárritu|Richard Linklater|Wes Anderson|Bennett Miller
+10|Vilken regissör vann Oscar för bästa regi för Forrest Gump?|Robert Zemeckis|Quentin Tarantino|Robert Redford|Krzysztof Kieslowski
+10|Vem fick Oscar för bästa regi för The Lord of the Rings: The Return of the King?|Peter Jackson|Clint Eastwood|Sofia Coppola|Peter Weir
+10|Vem tog hem regipriset på Oscarsgalan för American Beauty?|Sam Mendes|Spike Jonze|Michael Mann|M. Night Shyamalan
+10|Vilken regissör vann Oscar för bästa regi för Million Dollar Baby?|Clint Eastwood|Martin Scorsese|Alexander Payne|Taylor Hackford
+10|Vem fick Oscar för bästa regi för A Beautiful Mind?|Ron Howard|Robert Altman|Peter Jackson|Ridley Scott
+10|Vem spelar Hans Landa i Inglourious Basterds?|Christoph Waltz|Brad Pitt|Michael Fassbender|Til Schweiger
+10|Vilken brittisk författare skapade Tinker Tailor Soldier Spy?|John le Carré|Ian Fleming|Graham Greene|Len Deighton
+10|Vilken skådespelare spelar spionen George Smiley i Tinker Tailor Soldier Spy från 2011?|Gary Oldman|Colin Firth|Tom Hardy|Benedict Cumberbatch
+10|Vilken filmstjärna var gift med Prins Rainier av Monaco?|Grace Kelly|Marilyn Monroe|Audrey Hepburn|Rita Hayworth
+10|Vilken film innehåller Marilyn Monroes vita klänning över en ventilationsgaller?|Sju år i sjunde himlen|Some Like It Hot|Niagara|Bus Stop
+10|Vilken skådespelare spelar mot Marilyn Monroe och Tony Curtis i Some Like It Hot och klär ut sig till kvinna?|Jack Lemmon|Cary Grant|Gregory Peck|Rock Hudson
+10|Vilken författare skrev novellen som filmen Frukost på Tiffany's bygger på?|Truman Capote|Ernest Hemingway|F. Scott Fitzgerald|Harper Lee
+10|Vilken film från 1946 med James Stewart handlar om George Bailey och en ängel?|It's a Wonderful Life|Mr Smith Goes to Washington|Harvey|Rear Window
+10|Vilket yrke har Stewart i Rear Window?|Fotograf|Läkare|Advokat|Författare
+11|Vilken film tog hem Oscar för bästa film för 2005 års filmer?|Crash|Brokeback Mountain|Capote|Munich
+11|Vilken film vann Oscar för bästa film för 2015 års filmer?|Spotlight|The Revenant|The Big Short|Mad Max: Fury Road
+11|Vilken film utsågs till bästa film på Oscarsgalan för 2007 års filmer?|No Country for Old Men|There Will Be Blood|Juno|Atonement
+11|Vilken film tog hem Oscar för bästa film för 2012 års filmer?|Argo|Lincoln|Les Misérables|Life of Pi
+11|Vilken film vann Oscar för bästa film för 2013 års filmer?|12 Years a Slave|Gravity|American Hustle|Her
+11|Vilken film utsågs till bästa film på Oscarsgalan för 2001 års filmer?|A Beautiful Mind|Moulin Rouge!|Gosford Park|In the Bedroom
+11|Vilken film tog hem Oscar för bästa film för 2002 års filmer?|Chicago|The Pianist|Gangs of New York|The Hours
+11|Vilken film vann Oscar för bästa film för 2004 års filmer?|Million Dollar Baby|The Aviator|Sideways|Ray
+11|Vilken film utsågs till bästa film på Oscarsgalan för 1995 års filmer?|Braveheart|Apollo 13|Babe|Sense and Sensibility
+11|Vilken film tog hem Oscar för bästa film för 1996 års filmer?|The English Patient|Fargo|Jerry Maguire|Secrets and Lies
+11|Vilken film vann Oscar för bästa film för 1998 års filmer?|Shakespeare in Love|Saving Private Ryan|Life Is Beautiful|The Thin Red Line
+11|Vilken film utsågs till bästa film på Oscarsgalan för 1992 års filmer?|Unforgiven|A Few Good Men|Scent of a Woman|Howards End
+11|Vilken film tog hem Oscar för bästa film för 1991 års filmer?|The Silence of the Lambs|JFK|Bugsy|Beauty and the Beast
+11|Vilken film vann Oscar för bästa film för 1990 års filmer?|Dances with Wolves|Goodfellas|Ghost|The Godfather Part III
+11|Vem fick Oscar för bästa manliga huvudroll för Mystic River?|Sean Penn|Clint Eastwood|Johnny Depp|Bill Murray
+11|Vem belönades med Oscar för att spela Truman Capote i Capote?|Philip Seymour Hoffman|Joaquin Phoenix|Heath Ledger|Terrence Howard
+11|Vilken manlig skådespelare tog hem Oscar för There Will Be Blood?|Daniel Day-Lewis|Johnny Depp|Viggo Mortensen|George Clooney
+11|Vilken skådespelare vann Oscar för The Artist?|Jean Dujardin|Brad Pitt|George Clooney|Gary Oldman
+11|Vem fick Oscar för bästa manliga huvudroll för Dallas Buyers Club?|Matthew McConaughey|Christian Bale|Bruce Dern|Chiwetel Ejiofor
+11|Vem belönades med Oscar för sin roll i Training Day?|Denzel Washington|Russell Crowe|Will Smith|Sean Penn
+11|Vilken manlig skådespelare tog hem Oscar för American Beauty?|Kevin Spacey|Sean Penn|Russell Crowe|Denzel Washington
+11|Vilken skådespelare vann Oscar för Livet är underbart (La vita è bella)?|Roberto Benigni|Tom Hanks|Ian McKellen|Edward Norton
+11|Vem belönades med Oscar för sin roll i The Hours?|Nicole Kidman|Julianne Moore|Meryl Streep|Renée Zellweger
+11|Vilken kvinnlig skådespelare tog hem Oscar för Erin Brockovich?|Julia Roberts|Ellen Burstyn|Juliette Binoche|Joan Allen
+11|Vilken skådespelerska vann Oscar för Shakespeare in Love?|Gwyneth Paltrow|Cate Blanchett|Meryl Streep|Fernanda Montenegro
+11|Vem fick Oscar för bästa kvinnliga huvudroll för The Queen?|Helen Mirren|Judi Dench|Meryl Streep|Kate Winslet
+11|Vem belönades med Oscar för att spela Edith Piaf i La Vie en Rose?|Marion Cotillard|Cate Blanchett|Julie Christie|Ellen Page
+11|Vilken kvinnlig skådespelare tog hem Oscar för The Reader?|Kate Winslet|Anne Hathaway|Meryl Streep|Angelina Jolie
+11|Vilken skådespelerska vann Oscar för Still Alice?|Julianne Moore|Reese Witherspoon|Rosamund Pike|Felicity Jones
+11|Vem fick Oscar för bästa kvinnliga huvudroll för Fargo?|Frances McDormand|Emily Watson|Brenda Blethyn|Diane Keaton
+11|Vem tog hem regipriset på Oscarsgalan för The Departed?|Martin Scorsese|Clint Eastwood|Paul Greengrass|Stephen Frears
+11|Vilken regissör vann Oscar för bästa regi för Slumdog Millionaire?|Danny Boyle|David Fincher|Ron Howard|Gus Van Sant
+11|Vem fick Oscar för bästa regi för The King's Speech?|Tom Hooper|David Fincher|Darren Aronofsky|Joel Coen
+11|Vem tog hem regipriset på Oscarsgalan för The Artist?|Michel Hazanavicius|Martin Scorsese|Woody Allen|Alexander Payne
+11|Vilken regissör vann Oscar för bästa regi för Pianisten?|Roman Polanski|Rob Marshall|Martin Scorsese|Stephen Daldry
+11|Vem fick Oscar för bästa regi för Traffic?|Steven Soderbergh|Ridley Scott|Ang Lee|Stephen Daldry
+11|Vem tog hem regipriset på Oscarsgalan för The English Patient?|Anthony Minghella|Joel Coen|Scott Hicks|Mike Leigh
+11|Vilken regissör vann Oscar för bästa regi för Braveheart?|Mel Gibson|Ron Howard|Chris Noonan|Mike Figgis
+11|Vem fick Oscar för bästa regi för Silence of the Lambs?|Jonathan Demme|Oliver Stone|John Singleton|Barbet Schroeder
+11|Vem tog hem regipriset på Oscarsgalan för Unforgiven?|Clint Eastwood|Robert Altman|Neil Jordan|Martin Brest
+11|Vilken regissör vann Oscar för bästa regi för Titanic?|James Cameron|Peter Cattaneo|Curtis Hanson|Gus Van Sant
+12|Vilken film utsågs till bästa film på Oscarsgalan för 1989 års filmer?|Driving Miss Daisy|Dead Poets Society|Born on the Fourth of July|Field of Dreams
+12|Vilken film tog hem Oscar för bästa film för 1988 års filmer?|Rain Man|Mississippi Burning|Working Girl|Dangerous Liaisons
+12|Vilken film vann Oscar för bästa film för 1987 års filmer?|The Last Emperor|Moonstruck|Fatal Attraction|Broadcast News
+12|Vilken film utsågs till bästa film på Oscarsgalan för 1986 års filmer?|Platoon|A Room with a View|Hannah and Her Sisters|The Mission
+12|Vilken film tog hem Oscar för bästa film för 1985 års filmer?|Out of Africa|Witness|The Color Purple|Prizzi's Honor
+12|Vilken film vann Oscar för bästa film för 1984 års filmer?|Amadeus|The Killing Fields|A Passage to India|Places in the Heart
+12|Vilken film utsågs till bästa film på Oscarsgalan för 1983 års filmer?|Terms of Endearment|The Right Stuff|Tender Mercies|The Big Chill
+12|Vilken film tog hem Oscar för bästa film för 1982 års filmer?|Gandhi|E.T.|Tootsie|Missing
+12|Vilken film vann Oscar för bästa film för 1981 års filmer?|Chariots of Fire|Reds|Raiders of the Lost Ark|On Golden Pond
+12|Vilken film utsågs till bästa film på Oscarsgalan för 1980 års filmer?|Ordinary People|Raging Bull|The Elephant Man|Tess
+12|Vilken film tog hem Oscar för bästa film för 1979 års filmer?|Kramer mot Kramer|Apocalypse Now|All That Jazz|Norma Rae
+12|Vilken film vann Oscar för bästa film för 1978 års filmer?|The Deer Hunter|Midnight Express|Coming Home|Heaven Can Wait
+12|Vilken film utsågs till bästa film på Oscarsgalan för 1977 års filmer?|Annie Hall|Star Wars|Julia|The Turning Point
+12|Vilken film tog hem Oscar för bästa film för 1976 års filmer?|Rocky|Network|Taxi Driver|All the President's Men
+12|Vilken film vann Oscar för bästa film för 1975 års filmer?|Gökboet|Jaws|Barry Lyndon|Dog Day Afternoon
+12|Vilken film utsågs till bästa film på Oscarsgalan för 1974 års filmer?|Gudfadern del II|Chinatown|The Towering Inferno|The Conversation
+12|Vilken film tog hem Oscar för bästa film för 1973 års filmer?|The Sting|The Exorcist|American Graffiti|Cries and Whispers
+12|Vem fick Oscar för bästa manliga huvudroll för Shine?|Geoffrey Rush|Ralph Fiennes|Woody Harrelson|Billy Bob Thornton
+12|Vem belönades med Oscar för sin roll i Leaving Las Vegas?|Nicolas Cage|Sean Penn|Anthony Hopkins|Richard Dreyfuss
+12|Vilken manlig skådespelare tog hem Oscar för Wall Street?|Michael Douglas|Dustin Hoffman|William Hurt|Jack Nicholson
+12|Vilken skådespelare vann Oscar för att spela Salieri i Amadeus?|F. Murray Abraham|Tom Hulce|Jeff Goldblum|Ben Kingsley
+12|Vem fick Oscar för bästa manliga huvudroll för att spela titelrollen i Gandhi?|Ben Kingsley|Peter O'Toole|Albert Finney|Paul Newman
+12|Vem belönades med Oscar för sin roll i The Color of Money?|Paul Newman|Dexter Gordon|Woody Allen|Bob Hoskins
+12|Vilken manlig skådespelare tog hem Oscar för Kramer mot Kramer?|Dustin Hoffman|Al Pacino|Jack Lemmon|Peter Sellers
+12|Vilken skådespelare vann Oscar för Reversal of Fortune?|Jeremy Irons|Kevin Costner|Robert De Niro|Richard Harris
+12|Vem belönades med Oscar för sin roll i Howards End?|Emma Thompson|Susan Sarandon|Catherine Deneuve|Mary McDonnell
+12|Vilken kvinnlig skådespelare tog hem Oscar för Misery?|Kathy Bates|Julia Roberts|Joanne Woodward|Anjelica Huston
+12|Vilken skådespelerska vann Oscar för The Accused?|Jodie Foster|Meryl Streep|Glenn Close|Sigourney Weaver
+12|Vem fick Oscar för bästa kvinnliga huvudroll för Driving Miss Daisy?|Jessica Tandy|Jessica Lange|Michelle Pfeiffer|Isabelle Adjani
+12|Vem belönades med Oscar för sin roll i The Piano?|Holly Hunter|Angela Bassett|Debra Winger|Winona Ryder
+12|Vilken kvinnlig skådespelare tog hem Oscar för Dead Man Walking?|Susan Sarandon|Meryl Streep|Sharon Stone|Elisabeth Shue
+12|Vilken skådespelerska vann Oscar för Sophie's Choice?|Meryl Streep|Julie Andrews|Jessica Lange|Sissy Spacek
+12|Vem fick Oscar för bästa kvinnliga huvudroll för Gökboet?|Louise Fletcher|Glenda Jackson|Isabelle Adjani|Carrie Fisher
+12|Vem belönades med Oscar för sin roll i Annie Hall?|Diane Keaton|Jane Fonda|Anne Bancroft|Shirley MacLaine
+12|Vilken kvinnlig skådespelare tog hem Oscar för Network?|Faye Dunaway|Liv Ullmann|Sissy Spacek|Barbra Streisand
+12|Vilken skådespelerska vann Oscar för Cabaret?|Liza Minnelli|Cher|Judy Garland|Barbra Streisand
+12|Vem fick Oscar för bästa regi för Cabaret?|Bob Fosse|Francis Ford Coppola|John Boorman|Joseph L. Mankiewicz
+12|Vem tog hem regipriset på Oscarsgalan för Platoon?|Oliver Stone|Roland Joffé|Woody Allen|David Lynch
+12|Vilken regissör vann Oscar för bästa regi för Annie Hall?|Woody Allen|George Lucas|Herbert Ross|Steven Spielberg
+12|Vem fick Oscar för bästa regi för Ordinary People?|Robert Redford|Martin Scorsese|Roman Polanski|David Lynch
+12|Vem tog hem regipriset på Oscarsgalan för Reds?|Warren Beatty|Steven Spielberg|Hugh Hudson|Mark Rydell
+12|Vilken regissör vann Oscar för bästa regi för Gandhi?|Richard Attenborough|Sidney Lumet|Steven Spielberg|Sydney Pollack
+12|Vem fick Oscar för bästa regi för Out of Africa?|Sydney Pollack|Steven Spielberg|John Huston|Peter Weir
+12|Vem tog hem regipriset på Oscarsgalan för The Last Emperor?|Bernardo Bertolucci|Norman Jewison|Adrian Lyne|Lasse Hallström
+12|Vilken regissör vann Oscar för bästa regi för Born on the Fourth of July?|Oliver Stone|Peter Weir|Kenneth Branagh|Jim Sheridan
+12|Vem fick Oscar för bästa regi för Rocky?|John G. Avildsen|Sidney Lumet|Alan J. Pakula|Ingmar Bergman
+12|Vem tog hem regipriset på Oscarsgalan för Gökboet och Amadeus?|Miloš Forman|Roman Polanski|Hal Ashby|Peter Weir
+12|Vilken brittisk komiker spelade tre roller i Dr. Strangelove?|Peter Sellers|Spike Milligan|Peter Cook|Michael Caine
+12|Vilken författare skrev novellen som ligger till grund för 2001: Ett rymdäventyr?|Arthur C. Clarke|Isaac Asimov|Ray Bradbury|Philip K. Dick
+12|Vilken författare skrev romanen A Clockwork Orange?|Anthony Burgess|George Orwell|Aldous Huxley|Ian McEwan
+12|Vilken författare skrev romanen Lolita, som Kubrick filmade 1962?|Vladimir Nabokov|Philip Roth|J.D. Salinger|Saul Bellow
+12|Vilken norsk skådespelerska är född i Tokyo och gjorde många Bergman-filmer?|Liv Ullmann|Bibi Andersson|Harriet Andersson|Ingrid Thulin
+13|Vilken film vann Oscar för bästa film för 1972 års filmer, utan att Coppola vann regipriset?|Gudfadern|Cabaret|Deliverance|Sounder
+13|Vilken film utsågs till bästa film på Oscarsgalan för 1971 års filmer?|The French Connection|A Clockwork Orange|Fiddler on the Roof|The Last Picture Show
+13|Vilken film tog hem Oscar för bästa film för 1970 års filmer?|Patton|M*A*S*H|Love Story|Airport
+13|Vilken film vann Oscar för bästa film för 1969 års filmer?|Midnight Cowboy|Butch Cassidy and the Sundance Kid|Hello Dolly|Z
+13|Vilken film utsågs till bästa film på Oscarsgalan för 1968 års filmer?|Oliver!|2001: A Space Odyssey|Romeo and Juliet|Funny Girl
+13|Vilken film tog hem Oscar för bästa film för 1967 års filmer?|In the Heat of the Night|The Graduate|Bonnie and Clyde|Guess Who's Coming to Dinner
+13|Vilken film vann Oscar för bästa film för 1966 års filmer?|A Man for All Seasons|Who's Afraid of Virginia Woolf|Alfie|The Sand Pebbles
+13|Vilken film utsågs till bästa film på Oscarsgalan för 1965 års filmer?|The Sound of Music|Doctor Zhivago|Ship of Fools|Darling
+13|Vilken film tog hem Oscar för bästa film för 1964 års filmer?|My Fair Lady|Mary Poppins|Dr. Strangelove|Becket
+13|Vilken film vann Oscar för bästa film för 1963 års filmer?|Tom Jones|Cleopatra|How the West Was Won|Lilies of the Field
+13|Vilken film utsågs till bästa film på Oscarsgalan för 1962 års filmer?|Lawrence av Arabien|To Kill a Mockingbird|The Longest Day|Mutiny on the Bounty
+13|Vilken film tog hem Oscar för bästa film för 1961 års filmer?|West Side Story|Judgment at Nuremberg|Breakfast at Tiffany's|The Hustler
+13|Vilken film vann Oscar för bästa film för 1960 års filmer?|Lägenheten|Elmer Gantry|Psycho|Spartacus
+13|Vilken film utsågs till bästa film på Oscarsgalan för 1959 års filmer?|Ben-Hur|Anatomy of a Murder|The Diary of Anne Frank|Room at the Top
+13|Vilken film tog hem Oscar för bästa film för 1957 års filmer?|The Bridge on the River Kwai|Peyton Place|Sayonara|12 Angry Men
+13|Vilken film vann Oscar för bästa film för 1954 års filmer?|On the Waterfront|The Country Girl|Rear Window|Seven Brides for Seven Brothers
+13|Vilken film utsågs till bästa film på Oscarsgalan för 1951 års filmer?|En amerikan i Paris|A Streetcar Named Desire|A Place in the Sun|Quo Vadis
+13|Vilken film tog hem Oscar för bästa film för 1950 års filmer?|All About Eve|Sunset Boulevard|Born Yesterday|King Solomon's Mines
+13|Vilken film vann Oscar för bästa film för 1946 års filmer?|The Best Years of Our Lives|It's a Wonderful Life|Henry V|The Yearling
+13|Vilken film utsågs till bästa film på Oscarsgalan för 1942 års filmer?|Mrs. Miniver|The Pride of the Yankees|Kings Row|Wake Island
+13|Vilken film tog hem Oscar för bästa film för 1941 års filmer, i konkurrens med Citizen Kane?|How Green Was My Valley|The Maltese Falcon|Sergeant York|Suspicion
+13|Vilken film vann Oscar för bästa film för 1940 års filmer, regisserad av Alfred Hitchcock?|Rebecca|The Grapes of Wrath|The Philadelphia Story|The Great Dictator
+13|Vilken film utsågs till bästa film på Oscarsgalan för 1939 års filmer?|Borta med vinden|Trollkarlen från Oz|Stagecoach|Ninotchka
+13|Vilken film tog hem Oscar för bästa film för 1934 års filmer?|It Happened One Night|Cleopatra|The Thin Man|Imitation of Life
+13|Vilken film vann Oscar för bästa film för 1943 års filmer?|Casablanca|For Whom the Bell Tolls|Heaven Can Wait|Madame Curie
+13|Vem fick Oscar för bästa manliga huvudroll för Tender Mercies?|Robert Duvall|Albert Finney|Tom Conti|Michael Caine
+13|Vem belönades med Oscar för sin roll i Coming Home?|Jon Voight|Warren Beatty|Laurence Olivier|Robert De Niro
+13|Vilken skådespelare vann Oscar efter sin död för sin roll i Network?|Peter Finch|Robert Shaw|Walter Matthau|Richard Burton
+13|Vilken manlig skådespelare tog hem Oscar för The Goodbye Girl?|Richard Dreyfuss|Woody Allen|Marcello Mastroianni|Richard Burton
+13|Vilken skådespelare vann Oscar för Kiss of the Spider Woman?|William Hurt|Jack Nicholson|James Garner|Harrison Ford
+13|Vem fick Oscar för bästa manliga huvudroll för On Golden Pond?|Henry Fonda|Burt Lancaster|Paul Newman|Dudley Moore
+13|Vem belönades med Oscar för sin roll i Raging Bull?|Robert De Niro|Robert Duvall|John Hurt|Peter O'Toole
+13|Vilken manlig skådespelare tog hem Oscar för My Left Foot?|Daniel Day-Lewis|Tom Cruise|Morgan Freeman|Robin Williams
+13|Vilken skådespelare vann Oscar för Scent of a Woman?|Al Pacino|Denzel Washington|Robert Downey Jr.|Stephen Rea
+13|Vem fick Oscar för bästa manliga huvudroll för Philadelphia?|Tom Hanks|Anthony Hopkins|Daniel Day-Lewis|Liam Neeson
+13|Vem belönades med Oscar för sin roll i Silence of the Lambs?|Anthony Hopkins|Robert De Niro|Nick Nolte|Warren Beatty
+13|Vilken manlig skådespelare tog hem Oscar för Rain Man?|Dustin Hoffman|Gene Hackman|Tom Hanks|Max von Sydow
+13|Vilken skådespelare vann Oscar för The French Connection?|Gene Hackman|George C. Scott|Walter Matthau|Peter Finch
+13|Vem fick Oscar för bästa manliga huvudroll för Save the Tiger?|Jack Lemmon|Marlon Brando|Al Pacino|Robert Redford
+13|Vem belönades med Oscar för sin roll i Harry and Tonto?|Art Carney|Al Pacino|Jack Nicholson|Dustin Hoffman
+13|Vem fick Oscar för bästa kvinnliga huvudroll för Moonstruck?|Cher|Holly Hunter|Glenn Close|Sally Field
+13|Vem belönades med Oscar för sin roll i Norma Rae?|Sally Field|Jane Fonda|Jill Clayburgh|Marsha Mason
+13|Vilken kvinnlig skådespelare tog hem Oscar för Coal Miner's Daughter?|Sissy Spacek|Mary Tyler Moore|Gena Rowlands|Goldie Hawn
+13|Vilken skådespelerska vann Oscar för Terms of Endearment?|Shirley MacLaine|Meryl Streep|Jane Alexander|Julie Walters
+13|Vem fick Oscar för bästa kvinnliga huvudroll för Children of a Lesser God?|Marlee Matlin|Sigourney Weaver|Kathleen Turner|Jane Fonda
+13|Vem belönades med Oscar för sin roll i The Silence of the Lambs?|Jodie Foster|Susan Sarandon|Geena Davis|Bette Midler
+13|Vilken kvinnlig skådespelare tog hem Oscar för Blue Sky?|Jessica Lange|Jodie Foster|Holly Hunter|Jessica Tandy
+13|Vilken skådespelerska vann Oscar för Monster's Ball och blev först bland svarta kvinnor?|Halle Berry|Whoopi Goldberg|Angela Bassett|Viola Davis
+14|Vilken film utsågs till bästa film på Oscarsgalan för 1956 års filmer?|Around the World in 80 Days|The Ten Commandments|Giant|The King and I
+14|Vilken film tog hem Oscar för bästa film för 1955 års filmer?|Marty|Mister Roberts|Picnic|Love Is a Many-Splendored Thing
+14|Vilken film vann Oscar för bästa film för 1953 års filmer?|From Here to Eternity|Roman Holiday|Shane|The Robe
+14|Vilken film utsågs till bästa film på Oscarsgalan för 1952 års filmer?|The Greatest Show on Earth|High Noon|Ivanhoe|Moulin Rouge
+14|Vilken film tog hem Oscar för bästa film för 1958 års filmer?|Gigi|Auntie Mame|Cat on a Hot Tin Roof|The Defiant Ones
+14|Vilken film vann Oscar för bästa film för 1949 års filmer?|All the King's Men|Twelve O'Clock High|A Letter to Three Wives|The Heiress
+14|Vilken film utsågs till bästa film på Oscarsgalan för 1948 års filmer?|Hamlet|The Red Shoes|Johnny Belinda|The Treasure of the Sierra Madre
+14|Vilken film tog hem Oscar för bästa film för 1947 års filmer?|Gentleman's Agreement|Miracle on 34th Street|Crossfire|Great Expectations
+14|Vilken film vann Oscar för bästa film för 1945 års filmer?|The Lost Weekend|Spellbound|Mildred Pierce|Anchors Aweigh
+14|Vilken film utsågs till bästa film på Oscarsgalan för 1944 års filmer?|Going My Way|Double Indemnity|Gaslight|Wilson
+14|Vilken film tog hem Oscar för bästa film för 1938 års filmer?|You Can't Take It with You|The Adventures of Robin Hood|Alexander's Ragtime Band|Pygmalion
+14|Vilken film vann Oscar för bästa film för 1937 års filmer?|The Life of Emile Zola|A Star Is Born|Captains Courageous|Dead End
+14|Vilken regissör har flest Oscar för bästa regi, fyra stycken?|John Ford|William Wyler|Frank Capra|Steven Spielberg
+14|Vilken regissör vann Oscar för bästa regi för Lawrence av Arabien?|David Lean|Robert Mulligan|Pietro Germi|Frank Perry
+14|Vem fick Oscar för bästa regi för Sound of Music?|Robert Wise|David Lean|William Wyler|Fred Zinnemann
+14|Vem tog hem regipriset på Oscarsgalan för The Graduate?|Mike Nichols|Arthur Penn|Stanley Kramer|Norman Jewison
+14|Vilken regissör vann Oscar för bästa regi för Midnight Cowboy?|John Schlesinger|Arthur Penn|George Roy Hill|Sydney Pollack
+14|Vem fick Oscar för bästa regi för The Sting?|George Roy Hill|William Friedkin|George Lucas|Ingmar Bergman
+14|Vem tog hem regipriset på Oscarsgalan för The French Connection?|William Friedkin|Peter Bogdanovich|Stanley Kubrick|John Schlesinger
+14|Vilken regissör vann Oscar för bästa regi för Patton?|Franklin J. Schaffner|Robert Altman|Arthur Hiller|Ken Russell
+14|Vem fick Oscar för bästa regi för The Deer Hunter?|Michael Cimino|Hal Ashby|Alan Parker|Woody Allen
+14|Vem tog hem regipriset på Oscarsgalan för Kramer mot Kramer?|Robert Benton|Francis Ford Coppola|Bob Fosse|Peter Yates
+14|Vilken regissör vann Oscar för bästa regi för Terms of Endearment?|James L. Brooks|Bruce Beresford|Peter Yates|Ingmar Bergman
+14|Vem fick Oscar för bästa regi för Rain Man?|Barry Levinson|Alan Parker|Charles Crichton|Mike Nichols
+14|Vem tog hem regipriset på Oscarsgalan för My Fair Lady?|George Cukor|Robert Stevenson|Peter Glenville|Michael Cacoyannis
+14|Vilken regissör vann Oscar för bästa regi för Lägenheten?|Billy Wilder|John Sturges|Jack Cardiff|Alfred Hitchcock
+14|Vem fick Oscar för bästa regi för The Bridge on the River Kwai?|David Lean|Joshua Logan|Sidney Lumet|Billy Wilder
+14|Vem tog hem regipriset på Oscarsgalan för A Man for All Seasons?|Fred Zinnemann|Claude Lelouch|Richard Brooks|Michelangelo Antonioni
+14|Vilken regissör vann Oscar för bästa regi för Oliver!?|Carol Reed|Stanley Kubrick|Gillo Pontecorvo|Anthony Harvey
+14|Vem fick Oscar för bästa regi för Amadeus?|Miloš Forman|David Lean|Woody Allen|Roland Joffé
+14|Vem tog hem regipriset på Oscarsgalan för Dances with Wolves?|Kevin Costner|Martin Scorsese|Francis Ford Coppola|Stephen Frears
+14|Vilken regissör vann Oscar för bästa regi för Birdman respektive The Revenant året efter?|Alejandro González Iñárritu|Guillermo del Toro|Alfonso Cuarón|Ang Lee
+14|Vilken regissör har vunnit Oscar för både Life of Pi och Brokeback Mountain?|Ang Lee|Bong Joon-ho|Peter Weir|Danny Boyle
+14|Vem fick Oscar för bästa regi för The Shape of Water?|Guillermo del Toro|Christopher Nolan|Jordan Peele|Paul Thomas Anderson
+14|Vem tog hem regipriset på Oscarsgalan för Roma?|Alfonso Cuarón|Spike Lee|Yorgos Lanthimos|Pawel Pawlikowski
+14|Vilken regissör vann Oscar för bästa regi för Parasite?|Bong Joon-ho|Sam Mendes|Todd Phillips|Martin Scorsese
+14|Vem fick Oscar för bästa regi för Nomadland?|Chloé Zhao|Emerald Fennell|David Fincher|Thomas Vinterberg
+14|Vem tog hem regipriset på Oscarsgalan för Oppenheimer?|Christopher Nolan|Martin Scorsese|Yorgos Lanthimos|Justine Triet
+15|Vilken manlig skådespelare tog hem Oscar för To Kill a Mockingbird?|Gregory Peck|Burt Lancaster|Jack Lemmon|Peter O'Toole
+15|Vilken skådespelare vann Oscar för My Fair Lady-året 1964 genom att spela professor Higgins?|Rex Harrison|Peter Sellers|Richard Burton|Anthony Quinn
+15|Vem fick Oscar för bästa manliga huvudroll för A Man for All Seasons?|Paul Scofield|Richard Burton|Michael Caine|Steve McQueen
+15|Vem belönades med Oscar för sin roll i In the Heat of the Night?|Rod Steiger|Sidney Poitier|Spencer Tracy|Warren Beatty
+15|Vilken manlig skådespelare tog hem Oscar för True Grit?|John Wayne|Dustin Hoffman|Jon Voight|Peter O'Toole
+15|Vilken skådespelare vann Oscar för Patton?|George C. Scott|Jack Nicholson|Ryan O'Neal|Gene Hackman
+15|Vem fick Oscar för bästa manliga huvudroll för On the Waterfront?|Marlon Brando|Humphrey Bogart|James Dean|Bing Crosby
+15|Vem belönades med Oscar för sin roll i The African Queen?|Humphrey Bogart|Marlon Brando|Gary Cooper|Fredric March
+15|Vilken manlig skådespelare tog hem Oscar för The Bridge on the River Kwai?|Alec Guinness|William Holden|Humphrey Bogart|Yul Brynner
+15|Vilken skådespelare vann Oscar för Ben-Hur?|Charlton Heston|Jack Lemmon|Laurence Olivier|Paul Muni
+15|Vem fick Oscar för bästa manliga huvudroll för Sergeant York?|Gary Cooper|Cary Grant|Orson Welles|Humphrey Bogart
+15|Vem belönades med Oscar för sin roll i Hamlet från 1948?|Laurence Olivier|John Gielgud|Ray Milland|Alec Guinness
+15|Vilken manlig skådespelare tog hem Oscar för The King and I?|Yul Brynner|Marlon Brando|Rock Hudson|James Dean
+15|Vilken skådespelare vann Oscar för It Happened One Night?|Clark Gable|Gary Cooper|Cary Grant|Spencer Tracy
+15|Vem fick Oscar för bästa kvinnliga huvudroll för Roman Holiday?|Audrey Hepburn|Grace Kelly|Deborah Kerr|Leslie Caron
+15|Vem belönades med Oscar för sin roll i The Country Girl?|Grace Kelly|Judy Garland|Audrey Hepburn|Dorothy Dandridge
+15|Vilken kvinnlig skådespelare tog hem Oscar för Gaslight, en film från 1944?|Ingrid Bergman|Greta Garbo|Vivien Leigh|Bette Davis
+15|Vilken skådespelerska vann Oscar för Anastasia?|Ingrid Bergman|Katharine Hepburn|Elizabeth Taylor|Deborah Kerr
+15|Vem fick Oscar för bästa kvinnliga huvudroll för Borta med vinden?|Vivien Leigh|Bette Davis|Greta Garbo|Katharine Hepburn
+15|Vem belönades med Oscar för sin roll i Morning Glory 1933?|Katharine Hepburn|Bette Davis|Joan Crawford|Greta Garbo
+15|Vilken kvinnlig skådespelare tog hem Oscar för The Lion in Winter?|Katharine Hepburn|Mia Farrow|Joanne Woodward|Julie Andrews
+15|Vilken skådespelerska vann Oscar för Mary Poppins?|Julie Andrews|Audrey Hepburn|Anne Bancroft|Sophia Loren
+15|Vem fick Oscar för bästa kvinnliga huvudroll för Two Women (La Ciociara)?|Sophia Loren|Anna Magnani|Brigitte Bardot|Gina Lollobrigida
+15|Vem belönades med Oscar för sin roll i Who's Afraid of Virginia Woolf?|Elizabeth Taylor|Natalie Wood|Audrey Hepburn|Julie Christie
+15|Vilken kvinnlig skådespelare tog hem Oscar för Klute?|Jane Fonda|Julie Christie|Vanessa Redgrave|Glenda Jackson
+15|Vilken skådespelerska vann Oscar för Doctor Zhivago-året med rollen i Darling?|Julie Christie|Julie Andrews|Samantha Eggar|Elizabeth Hartman
+15|Vem fick Oscar för bästa kvinnliga huvudroll för Alice bor inte här längre?|Ellen Burstyn|Gena Rowlands|Valerie Perrine|Diahann Carroll
+15|Vilken regissör vann Oscar för bästa regi för How Green Was My Valley?|John Ford|Orson Welles|Alfred Hitchcock|William Wyler
+15|Vem fick Oscar för bästa regi för Mrs. Miniver?|William Wyler|Michael Curtiz|Victor Fleming|Alfred Hitchcock
+15|Vem tog hem regipriset på Oscarsgalan för The Best Years of Our Lives?|William Wyler|Frank Capra|Billy Wilder|David Lean
+15|Vilken regissör vann Oscar för bästa regi för Gentleman's Agreement?|Elia Kazan|Joseph L. Mankiewicz|John Huston|Carol Reed
+15|Vem fick Oscar för bästa regi för The Treasure of the Sierra Madre?|John Huston|Elia Kazan|Laurence Olivier|Fred Zinnemann
+15|Vem tog hem regipriset på Oscarsgalan för All About Eve?|Joseph L. Mankiewicz|Billy Wilder|John Huston|George Stevens
+15|Vilken regissör vann Oscar för bästa regi för The Quiet Man?|John Ford|Cecil B. DeMille|Fred Zinnemann|John Huston
+15|Vem fick Oscar för bästa regi för From Here to Eternity?|Fred Zinnemann|Elia Kazan|William Wyler|George Stevens
+15|Vem tog hem regipriset på Oscarsgalan för Giant?|George Stevens|Michael Curtiz|Elia Kazan|William Wyler
+15|Vilken regissör vann Oscar för bästa regi för Gigi?|Vincente Minnelli|Billy Wilder|Richard Brooks|Stanley Kramer
+15|Vem fick Oscar för bästa regi för Tom Jones?|Tony Richardson|David Lean|Federico Fellini|Elia Kazan
+15|Vem tog hem regipriset på Oscarsgalan för West Side Story, tillsammans med Jerome Robbins?|Robert Wise|Stanley Kramer|Fred Zinnemann|J. Lee Thompson
+15|Vilken regissör vann Oscar för bästa regi för It Happened One Night?|Frank Capra|Victor Fleming|Leo McCarey|John Ford

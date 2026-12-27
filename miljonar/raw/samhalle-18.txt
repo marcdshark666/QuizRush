@@ -1,0 +1,10 @@
+2|Vad kallas det när ett land styrs av en president och inte av en kung?|Republik|Monarki|Kejsardöme|Furstendöme
+2|Vilket hav ligger öster om Sverige?|Östersjön|Atlanten|Medelhavet|Norra ishavet
+9|Vad kallas det att en stat tar över ett företag och driver det som sitt eget?|Förstatligande|Privatisering|Börsnotering|Konkurs
+9|Vad kallas det när ett statligt företag säljs till privata ägare?|Privatisering|Förstatligande|Revalvering|Devalvering
+9|Vilken byggnad i Washington D.C. är säte för den amerikanska kongressen?|Capitolium|Pentagon|Vita huset|Lincolnmemorialet
+11|Vad kallas det när ett lands valuta sänks officiellt mot andra valutor med fast växelkurs?|Devalvering|Revalvering|Inflation|Amortering
+12|Vad kallas en union där länder har gemensam valuta men inte gemensam finanspolitik, som euroområdet?|Monetär union|Federation|Personalunion|Tullunion
+10|Vad kallas en union där länder tar ut gemensam tull mot omvärlden och har fri handel sinsemellan?|Tullunion|Personalunion|Monetär union|Realunion
+1|Vilket land har Stockholm som huvudstad?|Sverige|Norge|Finland|Danmark
+1|Vilken stad är Sveriges huvudstad och hem för kungen?|Stockholm|Kiruna|Visby|Gävle

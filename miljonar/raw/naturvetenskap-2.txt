@@ -1,0 +1,203 @@
+1|Vilken färg har himlen en klar dag?|Blå|Röd|Grön|Svart
+1|Vad behöver en eld för att brinna?|Syre|Sten|Is|Sand
+1|Vilken kroppsdel använder man för att se?|Ögonen|Öronen|Knäna|Armbågarna
+1|Vilket djur har en lång snabel?|Elefant|Gris|Ko|Get
+1|Vilket randigt djur liknar en häst?|Zebra|Lejon|Björn|Varg
+1|Vad faller från himlen på vintern och är vitt och kallt?|Snö|Sand|Löv|Dimma
+1|Vad kallas en hunds barn?|Valp|Kattunge|Föl|Kalv
+1|Vilken del av en växt sitter oftast under jorden?|Roten|Blomman|Bladet|Frukten
+1|Vilket av dessa djur lever i havet?|Val|Ko|Hund|Hare
+1|Hur många ögon har en människa?|Två|Ett|Tre|Fyra
+1|Vilken kroppsdel sitter mellan huvudet och axlarna?|Halsen|Foten|Knät|Handen
+1|Vad ger solen oss?|Ljus och värme|Snö|Regn|Mörker
+1|Vilket djur spinner ett nät för att fånga insekter?|Spindel|Mygga|Mus|Snigel
+1|Vilken årstid kommer efter vintern?|Våren|Sommaren|Hösten|Vintern igen
+1|Vilket av dessa djur kan flyga?|Fågel|Orm|Hund|Gris
+1|Vilket djur har en lång hals och äter blad högt upp i träden?|Giraff|Gris|Hund|Mus
+2|Vilket djur lägger ägg och simmar i vatten och har fjäll?|Fisk|Hund|Katt|Häst
+2|Vad kallas sakerna man ser på natthimlen som blinkar?|Stjärnor|Moln|Fåglar|Flygplan
+2|Vad blir en fjärilslarv så småningom?|Fjäril|Mal|Bi|Fluga
+2|Vilket av dessa är en frukt som växer på träd?|Äpple|Potatis|Morot|Lök
+2|Vilken del av kroppen använder man för att smaka?|Tungan|Örat|Knät|Naglarna
+2|Vilket djur bygger dammar i vattendrag?|Bäver|Räv|Älg|Igelkott
+2|Vad kallas det när ett frö börjar växa?|Gror|Smälter|Brinner|Fryser
+2|Vilken kroppsdel behöver vi för att kunna lukta?|Näsan|Magen|Hakan|Axeln
+2|Vilket av dessa är ett träd?|Tall|Tulpan|Gräs|Mossa
+2|Vilket djur bor i en bikupa?|Bi|Fladdermus|Mus|Orm
+2|Vilken är den största planeten i vårt solsystem?|Jupiter|Jorden|Mars|Venus
+2|Vad kallas en tät samling små vattendroppar högt upp på himlen?|Moln|Is|Rök|Sand
+2|Vilket djur är känt för sitt långsamma tempo och bär sitt hus på ryggen?|Snigel|Hare|Gepard|Hund
+2|Vad är det som gör att en ballong med helium flyger upp?|Gasen är lättare än luft|Den är kall|Den är tung|Den är blå
+2|Vilken kroppsdel har vi i handen som kan gripa?|Fingrar|Tår|Ögon|Öron
+3|Vilken gas släpper växter ut när de gör fotosyntes?|Syre|Koldioxid|Kväve|Metan
+3|Vilket djur är ett groddjur?|Groda|Orm|Fisk|Fågel
+3|Vilken av dessa är en vätska vid rumstemperatur?|Vatten|Järn|Sten|Guld
+3|Vad kallas ett hus för bin som människor skapat för att samla honung?|Bikupa|Boll|Stack|Hage
+3|Vilken sinnesorgan hjälper oss att höra ljud?|Örat|Ögat|Näsan|Tungan
+3|Hur många tår har en människa normalt totalt på båda fötterna?|Tio|Åtta|Tolv|Fem
+3|Vilken sorts djur är en delfin?|Däggdjur|Fisk|Groddjur|Insekt
+3|Vilken sorts djur är en haj?|Fisk|Däggdjur|Kräldjur|Fågel
+3|Vilken färg får man om man blandar rött och blått?|Lila|Grönt|Orange|Brunt
+3|Vilket ämne är det som släcker en brand lättast?|Vatten|Bensin|Olja|Sprit
+3|Hur många ben har en hund?|Fyra|Två|Sex|Åtta
+3|Vad kallas det när en växt får vatten av människor?|Bevattning|Torka|Jäsning|Förbränning
+3|Vilken av dessa är en dator?|Laptop|Sax|Hammare|Penna
+4|Vilken sorts djur är en kräfta?|Kräftdjur|Insekt|Spindeldjur|Däggdjur
+4|Hur många dagar har ett vanligt år?|365|360|366|350
+4|Hur många dagar har ett skottår?|366|365|364|367
+4|Vilket organ i kroppen filtrerar blodet och bildar urin?|Njurarna|Hjärtat|Lungorna|Magen
+4|Vilken av dessa hör inte hemma bland fåglar?|Fladdermus|Pingvin|Örn|Svala
+4|Vilket instrument använder man för att se långt bort i rymden?|Teleskop|Mikroskop|Stetoskop|Termometer
+4|Vilken himlakropp skapar tidvatten på jorden tillsammans med solen?|Månen|Mars|Venus|Jupiter
+4|Vilket material är glas huvudsakligen tillverkat av?|Sand|Trä|Järn|Kol
+4|Vilken typ av energi producerar solceller?|Elektricitet|Bensin|Ved|Kol
+4|Vad kallas processen där vatten blir ånga och stiger upp från haven?|Avdunstning|Frysning|Smältning|Erosion
+4|Vilket djur ger oss ull?|Får|Gris|Höna|Ko
+4|Hur många timmar tar det för jorden att rotera ett varv kring sin axel?|24|12|48|365
+4|Vilket ämne är nödvändigt för att ben och tänder ska bli starka?|Kalcium|Klor|Koppar|Kisel
+4|Vilken sorts enhet är grader Celsius?|Temperatur|Längd|Vikt|Tid
+4|Vilken av dessa är en vulkan i Italien?|Vesuvius|Everest|Kilimanjaro|Mont Blanc
+5|Vad heter vårt lands största insjö?|Vänern|Vättern|Mälaren|Hjälmaren
+5|Vilken gas är huvudsakligen ansvarig för växthuseffekten av dessa?|Koldioxid|Argon|Neon|Helium
+5|Vad kallas en blandning av metaller?|Legering|Mineral|Molekyl|Gas
+5|Vilket djur är ett pungdjur?|Känguru|Elefant|Häst|Hund
+5|Vilken är den kemiska formeln för vatten?|H2O|HO2|H2O2|OH
+5|Vilket sinne mäter man med ett öga?|Syn|Smak|Lukt|Hörsel
+5|Vilken typ av tidvatten kallas när skillnaden mellan hög och lågvatten är som störst?|Springflod|Kvartsflod|Ebb|Strömflod
+5|Vad heter den vetenskap som studerar djur?|Zoologi|Botanik|Geologi|Kemi
+5|Vad heter den vetenskap som studerar växter?|Botanik|Zoologi|Astronomi|Fysik
+5|Vilket organ bildar galla i kroppen?|Levern|Hjärtat|Lungan|Njuren
+5|Vilken är den kallaste årstiden på södra halvklotet i juli?|Vintern|Sommaren|Hösten|Våren
+5|Vilken metall använder man mest i elkablar?|Koppar|Bly|Tenn|Kvicksilver
+5|Vilken gas används i ballonger som flyger över fester och är lättare än luft?|Helium|Syre|Koldioxid|Kväve
+6|Vilket djur är ett exempel på ett ryggradslöst djur?|Bläckfisk|Haj|Groda|Orm
+6|Vad kallas jordens lutning mot solen som ger oss årstider?|Axellutning|Rotation|Tidvatten|Magnetism
+6|Vilket ämne brukar man tillsätta tandkräm för att skydda tänder?|Fluor|Klor|Natrium|Bly
+6|Hur många sidor har en kub?|Sex|Fyra|Åtta|Tolv
+6|Vad kallas ett fordon som drivs av eldning och går på räls?|Tåg|Buss|Cykel|Sparkcykel
+6|Vilken är den kemiska beteckningen för silver?|Ag|Si|S|Sl
+6|Vilken planet ligger längst bort från solen i vårt solsystem?|Neptunus|Uranus|Saturnus|Mars
+6|Vilket djur kan leva både i vatten och på land och börjar livet som yngel?|Groda|Hund|Hare|Häst
+6|Vilket mineral används i blyertspennor?|Grafit|Diamant|Talk|Kalk
+6|Hur många tänder har en fullvuxen människa vanligen, visdomständer inräknade?|32|28|36|24
+6|Vilket redskap använder man för att mäta vikt?|Våg|Linjal|Termometer|Klocka
+7|Vad kallas det när ljus bryts och delas upp i färger i en prisma?|Dispersion|Reflektion|Absorption|Polarisation
+7|Vilket är det mest förekommande metallen i jordskorpan?|Aluminium|Järn|Koppar|Guld
+7|Hur många bitar är en byte?|Åtta|Fyra|Sexton|Tio
+7|Vilken gas är mest i marsatmosfären?|Koldioxid|Syre|Kväve|Väte
+7|Vad kallas skalan för att mäta vindstyrka, uppkallad efter en brittisk amiral?|Beauforts skala|Richterskalan|Mohs skala|Celsius skala
+7|Vilket organ i kroppen är störst räknat i yta?|Huden|Levern|Hjärnan|Lungorna
+7|Vilken är kroppens längsta ben?|Lårbenet|Skenbenet|Överarmsbenet|Ryggraden
+7|Vad kallas det när en vätska blir fast?|Stelning|Förångning|Sublimering|Kondensation
+7|Vilken är den kemiska beteckningen för järn?|Fe|Ir|J|Jr
+7|Hur snabbt färdas ljud i luft ungefär?|340 m/s|34 m/s|3 400 m/s|340 000 m/s
+7|Hur lång tid tar det ungefär för solens ljus att nå jorden?|8 minuter|8 sekunder|8 timmar|8 dagar
+7|Vilket språk används för att göra webbsidor, HTML står för vad?|Hypertext Markup Language|High Tech Modern Language|Hyper Transfer Mail Link|Home Tool Markup Language
+7|Vilken typ av djur är en salamander?|Groddjur|Kräldjur|Fisk|Däggdjur
+8|Vad är absoluta nollpunkten i grader Celsius?|-273,15|-100|-373,15|-459,67
+8|Vilken planet har månarna Phobos och Deimos?|Mars|Jupiter|Saturnus|Uranus
+8|Hur många ben har en vuxen människa ungefär?|206|106|306|256
+8|Vilken är den hårdaste substansen i människokroppen?|Tandemalj|Benvävnad|Naglar|Brosk
+8|Vem upptäckte de fyra stora månarna kring Jupiter 1610?|Galileo Galilei|Johannes Kepler|Isaac Newton|Tycho Brahe
+8|Vad kallas enheten för 1 000 watt?|Kilowatt|Megawatt|Milliwatt|Gigawatt
+8|Vilken man upptäckte DNA:s dubbelhelixstruktur tillsammans med Francis Crick 1953?|James Watson|Gregor Mendel|Charles Darwin|Louis Pasteur
+8|Vilken kemisk förening har formeln NaHCO3?|Natriumbikarbonat|Natriumklorid|Natriumhydroxid|Kalciumkarbonat
+8|Vilken planet är mest känd för sin stora röda fläck?|Jupiter|Saturnus|Mars|Neptunus
+8|Hur många tum är en fot?|12|10|8|16
+8|Vilken typ av ljud har frekvens över 20 000 Hz och hörs inte av människor?|Ultraljud|Infraljud|Basljud|Brus
+8|Vilket mineral är grunden i vanlig sand?|Kvarts|Talk|Gips|Kalcit
+9|Vilket tal är lika med 2 upphöjt till 10?|1 024|1 000|512|2 048
+9|Vilken svensk fysiker fick Nobelpriset i fysik 1970 för arbete med magnetohydrodynamik?|Hannes Alfvén|Manne Siegbahn|Svante Arrhenius|Anders Ångström
+9|Vad kallas det när två eller flera atomer av samma grundämne har olika antal neutroner?|Isotoper|Joner|Molekyler|Legeringar
+9|Vilket är det mest förekommande grundämnet i människokroppen räknat i massa?|Syre|Kol|Väte|Kväve
+9|Vad heter den svenska stad där man hittar Max IV-laboratoriet?|Lund|Uppsala|Göteborg|Umeå
+9|Vilken brittisk forskare brukar kallas datavetenskapens fader och knäckte Enigma?|Alan Turing|Charles Babbage|Tim Berners-Lee|Isaac Newton
+9|Vad betyder förkortningen LED?|Ljusemitterande diod|Ljus på elnät|Låg energi diod|Lång elektronisk drift
+9|Vilket grundämne är det mest förekommande i solen efter väte?|Helium|Syre|Kol|Järn
+9|Vad heter den kraft som håller månen i omloppsbana runt jorden?|Gravitation|Magnetism|Friktion|Tröghet
+9|Vilken sorts blodkärl för blod från hjärtat?|Artärer|Vener|Kapillärer|Lymfkärl
+9|Vilken sorts organism orsakar malaria?|Parasit (Plasmodium)|Virus|Bakterie|Svamp
+9|Vilken är den vanligaste isotopen av kol?|Kol-12|Kol-14|Kol-13|Kol-11
+9|Vilken enhet använder man för att mäta datalagring, åtta bitar?|Byte|Nibble|Hertz|Baud
+10|Vilken enhet används för elektrisk resistans?|Ohm|Volt|Watt|Henry
+10|Vad heter den punkt på jordytan rakt ovanför en jordbävnings startpunkt?|Epicentrum|Hypocentrum|Magnitud|Förkastning
+10|Hur många platonska kroppar finns det?|Fem|Fyra|Sex|Åtta
+10|Vilket tal är den tionde Fibonaccitalet om talföljden börjar 1, 1, 2, 3?|55|34|89|44
+10|Vad är summan av vinklarna i en sexhörning?|720 grader|540 grader|360 grader|900 grader
+10|Vad kallas ett ljusår?|Sträckan ljuset färdas på ett år|Ett års tid|Hastigheten hos ljus|Ljusstyrka hos solen
+10|Vilken partikel förmedlar den elektromagnetiska kraften?|Foton|Gluon|Graviton|Neutrino
+10|Vad kallas ämnen som ökar hastigheten på en kemisk reaktion utan att förbrukas?|Katalysatorer|Isotoper|Joner|Legeringar
+10|Vilken är derivatan av sin x?|cos x|-sin x|tan x|-cos x
+10|Vilken är solens ålder ungefär?|4,6 miljarder år|13,8 miljarder år|1 miljard år|100 miljoner år
+10|Vilken är den kemiska formeln för propan?|C3H8|C2H6|C4H10|CH4
+10|Hur hög temperatur har solens yta ungefär?|5 500 grader Celsius|15 miljoner grader Celsius|500 grader Celsius|50 000 grader Celsius
+11|Vilken är den kemiska formeln för butan?|C4H10|C3H8|C5H12|C2H6
+11|Hur många diagonaler har en åttahörning?|20|16|24|28
+11|Hur många kromosomer har en mänsklig könscell?|23|46|22|44
+11|Vilken är en mols antal partiklar kallat?|Avogadros tal|Plancks konstant|Boltzmanns konstant|Faradays konstant
+11|Vilket är det största primtal under 100?|97|99|91|89
+11|Vad kallas det när två vågor förstärker eller försvagar varandra?|Interferens|Diffraktion|Polarisation|Refraktion
+11|Vem upptäckte planeten Pluto 1930?|Clyde Tombaugh|Percival Lowell|William Herschel|Edwin Hubble
+11|Vem formulerade planeternas rörelselagar på 1600-talets början?|Johannes Kepler|Tycho Brahe|Galileo Galilei|Nicolaus Copernicus
+11|Vilket är det lättaste metallen?|Litium|Natrium|Aluminium|Magnesium
+11|Vilket lager av atmosfären innehåller ozonskiktet?|Stratosfären|Troposfären|Mesosfären|Exosfären
+11|Vilken typ av ljus kan orsaka solbränna?|Ultraviolett strålning|Infraröd strålning|Radiovågor|Synligt grönt ljus
+11|Vilken är den kemiska formeln för svavelsyra?|H2SO4|HCl|HNO3|H3PO4
+11|Hur många bitar har en IPv4-adress?|32|64|128|16
+11|Vad kallas ett ämne som kan lösa upp andra ämnen, till exempel vatten?|Lösningsmedel|Katalysator|Legering|Isotop
+11|Vilket svenskt företag grundades av Ruben Rausing och uppfann förpackning för vätskor?|Tetra Pak|SKF|Volvo|Ericsson
+12|Vilket grundämne har atomnummer 26?|Järn|Kobolt|Nickel|Mangan
+12|Hur många diagonaler har en tiohörning?|35|30|40|45
+12|Vem upptäckte 1781 planeten Uranus?|William Herschel|Galileo Galilei|Johann Galle|Giovanni Cassini
+12|Vilket tal är 2 upphöjt till 20?|1 048 576|1 000 000|524 288|2 097 152
+12|Hur många bitar har en IPv6-adress?|128|64|256|96
+12|Vilken är ungefärliga halveringstiden för kol-14?|5 730 år|573 år|57 300 år|5 730 dagar
+12|Vem byggde den första fungerande tryckpressen med rörlig typ i Europa?|Johannes Gutenberg|Leonardo da Vinci|Isaac Newton|Galileo Galilei
+12|Vilken är namnet på den geologiska perioden som kom efter jura?|Krita|Trias|Perm|Karbon
+12|Vilken reaktion ligger bakom solens energi?|Kärnfusion|Kärnklyvning|Kemisk förbränning|Radioaktivt sönderfall
+12|Vilket organ bildar insulin?|Bukspottkörteln|Mjälten|Levern|Binjuren
+12|Vilken är den kemiska beteckningen för antimon?|Sb|An|Am|At
+12|Vilken är den kemiska beteckningen för bly?|Pb|Bl|Pl|Lb
+12|Vilken är den kemiska beteckningen för kvicksilver?|Hg|Hk|Mg|Kv
+12|Vilken är den kemiska beteckningen för tenn?|Sn|Te|Tn|Ti
+13|Vem uppfann integrerade kretsen 1958 hos Texas Instruments?|Jack Kilby|Robert Noyce|Gordon Moore|William Shockley
+13|Vilken är den femtonde Fibonaccitalet (1, 1, 2, 3, 5 ...)?|610|377|987|233
+13|Vem upptäckte kosmisk bakgrundsstrålning 1965?|Penzias och Wilson|Hubble och Humason|Hoyle och Gold|Bell och Hewish
+13|Hur många Lagrange-punkter har ett system av två stora kroppar?|Fem|Tre|Fyra|Sex
+13|Vilken rymdsond landade på Titan 2005?|Huygens|Cassini|Voyager 1|Galileo
+13|Vilken svensk läkare grundade gammakniven för hjärnkirurgi?|Lars Leksell|Rune Elmqvist|Nils Alwall|Inge Edler
+13|Vilken enhet för stråldos är uppkallad efter en svensk fysiker?|Sievert|Gray|Becquerel|Curie
+13|Vilken uppfinnare utvecklade 1867 dynamiten?|Alfred Nobel|Gideon Sundback|Gustaf de Laval|Nils Bohlin
+13|Vilket grundämne är uppkallat efter Stockholm?|Holmium|Stockholmium|Svenium|Nordium
+13|Vilken ljusets färg bryts mest av ett glasprisma?|Violett|Röd|Grön|Gul
+14|Vem upptäckte Neptunus genom observation 1846 efter Le Verriers beräkningar?|Johann Galle|William Herschel|John Couch Adams|Galileo Galilei
+14|Vilket grundämne är uppkallat efter Köpenhamn?|Hafnium|Kobenhium|Danium|Holmium
+14|Vilken metall har symbolen Ta?|Tantal|Titan|Tellur|Teknetium
+14|Vem fick Nobelpriset i fysik 1921 för att ha förklarat den fotoelektriska effekten?|Albert Einstein|Max Planck|Niels Bohr|Erwin Schrödinger
+14|Vilken svensk upptäckte och utvecklade ultraljud-ekokardiografi i Lund?|Inge Edler och Hellmuth Hertz|Rolf Sievert|Anders Celsius|Lars Leksell
+14|Vilket år utvecklade Tim Berners-Lee förslaget om World Wide Web?|1989|1975|1995|1969
+14|Vem uppfann 1769 den förbättrade ångmaskinen med separat kondensor?|James Watt|George Stephenson|Thomas Newcomen|Richard Trevithick
+14|Vem formulerade osäkerhetsprincipen i kvantmekaniken 1927?|Werner Heisenberg|Erwin Schrödinger|Paul Dirac|Wolfgang Pauli
+14|Vilken konstant är ungefär 6,626 x 10^-34 J s?|Plancks konstant|Boltzmanns konstant|Gravitationskonstanten|Elementarladdningen
+14|Vilken konstant är ungefär 1,38 x 10^-23 J/K?|Boltzmanns konstant|Plancks konstant|Avogadros tal|Gaskonstanten
+14|Vilken konstant är ungefär 6,67 x 10^-11 N m2/kg2?|Gravitationskonstanten|Plancks konstant|Boltzmanns konstant|Elementarladdningen
+14|Vilket grundämne har atomnummer 74?|Volfram|Vanadin|Zirkonium|Tantal
+14|Vilket grundämne har atomnummer 53?|Jod|Brom|Xenon|Tellur
+14|Vilken är Kelvin för 0 grader Celsius?|273,15|0|100|373,15
+15|Vilket är det lättaste grundämnet som saknar stabila isotoper?|Teknetium|Promethium|Radon|Polonium
+15|Vilken kemist upptäckte tillsammans med Otto Hahn 1938 kärnklyvningen genom kemiska analyser?|Fritz Strassmann|Enrico Fermi|Leo Szilard|Niels Bohr
+15|Vilket grundämne är uppkallat efter Paris gamla namn Lutetia?|Lutetium|Parisium|Gallium|Francium
+15|Vilka konstruerade UTF-8 1992?|Ken Thompson och Rob Pike|Dennis Ritchie och Brian Kernighan|Linus Torvalds och Richard Stallman|Bill Joy och Eric Schmidt
+15|Vilken process används för att framställa aluminium industriellt genom elektrolys?|Hall-Héroult-processen|Haber-Bosch-processen|Bessemerprocessen|Solvay-processen
+15|Vilken kvinna fann sambandet mellan cepheiders period och ljusstyrka?|Henrietta Leavitt|Cecilia Payne|Annie Jump Cannon|Jocelyn Bell Burnell
+15|Vem förutsade 1928 antimateria med en ekvation för elektronen?|Paul Dirac|Carl Anderson|Werner Heisenberg|Wolfgang Pauli
+15|Vem upptäckte positronen 1932?|Carl Anderson|Paul Dirac|James Chadwick|Enrico Fermi
+15|Vem utförde den första konstgjorda kärnomvandlingen 1917, kväve till syre?|Ernest Rutherford|Frédéric Joliot|Enrico Fermi|Niels Bohr
+15|Vem formulerade uteslutningsprincipen 1925?|Wolfgang Pauli|Paul Dirac|Enrico Fermi|Niels Bohr
+15|Vilken matematiker bevisade 1882 att pi är transcendent?|Ferdinand von Lindemann|Johann Lambert|Charles Hermite|Leonhard Euler
+15|Vilken matematiker bevisade 1761 att pi är irrationellt?|Johann Heinrich Lambert|Ferdinand von Lindemann|Leonhard Euler|Carl Friedrich Gauss
+15|Vem upptäckte Ceres 1801?|Giuseppe Piazzi|William Herschel|Heinrich Olbers|Johann Galle
+15|Vem upptäckte Mars månar 1877?|Asaph Hall|Giovanni Schiaparelli|Percival Lowell|William Herschel
+15|Vilken sond var först att göra en mjuklandning på en annan planet, Venus 1970?|Venera 7|Venera 4|Mariner 2|Luna 9
+15|Vilken var den första rymdfarkosten som mjuklandade på månen 1966?|Luna 9|Luna 2|Ranger 7|Surveyor 1
+12|Vilken typ av plast uppfanns 1907 av Leo Baekeland och var den första helsyntetiska plasten?|Bakelit|Nylon|Teflon|PVC

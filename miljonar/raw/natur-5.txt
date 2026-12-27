@@ -1,0 +1,72 @@
+1|Vilket orange husdjur simmar runt i en akvarieskål?|Guldfisken|Hunden|Katten|Kaninen
+1|Vilket litet husdjur springer i ett hjul?|Hamstern|Hunden|Katten|Fisken
+1|Vilken stor urtida elefant med lång päls levde under istiden?|Mammuten|Tigern|Pandan|Vargen
+1|Vilken stor farlig dinosaurie kallas ofta "kungen"?|Tyrannosaurus rex|Triceratops|Brachiosaurus|Stegosaurus
+2|Vad kallas lämningar av urtida djur och växter i sten?|Fossil|Mineraler|Kristaller|Pärlor
+2|Vilket husdjur hjälper herdar att vakta får?|Hunden|Katten|Kaninen|Hamstern
+2|Vad heter hästens hår på halsen?|Man|Päls|Svans|Tofs
+2|Vad kallas hästens fot?|Hov|Klo|Tass|Klöv
+2|Vilken dinosaurie hade tre horn i ansiktet?|Triceratops|Tyrannosaurus|Stegosaurus|Brachiosaurus
+3|Vilken liten färgglad burfågel kan lära sig härma ord?|Undulaten|Hönan|Duvan|Tuppen
+3|Vilken kattras har lång päls och kommer från Persien?|Perser|Siames|Sphynx|Korthår
+3|Vad förvarar hamstrar mat i?|Kindpåsar|Pungar|Fickor|Hovar
+3|Vilken dinosaurie hade stora plattor på ryggen?|Stegosaurus|Tyrannosaurus|Triceratops|Brachiosaurus
+3|Vem skapade ett system för att namnge växter och djur och kommer från Småland?|Carl von Linné|Charles Darwin|Gregor Mendel|Alfred Nobel
+4|Vilken dinosaurie hade en mycket lång hals och åt blad från höga träd?|Brachiosaurus|Tyrannosaurus|Triceratops|Velociraptor
+4|Vad kallas forskare som studerar fossil?|Paleontologer|Meteorologer|Geologer bara|Zoologer av insekter
+4|Vilken liten hästras kommer från Shetlandsöarna?|Shetlandsponny|Ardenner|Islandshäst|Arab
+4|Vilken hundras används ofta för att valla får?|Border collie|Chihuahua|Mops|Taxen
+4|Vilket fyrfotat husdjur behöver slipa tänderna eftersom de växer hela livet?|Kaninen|Hunden|Katten|Hästen
+4|Vilken engelsk naturforskare skrev boken om arternas uppkomst?|Charles Darwin|Carl von Linné|Isaac Newton|Albert Einstein
+5|Vilka nu levande djur är ättlingar till dinosaurierna?|Fåglar|Ödlor|Krokodiler bara|Ormar
+5|Vad tror de flesta forskare orsakade att dinosaurierna dog ut?|Ett asteroidnedslag|En istid|En översvämning|Ett jordskred
+5|Vilken är den minsta hundrasen?|Chihuahua|Taxen|Pudel|Mops
+5|Vilken kattras saknar päls nästan helt?|Sphynx|Perser|Siames|Maine Coon
+5|Vilken hästras från Island kan gå tölt?|Islandshäst|Shetlandsponny|Arab|Ardenner
+5|Vilket husdjur kan sova stående på sina fyra ben?|Hästen|Hunden|Katten|Hamstern
+5|Vilka djur härstammar hunden från?|Vargen|Räven|Schakalen|Prärievargen
+6|Vilken dinosaurie hade en klubba på svansen?|Ankylosaurus|Triceratops|Diplodocus|Velociraptor
+6|Var föddes Carl von Linné?|Småland|Skåne|Lappland|Dalarna
+6|Vilken hundras tillhör slädhundar i Arktis?|Siberian husky|Mops|Pudel|Chihuahua
+6|Vilket husdjur har sitt ursprung i Sydamerikas Anderna?|Marsvinet|Hamstern|Kaninen|Guldfisken
+7|Vilka tre perioder utgör Mesozoikum?|Trias, jura och krita|Kambrium, silur och devon|Perm, karbon och devon|Eocen, miocen och pliocen
+7|Är en flygödla som Pteranodon en dinosaurie?|Nej, den var en flygödla|Ja|Ja, den var en fågel|Ja, men en liten
+7|Vilket djur var Megalodon som dog ut för miljoner år sedan?|En gigantisk haj|En dinosaurie|En val|En fågel
+7|Hur länge sover en katt per dygn ungefär?|12 till 16 timmar|2 till 4 timmar|6 till 8 timmar|20 till 24 timmar
+7|Vilken svensk arbetshäst är stor och tung?|Svensk Ardenner|Shetlandsponny|Islandshäst|Araber
+7|Hur svettas hundar främst?|Genom tassarna|Genom öronen|Genom svansen|Genom ögonen
+7|Vilken typ av djur var Archaeopteryx?|Urfågel|Flygödla|Fisk|Pungdjur
+8|Vad betyder ordet dinosaurie ursprungligen?|Förskräcklig ödla|Stor fågel|Gammal ödla|Jättesvans
+8|Vilken dinosaurie hade ett stort segel på ryggen och åt fisk?|Spinosaurus|Triceratops|Stegosaurus|Diplodocus
+8|Hur lång är en hästs dräktighet ungefär?|Cirka 11 månader|Cirka 5 månader|Cirka 3 månader|Cirka 18 månader
+8|Vilket år utkom Darwins bok om arternas uppkomst?|1859|1759|1909|1659
+8|Vilket får blev det första däggdjuret som klonades?|Dolly|Molly|Polly|Wendy
+8|Vilken ö saknar naturligt ormar och är känd för det?|Irland|Mallorca|Kreta|Sicilien
+8|Vilka fåglar studerade Darwin på Galápagos?|Finkar|Pingviner|Papegojor|Måsar
+8|Vilket skepp seglade Darwin med?|Beagle|Titanic|Vasa|Endeavour
+9|Under vilken period levde Tyrannosaurus rex?|Krita|Jura|Trias|Perm
+9|Under vilken period levde Stegosaurus?|Jura|Krita|Trias|Perm
+9|Vilken dinosaurie var liten, snabb och levde i Centralasien under kritan?|Velociraptor|Brachiosaurus|Stegosaurus|Diplodocus
+9|Vilken kontinent saknar ursprungliga landlevande ormar och reptiler?|Antarktis|Australien|Afrika|Sydamerika
+9|Vilket djur är gråsuggan?|Kräftdjur|Insekt|Spindel|Mask
+9|Vilket är en av de största dinosaurierna som levde i Argentina?|Argentinosaurus|Tyrannosaurus|Triceratops|Velociraptor
+9|Vilket är Linnés system med två namn kallat?|Binär nomenklatur|Dubbelsystem|Artklassning|Latinskt system
+10|För hur länge sedan dog dinosaurierna ut ungefär?|Cirka 66 miljoner år sedan|Cirka 6 miljoner år sedan|Cirka 600 miljoner år sedan|Cirka 6 000 år sedan
+10|Vilken dinosaurie hade en tjock benhjälm på huvudet?|Pachycephalosaurus|Triceratops|Diplodocus|Velociraptor
+10|Vilka tre riken delade Linné in naturen i?|Djur, växter och mineraler|Djur, svampar och bakterier|Land, hav och luft|Träd, gräs och sten
+10|Vilken är världens vanligaste fågel?|Tamhönan|Gråsparven|Duvan|Kråkan
+10|Från vilket djur härstammar tamkatten?|Afrikansk vildkatt|Lodjuret|Lejonet|Tigern
+10|Vilken stor dinosaurie levde i Jura och åt blad med en mycket lång hals?|Diplodocus|Tyrannosaurus|Velociraptor|Triceratops
+10|Under vilken period levde Brachiosaurus?|Jura|Krita|Trias|Perm
+11|Vem fann många välbevarade fossil vid Lyme Regis i England på 1800-talet?|Mary Anning|Charles Darwin|Carl von Linné|Alfred Wegener
+11|Hur många tänder har en vuxen hund?|42|32|28|56
+11|Hur många tänder har en vuxen katt?|30|42|20|36
+11|Vilken är världens största fjäril?|Drottning Alexandras fågelvingefjäril|Monarkfjärilen|Citronfjäril|Nässelfjäril
+11|Vilket djur har tusentals små tänder på sin raspliknande tunga?|Snigeln|Haren|Hunden|Katten
+12|Vilket krater i Mexiko markerar det stora asteroidnedslaget för 66 miljoner år sedan?|Chicxulub|Sudbury|Vredefort|Barringer
+12|Vilket år utkom första upplagan av Systema Naturae?|1735|1635|1835|1935
+12|Vilken dinosaurie hade extremt långa klor på framtassarna och åt troligen växter?|Therizinosaurus|Tyrannosaurus|Triceratops|Stegosaurus
+12|Vilket är världens längsta insekt?|Chans jättepinnsyrsa|Bönsyrsan|Gräshoppan|Skalbaggen
+12|Hur länge kan en termitdrottning leva ungefär?|Flera decennier|Någon månad|Ett år|Fem år
+13|Vilken var den första dinosaurie som fick ett vetenskapligt namn?|Megalosaurus|Triceratops|Tyrannosaurus|Stegosaurus
+13|När dog de sista mammutarna ut på Wrangelön ungefär?|Cirka 4 000 år sedan|Cirka 40 000 år sedan|Cirka 400 år sedan|Cirka 400 000 år sedan

@@ -380,4 +380,4 @@ module.exports = async (req, res) => {
   }
 };
 
-module.exports._intern = { sanitize, extractJson, salvage, cleanField, normOptions, correctIndex, grounded, numbersOf, latexToText, buildPrompt };
+module.exports._intern = { callGemini, cors, MODEL_CHAIN, sanitize, extractJson, salvage, cleanField, normOptions, correctIndex, grounded, numbersOf, latexToText, buildPrompt };

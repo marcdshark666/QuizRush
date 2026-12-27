@@ -18,6 +18,13 @@ Live: <https://quiz-rush-game.vercel.app>
 - **Språk:** svenska eller engelska i gränssnittet (🌐 överst). Frågorna följer materialets språk.
 - **Data:** allt ligger i webbläsarens lagring. Säkerhetskopia och återställning finns i inställningarna.
 
+## Miljonärsläget (2026-12-26)
+Två knappar under «Spela nu» → SNABBSPEL: **Miljonärsstegen** (15 frågor, en per nivå, 1 000 kr → 1 000 000 kr, svårigheten stiger för varje rätt svar, ett fel avslutar rundan, säkra nivåer 5 = 10 000 kr och 10 = 100 000 kr) och **Miljonär: övning** (slumpade frågor från alla nivåer, så många som spelaren valt).
+- Frågorna är EGENSKRIVNA i miljonärsprogrammets stil (inte programmets riktiga frågor). Källa: `miljonar/raw/<kategori>-N.txt`, en rad `nivå|fråga|rätt|fel1|fel2|fel3`. `node miljonar/bygg.mjs` validerar, tar bort dubbletter, svar som står i frågan och rader i `miljonar/borttagna.txt` (faktagranskningen), och skriver `miljonar/d/meta.json` + `L<nivå>-<skärva>.json` (ca 70 frågor per skärva, hämtas först när de behövs).
+- Frågor man fått sparas som hashar i `quizrush_miljonar_sedda` så nästa runda ger nya frågor tills nivån är genomgången (då börjar den om).
+- Kod: `miljonar.js` (läses före spelet; krokar i QuizGame installeras första gången läget startas). Prov: `node natt/val/milj-prov.js` (30 kontroller).
+- `miljonar/raw`, `bygg.mjs` och granskningsfilerna publiceras inte (`.vercelignore`); bara `miljonar/d/*.json` och `miljonar.js` följer med.
+
 ## Världar (alla gratis)
 
 | id | värld | jagare |

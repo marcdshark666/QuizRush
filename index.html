@@ -126,6 +126,9 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .q-strip .q-dot{width:100%;height:6px;border-radius:999px;background:rgba(255,255,255,.16);transition:background .3s,box-shadow .3s}
 .q-strip .q-dot.done{background:#5fff7a;box-shadow:0 0 14px rgba(95,255,122,.25)}.q-strip .q-dot.fail{background:#ff4d71}.q-strip .q-dot.current{background:#ff9e16;box-shadow:0 0 10px rgba(255,158,22,.35)}
 .q-strip .q-count{font-size:12px;font-weight:800;color:#ffb12b;white-space:nowrap;letter-spacing:1px;text-shadow:0 1px 4px rgba(0,0,0,.8)}
+.qr-hogt{flex:0 0 auto;width:32px;height:32px;min-width:32px;margin-left:auto;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:inherit;font-size:15px;line-height:1;cursor:pointer;padding:0;pointer-events:auto}
+.qr-hogt[aria-pressed=true]{border-color:var(--relic-glow);color:var(--relic-glow)}
+.qr-lk{position:relative}.qr-lk>.qr-hogt{position:absolute;top:8px;right:8px;margin:0}.qr-lk>b{padding-right:40px}.qr-lk-svar .qr-hogt{display:block;margin:6px 0 0 auto}
 .q-strip .q-las-nu{position:absolute;top:76px;right:calc(50% - min(310px,43vw) + 6px);width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:rgba(6,10,8,.7);color:#f7f7f3;font-size:16px;line-height:1;cursor:pointer;pointer-events:auto;z-index:2;padding:0}
 .q-strip .q-las-nu[aria-pressed=true]{border-color:var(--relic-glow);color:var(--relic-glow)}
 .q-strip .q-las-nu[hidden]{display:none}
@@ -7105,7 +7108,7 @@ class QuizGame{
     const q=this.qs[this.cur];
     document.getElementById('q-text').textContent=q.question;
     const opts=document.getElementById('q-opts');opts.innerHTML='';
-    const L=['A','B','C','D'];
+    const L=['1','2','3','4'];   // siffror: tryck 1–4 för att svara
     q.options.forEach((o,i)=>{
       const div=document.createElement('div');div.className='q-opt';
       // Texten kommer ur spelarens eget material eller ur AI:n. Den sätts med
@@ -9991,12 +9994,13 @@ refreshWorldSelector();
     post.fragor.forEach((q,i)=>{
       const k=el('div','qr-lk qr-egen');k.tabIndex=0;k.setAttribute('role','button');
       k.appendChild(el('b',null,(i+1)+'. '+q.question));
+      try{if(window.QRLasKnapp)k.appendChild(window.QRLasKnapp(()=>q.question+'. '+(q.options||[]).map((o,j)=>'1234'[j]+': '+String(o).replace(/^[A-D]\)\s*/,'')).join('. ')))}catch(e){}
       const svar=el('div','qr-lk-svar');
       svar.appendChild(el('span','ratt','✓ '+q.options[q.correct]));
       if(q.explanation)svar.appendChild(el('p',null,q.explanation));
       const bort=el('button',null,'🗑');bort.type='button';bort.title=T('Remove this question');bort.setAttribute('aria-label',T('Remove this question'));
       bort.addEventListener('click',(e)=>{e.stopPropagation();taBortFraga(q);k.remove();malaHem()});
-      svar.appendChild(bort);k.appendChild(svar);
+      svar.appendChild(bort);try{if(window.QRLasKnapp)svar.appendChild(window.QRLasKnapp(()=>String(q.options[q.correct]).replace(/^[A-D]\)\s*/,'')+'. '+(q.explanation||'')))}catch(e){}k.appendChild(svar);
       const vand=()=>k.classList.toggle('oppen');
       k.addEventListener('click',vand);k.addEventListener('keydown',(e)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();vand()}});
       lista.appendChild(k);
@@ -10495,6 +10499,27 @@ refreshWorldSelector();
     }catch(e){}
   }
   const sprakFor=(q,alla)=>{try{return detectLanguage(q.question+' '+q.options.join(' '))||(alla?detectLanguage(alla.slice(0,40).map((x)=>x.question+' '+(x.options||[]).join(' ')).join(' ')):'')||(/^sv/i.test(document.documentElement.lang||'')?'sv':'en')}catch(e){return 'en'}};
+  // Gemensam högtalarknapp: läser upp texten som funktionen ger, alltid (oberoende av den automatiska inställningen). Andra trycket tystar.
+  window.QRLasKnapp=function(hamtaText,hamtaSprak){
+    const b=document.createElement('button');b.type='button';b.className='qr-hogt';b.textContent='🔈';
+    const txt=/^sv/i.test(document.documentElement.lang||'sv')?'Läs upp':'Read aloud';b.title=txt;b.setAttribute('aria-label',txt);b.setAttribute('aria-pressed','false');
+    if(!kanTala){b.hidden=true;return b}
+    b.addEventListener('click',(ev)=>{
+      ev.stopPropagation();ev.preventDefault();
+      try{
+        if(b.getAttribute('aria-pressed')==='true'){tysta();b.setAttribute('aria-pressed','false');return}
+        const t=String(hamtaText()||'');if(!t.trim())return;
+        try{speechSynthesis.getVoices()}catch(e){}
+        let sp='';try{sp=hamtaSprak?hamtaSprak():''}catch(e){}
+        if(!sp){try{sp=detectLanguage(t)}catch(e){}}
+        if(!sp)sp=/^sv/i.test(document.documentElement.lang||'sv')?'sv':'en';
+        tala(t,sp,true);b.setAttribute('aria-pressed','true');
+        const klar=setInterval(()=>{try{if(!speechSynthesis.speaking){clearInterval(klar);b.setAttribute('aria-pressed','false')}}catch(e){clearInterval(klar)}},500);
+      }catch(e){}
+    });
+    b.addEventListener('keydown',(ev)=>ev.stopPropagation());
+    return b;
+  };
   let nuFraga=null;   // frågan som visas just nu, för uppläsningsknappen
   try{
     const nb=document.getElementById('qr-las-nu');
@@ -10508,7 +10533,7 @@ refreshWorldSelector();
           if(nb.getAttribute('aria-pressed')==='true'||(kanTala&&speechSynthesis.speaking)){tysta();nb.setAttribute('aria-pressed','false');return}
           if(!nuFraga)return;
           const q=nuFraga.q;try{speechSynthesis.getVoices()}catch(e){}
-          tala(q.question+'. '+q.options.map((o,i)=>'ABCD'[i]+': '+ren(o)).join('. '),sprakFor(q,nuFraga.alla),true);
+          tala(q.question+'. '+q.options.map((o,i)=>'1234'[i]+': '+ren(o)).join('. '),sprakFor(q,nuFraga.alla),true);
           nb.setAttribute('aria-pressed','true');
           const klar=setInterval(()=>{try{if(!speechSynthesis.speaking){clearInterval(klar);nb.setAttribute('aria-pressed','false')}}catch(e){clearInterval(klar)}},500);
         }catch(e){}
@@ -10519,8 +10544,12 @@ refreshWorldSelector();
     const _visaL=QuizGame.prototype._showQ;
     QuizGame.prototype._showQ=function(){
       const ut=_visaL.apply(this,arguments);
+      try{   // en högtalare vid varje alternativ (flervalsfrågan)
+        const q0=this.qs[this.cur],sp0=q0?sprakFor(q0,this.qs):'';
+        if(q0)document.querySelectorAll('#q-opts .q-opt').forEach((el,i)=>{if(el.querySelector('.qr-hogt'))return;el.appendChild(window.QRLasKnapp(()=>'1234'[i]+': '+ren(q0.options[i]),()=>sp0))});
+      }catch(e){}
       try{const q=this.qs[this.cur];if(q){nuFraga={q,alla:this.qs};const nb=document.getElementById('qr-las-nu');if(nb)nb.setAttribute('aria-pressed','false')}}catch(e){}
-      try{const q=this.qs[this.cur];if(q&&this.answering)tala(q.question+'. '+q.options.map((o,i)=>'ABCD'[i]+': '+ren(o)).join('. '),sprakFor(q,this.qs))}catch(e){}
+      try{const q=this.qs[this.cur];if(q&&this.answering)tala(q.question+'. '+q.options.map((o,i)=>'1234'[i]+': '+ren(o)).join('. '),sprakFor(q,this.qs))}catch(e){}
       return ut;
     };
     const _svarL=QuizGame.prototype._answer;
@@ -10535,6 +10564,12 @@ refreshWorldSelector();
     const forklarFore=window.QRForklarExtra;
     window.QRForklarExtra=function(kort,q,g){
       try{if(forklarFore)forklarFore(kort,q,g)}catch(e){}
+      try{   // högtalare vid facit och förklaringen
+        const sp=sprakFor(q,g&&g.qs);const ok=kort.querySelector('#qr-forklar-ok');
+        const fk=window.QRLasKnapp(()=>ren(q.options[q.correct])+'. '+(q.explanation||''),()=>sp);
+        fk.style.display='block';fk.style.margin='0 0 8px auto';
+        if(ok)kort.insertBefore(fk,ok);else kort.appendChild(fk);
+      }catch(e){}
       try{tala(ren(q.options[q.correct])+'. '+(q.explanation||''),sprakFor(q,this.qs))}catch(e){}
     };
     const lk=document.getElementById('qr-las-knapp');

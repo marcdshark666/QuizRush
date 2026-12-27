@@ -150,7 +150,7 @@ const q = require('../quizcli.js');
     await ev("launchGame([{question:'Vad heter Sveriges huvudstad och var ligger den?',options:['Stockholm','Oslo','Bergen','Malmö'],correct:0,explanation:'Stockholm ligger vid Mälaren.'},{question:'Andra frågan som är på svenska och har flera ord?',options:['ja','nej','kanske','aldrig'],correct:0}],{kalla:'ovning'})"); await q.sov(6800);
     ok('Uppläsning är av som standard', await ev("window._sagt.length===0"), await ev("JSON.stringify(window._sagt).slice(0,120)"));
     await ev("document.getElementById('qr-las-knapp').click();curGame._answer(curGame.qs[curGame.cur].correct)"); await q.sov(2600);
-    ok('Påslagen: nästa fråga läses upp på frågans språk', await ev("window._sagt.length===1&&/^sv-SE\\|/.test(window._sagt[0])&&/A: /.test(window._sagt[0])"), await ev("JSON.stringify(window._sagt).slice(0,160)"));
+    ok('Påslagen: nästa fråga läses upp på frågans språk', await ev("window._sagt.length===1&&/^sv-SE\\|/.test(window._sagt[0])&&/(A|1): /.test(window._sagt[0])"), await ev("window._sagt.length+JSON.stringify(window._sagt).slice(0,200)"));
     const t0 = await ev("window._tyst");
     await ev("(()=>{const g=curGame,qq=g.qs[g.cur];g._answer((qq.correct+1)%4)})()"); await q.sov(1300);
     ok('Svaret tystar uppläsningen', (await ev("window._tyst")) > t0);

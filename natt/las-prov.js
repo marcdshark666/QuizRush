@@ -20,9 +20,25 @@ const q = require('../quizcli.js');
     await ev("document.getElementById('qr-las-nu').click()");
     await q.sov(300);
     const sagt = await ev("JSON.stringify(window.__sagt)");
-    ok('Knapptryck läser frågan + alternativ', await ev("window.__sagt.length===1&&/A: /.test(window.__sagt[0])"), String(sagt).slice(0, 90));
+    ok('Knapptryck läser frågan + alternativ', await ev("window.__sagt.length===1&&/1: /.test(window.__sagt[0])"), String(sagt).slice(0, 90));
+    ok('Högtalare vid varje alternativ (4 st)', await ev("document.querySelectorAll('#q-opts .q-opt .qr-hogt').length===4"));
+    await ev("window.__sagt=[];document.querySelectorAll('#q-opts .q-opt .qr-hogt')[1].click()");
+    ok('Alternativknappen läser bara sitt alternativ och svarar inte', await ev("window.__sagt.length===1&&/^2: /.test(window.__sagt[0])&&!document.querySelector('.q-opt.disabled')"), '');
+    await ev("document.querySelectorAll('#q-opts .q-opt .qr-hogt')[1].click()");
     await ev("document.getElementById('qr-las-nu').click()");
     ok('Andra trycket tystar', await ev("window.__talar===false"));
+    // Siffertangenter
+    ok('Alternativen visar 1–4', await ev("[...document.querySelectorAll('#q-opts .q-opt .ol')].map(x=>x.textContent).join('')==='1234'"));
+    await ev("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}))");await q.sov(500);   // stäng ev. välkomstruta
+    await ev("document.dispatchEvent(new KeyboardEvent('keydown',{key:'3',bubbles:true}))");await q.sov(300);
+    ok('Tangent 3 svarar på alternativ 3', await ev("(function(){var l=[...document.querySelectorAll('.q-opt')];return l.length>0&&l.every(x=>x.classList.contains('disabled'))&&(l[2].classList.contains('correct')||l[2].classList.contains('wrong'))})()"));
+    // Bibliotek: egna frågor
+    await ev("QRPro.bibLaggTill&&0;localStorage.setItem('quizrush_bibliotek',JSON.stringify([{id:'t1',titel:'Prov',fragor:[{question:'Vad är 2+2?',options:['Tre','Fyra','Fem','Sex'],correct:1,explanation:'Två plus två är fyra.'}],skapad:new Date().toISOString()}]))");
+    await ev("QRPro.visaKort('t1')");
+    await q.sov(300);
+    ok('Biblioteket: högtalare vid fråga och facit', await ev("document.querySelectorAll('.qr-lk .qr-hogt').length===2"));
+    await ev("window.__sagt=[];document.querySelector('.qr-lk>.qr-hogt').click()");
+    ok('Biblioteket läser frågan med alternativ', await ev("window.__sagt.length===1&&/Vad är 2\\+2/.test(window.__sagt[0])&&/1: Tre/.test(window.__sagt[0])"), '');
   } catch (e) { fel++; r.push('FEL undantag ' + e.message); }
   console.log(r.join('\n')); console.log(`${r.length} kontroller, ${fel} fel`);
   try { await c.stang(); } catch (e) {} try { server.close(); } catch (e) {}

@@ -304,7 +304,7 @@ function dumpDom(url, { budget = 15000 } = {}) {
     '--headless=new', '--disable-extensions', '--no-first-run', '--no-default-browser-check',
     `--user-data-dir=${profil}`,
     '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader',
-    '--autoplay-policy=no-user-gesture-required',
+    '--mute-audio', '--autoplay-policy=no-user-gesture-required',
     '--window-size=900,1400',
     `--virtual-time-budget=${budget}`, '--dump-dom', url,
   ];
@@ -336,7 +336,7 @@ async function cdpOppna({ w = 412, h = 915, dpr = 1, mobil = true, gpu = false }
   const args = [
     '--headless=new', '--disable-extensions', '--no-first-run', '--no-default-browser-check',
     `--user-data-dir=${profil}`, '--remote-debugging-port=0',
-    '--autoplay-policy=no-user-gesture-required', `--window-size=${w},${h}`,
+    '--mute-audio', '--autoplay-policy=no-user-gesture-required', `--window-size=${w},${h}`,
     '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows',
     ...(gpu ? [] : ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader']),
     'about:blank',

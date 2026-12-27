@@ -137,7 +137,9 @@ async function hamtaPooler() {
 
 // ---------------------------------------------------------------- frågeobjekt
 // q = { kat, t, subj: qid|null, lit: [ämneLit|null, alt0..alt3 lit|null]|null, img, opts: [qid|null x4] (null = bokstavligt), correct, desc: qid, proper: bool }
-const KONT_ORD = ['Q15', 'Q46', 'Q48', 'Q49', 'Q18', 'Q538', 'Q51', 'Q55643'];
+const KONT_ORD = ['Q15', 'Q46', 'Q48', 'Q49', 'Q18', 'Q55643'];
+const TVISTIGA = new Set(['Q219060', 'Q23681', 'Q6250', 'Q1246', 'Q40362', 'Q23334', 'Q5811']);   // omstridda stater: inga fråga om flagga/huvudstad/världsdel
+const KANSLIGT = /dog meat|massacre|genocide|holocaust|slave|nazi|terror|suicide|torture|rape|lynch|apartheid|concentration camp|ethnic cleansing/i;
 function bygg(P) {
   const Qs = [];
   const countries = new Map();
@@ -146,7 +148,7 @@ function bygg(P) {
     if (r.cap) c.cap.add(r.cap); if (r.cont) c.cont.add(r.cont); if (r.cur) c.cur.add(r.cur); if (r.flag) c.flag.add(r.flag); if (r.lang) c.lang.add(r.lang);
     countries.set(r.c, c);
   }
-  const C = [...countries.values()].filter((c) => c.cap.size && c.flag.size);   // riktiga stater med huvudstad och flagga
+  const C = [...countries.values()].filter((c) => c.cap.size && c.flag.size && !TVISTIGA.has(c.id));   // riktiga stater med huvudstad och flagga
   const contOf = new Map(C.map((c) => [c.id, c.cont.size === 1 ? [...c.cont][0] : [...c.cont][0] || null]));
   const cids = C.map((c) => c.id);
   const cset = new Set(cids);
@@ -193,7 +195,7 @@ function bygg(P) {
       if (alt.length === 3 && unik('currency', c.id)) lägg(mk('geografi', 'currency', c.id, null, [cur, ...alt], { proper: false, key: c.id, desc: cur }), rnd);
     }
     if (c.cont.size === 1) {
-      const k = [...c.cont][0]; const konts = [...new Set([...contOf.values()])].filter((x) => x && x !== k);
+      const k = [...c.cont][0]; const konts = KONT_ORD.filter((x) => x !== k);
       if (konts.length >= 3 && KONT_ORD.includes(k) && unik('continent', c.id)) lägg(mk('geografi', 'continent', c.id, null, [k, ...valj(konts, 3, rnd)], { proper: false, key: c.id, desc: k }), rnd);
     }
     if (c.lang.size === 1) {
@@ -330,7 +332,7 @@ function bygg(P) {
   årsfråga('konst', 'yearbook', P.books, 'item', [2, 3, 4, 5, 7, 10, 12, 15, 20, 25], 1000, 2026);
   årsfråga('historia', 'yearevent', P.events, 'item', [1, 2, 3, 5, 8, 10, 15, 20, 30, 50], 1000, 2026);
   // ---- grundämnen
-  const el = P.elements.filter((e) => /^[A-Z][a-z]{0,2}$/.test(e.sym));
+  const el = P.elements.filter((e) => /^[A-Z][a-z]{0,2}$/.test(e.sym) && Number(e.no) <= 118);
   for (const e of el) {
     const rnd = frö(hashNum('el' + e.item));
     const andra = el.filter((x) => x.item !== e.item);
@@ -438,6 +440,8 @@ const normTxt = (s) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f
   const ok = await granskaBilder(Qs.filter((q) => q.img).map((q) => q.img));
   const före = Qs.length;
   Qs = Qs.filter((q) => !q.img || ok.has(q.img));
+  // bara riktiga foton (jpg) utom flaggor; kartor, collage och diagram ger dåliga gissningsfrågor
+  Qs = Qs.filter((q) => !q.img || q.t === 'flag' || (/\.jpe?g$/i.test(q.img) && !/collage|montage|\bmap\b|_map|diagram|logo|locator|location|scheme|plan_/i.test(q.img)));
   Qs.forEach((q) => { if (q.img) q.img = ok.get(q.img).titel; });
   log(`  bilder utan fri licens/storlek bortgallrade: ${före - Qs.length} frågor`);
   // etiketter
@@ -457,7 +461,11 @@ const normTxt = (s) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f
       if (!bra) continue;
       const alla = alt.map((a, i) => a || (q.lit && q.lit[1 + i]) || ''); if (new Set(alla.map(normTxt)).size !== 4) continue;
       if (subj && alla.some((a) => normTxt(a).length >= 4 && normTxt(subj).includes(normTxt(a)))) continue;   // svaret ligger i frågan
+      if ((q.t === 'animal' || q.t === 'plant') && alla.some((a) => /^[A-Z][a-z]+ [a-z]{3,}$/.test(a))) continue;   // latinska artnamn blandade med vardagsnamn: ingen bra fråga
+      if (q.t === 'inventor' && /\d/.test(subj || '')) continue;   // NGC 1234, asteroider m.m. är inga uppfinningar
+      if (KANSLIGT.test(alla.join(' ') + ' ' + (subj || '')) || (q.t === 'who' && false)) continue;
       let d = beskr(lab, q.desc, L); if (d && alla.some((a) => d === a)) d = '';
+      if (q.t === 'symbolof' || q.t === 'elementof') d = '';   // Wikidatas beskrivning av grundämnen är ibland fel
       langs[L] = [subj, ...alt, d];
     }
     if (!langs.en || !langs.sv) { if (!langs.en) continue; }   // engelska krävs alltid (hela raden bygger på en etikettad fråga)

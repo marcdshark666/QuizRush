@@ -10306,6 +10306,7 @@ refreshWorldSelector();
     }
     try{if(window.QRMiljonar)window.QRMiljonar.knappar(rad,sv)}catch(e){varna('miljonar',e)}   // Miljonärsstegen + slumpad övning
     try{if(window.QRVarld)window.QRVarld.knappar(rad,sv)}catch(e){varna('varld',e)}   // Världen: bildfrågor från hela världen
+    try{if(window.QRDagliga)window.QRDagliga.knappar(rad,sv)}catch(e){varna('dagliga',e)}   // Dagens nya frågor (2026-12-28)
     kort.appendChild(rad);rot.appendChild(kort);
   }
 
@@ -10407,7 +10408,6 @@ refreshWorldSelector();
     const antal=MARKE_LISTA.filter((m)=>har[m.id]).length;
     const h=el('h2','qr-marken-rubrik','🏅 '+T('BADGES')+' ');h.appendChild(el('small',null,antal+'/'+MARKE_LISTA.length));rot.appendChild(h);
     const nat=el('div','qr-marken-nat');
-    try{if(window.QRDagliga)window.QRDagliga.knappar(rad,sv)}catch(e){varna('dagliga',e)}   // Dagens nya frågor (2026-12-28)
     for(const m of MARKE_LISTA){
       const k=el('div','qr-marke'+(har[m.id]?' har':''));
       k.appendChild(el('i',null,har[m.id]?m.ikon:'🔒'));k.appendChild(el('b',null,T(m.namn)));k.appendChild(el('span',null,T(m.text)));

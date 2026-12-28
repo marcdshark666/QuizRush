@@ -1,0 +1,38 @@
+{
+  "jungle|lag": {
+    "p50": 8.1,
+    "p95": 11.2,
+    "calls": 288,
+    "fel": 0
+  },
+  "jungle|normal": {
+    "p50": 6.4,
+    "p95": 13.1,
+    "calls": 314,
+    "fel": 0
+  },
+  "city|lag": {
+    "p50": 3.4,
+    "p95": 6,
+    "calls": 196,
+    "fel": 0
+  },
+  "city|normal": {
+    "p50": 2,
+    "p95": 3.1,
+    "calls": 223,
+    "fel": 0
+  },
+  "underwater|lag": {
+    "p50": 2.7,
+    "p95": 3.9,
+    "calls": 238,
+    "fel": 0
+  },
+  "underwater|normal": {
+    "p50": 2,
+    "p95": 3.2,
+    "calls": 245,
+    "fel": 0
+  }
+}

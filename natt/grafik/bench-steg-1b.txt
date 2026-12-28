@@ -1,0 +1,9 @@
+  Port 5241 är upptagen — servern tog 5243
+city|lag           {"fps":0.8,"p50":500,"p95":3649.9,"calls":202,"tris":25565,"fel":0,"n":3}
+city|normal        {"fps":0.8,"p50":3299.8,"p95":5466.5,"calls":209,"tris":31529,"fel":0,"n":3}
+jungle|lag         {"fps":2.3,"p50":466.7,"p95":1000.1,"calls":289,"tris":34060,"fel":0,"n":3}
+jungle|normal      {"fps":1,"p50":683.4,"p95":2833.2,"calls":310,"tris":34492,"fel":0,"n":3}
+underwater|lag     {"fps":5,"p50":200,"p95":816.7,"calls":227,"tris":15536,"fel":0,"n":3}
+underwater|normal  {"fps":4.3,"p50":216.7,"p95":316.7,"calls":244,"tris":24676,"fel":0,"n":3}
+
+klar

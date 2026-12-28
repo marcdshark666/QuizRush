@@ -1,0 +1,104 @@
+  // ------------------------------------------------------------ steg 3: reflektion + ljus
+  // Planar reflektion (egen enkel Reflector: spegelkamera -> halvupplost RT som
+  // marken samplar projektivt), vata ytor, lampor med hus/tak, kaustik under vatten
+  // och lovskugga i djungeln. Allt injiceras i markens befintliga material.
+  var REFL = { city: { k: .95, r: .5 }, hospital: { k: .6, r: .5 }, arctic: { k: .45, r: .5 } };
+  var KAUSTIK = { underwater: 1, ocean: .6 };
+  var LOVSKUGGA = { jungle: 1 };
+
+  function glattaMark(e, st) {
+    var wc = e.worldId, T = THREE;
+    var U = st.U = {
+      qrRefl: { value: null }, qrM: { value: new T.Matrix4() }, qrK: { value: 0 },
+      qrT: { value: 0 }, qrZ: { value: 0 }, qrC: { value: KAUSTIK[wc] || 0 }, qrD: { value: LOVSKUGGA[wc] || 0 }
+    };
+    var rf = REFL[wc];
+    if (rf) {
+      U.qrK.value = rf.k;
+      var mob = mobil();
+      st.reflRes = (st.niva === 'hog' ? rf.r : rf.r * .66) * (mob ? .8 : 1); st.reflVar = (mob && st.niva !== 'hog') ? 2 : 1; st.reflN = 0;
+      st.reflOn = true;
+    }
+    var rakna = 0;
+    for (var i = 0; i < (e.groundTiles || []).length; i++) e.groundTiles[i].grp.traverse(function (o) {
+      var m = o.isMesh && o.material; if (!m || !m.isMeshStandardMaterial || m._qrG) return;
+      m._qrG = 1; rakna++;
+      st.restore.push({ m: m, bump: m.bumpMap, nrm: m.normalMap, rgh: m.roughnessMap, obc: m.onBeforeCompile, key: m.customProgramCacheKey, rf: m.roughness });
+      if (wc === 'city') {
+        // vat asfalt: pussel (lag roughness) i brus, annars matt-glansig
+        var pm = pussel(); st.extra.push(pm); m.roughnessMap = pm; m.roughness = 1; m.metalness = .1;
+      } else if (wc === 'hospital') { m.roughness = .55; }
+      m.onBeforeCompile = function (sh) {
+        for (var k in U) sh.uniforms[k] = U[k];
+        var deklar = 'uniform sampler2D qrRefl; uniform mat4 qrM; uniform float qrK, qrT, qrZ, qrC, qrD; varying vec3 vQrW;\n';
+        sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vQrW;')
+          .replace('#include <project_vertex>', '#include <project_vertex>\n vQrW = (modelMatrix * vec4(transformed, 1.0)).xyz;');
+        var pre = '', post = '';
+        if (KAUSTIK[wc]) pre += '{ vec2 q = vQrW.xz * .55 + vec2(0.0, qrZ * .55); float ca = 0.0;\n for (int i = 0; i < 3; i++) { q += vec2(sin(q.y * 1.9 + qrT * .8 + float(i) * 1.7), cos(q.x * 1.7 - qrT * .6 + float(i) * 2.3)) * .5; ca += abs(sin(q.x * 2.6) * sin(q.y * 2.4)); }\n ca = pow(clamp(ca / 2.2, 0.0, 1.0), 3.0); gl_FragColor.rgb += vec3(.18, .5, .65) * ca * qrC; }\n';
+        if (LOVSKUGGA[wc]) pre += '{ vec2 q = vQrW.xz * .9 + vec2(0.0, qrZ * .9); float d = sin(q.x * 1.1 + sin(q.y * .9 + qrT * .15)) + sin(q.y * 1.3 + sin(q.x * .7 - qrT * .1)) * .8;\n gl_FragColor.rgb *= 1.0 - qrD * (1.0 - smoothstep(-.7, .8, d)) * .42; }\n';
+        if (rf) post = '{ vec4 rp = qrM * vec4(vQrW, 1.0); vec3 rc = texture2D(qrRefl, rp.xy / rp.w).rgb;\n float fr = pow(1.0 - clamp(dot(normalize(vViewPosition), normal), 0.0, 1.0), 3.0);\n float kk = qrK * (.12 + .88 * fr) * clamp(1.0 - roughnessFactor * 1.1, 0.0, 1.0);\n gl_FragColor.rgb = mix(gl_FragColor.rgb, rc, clamp(kk, 0.0, 1.0)); }\n';
+        sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\n' + deklar)
+          .replace('#include <tonemapping_fragment>', pre + '#include <tonemapping_fragment>\n' + post);
+      };
+      m.customProgramCacheKey = function () { return 'qrmark-' + wc; };
+      m.needsUpdate = true;
+    });
+  }
+  function pussel() {
+    var N = 128, c = canv(N), x = c.getContext('2d'), im = x.createImageData(N, N);
+    for (var y = 0; y < N; y++) for (var xx = 0; xx < N; xx++) {
+      var n = fbm(xx / N, y / N, 3, 21, 4), p = ss(.46, .6, n), g = (.1 + .6 * p + .15 * fbm(xx / N, y / N, 16, 5, 2)) * 255, o = (y * N + xx) * 4;
+      im.data[o] = g; im.data[o + 1] = g; im.data[o + 2] = g; im.data[o + 3] = 255;
+    }
+    x.putImageData(im, 0, 0); return tex(c, false);
+  }
+
+  // Speglingspasset: marken doljs, kameran speglas i y=0, bilden hamnar i st.reflRT.
+  function reflPass(e, st) {
+    var T = THREE, r = e.renderer, cam = e.camera;
+    var w = Math.max(64, Math.round(st.w * st.reflRes)), h = Math.max(64, Math.round(st.h * st.reflRes));
+    if (!st.reflRT || st.reflRT.width !== w || st.reflRT.height !== h) {
+      if (st.reflRT) st.reflRT.dispose();
+      st.reflRT = mkRT(w, h, 0, true); st.U.qrRefl.value = st.reflRT.texture;
+      if (!st.vcam) st.vcam = new T.PerspectiveCamera();
+    }
+    var vc = st.vcam, p = cam.position, d = st.tmp1 || (st.tmp1 = new T.Vector3());
+    cam.updateMatrixWorld(); cam.getWorldDirection(d);
+    vc.position.set(p.x, -p.y, p.z); vc.up.set(0, -1, 0); vc.lookAt(p.x + d.x, -p.y - d.y, p.z + d.z);
+    vc.projectionMatrix.copy(cam.projectionMatrix); vc.near = cam.near; vc.far = cam.far; vc.updateMatrixWorld();
+    var M = st.U.qrM.value; M.set(.5, 0, 0, .5, 0, .5, 0, .5, 0, 0, .5, .5, 0, 0, 0, 1);
+    M.multiply(vc.projectionMatrix); M.multiply(vc.matrixWorldInverse);
+    var tiles = e.groundTiles || [], i;
+    for (i = 0; i < tiles.length; i++) tiles[i].grp.visible = false;
+    var sa = r.shadowMap.autoUpdate; r.shadowMap.autoUpdate = false;
+    var vis = st.root ? st.root.visible : true;
+    r.setRenderTarget(st.reflRT); r.render(e.scene, vc);
+    r.shadowMap.autoUpdate = sa; r.setRenderTarget(null);
+    for (i = 0; i < tiles.length; i++) tiles[i].grp.visible = true;
+  }
+
+  // Gatlampor med mast, arm, tak (hus) och gloedlampa (HDR). Bara city.
+  function byggLampor(e, st) {
+    if (e.worldId !== 'city') return;
+    var T = THREE, G = st.geos;
+    var mPole = new T.MeshStandardMaterial({ color: 0x20242c, roughness: .55, metalness: .6 }), mBulb = new T.MeshBasicMaterial({ color: 0xffffff, fog: true });
+    st.mats.push(mPole, mBulb); st.lampor = [];
+    var m = new T.Matrix4(), q = new T.Quaternion(), pos = new T.Vector3(), sk = new T.Vector3(), c = new T.Color(), id = new T.Quaternion();
+    var zs = [-3.5, -12.5], N = zs.length * 2;
+    for (var i = 0; i < SEG_N; i++) {
+      var pole = new T.InstancedMesh(G.cyl, mPole, N), arm = new T.InstancedMesh(G.box, mPole, N), tak = new T.InstancedMesh(G.box, mPole, N), bulb = new T.InstancedMesh(G.kula, mBulb, N);
+      var r = slump(hash('lampor' + i)), j = 0;
+      for (var zi = 0; zi < zs.length; zi++) for (var s = -1; s <= 1; s += 2) {
+        var z = zs[zi] + (r() - .5) * 3, x = s * 4.3;
+        pos.set(x, 0, z); sk.set(.07, 5.4, .07); m.compose(pos, id, sk); pole.setMatrixAt(j, m);
+        pos.set(x - s * .55, 5.3, z); sk.set(1.1, .07, .07); m.compose(pos, id, sk); arm.setMatrixAt(j, m);
+        pos.set(x - s * 1.1, 5.28, z); sk.set(.8, .1, .38); m.compose(pos, id, sk); tak.setMatrixAt(j, m);
+        pos.set(x - s * 1.1, 5.2, z); sk.set(.14, .14, .14); m.compose(pos, id, sk); bulb.setMatrixAt(j, m);
+        c.setRGB(7, 5.2, 3.2); bulb.setColorAt(j, c);
+        st.lampor.push({ seg: i, x: x - s * 1.1, y: 5.2, z: z });
+        j++;
+      }
+      [pole, arm, tak, bulb].forEach(function (im) { im.instanceMatrix.needsUpdate = true; if (im.instanceColor) im.instanceColor.needsUpdate = true; im.frustumCulled = false; im.userData.ingenSkugga = true; st.segment(i).add(im); });
+    }
+  }
+

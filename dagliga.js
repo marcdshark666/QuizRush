@@ -126,7 +126,7 @@
     stilar();
     var b = document.createElement('button'); b.type = 'button'; b.setAttribute('data-dagliga', '1');
     b.title = svenska ? 'Ca 10 nya frågor varje dag, aldrig samma igen' : 'About 10 new questions every day, never repeated';
-    var i = document.createElement('i'); i.textContent = '\uD83D\uDCC5'; b.appendChild(i);
+    var i = document.createElement('i'); i.textContent = '\u2728'; b.appendChild(i);
     var s = document.createElement('span'); s.className = 'qr-egen'; s.textContent = svenska ? 'Dagens nya frågor' : 'New questions today'; b.appendChild(s);
     b.addEventListener('click', function () { try { if (window.lasUppLjud) window.lasUppLjud(); } catch (e) {} starta(); });
     rad.appendChild(b);

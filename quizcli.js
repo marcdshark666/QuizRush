@@ -795,7 +795,7 @@ function deploy() {
   const kommando = 'npx --yes vercel@latest deploy --prod --yes';
   console.log(dov(`  ${kommando}`));
   const r = spawnSync('cmd.exe', ['/d', '/s', '/c', kommando],
-    { cwd: DIR, encoding: 'utf8', timeout: 6 * 60 * 1000, windowsHide: true, env: vercelEnv() });
+    { cwd: process.env.QR_DEPLOY_DIR || DIR, encoding: 'utf8', timeout: 6 * 60 * 1000, windowsHide: true, env: vercelEnv() });
   const ut = `${r.stdout || ''}\n${r.stderr || ''}`.replace(/\x1b\[[0-9;]*[a-zA-Z]/g, '');
   if (r.status !== 0) {
     console.error(rod(`Deployen misslyckades (${r.status}):`));

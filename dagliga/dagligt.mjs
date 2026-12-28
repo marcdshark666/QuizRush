@@ -21,6 +21,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import os from 'node:os';
 import { spawnSync } from 'node:child_process';
 
 const HAR = path.dirname(fileURLToPath(import.meta.url));
@@ -220,9 +221,16 @@ async function publicera(datum) {
   } else logg('inget nytt att committa');
   const ps = git('push', 'origin', 'HEAD'); logg('push: ' + (ps.status === 0 ? 'OK' : 'FEL ' + (ps.stderr || '').slice(-300)));
   git('push', 'origin', tagg);
+  // Deploy alltid fran en ren export av HEAD (det som ar committat), aldrig fran arbetsmappen: en annan agent kan ha
+  // halvfardiga, ocommittade andringar dar, och dem ska inte ut i produktion av en schemalagd korning.
   const fr = fremmandeAndringar();
-  if (fr.length) { logg('deploy hoppas over: ocommittade andringar av annan agent (' + fr.slice(0, 6).join(', ') + '). De deployas i samma veva som deras eget arbete.'); return 0; }
-  const d = kor('node', ['quizcli.js', 'deploy', '--ja'], { timeout: 420000 });
+  if (fr.length) logg('obs: ocommittade andringar av annan agent hoppas over i deployen (' + fr.slice(0, 6).join(', ') + ')');
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'quizrush-deploy-'));
+  const ex = spawnSync('cmd.exe', ['/d', '/s', '/c', `git archive HEAD | tar -x -C "${tmp}"`], { cwd: ROT, encoding: 'utf8', windowsHide: true, timeout: 120000 });
+  if (ex.status !== 0) { logg('FEL export av HEAD: ' + (ex.stderr || '').slice(-200)); return 5; }
+  fs.cpSync(path.join(ROT, '.vercel'), path.join(tmp, '.vercel'), { recursive: true });
+  const d = spawnSync('node', [path.join(ROT, 'quizcli.js'), 'deploy', '--ja'], { cwd: ROT, encoding: 'utf8', windowsHide: true, timeout: 420000, env: { ...process.env, QR_DEPLOY_DIR: tmp } });
+  try { fs.rmSync(tmp, { recursive: true, force: true }); } catch { /* tmp rensas av systemet senare */ }
   logg('deploy: ' + (d.status === 0 ? 'OK ' + ((d.stdout || '').match(/Publicerad: (\S+)/) || [])[1] : 'FEL ' + d.status + ' ' + ((d.stdout || '') + (d.stderr || '')).slice(-300)));
   return d.status === 0 ? 0 : 5;
 }

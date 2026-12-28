@@ -90,7 +90,11 @@ export function giltigFraga(q, a) {
 }
 
 // ---- kalla 1: Open Trivia DB (en kategori i taget, 5,5 s mellan anropen)
-const OTDB_KAT = { 9: 'Allmanbildning', 10: 'Bocker', 11: 'Film', 12: 'Musik', 14: 'TV', 17: 'Naturvetenskap', 20: 'Mytologi', 21: 'Sport', 22: 'Geografi', 23: 'Historia', 25: 'Konst', 27: 'Djur' };
+const OTDB_KAT = {
+  9: 'Allmänbildning', 10: 'Böcker', 11: 'Film', 12: 'Musik', 14: 'TV', 15: 'Spel',
+  17: 'Naturvetenskap', 18: 'Teknik & Datorer', 19: 'Matematik', 20: 'Mytologi',
+  21: 'Sport', 22: 'Geografi', 23: 'Historia', 25: 'Konst', 27: 'Djur', 28: 'Fordon', 30: 'Teknik'
+};
 async function otdbHamta(kat, antal) {
   const url = `https://opentdb.com/api.php?amount=${antal}&type=multiple&category=${kat}&encode=url3986`;
   for (let f = 0; f < 3; f++) {
@@ -137,20 +141,40 @@ const SV_VARLDSDELAR = ['Europa', 'Asien', 'Afrika', 'Nordamerika', 'Sydamerika'
 export async function hamtaLander() {
   const q1 = `SELECT ?landL ?kapL WHERE { ?l wdt:P31 wd:Q3624078; wdt:P36 ?k. FILTER NOT EXISTS { ?l wdt:P576 ?s } ?l rdfs:label ?landL FILTER(lang(?landL)="sv") ?k rdfs:label ?kapL FILTER(lang(?kapL)="sv") } LIMIT 600`;
   const q2 = `SELECT ?landL ?delL WHERE { ?l wdt:P31 wd:Q3624078; wdt:P30 ?d. FILTER NOT EXISTS { ?l wdt:P576 ?s } ?l rdfs:label ?landL FILTER(lang(?landL)="sv") ?d rdfs:label ?delL FILTER(lang(?delL)="sv") } LIMIT 800`;
-  const kap = {}, del = {};
+  const q3 = `SELECT ?landL ?valL WHERE { ?l wdt:P31 wd:Q3624078; wdt:P38 ?v. FILTER NOT EXISTS { ?l wdt:P576 ?s } ?l rdfs:label ?landL FILTER(lang(?landL)="sv") ?v rdfs:label ?valL FILTER(lang(?valL)="sv") } LIMIT 600`;
+  const q4 = `SELECT ?elL ?sym WHERE { ?e wdt:P31 wd:Q11344; wdt:P246 ?sym; wdt:P1086 ?z. FILTER(?z <= 92) ?e rdfs:label ?elL FILTER(lang(?elL)="sv") } LIMIT 200`;
+  const kap = {}, del = {}, val = {}, kemi = {};
   for (const b of await sparql(q1)) { const l = b.landL.value, k = b.kapL.value; (kap[l] = kap[l] || new Set()).add(k); }
-  await sov(2000);
+  await sov(1500);
   for (const b of await sparql(q2)) { const l = b.landL.value, d = b.delL.value; if (SV_VARLDSDELAR.includes(d)) (del[l] = del[l] || new Set()).add(d); }
+  await sov(1500);
+  try {
+    for (const b of await sparql(q3)) { const l = b.landL.value, v = b.valL.value; if (!/\d/.test(v) && v.length <= 40) (val[l] = val[l] || new Set()).add(v); }
+  } catch (e) { logg('Wikidata valutor hoppades over: ' + e.message); }
+  await sov(1500);
+  try {
+    for (const b of await sparql(q4)) { const el = b.elL.value, sym = b.sym.value; if (/^[A-Z][a-z]?$/.test(sym)) (kemi[sym] = kemi[sym] || new Set()).add(el); }
+  } catch (e) { logg('Wikidata kemi hoppades over: ' + e.message); }
   const ent = (o) => Object.entries(o).filter(([, s]) => s.size === 1).map(([l, s]) => [l, [...s][0]]);
-  return { kap: ent(kap).filter(([l, k]) => l !== k && !/\d/.test(l + k)), del: ent(del) };
+  return {
+    kap: ent(kap).filter(([l, k]) => l !== k && !/\d/.test(l + k)),
+    del: ent(del),
+    val: ent(val).filter(([l, v]) => l.toLowerCase() !== v.toLowerCase()),
+    kemi: ent(kemi)
+  };
 }
-export function wdFragor(data, r, ford, antal = 2) {
+export function wdFragor(data, r, ford, antal = 4) {
   const out = [];
-  const foreg = (land, ord) => ford.texter.some((t) => t.includes(land.toLowerCase()) && t.includes(ord));
-  const kapKnown = data.kap.filter(([l]) => !foreg(l, 'huvudstad') && !foreg(l, 'capital'));
-  const delKnown = data.del.filter(([l]) => !foreg(l, 'världsdel') && !foreg(l, 'kontinent'));
-  const allaKap = data.kap.map(([, k]) => k);
-  const mall = blanda(['kap', 'land', 'del'], r);
+  const kapL = data.kap || [], delL = data.del || [], valL = data.val || [], kemiL = data.kemi || [];
+  const foreg = (ord1, ord2) => ford.texter.some((t) => t.includes(ord1.toLowerCase()) && t.includes(ord2));
+  const kapKnown = kapL.filter(([l]) => !foreg(l, 'huvudstad') && !foreg(l, 'capital'));
+  const delKnown = delL.filter(([l]) => !foreg(l, 'världsdel') && !foreg(l, 'kontinent'));
+  const valKnown = valL.filter(([l]) => !foreg(l, 'valuta') && !foreg(l, 'currency'));
+  const kemiKnown = kemiL.filter(([sym, el]) => !foreg(el, 'grundämne') && !foreg(el, 'beteckning') && !ford.texter.some((t) => t.includes('kemiska beteckningen ' + sym.toLowerCase())));
+  const allaKap = kapL.map(([, k]) => k);
+  const allaVal = [...new Set(valL.map(([, v]) => v))];
+  const allaEl = [...new Set(kemiL.map(([, el]) => el))];
+  const mall = blanda(['kap', 'land', 'del', 'val', 'kemi'], r);
   for (const m of mall) {
     if (out.length >= antal) break;
     if (m === 'kap' && kapKnown.length >= 4) {
@@ -159,12 +183,20 @@ export function wdFragor(data, r, ford, antal = 2) {
       out.push({ q: `Vilken stad är huvudstad i ${land}?`, a: [kap].concat(fel), kat: 'Geografi', sprak: 'sv', kalla: 'wikidata' });
     } else if (m === 'land' && kapKnown.length >= 4) {
       const [land, kap] = blanda(kapKnown, r)[0];
-      const fel = blanda(data.kap.map(([l]) => l).filter((l) => l !== land), r).slice(0, 3);
+      const fel = blanda(kapL.map(([l]) => l).filter((l) => l !== land), r).slice(0, 3);
       out.push({ q: `Vilket land har ${kap} som huvudstad?`, a: [land].concat(fel), kat: 'Geografi', sprak: 'sv', kalla: 'wikidata' });
     } else if (m === 'del' && delKnown.length >= 4) {
       const [land, d] = blanda(delKnown, r)[0];
       const fel = blanda(SV_VARLDSDELAR.filter((x) => x !== d), r).slice(0, 3);
       out.push({ q: `I vilken världsdel ligger ${land}?`, a: [d].concat(fel), kat: 'Geografi', sprak: 'sv', kalla: 'wikidata' });
+    } else if (m === 'val' && valKnown.length >= 4 && allaVal.length >= 4) {
+      const [land, v] = blanda(valKnown, r)[0];
+      const fel = blanda(allaVal.filter((x) => x !== v), r).slice(0, 3);
+      out.push({ q: `Vilken valuta används i ${land}?`, a: [v].concat(fel), kat: 'Samhälle', sprak: 'sv', kalla: 'wikidata' });
+    } else if (m === 'kemi' && kemiKnown.length >= 4 && allaEl.length >= 4) {
+      const [sym, el] = blanda(kemiKnown, r)[0];
+      const fel = blanda(allaEl.filter((x) => x !== el), r).slice(0, 3);
+      out.push({ q: `Vilket grundämne har den kemiska beteckningen ${sym}?`, a: [el].concat(fel), kat: 'Naturvetenskap', sprak: 'sv', kalla: 'wikidata' });
     }
   }
   return out.filter((x) => giltigFraga(x.q, x.a));
@@ -175,7 +207,7 @@ export async function byggDag(datum, { rot = ROT, hamtaOtdb = fran_opentdb, hamt
   const r = rng('quizrush-dagligt-' + datum);
   const ford = laddaBefintliga(rot);
   let wd = [];
-  try { wd = wdFragor(await hamtaWd(), r, ford, 2); } catch (e) { logg('Wikidata misslyckades: ' + e.message); }
+  try { wd = wdFragor(await hamtaWd(), r, ford, 4); } catch (e) { logg('Wikidata misslyckades: ' + e.message); }
   const ot = await hamtaOtdb(r, ford, MAL - wd.length + 2);
   const alla = [], sett = new Set();
   for (const x of wd.concat(ot)) {

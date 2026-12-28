@@ -20,26 +20,36 @@
   try { if (rm && rm.addEventListener) rm.addEventListener('change', uppdatera); } catch (e) {}
   function av() { return lugn() || root.classList.contains('qr-lagfx'); }
 
-  // ---- confetti: en canvas, ~40 partiklar, rAF i högst 1,3 s, tas bort efteråt
+  // ---- confetti: en högupplöst (DPR upp till 2x, 1.25x på mobil) canvas, dt-oberoende rAF i högst 1,3 s
   var kor = false;
+  var mobil = false;
+  try { mobil = matchMedia('(pointer: coarse)').matches || Math.min(innerWidth, innerHeight) < 700; } catch (e) {}
   function konfetti(antal, kraft) {
     if (av() || kor) return;
     try {
       var c = document.createElement('canvas'); c.id = 'qr-konfetti';
-      var w = c.width = Math.min(innerWidth, 900), h = c.height = Math.min(innerHeight, 900);
+      var dpr = Math.min(window.devicePixelRatio || 1, mobil ? 1.25 : 2);
+      var vw = Math.min(innerWidth, 1200), vh = Math.min(innerHeight, 1200);
+      c.width = Math.round(vw * dpr); c.height = Math.round(vh * dpr);
       document.body.appendChild(c);
-      var g = c.getContext('2d'), f = ['#fd9000', '#26e6ff', '#c7ff5e', '#ff2d55', '#ffffff', '#ffd54a'], p = [], n = antal || 36;
-      for (var i = 0; i < n; i++) p.push({ x: w / 2 + (Math.random() - .5) * w * .3, y: h * .42, vx: (Math.random() - .5) * 11 * (kraft || 1), vy: -Math.random() * 11 * (kraft || 1) - 3, r: 3 + Math.random() * 4, a: Math.random() * 6, va: (Math.random() - .5) * .4, c: f[i % f.length] });
-      kor = true; var t0 = performance.now();
+      var g = c.getContext('2d');
+      var f = ['#fd9000', '#26e6ff', '#c7ff5e', '#ff2d55', '#ffffff', '#ffd54a'], p = [], n = Math.min(antal || 36, mobil ? 22 : 70);
+      for (var i = 0; i < n; i++) p.push({ x: vw / 2 + (Math.random() - .5) * vw * .3, y: vh * .42, vx: (Math.random() - .5) * 11 * (kraft || 1), vy: -Math.random() * 11 * (kraft || 1) - 3, r: 3 + Math.random() * 4, a: Math.random() * 6, va: (Math.random() - .5) * .36, c: f[i % f.length] });
+      kor = true; var t0 = performance.now(), prev = t0;
       (function steg(nu) {
         var t = nu - t0;
-        g.clearRect(0, 0, w, h);
+        var dt = Math.min(Math.max(nu - prev, 1), 40) / 16.667; prev = nu;
+        g.setTransform(dpr, 0, 0, dpr, 0, 0);
+        g.clearRect(0, 0, vw, vh);
         if (t > 1300) { c.remove(); kor = false; return; }
         var fade = t > 900 ? 1 - (t - 900) / 400 : 1;
         g.globalAlpha = fade;
+        var drag = Math.pow(.985, dt);
         for (var k = 0; k < p.length; k++) {
-          var q = p[k]; q.vy += .38; q.x += q.vx; q.y += q.vy; q.a += q.va; q.vx *= .985;
-          g.save(); g.translate(q.x, q.y); g.rotate(q.a); g.fillStyle = q.c; g.fillRect(-q.r, -q.r / 2, q.r * 2, q.r); g.restore();
+          var q = p[k]; q.vy += .38 * dt; q.x += q.vx * dt; q.y += q.vy * dt; q.a += q.va * dt; q.vx *= drag;
+          var cs = Math.cos(q.a) * dpr, sn = Math.sin(q.a) * dpr;
+          g.setTransform(cs, sn, -sn, cs, q.x * dpr, q.y * dpr);
+          g.fillStyle = q.c; g.fillRect(-q.r, -q.r / 2, q.r * 2, q.r);
         }
         requestAnimationFrame(steg);
       })(t0);
@@ -47,7 +57,16 @@
   }
 
   function obs(el, opt, fn) { try { if (el && window.MutationObserver) { var m = new MutationObserver(fn); m.observe(el, opt); return m; } } catch (e) {} return null; }
-  function visa(el, klass, ms) { if (!el) return; el.classList.remove(klass); void el.offsetWidth; el.classList.add(klass); setTimeout(function () { el.classList.remove(klass); }, ms || 600); }
+  // Undvik synkron forced reflow (offsetWidth) mitt under 3D-rendering på mobil.
+  function visa(el, klass, ms) {
+    if (!el) return;
+    el.classList.remove(klass);
+    requestAnimationFrame(function () {
+      if (!el.isConnected) return;
+      el.classList.add(klass);
+      setTimeout(function () { el.classList.remove(klass); }, ms || 600);
+    });
+  }
 
   function installera() {
     // 1) Svar: pulsen/skakningen styrs av CSS på .correct/.wrong; här märker vi bara ny fråga så ingången spelas en gång.

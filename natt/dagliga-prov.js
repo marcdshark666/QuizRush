@@ -38,6 +38,8 @@ const ok = (n, v, d) => { if (!v) fel++; r.push(`${v ? 'OK ' : 'FEL'} ${n}${d !=
   ok('Wikidata-mall ger 4 olika alternativ med rätt först', wd.length >= 1 && wd.every((x) => x.a.length === 4 && new Set(x.a).size === 4));
   const wd2 = lib.wdFragor({ kap: [['Peru', 'Lima'], ['Chile', 'Santiago'], ['Bolivia', 'Sucre'], ['Kuba', 'Havanna'], ['Fiji', 'Suva']], del: [] }, lib.rng('t'), { hashar: new Set(), texter: ['vilken stad är huvudstad i peru?', 'vilken stad är huvudstad i chile?', 'vilken stad är huvudstad i bolivia?', 'vilken stad är huvudstad i kuba?', 'vilken stad är huvudstad i fiji?'] }, 2);
   ok('Dedupe: land som redan har huvudstadsfråga hoppas över', wd2.length === 0);
+  const wd3 = lib.wdFragor({ kap: [], del: [], val: [['Japan', 'yen'], ['Polen', 'zloty'], ['Schweiz', 'schweizisk franc'], ['Indien', 'indisk rupie']], kemi: [['Au', 'guld'], ['Ag', 'silver'], ['Fe', 'järn'], ['Cu', 'koppar']] }, lib.rng('t2'), { hashar: new Set(), texter: [] }, 4);
+  ok('Wikidata valutor & kemi ger giltiga svenska frågor i Samhälle/Naturvetenskap', wd3.length === 2 && wd3.some((x) => x.kat === 'Samhälle') && wd3.some((x) => x.kat === 'Naturvetenskap'));
 
   if (!BARA) {
     const q = require('../quizcli.js');
@@ -56,7 +58,7 @@ const ok = (n, v, d) => { if (!v) fel++; r.push(`${v ? 'OK ' : 'FEL'} ${n}${d !=
       const o1 = JSON.parse(s1);
       ok('10 frågor med 4 giltiga alternativ', o1.n === 10 && o1.ok, s1.slice(0, 80));
       const s2 = JSON.parse(await ev("QRDagliga._osedda(10,true).then(l=>JSON.stringify({n:l.length,h:l.map(x=>x._hash)}))"));
-      ok('Redan sedda frågor kommer inte igen', s2.h.every((h) => !o1.h.includes(h)) && s2.n < 10, 'andra dragningen: ' + s2.n);
+      ok('Redan sedda frågor kommer inte igen', s2.h.every((h) => !o1.h.includes(h)) && (idx.dagar.length > 1 || s2.n < 10), 'andra dragningen: ' + s2.n);
       await ev("localStorage.removeItem('quizrush_dagliga_sedda');QRSedda._nollstall()");
       const fel = [];
       // Spela en runda via knappen och kolla att spelet startar utan fel

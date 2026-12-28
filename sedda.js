@@ -55,6 +55,8 @@
       Object.keys(mi).forEach(function (n) { (Array.isArray(mi[n]) ? mi[n] : []).forEach(function (h) { if (!(h in m)) m[h] = 0; }); });
       var va = rd('quizrush_varld_sedda') || {};
       Object.keys(va).forEach(function (k) { (Array.isArray(va[k]) ? va[k] : []).forEach(function (h) { if (!(('v' + h) in m)) m['v' + h] = 0; }); });
+      var dg = rd('quizrush_dagliga_sedda') || [];
+      (Array.isArray(dg) ? dg : []).forEach(function (h) { if (!(h in m)) m[h] = 0; });
       var bk = rd('quizrush_bank') || {};
       Object.keys(bk).forEach(function (k) {
         var p = bk[k], t = p && p.q && p.q.question;

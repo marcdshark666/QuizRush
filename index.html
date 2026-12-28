@@ -106,12 +106,12 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 
 /* ===== GAME SCREEN ===== */
 #game-screen{background:#000;flex-direction:column}
-#game-canvas-container{position:absolute;top:0;left:0;width:100%;height:100%;z-index:0}
-#game-canvas-container canvas{width:100%!important;height:100%!important}
+#game-canvas-container{position:absolute;top:0;left:0;width:100%;height:100%;z-index:0;contain:strict}
+#game-canvas-container canvas{width:100%!important;height:100%!important;display:block}
 
 /* Compact HUD - top of screen, transparent */
 .game-hud{position:absolute;top:0;left:0;right:0;z-index:10;padding:8px 18px 0;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}
-.hud-stat{min-width:112px;padding:12px 18px;border-radius:26px;background:rgba(26,18,16,.72);backdrop-filter:blur(20px) saturate(1.15);display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid rgba(255,255,255,.06);box-shadow:0 16px 32px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.06);font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:16px;line-height:1;transition:all .2s}
+.hud-stat{min-width:112px;padding:12px 18px;border-radius:26px;background:rgba(26,18,16,.72);backdrop-filter:blur(20px) saturate(1.15);display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid rgba(255,255,255,.06);box-shadow:0 16px 32px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.06);font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:16px;line-height:1;font-variant-numeric:tabular-nums;contain:layout style;transition:transform .2s,opacity .2s,background-color .2s}
 .hud-stat.time{justify-content:flex-start;background:linear-gradient(180deg,rgba(10,105,124,.78),rgba(10,80,96,.65));color:#48e5ff;text-shadow:0 0 16px rgba(72,229,255,.35)}
 .hud-stat.score{justify-content:flex-end;background:linear-gradient(180deg,rgba(77,112,18,.84),rgba(55,88,11,.66));color:#c7ff5e;text-shadow:0 0 16px rgba(199,255,94,.35)}
 .hud-stat.life{min-width:126px;background:linear-gradient(180deg,rgba(78,16,24,.84),rgba(48,10,18,.7));color:#ff7094}
@@ -147,7 +147,7 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .q-opt:nth-child(2){grid-column:3;grid-row:1}
 .q-opt:nth-child(3){grid-column:1;grid-row:2}
 .q-opt:nth-child(4){grid-column:3;grid-row:2}
-.q-opt{pointer-events:auto;display:flex;align-items:flex-start;gap:8px;min-height:44px;padding:9px 10px;background:rgba(6,10,8,.55);backdrop-filter:blur(10px);border:2px solid rgba(255,255,255,.1);border-radius:var(--radius-md);cursor:pointer;transition:all .14s cubic-bezier(.22,1,.36,1);color:var(--text)}
+.q-opt{pointer-events:auto;display:flex;align-items:flex-start;gap:8px;min-height:44px;padding:9px 10px;background:rgba(6,10,8,.55);backdrop-filter:blur(10px);border:2px solid rgba(255,255,255,.1);border-radius:var(--radius-md);cursor:pointer;contain:layout style;transition:transform .14s cubic-bezier(.22,1,.36,1),opacity .18s,background-color .14s,border-color .14s;color:var(--text)}
 /* Narrow screens: slimmer side columns, still a clear center gap */
 @media (max-width:640px){
   .q-strip .q-opts{grid-template-columns:minmax(120px,42vw) 1fr minmax(120px,42vw);gap:6px;left:8px;right:8px;bottom:10px}
@@ -351,10 +351,10 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 .coin-toast.show{transform:translateX(-50%) translateY(0)}
 
 /* ===== GAME VISUAL FX ===== */
-/* Danger vignette — red glow at screen edges when enemy is close */
-#danger-vignette{position:absolute;top:0;left:0;width:100%;height:100%;z-index:6;pointer-events:none;opacity:0;transition:opacity .4s;box-shadow:inset 0 0 120px rgba(255,0,0,.55)}
+/* Danger vignette — red glow at screen edges when enemy is close (GPU-kompositerad opacity) */
+#danger-vignette{position:absolute;top:0;left:0;width:100%;height:100%;z-index:6;pointer-events:none;opacity:0;transition:opacity .4s;box-shadow:inset 0 0 130px rgba(255,0,0,.65)}
 #danger-vignette.pulse{animation:vignettePulse 1s ease-in-out infinite}
-@keyframes vignettePulse{0%,100%{box-shadow:inset 0 0 100px rgba(255,0,0,.45)} 50%{box-shadow:inset 0 0 160px rgba(255,0,0,.75)}}
+@keyframes vignettePulse{0%,100%{opacity:.55} 50%{opacity:1}}
 
 /* Screen flash on correct/wrong answer */
 #screen-flash{position:absolute;top:0;left:0;width:100%;height:100%;z-index:32;pointer-events:none;opacity:0;transition:opacity .08s}
@@ -370,9 +370,9 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 /* World indicator badge in HUD */
 #hud-world-badge{padding:7px 14px;border-radius:20px;background:rgba(0,0,0,.5);backdrop-filter:blur(14px);font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:13px;letter-spacing:.5px;pointer-events:none;border:1px solid rgba(255,255,255,.08);text-shadow:0 0 10px currentColor}
 
-/* Hearts danger animation */
+/* Hearts danger animation (bara transform/opacity — inga dyra filter-repaints) */
 #hud-hearts.danger{animation:heartDanger .6s ease-in-out infinite}
-@keyframes heartDanger{0%,100%{transform:scale(1);filter:brightness(1)} 50%{transform:scale(1.2);filter:brightness(1.5) drop-shadow(0 0 8px #ff2d55)}}
+@keyframes heartDanger{0%,100%{transform:scale(1);opacity:1} 50%{transform:scale(1.18);opacity:.82}}
 
 /* Jump indicator */
 #jump-indicator{position:absolute;bottom:56%;left:50%;transform:translateX(-50%);z-index:8;pointer-events:none;font-size:22px;font-weight:900;letter-spacing:2px;opacity:0;color:#fff;text-shadow:0 0 20px rgba(255,255,255,.8);transition:opacity .15s}
@@ -395,12 +395,12 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
    🎸 GUITAR HERO FEVER / BOOST SYSTEM
    ========================================================= */
 /* Streak dot bar */
-#streak-hud{position:absolute;top:70px;left:50%;transform:translateX(-50%);z-index:12;display:flex;align-items:center;gap:7px;padding:8px 18px;background:rgba(0,0,0,.55);backdrop-filter:blur(18px);border-radius:999px;border:1px solid rgba(255,255,255,.07);pointer-events:none;transition:all .35s}
-.streak-dot{width:16px;height:16px;border-radius:50%;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.12);transition:all .22s cubic-bezier(.34,1.56,.64,1);flex-shrink:0}
+#streak-hud{position:absolute;top:70px;left:50%;transform:translateX(-50%);z-index:12;display:flex;align-items:center;gap:7px;padding:8px 18px;background:rgba(0,0,0,.55);backdrop-filter:blur(18px);border-radius:999px;border:1px solid rgba(255,255,255,.07);pointer-events:none;transition:border-color .35s,opacity .35s}
+.streak-dot{width:16px;height:16px;border-radius:50%;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.12);transition:transform .22s cubic-bezier(.34,1.56,.64,1),background-color .22s,border-color .22s;flex-shrink:0}
 .streak-dot.lit{background:radial-gradient(circle,#aaddff 0%,#2255dd 100%);border-color:#88ccff;box-shadow:0 0 10px rgba(80,150,255,.9),0 0 22px rgba(40,100,255,.5)}
 .streak-dot.lit5{animation:dot5Pulse .6s cubic-bezier(.34,1.56,.64,1) forwards}
-@keyframes dot5Pulse{0%{transform:scale(1)} 35%{transform:scale(2.2);box-shadow:0 0 24px #88eeff,0 0 48px rgba(40,100,255,.7)} 65%{transform:scale(1.4)} 100%{transform:scale(1.15)}}
-#streak-label{font-family:'Plus Jakarta Sans',sans-serif;font-size:9px;font-weight:800;letter-spacing:2.5px;color:rgba(255,255,255,.4);text-transform:uppercase;margin-left:6px;transition:all .3s}
+@keyframes dot5Pulse{0%{transform:scale(1)} 35%{transform:scale(2.1)} 65%{transform:scale(1.35)} 100%{transform:scale(1.15)}}
+#streak-label{font-family:'Plus Jakarta Sans',sans-serif;font-size:9px;font-weight:800;letter-spacing:2.5px;color:rgba(255,255,255,.4);text-transform:uppercase;margin-left:6px;transition:color .3s,opacity .3s}
 #streak-hud.boosting{border-color:rgba(80,160,255,.5);box-shadow:0 0 24px rgba(40,120,255,.35)}
 #streak-hud.boosting #streak-label{color:#88eeff;animation:streakLabelPulse .8s ease-in-out infinite}
 #streak-hud.boosting .streak-dot{animation:boostDotPulse 1s ease-in-out infinite}
@@ -409,8 +409,8 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 #streak-hud.boosting .streak-dot:nth-child(3){animation-delay:.2s}
 #streak-hud.boosting .streak-dot:nth-child(4){animation-delay:.3s}
 #streak-hud.boosting .streak-dot:nth-child(5){animation-delay:.4s}
-@keyframes boostDotPulse{0%,100%{box-shadow:0 0 8px rgba(80,150,255,.7);transform:scale(1)} 50%{box-shadow:0 0 18px #88eeff,0 0 36px rgba(40,120,255,.8);transform:scale(1.2)}}
-@keyframes streakLabelPulse{0%,100%{opacity:.7} 50%{opacity:1;text-shadow:0 0 10px rgba(100,220,255,.9)}}
+@keyframes boostDotPulse{0%,100%{opacity:.78;transform:scale(1)} 50%{opacity:1;transform:scale(1.2)}}
+@keyframes streakLabelPulse{0%,100%{opacity:.7} 50%{opacity:1}}
 
 /* Boost questions-left counter */
 #boost-qleft{position:absolute;top:100px;left:50%;transform:translateX(-50%);z-index:12;font-family:'Plus Jakarta Sans',sans-serif;font-size:11px;font-weight:800;letter-spacing:3px;color:#88ddff;text-shadow:0 0 12px rgba(80,180,255,.8);pointer-events:none;display:none;animation:qleftFade .3s ease-out}
@@ -423,21 +423,20 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 #boost-badge::before{content:'⚡';font-size:16px}
 @keyframes badgePop{0%{transform:scale(0);opacity:0} 65%{transform:scale(1.12)} 100%{transform:scale(1);opacity:1}}
 #boost-badge .bb-pulse{animation:bbPulse 1.2s ease-in-out infinite}
-@keyframes bbPulse{0%,100%{box-shadow:0 0 16px rgba(0,100,255,.5)} 50%{box-shadow:0 0 30px rgba(40,160,255,.9),0 0 60px rgba(0,80,255,.45)}}
+@keyframes bbPulse{0%,100%{transform:scale(1);opacity:.88} 50%{transform:scale(1.06);opacity:1}}
 
 /* GUITAR HERO FEVER FULL SCREEN */
 #fever-overlay{position:absolute;top:0;left:0;width:100%;height:100%;z-index:7;pointer-events:none;opacity:0;transition:opacity .4s}
 #fever-overlay.active{opacity:1}
 .fever-bg{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,50,200,.14) 0%,rgba(0,20,140,.06) 45%,rgba(0,80,240,.11) 100%);animation:feverBgPulse 1.1s ease-in-out infinite}
 @keyframes feverBgPulse{0%,100%{opacity:.75} 50%{opacity:1}}
-.fever-scanlines{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0px,transparent 3px,rgba(0,120,255,.04) 3px,rgba(0,120,255,.04) 4px);animation:scanScroll .35s linear infinite}
-@keyframes scanScroll{from{background-position:0 0} to{background-position:0 8px}}
-.fever-edge{position:absolute;inset:0;box-shadow:inset 0 0 90px rgba(0,100,255,.32),inset 0 0 180px rgba(0,60,200,.18);animation:feverEdgePulse .9s ease-in-out infinite}
-@keyframes feverEdgePulse{0%,100%{box-shadow:inset 0 0 80px rgba(0,80,255,.28),inset 0 0 160px rgba(0,50,180,.16)} 50%{box-shadow:inset 0 0 130px rgba(40,140,255,.52),inset 0 0 240px rgba(0,90,255,.3)}}
-/* Speed lines shooting up from bottom */
+.fever-scanlines{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0px,transparent 3px,rgba(0,120,255,.04) 3px,rgba(0,120,255,.04) 4px)}
+.fever-edge{position:absolute;inset:0;box-shadow:inset 0 0 110px rgba(20,120,255,.44),inset 0 0 200px rgba(0,80,220,.24);animation:feverEdgePulse .9s ease-in-out infinite}
+@keyframes feverEdgePulse{0%,100%{opacity:.6} 50%{opacity:1}}
+/* Speed lines shooting up from bottom (GPU-kompositerad transform, ingen layout-height) */
 .fever-lines{position:absolute;bottom:0;left:0;width:100%;height:50%;overflow:hidden;mix-blend-mode:screen}
-.fever-line{position:absolute;bottom:0;width:1.5px;background:linear-gradient(0deg,rgba(80,160,255,.9) 0%,rgba(100,200,255,0) 100%);border-radius:999px;animation:lineFly linear infinite}
-@keyframes lineFly{0%{height:0;opacity:0} 15%{opacity:1} 100%{height:70%;opacity:0;transform:translateY(-30px)}}
+.fever-line{position:absolute;bottom:0;width:1.5px;height:60%;transform-origin:bottom center;background:linear-gradient(0deg,rgba(80,160,255,.9) 0%,rgba(100,200,255,0) 100%);border-radius:999px;animation:lineFly linear infinite}
+@keyframes lineFly{0%{opacity:0;transform:translateY(20%) scaleY(.2)} 15%{opacity:1} 100%{opacity:0;transform:translateY(-45%) scaleY(1)}}
 /* Guitar neck vignette at bottom */
 .fever-neck{position:absolute;bottom:0;left:0;width:100%;height:40%;background:linear-gradient(0deg,rgba(0,30,120,.25) 0%,transparent 100%)}
 
@@ -465,9 +464,9 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 #game-screen.world-dragon .game-hud{filter:hue-rotate(345deg) saturate(1.4)}
 #game-screen.world-hospital .game-hud{filter:hue-rotate(140deg) saturate(.85)}
 
-/* Heartbeat for low health (1 heart left) */
-.hud-stat.life.danger-life{animation:lifeThump .5s ease-in-out infinite}
-@keyframes lifeThump{0%,100%{box-shadow:0 0 0 rgba(255,45,85,0)} 50%{box-shadow:0 0 30px rgba(255,45,85,.6),inset 0 0 20px rgba(255,45,85,.2)}}
+/* Heartbeat for low health (1 heart left — bara transform/opacity) */
+.hud-stat.life.danger-life{animation:lifeThump .5s ease-in-out infinite;box-shadow:0 0 22px rgba(255,45,85,.45)}
+@keyframes lifeThump{0%,100%{transform:scale(1)} 50%{transform:scale(1.06)}}
 
 /* Bottom q-strip polish */
 .q-opt .ol{transition:background .2s,box-shadow .2s}
@@ -510,6 +509,24 @@ html,body{width:100%;height:100%;overflow:hidden;font-family:'Be Vietnam Pro',sa
 /* Spelytan tar hand om sina egna gester — sidan ska inte panorera när man svajpar. */
 #game-screen,#game-canvas-container,#q-opts{touch-action:manipulation}
 #game-canvas-container{touch-action:none}
+/* Mobilprestanda (2026-12-28): släpp backdrop-filter och helskärmsfilter ovanpå
+   3D-duken på mobil (10+ blur-pass per bildruta är största orsaken till hack).
+   Skarpare halvgenomskinliga ytor behåller utseendet utan GPU-readback. */
+.upload-scroll,.shop-scroll,.ranks-scroll,.hero-scroll,.results-scroll{-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.upload-card,.costume-card,.world-card,.rank-card,.journal-item{contain:layout style paint}
+@media (pointer:coarse),(max-width:820px){
+  .hud-stat,.q-strip .q-text,.q-opt,#hud-world-badge,#streak-hud,#qr-sido button,#qr-hjalp button,.qr-forklar,.qr-paus,.qr-intro,.bottom-nav{
+    -webkit-backdrop-filter:none!important;backdrop-filter:none!important
+  }
+  .hud-stat{background:rgba(20,14,14,.86);box-shadow:0 6px 16px rgba(0,0,0,.35)}
+  .q-strip .q-text{background:rgba(8,12,10,.84);box-shadow:0 4px 14px rgba(0,0,0,.35)}
+  .q-opt{background:rgba(8,12,10,.82)}
+  #hud-world-badge,#streak-hud,#qr-sido button,#qr-hjalp button{background:rgba(6,10,14,.78)}
+  #game-canvas-container.fever-mode{filter:none!important}
+  #game-screen .game-hud{filter:none!important}
+  #world-ambient-overlay{animation:none!important;opacity:.12}
+  .fever-lines{mix-blend-mode:normal}
+}
 /* Tangentbordet ska synas: svarsalternativen får en tydlig fokusring. */
 .q-opt:focus-visible{outline:3px solid var(--relic-glow);outline-offset:3px}
 .big-btn:focus-visible,button:focus-visible{outline:3px solid var(--relic-glow);outline-offset:2px}
@@ -3016,6 +3033,7 @@ document.getElementById('demo-btn').addEventListener('click',()=>{try{const AC=w
 // ========================================================
 // 3D JUNGLE ENGINE - SCROLLING WORLD
 // ========================================================
+function _kandSort(a,b){return a.d-b.d}
 class JungleEngine{
   constructor(worldId){
     this.worldId=worldId||'jungle';
@@ -3033,6 +3051,8 @@ class JungleEngine{
     this.scrollObjects=[];// {mesh, baseZ, isRiver, isSnake, isBat, ...}
     this.CHUNK=60;this.FAR=-80;this.NEAR=15;
     this.audioCtx=null;
+    this._boundAnimate=()=>this._animate();
+    this._flamM=new THREE.Matrix4();this._flamQ=new THREE.Quaternion();this._flamSk=new THREE.Vector3();
   }
   init(){
     const wc=WORLDS[this.worldId]||WORLDS.jungle;
@@ -3043,12 +3063,12 @@ class JungleEngine{
     this._initVideoBG(wc); // per-world video background (or animated canvas fallback)
     this.camera=new THREE.PerspectiveCamera(70,window.innerWidth/window.innerHeight,.1,200);
     this.camera.position.set(0,4.15,9.6);this.camera.lookAt(0,1.05,-18);
-    this.renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
+    const mob=this._mobil(),dpr=window.devicePixelRatio||1;
+    // På mobil med hög pixeltäthet (>=2×) ger avstängd MSAA och pixelRatio-tak 1,5
+    // rejält mindre fyllnadsjobb på GPU:n med bibehållen skärpa (natt 2026-12-28).
+    this.renderer=new THREE.WebGLRenderer({antialias:!mob||dpr<2,powerPreference:'high-performance'});
     this.renderer.setSize(window.innerWidth,window.innerHeight);
-    // Taket är 2, inte 3: en 3×-telefon renderade nio gånger så många pixlar som
-    // en 1×-skärm och tappade bildrutor. Kvalitetsvakten i QUIZ RUSH PLUS justerar
-    // sedan upp eller ner efter uppmätt fps.
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+    this.renderer.setPixelRatio(Math.min(dpr,mob?1.5:2));
     this.renderer.shadowMap.enabled=true;
     this.renderer.shadowMap.type=THREE.PCFSoftShadowMap; // soft filtered shadow edges
     this.renderer.outputEncoding=THREE.sRGBEncoding;     // correct color space
@@ -3072,6 +3092,8 @@ class JungleEngine{
     if(_badge){const _wBadgeColors={jungle:'#75fd00',underwater:'#26e6ff',city:'#9090ff',snakepit:'#ff6600',arctic:'#80d0ff',ocean:'#4488ff',dragon:'#ff6600',hospital:'#5fe0c8'};_badge.textContent=wc.emoji+' '+wc.name.toUpperCase();_badge.style.color=_wBadgeColors[this.worldId]||'#fff'}
     this._onResize=()=>this._resize(); // stored so destroy() can remove it
     window.addEventListener('resize',this._onResize);
+    // Förkompilera shaders så första bildrutan inte hackar (natt 2026-12-28).
+    try{this.renderer.compile(this.scene,this.camera)}catch(e){}
     this.running=true;this._animate();
   }
   // ── LIVE VIDEO / ANIMATED BACKGROUND ─────────────────────────────────
@@ -3115,8 +3137,8 @@ class JungleEngine{
   _bgStorlek(){
     const cv=this._bgCv;if(!cv)return;
     const a=Math.max(.3,Math.min(3,(window.innerWidth||1)/(window.innerHeight||1)));
-    // Liten duk räcker: himlen är mjuk och dimman ligger framför. Stående: 360 bred.
-    const W=a>=1?512:360,H=Math.round(Math.min(900,W/a));
+    // Liten duk räcker: himlen är mjuk och dimman ligger framför. Mobil: 256 bred sparar GPU-uppladdning.
+    const W=a>=1?(this._mobil()?384:512):(this._mobil()?256:360),H=Math.round(Math.min(720,W/a));
     if(cv.width!==W||cv.height!==H){
       cv.width=W;cv.height=H;
       if(this._bgTex){this._bgTex.dispose();const t=new THREE.CanvasTexture(cv);t.encoding=THREE.sRGBEncoding;this._bgTex=t;if(!this._bgVideo)this.scene.background=t;this._bgDraw(this.clock?this.clock.getElapsedTime():0)}
@@ -3128,9 +3150,9 @@ class JungleEngine{
     const w=cv.width,h=cv.height,portrait=h>w;
     const hz=h*(portrait?.5:.6);        // horisonten: där banan försvinner i dimman
     const u=Math.min(w,h)/256;          // skalenhet: storlekar ritade för 256 px
-    // Sky gradient from world palette
-    const top='#'+new THREE.Color(wc.bgColor).getHexString();
-    const bot='#'+new THREE.Color(wc.fogColor).getHexString();
+    // Sky gradient from world palette (cacha hex-strängarna, ingen Color-allokering per bildruta)
+    if(!this._bgTopHex){this._bgTopHex='#'+new THREE.Color(wc.bgColor).getHexString();this._bgBotHex='#'+new THREE.Color(wc.fogColor).getHexString()}
+    const top=this._bgTopHex,bot=this._bgBotHex;
     const gr=ctx.createLinearGradient(0,0,0,h);gr.addColorStop(0,top);gr.addColorStop(Math.min(1,hz/h+.08),bot);gr.addColorStop(1,bot);
     ctx.fillStyle=gr;ctx.fillRect(0,0,w,h);
     const TAU=Math.PI*2;
@@ -3280,7 +3302,7 @@ class JungleEngine{
     tx.wrapS=tx.wrapT=THREE.RepeatWrapping;tx.repeat.set(repeat,repeat*8);
     // Dukens färger är sRGB. Utan den här raden lästes de som linjära och
     // markerna blev urblekta (djungelstigen laxrosa i stället för jordbrun) — natt 2026-10-16.
-    tx.encoding=THREE.sRGBEncoding;tx.anisotropy=4;
+    tx.encoding=THREE.sRGBEncoding;tx.anisotropy=this._mobil()?4:8;
     return tx;
   }
   _lights(wc){
@@ -3298,7 +3320,7 @@ class JungleEngine{
     // redan ritar. Solens karta är 1024 på telefon (ett fjärdedels minne/fyllnad).
     this.playerLight=new THREE.PointLight(0xffa64a,1.4,11);this.playerLight.position.set(0,3,5);this.scene.add(this.playerLight);
     this.boulderLight=new THREE.PointLight(0xff2200,2,30);this.scene.add(this.boulderLight);
-    if(this._mobil()){sun.shadow.mapSize.set(1024,1024);this.renderer.shadowMap.type=THREE.PCFShadowMap}
+    if(this._mobil()){sun.shadow.mapSize.set(512,512);this.renderer.shadowMap.type=THREE.PCFShadowMap}
     // Ljusens färg per värld (natt 2026-10-16): det orange spelarljuset och det
     // röda fiendeljuset färgade havsbotten rödbrun. Vatten och sjukhus får kallt ljus.
     const kall={underwater:1,ocean:1,hospital:1,arctic:1}[this.worldId];
@@ -3330,9 +3352,11 @@ class JungleEngine{
   _fordelaLjus(){
     const pool=this._ljusPool;if(!pool||!pool.length)return;
     const FOKUS=-2,FONSTER=22;
-    const kand=this._ljusKand||(this._ljusKand=[]);kand.length=0;
-    for(const tc of this.torches){const l=tc.light;if(!l)continue;const d=Math.abs(l.position.z-FOKUS);if(d<FONSTER)kand.push({l,d})}
-    kand.sort((a,b)=>a.d-b.d);
+    // Återanvänd kandidatobjekten: ingen allokering per bildruta (GC-spikar).
+    const kand=this._ljusKand||(this._ljusKand=[]),kb=this._ljusKandBuf||(this._ljusKandBuf=[]);let kn=0;
+    for(const tc of this.torches){const l=tc.light;if(!l)continue;const d=Math.abs(l.position.z-FOKUS);if(d<FONSTER){const o=kb[kn]||(kb[kn]={l:null,d:0});o.l=l;o.d=d;kand[kn++]=o}}
+    kand.length=kn;
+    if(kn>1)kand.sort(_kandSort);
     for(let i=0;i<pool.length;i++){
       const p=pool[i],k=kand[i];
       if(!k){p.intensity=0;continue}
@@ -3538,7 +3562,7 @@ class JungleEngine{
   // nar bade z (scrollobjekten) och y/skala (facklorna) ar satta.
   _skrivFlammor(){
     if(!this.flames)return;
-    const m=new THREE.Matrix4(),q=new THREE.Quaternion(),sk=new THREE.Vector3();
+    const m=this._flamM||(this._flamM=new THREE.Matrix4()),q=this._flamQ||(this._flamQ=new THREE.Quaternion()),sk=this._flamSk||(this._flamSk=new THREE.Vector3());
     for(const tc of this.torches){
       if(tc.plats==null)continue;
       const p=tc.mesh;
@@ -5640,7 +5664,7 @@ class JungleEngine{
   }
   _particles(){
     const pColor={jungle:0xccddaa,underwater:0x80c8ff,city:0xddddff,snakepit:0xff6620,arctic:0xffffff,ocean:0x40aaff,dragon:0xff5500,hospital:0xe8fbff}[this.worldId]||0xccddaa;
-    const n=300;const geo=new THREE.BufferGeometry();const pos=new Float32Array(n*3);
+    const n=this._mobil()?140:300;const geo=new THREE.BufferGeometry();const pos=new Float32Array(n*3);
     for(let i=0;i<n;i++){pos[i*3]=(Math.random()-.5)*10;pos[i*3+1]=Math.random()*6;pos[i*3+2]=Math.random()*-50}
     geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
     this.particles=new THREE.Points(geo,new THREE.PointsMaterial({color:pColor,size:.04,transparent:true,opacity:.5,sizeAttenuation:true}));
@@ -6092,12 +6116,12 @@ class JungleEngine{
   _triggerJump(){if(this.jumping||this.stumbling)return;this.jumping=true;this.jumpTimer=this.jumpMaxTime;this._playSound('jump')}
 
   _animate(){
-    if(!this.running)return;cancelAnimationFrame(this._raf);this._raf=requestAnimationFrame(()=>this._animate());
+    if(!this.running)return;this._raf=requestAnimationFrame(this._boundAnimate);
     const dt=Math.min(this.clock.getDelta(),.05),t=this.clock.getElapsedTime();
 
-    // Animated canvas background — redrawn every 2nd frame (halves 2D cost,
-    // still 30fps for slow drifting clouds/fish). Video textures self-update.
-    if(this._bgTex&&!this._bgVideo&&((this._bgFrame=(this._bgFrame||0)+1)&1)){this._bgDraw(t);this._bgTex.needsUpdate=true}
+    // Animated canvas background — var 4:e ruta (~15fps) på mobil, var 2:a (~30fps) på dator.
+    const bgMask=this._mobil()?3:1;
+    if(this._bgTex&&!this._bgVideo&&(((this._bgFrame=(this._bgFrame||0)+1)&bgMask)===0)){this._bgDraw(t);this._bgTex.needsUpdate=true}
 
     // GLB skeletal/morph animations (loaded bird models etc.)
     if(this.mixers)for(let i=0;i<this.mixers.length;i++)this.mixers[i].update(dt);
@@ -6136,7 +6160,8 @@ class JungleEngine{
       // Bat wing flap animation
       if(obj.isBat){
         const phase=obj.batPhase||0;
-        obj.mesh.traverse(c=>{if(c.name==='wing'){const s=c.position.x>0?1:-1;c.rotation.z=s*.3+s*Math.sin(t*10+phase)*.5}});
+        if(!obj._vingar){obj._vingar=[];obj.mesh.traverse(c=>{if(c.name==='wing')obj._vingar.push(c)})}
+        for(let wi=0;wi<obj._vingar.length;wi++){const c=obj._vingar[wi],s=c.position.x>0?1:-1;c.rotation.z=s*.3+s*Math.sin(t*10+phase)*.5}
         if(!obj.batBaseY)obj.batBaseY=obj.mesh.position.y;
         obj.mesh.position.y=obj.batBaseY+Math.sin(t*4+phase)*.18;
       }
@@ -6654,7 +6679,7 @@ JungleEngine.prototype._skyltMat=function(i){
   c.fillStyle='#1d2b33';c.textAlign='left';c.font='800 46px sans-serif';c.fillText(a.sv,116,40);
   c.fillStyle='#5a6b73';c.font='600 24px sans-serif';c.fillText(a.en+'  →',118,78);
   c.fillStyle=a.farg;c.fillRect(96,88,416,8);
-  const tex=new THREE.CanvasTexture(cv);tex.encoding=THREE.sRGBEncoding;tex.anisotropy=4;
+  const tex=new THREE.CanvasTexture(cv);tex.encoding=THREE.sRGBEncoding;tex.anisotropy=this._mobil()?4:8;
   cache[i]=new THREE.MeshBasicMaterial({map:tex});
   return cache[i];
 };
@@ -7113,25 +7138,38 @@ class QuizGame{
   }
   _hud(){
     const m=Math.floor(Math.max(0,this.left)/60),s=Math.max(0,this.left)%60;
-    document.getElementById('hud-time').textContent=this.utanTid?'∞':String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
-    document.getElementById('hud-score').textContent=this.score.toLocaleString();
-    document.getElementById('hud-hearts').textContent=this.studie?'📖':'💖'.repeat(Math.max(0,this.hearts))+'🖤'.repeat(Math.max(0,this.maxHearts-this.hearts));
-    document.getElementById('q-count').textContent=`${Math.min(this.cur+1,this.target)}/${Math.min(this.target,this.qs.length)}`;
-    // Update dots
-    const dots=document.querySelectorAll('.q-dot');
-    dots.forEach((d,i)=>{d.className='q-dot';if(i<this.results.length)d.classList.add(this.results[i].isCorrect?'done':'fail');else if(i===this.cur)d.classList.add('current')});
-    // Streak dots (Guitar Hero)
-    const sh=document.getElementById('streak-hud');
-    if(sh){
-      const streakDots=[1,2,3,4,5].map(n=>document.getElementById('sd-'+n));
-      streakDots.forEach((d,i)=>{
-        if(!d)return;
-        if(this.boostActive){d.className='streak-dot lit';d.classList.add('boosting')}
-        else{d.className='streak-dot'+(i<this.streak?' lit'+(i===4?' lit5':''):'');}
-      });
-      if(sh.classList)sh.classList.toggle('boosting',this.boostActive);
-      const bl=document.getElementById('boost-qleft');
-      if(bl)bl.textContent=this.boostActive?'⚡ '+this.boostQuestionsLeft+' left':'';
+    const tStr=this.utanTid?'∞':String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+    if(tStr!==this._hTime){this._hTime=tStr;const el=this._elTime||(this._elTime=document.getElementById('hud-time'));if(el)el.textContent=tStr}
+    const sStr=this.score.toLocaleString();
+    if(sStr!==this._hScore){this._hScore=sStr;const el=this._elScore||(this._elScore=document.getElementById('hud-score'));if(el)el.textContent=sStr}
+    // Skriv bara om hjärtan när antalet ändras — annars bygger egna-ikoner.js om alla SVG-hjärtan varje sekund!
+    const hStr=this.studie?'📖':'💖'.repeat(Math.max(0,this.hearts))+'🖤'.repeat(Math.max(0,this.maxHearts-this.hearts));
+    if(hStr!==this._hHearts){this._hHearts=hStr;const el=this._elHearts||(this._elHearts=document.getElementById('hud-hearts'));if(el)el.textContent=hStr}
+    const cStr=`${Math.min(this.cur+1,this.target)}/${Math.min(this.target,this.qs.length)}`;
+    if(cStr!==this._hCount){this._hCount=cStr;const el=this._elCount||(this._elCount=document.getElementById('q-count'));if(el)el.textContent=cStr}
+    // Update dots bara när resultat eller aktuell fråga ändrats
+    const dSig=this.cur+'|'+this.results.length;
+    if(dSig!==this._hDots){
+      this._hDots=dSig;
+      const dots=document.querySelectorAll('.q-dot');
+      dots.forEach((d,i)=>{const c='q-dot'+(i<this.results.length?(this.results[i].isCorrect?' done':' fail'):(i===this.cur?' current':''));if(d.className!==c)d.className=c});
+    }
+    // Streak dots (Guitar Hero) — uppdatera bara vid förändring
+    const stSig=(this.boostActive?'1':'0')+'|'+this.streak+'|'+this.boostQuestionsLeft;
+    if(stSig!==this._hStreak){
+      this._hStreak=stSig;
+      const sh=this._elSh||(this._elSh=document.getElementById('streak-hud'));
+      if(sh){
+        const sd=this._elSd||(this._elSd=[1,2,3,4,5].map(n=>document.getElementById('sd-'+n)));
+        for(let i=0;i<5;i++){
+          const d=sd[i];if(!d)continue;
+          const c=this.boostActive?'streak-dot lit boosting':('streak-dot'+(i<this.streak?' lit'+(i===4?' lit5':''):''));
+          if(d.className!==c)d.className=c;
+        }
+        if(sh.classList)sh.classList.toggle('boosting',this.boostActive);
+        const bl=this._elBl||(this._elBl=document.getElementById('boost-qleft'));
+        if(bl)bl.textContent=this.boostActive?'⚡ '+this.boostQuestionsLeft+' left':'';
+      }
     }
   }
   _showQ(){
@@ -7710,7 +7748,8 @@ const QRStudio={
   },
   rita(p){
     const o=p.opt,w=p.cv.width,h=p.cv.height;
-    this.scene.background=new THREE.Color(o.bg!=null?o.bg:0x0d1117);
+    const bg=this._bgCol||(this._bgCol=new THREE.Color());bg.set(o.bg!=null?o.bg:0x0d1117);
+    this.scene.background=bg;
     this.scene.add(p.model);
     const c=o.cam||[0,1.5,4],m=o.mal||[0,1,0];
     this.cam.aspect=w/h;this.cam.fov=o.fov||50;this.cam.position.set(c[0],c[1],c[2]);this.cam.lookAt(m[0],m[1],m[2]);this.cam.updateProjectionMatrix();
@@ -7722,14 +7761,15 @@ const QRStudio={
   },
   starta(){
     if(this.loop)return;
-    let sist=0;
+    let sist=0,gs=null;
     const steg=(t)=>{
-      this.lista=this.lista.filter(p=>{if(p.cv.isConnected)return true;this._slapp(p);return false});
-      if(!this.lista.length){this.loop=null;return}
       this.loop=requestAnimationFrame(steg);
       if(document.hidden||t-sist<33)return;sist=t;
-      // Spelet går: rita inte förhandsvisningar som ändå ligger dolda.
-      if(document.getElementById('game-screen')&&document.getElementById('game-screen').classList.contains('active'))return;
+      // Spelet går: rita eller filtrera inte förhandsvisningar som ligger dolda.
+      if(!gs)gs=document.getElementById('game-screen');
+      if(gs&&gs.classList.contains('active'))return;
+      for(let i=this.lista.length-1;i>=0;i--){if(!this.lista[i].cv.isConnected){this._slapp(this.lista[i]);this.lista.splice(i,1)}}
+      if(!this.lista.length){cancelAnimationFrame(this.loop);this.loop=null;return}
       for(const p of this.lista){
         if(!p.synlig||!p.cv.offsetParent)continue;
         p.rot+=p.opt.snurr||.015;
@@ -9230,6 +9270,7 @@ refreshWorldSelector();
     // Förut anropades engine.audio/_stopSong som inte fanns: ljudet fortsatte och
     // musiken kom aldrig tillbaka efter paus.
     try{g.engine.pause()}catch(e){g.engine.running=false}
+    stoppaKvalitetsvakt();
     pausRuta(true);
   }
   function fortsatt(){
@@ -9240,6 +9281,7 @@ refreshWorldSelector();
     // resume() nollställer klockan först, annars kommer första bildrutan med ett
     // dt på flera sekunder och spelaren teleporteras.
     try{g.engine.resume()}catch(e){visaFel('Resume: '+e.message)}
+    startaKvalitetsvakt();
     if(g._timerKord&&!g.timer&&g.left>0&&g._startTimer&&!g._slut&&!g._forklarar&&!g._fryst)g._startTimer();   // under förklaringsrutan står klockan still
   }
   let manuell=false;
@@ -9252,33 +9294,50 @@ refreshWorldSelector();
   // ---------------------------------------------------------------- 5. bilder/sek
   // En telefon med 3×-skärm renderar nio gånger så många pixlar som en 1×.
   // Går det trögt sänks upplösningen — hellre mjukt än skarpt.
-  let fpsRing=[],sista=performance.now(),vakt=null;
+  // Natt 2026-12-28: beslut på bildrutetider (median + p95) i Float32Array (noll allokeringar),
+  // stoppas i menyer/paus, och håller mobilen inom 1,0–1,5× pixelRatio för jämna 60 fps.
+  let sista=performance.now(),vakt=null;
+  const FT=new Float32Array(120),FS=new Float32Array(120);let ftN=0,ftI=0,ejUppTill=0;
+  function stoppaKvalitetsvakt(){if(vakt){cancelAnimationFrame(vakt);vakt=null}}
   function startaKvalitetsvakt(){
     if(vakt)return;
+    sista=performance.now();ftN=0;ftI=0;
     const steg=()=>{
+      const g=curGame;
+      if(!P.get('selftest')&&(!g||!g.engine||!g.engine.running)){vakt=null;return}
       vakt=requestAnimationFrame(steg);
       const nu=performance.now(),dt=nu-sista;sista=nu;
-      if(dt>0&&dt<1000){fpsRing.push(1000/dt);if(fpsRing.length>120)fpsRing.shift()}
-      const g=curGame;
-      if(fpsRing.length===120&&g&&g.engine&&g.engine.renderer){
-        const snitt=fpsRing.reduce((a,b)=>a+b,0)/fpsRing.length;
-        const r=g.engine.renderer,pr=r.getPixelRatio();
-        if(P.get('bench'))return;   // bänken mäter en fast kvalitet
-        // Trappan nedåt (natt 2026-10-16): först upplösning till 1×, sedan bort
-        // med solskuggan, sist under 1× (0,75). Uppåt bara upplösningen.
-        if(snitt<38&&pr>1.1){r.setPixelRatio(Math.max(1,pr-0.5));fpsRing=[]}
-        else if(snitt<30&&r.shadowMap.enabled){
-          r.shadowMap.enabled=false;
-          g.engine.scene.traverse(o=>{if(o.material)[].concat(o.material).forEach(m=>{m.needsUpdate=true})});
-          fpsRing=[];
+      if(dt>250||dt<=0){ftN=0;ftI=0;return}   // paus, flikbyte, laddning: mät inte
+      FT[ftI]=dt;ftI=(ftI+1)%120;if(ftN<120)ftN++;
+      if(ftN===120&&g&&g.engine&&g.engine.renderer){
+        if(P.get('bench')){ftN=0;ftI=0;return}   // bänken mäter en fast kvalitet
+        FS.set(FT);FS.sort();
+        const med=FS[60],p95=FS[113];
+        const mob=!!(g.engine._mobil&&g.engine._mobil());
+        const r=g.engine.renderer,pr=r.getPixelRatio(),tak=Math.min(devicePixelRatio||1,mob?1.5:2),golv=mob?1:1.25;
+        // Bildfrekvensen är låst till skärmen: 120 Hz ger 8 ms, 60 Hz 16,7 ms. Slö = median > 24 ms ELLER p95 > 34 ms.
+        if(med>24||p95>34){
+          ejUppTill=nu+20000;
+          if(pr>golv){r.setPixelRatio(Math.max(golv,+(pr-0.25).toFixed(2)))}
+          else if(r.shadowMap.enabled){
+            r.shadowMap.enabled=false;
+            g.engine.scene.traverse(o=>{if(o.material)[].concat(o.material).forEach(m=>{m.needsUpdate=true})});
+          }
+          else if(med>33&&pr>0.85){r.setPixelRatio(0.85)}
+          ftN=0;ftI=0;
         }
-        else if(snitt<24&&pr>.8){r.setPixelRatio(.75);fpsRing=[]}
-        else if(snitt>58&&pr<Math.min(devicePixelRatio,2)){r.setPixelRatio(Math.min(pr+0.25,devicePixelRatio,2));fpsRing=[]}
+        else if(med<18.5&&p95<22&&pr<tak&&nu>ejUppTill){r.setPixelRatio(Math.min(+(pr+0.25).toFixed(2),tak));ftN=0;ftI=0}
+        else{ftI=0;ftN=60}   // glidande: ny bedömning efter 60 nya rutor
       }
     };
     vakt=requestAnimationFrame(steg);
   }
-  const fpsNu=()=>(fpsRing.length?Math.round(fpsRing.slice(-60).reduce((a,b)=>a+b,0)/Math.min(60,fpsRing.length)):0);
+  const fpsNu=()=>{
+    if(!ftN)return 0;
+    const n=Math.min(60,ftN);let sum=0;
+    for(let k=0;k<n;k++){const d=FT[(ftI-1-k+120)%120];if(d>0)sum+=1000/d}
+    return Math.round(sum/n);
+  };
 
   // ---------------------------------------------------------------- 6. repetition
   // Det spelet aldrig gjorde: komma ihåg vad spelaren INTE kunde. Varje fråga
@@ -11172,8 +11231,8 @@ refreshWorldSelector();
 (function(){
   var P=new URLSearchParams(location.search);
   if(['demo','selftest','bench','figurprov'].some(function(k){return P.has(k)}))return;
-  var m=null,startad=false;
-  function iSpel(){var g=document.getElementById('game-screen');return !!(g&&g.classList.contains('active'))}
+  var m=null,startad=false,gsEl=null;
+  function iSpel(){if(!gsEl)gsEl=document.getElementById('game-screen');return !!(gsEl&&gsEl.classList.contains('active'))}
   function stoppa(){
     if(!m)return;var gammal=m;m=null;
     try{var nu=gammal.audioCtx.currentTime,v=gammal._seq.music.gain;v.cancelScheduledValues(nu);v.setTargetAtTime(0,nu,.06);setTimeout(function(){try{gammal._seq.music.disconnect();gammal.comp.disconnect()}catch(e){}},500)}catch(e){}

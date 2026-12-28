@@ -1,0 +1,13 @@
+  Port 5217 är upptagen — servern tog 5218
+
+Bänk — riktig tid i headless Chrome (412×915, mobilprofil)
+  ✓ jungle  7.7 fps · p50 133.3 ms · p95 166.7 ms · 273 anrop · 33 184 tri · 8 ljus (1 skugg) · 15 shaders · 20 MB
+  ✓ underwater  12.5 fps · p50 83.3 ms · p95 100 ms · 220 anrop · 15 256 tri · 10 ljus (1 skugg) · 20 shaders · 14 MB
+  ✓ city  8.3 fps · p50 116.7 ms · p95 149.9 ms · 192 anrop · 25 481 tri · 11 ljus (1 skugg) · 25 shaders · 18 MB
+  ✓ snakepit  11.8 fps · p50 83.3 ms · p95 116.7 ms · 141 anrop · 11 120 tri · 11 ljus (1 skugg) · 18 shaders · 17 MB
+  ✓ arctic  10.8 fps · p50 83.4 ms · p95 133.4 ms · 252 anrop · 11 523 tri · 10 ljus (1 skugg) · 24 shaders · 11 MB
+  ✓ ocean  10.2 fps · p50 99.9 ms · p95 150 ms · 245 anrop · 22 398 tri · 10 ljus (1 skugg) · 18 shaders · 20 MB
+  ✓ dragon  11.7 fps · p50 83.3 ms · p95 133.4 ms · 265 anrop · 11 613 tri · 10 ljus (1 skugg) · 15 shaders · 18 MB
+  ✓ hospital  7.5 fps · p50 133.3 ms · p95 183.4 ms · 201 anrop · 9 566 tri · 10 ljus (1 skugg) · 13 shaders · 12 MB
+  ────────────────────────────────────
+  8 kontroller · 0 fel · 0 varningar

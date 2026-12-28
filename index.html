@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="js-gltfloader.js"></script><!-- three r128 GLTFLoader (local copy) -->
+  <script src="js-gltfloader.js"></script><script src="grafik.js"></script><!-- filmisk grafik, steg 1-6 (2026-12-28) --><!-- three r128 GLTFLoader (local copy) -->
   <script src="sedda.js"></script><!-- gemensamt lager för sedda frågor (2026-12-28) --><script src="miljonar.js"></script><script src="varld.js"></script><!-- Världen: Trivial Pursuit-aktigt läge med bildfrågor ur Wikidata/Commons (2026-12-27) -->
   <!-- Miljonärsläget: stor frågebank i miljonärsstil (2026-12-26) -->
   <script src="egna-ikoner.js" defer></script><!-- egna animerade ikoner i stallet for telefonens emojis -->
@@ -1050,6 +1050,7 @@ button,input,select,textarea{font-family:'Be Vietnam Pro',sans-serif}
           <button type="button" id="qr-tyst-knapp" aria-pressed="false">🔇 Mute all</button>
           <button type="button" id="qr-stor-knapp" aria-pressed="false">🔠 Large text</button>
           <button type="button" id="qr-lugn-knapp" aria-pressed="false">🧘 Calm motion</button>
+          <button type="button" id="qr-grafik-knapp" aria-pressed="false">🎨 Graphics: Auto</button>
           <button type="button" id="qr-forklara-knapp" aria-pressed="true">💡 Explain mistakes</button>
           <button type="button" id="qr-otid-knapp" aria-pressed="false">⏱ No countdown (unlimited time)</button>
           <button type="button" id="qr-las-knapp" aria-pressed="false">🔈 Read questions aloud automatically</button>
@@ -3085,6 +3086,7 @@ class JungleEngine{
     this._lights(wc);this._ground(wc);
     this._spawnChunk(0,wc);this._spawnChunk(-this.CHUNK,wc);this._spawnChunk(-this.CHUNK*2,wc);
     this._mergeStatic(); // #341: en mesh per material och z-segment i stallet for en per trad
+    try{if(window.QRGrafik)QRGrafik.bygg(this,wc)}catch(e){console.warn('grafik',e)}
     this._player();this._spelarFx();this._enemy(wc);this._animals();this._particles();this._startMusic();
     // Realism pass: every solid mesh casts soft shadows
     this.scene.traverse(o=>{
@@ -6552,11 +6554,12 @@ class JungleEngine{
 
     const wc=WORLDS[this.worldId]||WORLDS.jungle;
     this.scene.fog.density=wc.fogDensity+(1-this.boulderDist/50)*.008;
-    this.renderer.render(this.scene,this.camera);
+    if(this._gfx&&window.QRGrafik)QRGrafik.rita(this);else this.renderer.render(this.scene,this.camera);
   }
   _resize(){if(!this.camera)return;this._bgStorlek();this.camera.aspect=window.innerWidth/window.innerHeight;this.camera.updateProjectionMatrix();this.renderer.setSize(window.innerWidth,window.innerHeight)}
   destroy(){
     this.running=false;cancelAnimationFrame(this._raf);
+    try{if(window.QRGrafik)QRGrafik.riv(this)}catch(e){}
     if(this._onResize)window.removeEventListener('resize',this._onResize);
     // Ljudet: den delade kontexten (window._sharedAudioCtx) får INTE stängas — då
     // blev nästa runda (RUN AGAIN) helt tyst. Stoppa i stället rundans egna
@@ -9594,6 +9597,8 @@ refreshWorldSelector();
     if(sb)sb.addEventListener('click',()=>{const x=vyLas();x.stor=!x.stor;LS.set(VY,x);vyTillampa()});
     const lb=document.getElementById('qr-lugn-knapp');
     if(lb)lb.addEventListener('click',()=>{const x=vyLas();x.lugn=!x.lugn;LS.set(VY,x);vyTillampa()});
+    const gk=document.getElementById('qr-grafik-knapp');
+    if(gk&&window.QRGrafik){const gu=()=>{gk.textContent=QRGrafik.etikett();gk.setAttribute('aria-pressed',String(QRGrafik.pref()!=='auto'))};gu();gk.addEventListener('click',()=>{QRGrafik.cykla();gu()})}
     vyTillampa();
     // iOS: ett samtal eller appbyte lämnar ljudkontexten "interrupted" (eller
     // "suspended"). Nästa tryck i spelet väcker den igen — det kräver en gest.
@@ -10857,7 +10862,7 @@ refreshWorldSelector();
     'NO CONTENT? TRY DEMO':'INGET MATERIAL? PROVA DEMOT',
     'SETTINGS':'INSTÄLLNINGAR','SOUND & DISPLAY':'LJUD OCH BILD','🎵 Music':'🎵 Musik','🔔 Effects':'🔔 Effekter',
     'THEME':'TEMA','Theme':'Tema','Ember':'Glöd','Nordic':'Nordisk','Forest':'Skog','Amethyst':'Ametist','Crimson':'Rubin','Paper':'Papper',
-    '🔇 Mute all':'🔇 Stäng av ljudet','🔊 Sound on':'🔊 Slå på ljudet','🔠 Large text':'🔠 Stor text','🧘 Calm motion':'🧘 Lugn rörelse',
+    '🔇 Mute all':'🔇 Stäng av ljudet','🔊 Sound on':'🔊 Slå på ljudet','🔠 Large text':'🔠 Stor text','🧘 Calm motion':'🧘 Lugn rörelse','🎨 Graphics: Auto':'🎨 Grafik: Auto','🎨 Graphics: High':'🎨 Grafik: Hög','🎨 Graphics: Normal':'🎨 Grafik: Normal','🎨 Graphics: Low':'🎨 Grafik: Låg',
     '💡 Explain mistakes':'💡 Förklara fel svar','⏱ No countdown (unlimited time)':'⏱ Ingen nedräkning (obegränsad tid)','🔈 Read questions aloud automatically':'🔈 Läs upp frågorna automatiskt','📖 Study mode: no clock, no lives':'📖 Studieläge: ingen klocka, inga liv','WRONG!':'FEL!','❔ HOW TO PLAY':'❔ SÅ SPELAR DU','📜 Credits & licences':'📜 Upphov och licenser',
     'QUEST':'SPELA','SHOP':'BUTIK','RANKS':'RANKING','HERO':'HJÄLTE',
     // biblioteket och dagens läge

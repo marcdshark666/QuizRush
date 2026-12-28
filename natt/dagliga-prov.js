@@ -47,7 +47,7 @@ const ok = (n, v, d) => { if (!v) fel++; r.push(`${v ? 'OK ' : 'FEL'} ${n}${d !=
     try {
       await c.ga(`${q.bas(server)}/${SIDA}?lang=sv`);
       await q.sov(2500);
-      await ev("localStorage.setItem('quizrush_intro','1');localStorage.removeItem('quizrush_dagliga_sedda')");
+      await ev("localStorage.setItem('quizrush_intro','1');localStorage.removeItem('quizrush_dagliga_sedda');QRSedda._nollstall()");
       await c.ga(`${q.bas(server)}/${SIDA}?lang=sv`); await q.sov(2500);
       ok('Knappen «Dagens nya frågor» finns', await ev("document.querySelectorAll('[data-dagliga]').length===1"));
       ok('NY-märke visas när dagens inte spelats', await ev("new Promise(r=>setTimeout(()=>r(!!document.querySelector('[data-dagliga] .qr-dag-ny')),600))"));
@@ -57,7 +57,7 @@ const ok = (n, v, d) => { if (!v) fel++; r.push(`${v ? 'OK ' : 'FEL'} ${n}${d !=
       ok('10 frågor med 4 giltiga alternativ', o1.n === 10 && o1.ok, s1.slice(0, 80));
       const s2 = JSON.parse(await ev("QRDagliga._osedda(10,true).then(l=>JSON.stringify({n:l.length,h:l.map(x=>x._hash)}))"));
       ok('Redan sedda frågor kommer inte igen', s2.h.every((h) => !o1.h.includes(h)) && s2.n < 10, 'andra dragningen: ' + s2.n);
-      await ev("localStorage.removeItem('quizrush_dagliga_sedda')");
+      await ev("localStorage.removeItem('quizrush_dagliga_sedda');QRSedda._nollstall()");
       const fel = [];
       // Spela en runda via knappen och kolla att spelet startar utan fel
       await ev("document.querySelector('[data-dagliga]').click()"); await q.sov(3500);

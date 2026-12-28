@@ -49,13 +49,13 @@
         if (ut.length >= max || i >= dagar.length) return ut;
         var d = dagar[i++];
         return hamta(BAS + d + '.json').then(function (o) {
-          var rader = blanda((o.fragor || []).filter(function (r) { return r && r.length >= 5 && !set[hash(r[0])]; }));
+          var rader = blanda((o.fragor || []).filter(function (r) { return r && r.length >= 5 && !set[hash(r[0])] && !(window.QRSedda && window.QRSedda.har(r[0])); }));
           rader.slice(0, max - ut.length).forEach(function (r) { ut.push(tillSpelfraga(r, d)); });
         }, function () {}).then(nasta);
       };
       return nasta();
     }).then(function (ut) {
-      if (markera) { var s = seddaLas(); ut.forEach(function (q) { if (s.indexOf(q._hash) < 0) s.push(q._hash); }); seddaSpara(s); }
+      if (markera) { var s = seddaLas(); ut.forEach(function (q) { if (s.indexOf(q._hash) < 0) s.push(q._hash); try { if (window.QRSedda) window.QRSedda.markera(q.question); } catch (e) {} }); seddaSpara(s); }
       return ut;
     });
   }

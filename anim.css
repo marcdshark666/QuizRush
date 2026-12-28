@@ -1,44 +1,136 @@
-/* Quiz Rush – animationer (2026-12-28). Små, snabba och billiga: bara transform/opacity, korta tider.
+/* Quiz Rush – animationer & små finesser (2026-12-28).
+ * Små, snabba och billiga: bara GPU-kompositerade transform/opacity, korta tider.
  * Allt ligger bakom prefers-reduced-motion: no-preference OCH html:not(.qr-lagfx) (anim.js sätter .qr-lagfx på svaga
  * enheter / dataspar-läge / när spelaren valt lågeffekt). Inga ändringar av spelets logik. */
 @media (prefers-reduced-motion:no-preference){
-  html:not(.qr-lagfx) .q-opt.correct:not(.qr-ny){animation:qrRatt .5s cubic-bezier(.34,1.56,.64,1)}
+  /* Svar i spelet: fjädrande pop på rätt svar, rapp skakning på fel */
+  html:not(.qr-lagfx) .q-opt.correct:not(.qr-ny){animation:qrRatt .48s cubic-bezier(.34,1.56,.64,1)}
+  html:not(.qr-lagfx) .q-opt.correct:not(.qr-ny) .ol{animation:qrBrickaPop .44s cubic-bezier(.34,1.56,.64,1)}
   html:not(.qr-lagfx) .q-opt.wrong:not(.qr-ny){animation:qrFel .42s cubic-bezier(.36,.07,.19,.97)}
   html:not(.qr-lagfx) .q-opt.correct.disabled,html:not(.qr-lagfx) .q-opt.wrong.disabled{opacity:1}
-  html:not(.qr-lagfx) .q-strip .q-text.qr-in{animation:qrFragaIn .26s ease-out;will-change:transform,opacity}
-  html:not(.qr-lagfx) .q-opt.qr-in{animation:qrOptIn .26s ease-out backwards;will-change:transform,opacity}
+  html:not(.qr-lagfx) .q-opt.qr-tryck{transform:scale(.96)}
+
+  /* Ny fråga + alternativen glider in i följd */
+  html:not(.qr-lagfx) .q-strip .q-text.qr-in{animation:qrFragaIn .26s cubic-bezier(.2,.9,.3,1);will-change:transform,opacity}
+  html:not(.qr-lagfx) .q-opt.qr-in{animation:qrOptIn .26s cubic-bezier(.2,.9,.3,1) backwards;will-change:transform,opacity}
   html:not(.qr-lagfx) .q-opt.qr-in:nth-child(2){animation-delay:.04s}
   html:not(.qr-lagfx) .q-opt.qr-in:nth-child(3){animation-delay:.08s}
   html:not(.qr-lagfx) .q-opt.qr-in:nth-child(4){animation-delay:.12s}
-  html:not(.qr-lagfx) .hud-stat.score.qr-bump{animation:qrPoang .38s ease-out;will-change:transform}
+
+  /* HUD-poäng och liv */
+  html:not(.qr-lagfx) .hud-stat.score.qr-bump{animation:qrPoang .38s cubic-bezier(.34,1.56,.64,1);will-change:transform}
   html:not(.qr-lagfx) .hud-stat.life.qr-bump{animation:qrPuls .4s ease-out;will-change:transform}
+
+  /* Facitrutan */
   html:not(.qr-lagfx) .qr-forklar{animation:qrFacit .3s cubic-bezier(.2,.9,.3,1.2);will-change:transform,opacity}
   html:not(.qr-lagfx) .qr-forklar .qf-rad{animation:qrOptIn .3s ease-out backwards}
-  html:not(.qr-lagfx) .qr-forklar .qf-rad:nth-of-type(2){animation-delay:.08s}
-  html:not(.qr-lagfx) .qr-forklar .qf-text{animation:qrOptIn .3s ease-out .16s backwards}
+  html:not(.qr-lagfx) .qr-forklar .qf-rad:nth-of-type(2){animation-delay:.07s}
+  html:not(.qr-lagfx) .qr-forklar .qf-text{animation:qrOptIn .3s ease-out .14s backwards}
+
+  /* Resultatskärmen: hjälte, XP-kort och statkort i mjuk kaskad */
   html:not(.qr-lagfx) #results-screen.active .result-hero{animation:qrResHero .5s cubic-bezier(.2,.9,.3,1.15)}
+  html:not(.qr-lagfx) #results-screen.active .xp-card{animation:qrOptIn .42s cubic-bezier(.2,.9,.3,1) .08s backwards}
+  html:not(.qr-lagfx) #results-screen.active .stat-card{animation:qrOptIn .38s cubic-bezier(.2,.9,.3,1) backwards}
+  html:not(.qr-lagfx) #results-screen.active .stat-card:nth-child(1){animation-delay:.12s}
+  html:not(.qr-lagfx) #results-screen.active .stat-card:nth-child(2){animation-delay:.18s}
+  html:not(.qr-lagfx) #results-screen.active .stat-card:nth-child(3){animation-delay:.24s}
   html:not(.qr-lagfx) #results-screen.active .mini-stat{animation:qrOptIn .38s ease-out backwards}
-  html:not(.qr-lagfx) #results-screen.active .mini-stat:nth-child(2){animation-delay:.07s}
-  html:not(.qr-lagfx) #results-screen.active .mini-stat:nth-child(3){animation-delay:.14s}
-  html:not(.qr-lagfx) #results-screen.active .mini-stat:nth-child(4){animation-delay:.21s}
-  html:not(.qr-lagfx) .big-btn:active,html:not(.qr-lagfx) .qr-fardiga-rad button:active,html:not(.qr-lagfx) #qr-forklar-ok:active{transform:scale(.96);transition:transform .08s}
-  html:not(.qr-lagfx) .qr-fardiga-rad button{transition:transform .15s,border-color .2s,background .2s}
-  html:not(.qr-lagfx) .qr-fardiga-rad button:hover{transform:translateY(-2px)}
-  html:not(.qr-lagfx) .screen.active:not(#game-screen){animation:qrSkarm .28s ease-out}
-  html:not(.qr-lagfx) .big-btn,html:not(.qr-lagfx) .q-opt,html:not(.qr-lagfx) .tab-btn,html:not(.qr-lagfx) .hud-btn{transition:transform .14s cubic-bezier(.2,.8,.3,1),opacity .2s,background-color .2s,border-color .2s}
+  html:not(.qr-lagfx) #results-screen.active .mini-stat:nth-child(2){animation-delay:.06s}
+  html:not(.qr-lagfx) #results-screen.active .mini-stat:nth-child(3){animation-delay:.12s}
+  html:not(.qr-lagfx) #results-screen.active .mini-stat:nth-child(4){animation-delay:.18s}
+
+  /* Skärmbyte + kaskad på kort i butik/rank */
+  html:not(.qr-lagfx) .screen.active:not(#game-screen){animation:qrSkarm .26s cubic-bezier(.2,.9,.3,1)}
+  html:not(.qr-lagfx) #shop-screen.active .costume-card,
+  html:not(.qr-lagfx) #shop-screen.active .world-card,
+  html:not(.qr-lagfx) #ranks-screen.active .rank-card{animation:qrOptIn .28s cubic-bezier(.2,.9,.3,1) backwards}
+  html:not(.qr-lagfx) #shop-screen.active .costume-card:nth-child(2),
+  html:not(.qr-lagfx) #shop-screen.active .world-card:nth-child(2),
+  html:not(.qr-lagfx) #ranks-screen.active .rank-card:nth-child(2){animation-delay:.035s}
+  html:not(.qr-lagfx) #shop-screen.active .costume-card:nth-child(3),
+  html:not(.qr-lagfx) #shop-screen.active .world-card:nth-child(3),
+  html:not(.qr-lagfx) #ranks-screen.active .rank-card:nth-child(3){animation-delay:.07s}
+  html:not(.qr-lagfx) #shop-screen.active .costume-card:nth-child(4),
+  html:not(.qr-lagfx) #shop-screen.active .world-card:nth-child(4),
+  html:not(.qr-lagfx) #ranks-screen.active .rank-card:nth-child(4){animation-delay:.105s}
+  html:not(.qr-lagfx) #shop-screen.active .costume-card:nth-child(5),
+  html:not(.qr-lagfx) #shop-screen.active .world-card:nth-child(5),
+  html:not(.qr-lagfx) #ranks-screen.active .rank-card:nth-child(5){animation-delay:.14s}
+
+  /* Taktil knapp- och kortkänsla */
+  html:not(.qr-lagfx) .big-btn,html:not(.qr-lagfx) .q-opt,html:not(.qr-lagfx) .tab-btn,html:not(.qr-lagfx) .hud-btn,
+  html:not(.qr-lagfx) .diff-btn,html:not(.qr-lagfx) .amne-btn,html:not(.qr-lagfx) .qr-tema-btn,html:not(.qr-lagfx) .nav-item{
+    transition:transform .14s cubic-bezier(.2,.8,.3,1),opacity .2s,background-color .2s,border-color .2s
+  }
+  html:not(.qr-lagfx) .big-btn:active,html:not(.qr-lagfx) .qr-fardiga-rad button:active,html:not(.qr-lagfx) #qr-forklar-ok:active,
+  html:not(.qr-lagfx) .diff-btn:active,html:not(.qr-lagfx) .amne-btn:active,html:not(.qr-lagfx) .qr-tema-btn:active{
+    transform:scale(.96);transition:transform .08s
+  }
+  html:not(.qr-lagfx) .nav-item:active{transform:scale(.93)}
+  html:not(.qr-lagfx) .nav-item.active .nav-icon{animation:qrNavPop .32s cubic-bezier(.34,1.56,.64,1)}
+  html:not(.qr-lagfx) .qr-fardiga-rad button{transition:transform .15s cubic-bezier(.2,.8,.3,1),border-color .2s,background-color .2s}
   html:not(.qr-lagfx) .q-opt:not(.disabled):active{transform:scale(.97)}
-  @media (hover:hover){html:not(.qr-lagfx) .big-btn:hover,html:not(.qr-lagfx) .q-opt:not(.disabled):hover{transform:translateY(-2px)}}
+  @media (hover:hover){
+    html:not(.qr-lagfx) .big-btn:hover,html:not(.qr-lagfx) .q-opt:not(.disabled):hover,html:not(.qr-lagfx) .qr-fardiga-rad button:hover{transform:translateY(-2px)}
+  }
+
+  /* Subtil glans-svep över primära startknappen (GPU-only transform) */
+  html:not(.qr-lagfx) #start-btn:not(:disabled){position:relative;overflow:hidden}
+  html:not(.qr-lagfx) #start-btn:not(:disabled)::after{
+    content:'';position:absolute;top:0;bottom:0;left:0;width:42%;pointer-events:none;
+    background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,.26) 50%,transparent 100%);
+    transform:translateX(-160%) skewX(-18deg);
+    animation:qrGlans 4.2s ease-in-out infinite
+  }
+
+  /* Dagens nya frågor + mjuk temaväxling */
   html:not(.qr-lagfx) .qr-dag-ny{animation:qrPuls 1.8s ease-in-out infinite}
+  html.qr-tema-fade,html.qr-tema-fade body{transition:background-color .24s ease,color .24s ease}
+
+  /* Flytande poäng-popup + streak-kombo + perfekt-märke */
+  html:not(.qr-lagfx) .qr-flypoang{animation:qrFlyPoang .78s cubic-bezier(.2,.9,.3,1) forwards}
+  html:not(.qr-lagfx) .qr-kombo-pill{animation:qrKomboIn 1.4s cubic-bezier(.22,1,.36,1) forwards}
+  html:not(.qr-lagfx) .qr-perfekt-badge{animation:qrResHero .55s cubic-bezier(.34,1.56,.64,1) .15s backwards}
 }
-.q-opt,.big-btn,.tab-btn,.hud-btn,.qr-fardiga-rad button{touch-action:manipulation}
+
+.q-opt,.big-btn,.tab-btn,.hud-btn,.qr-fardiga-rad button,.diff-btn,.amne-btn,.nav-item{touch-action:manipulation}
 .q-opt,.hud-stat{contain:layout style}
 #qr-konfetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9990}
-@keyframes qrRatt{0%{transform:scale(1)}45%{transform:scale(1.045)}100%{transform:scale(1)}}
+
+/* Stil för små finesser (syns snyggt även vid lugnt läge) */
+.qr-flypoang{
+  position:fixed;left:0;top:0;z-index:9985;pointer-events:none;
+  font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:18px;letter-spacing:.02em;
+  color:#c7ff5e;text-shadow:0 2px 10px rgba(0,0,0,.75);
+  transform:translate(-50%,-50%);will-change:transform,opacity
+}
+.qr-flypoang.fever{color:#7ee8ff;font-size:21px}
+.qr-kombo-pill{
+  position:fixed;left:50%;top:114px;z-index:9984;pointer-events:none;
+  padding:7px 16px;border-radius:999px;
+  background:rgba(12,16,24,.9);border:1px solid rgba(255,158,22,.55);
+  color:#ffd56b;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:13px;letter-spacing:.04em;
+  white-space:nowrap;box-shadow:0 10px 28px rgba(0,0,0,.45);
+  transform:translateX(-50%);will-change:transform,opacity
+}
+.qr-kombo-pill.fever{border-color:rgba(80,190,255,.7);color:#9eeeff}
+.qr-perfekt-badge{
+  display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:6px 14px;border-radius:999px;
+  background:rgba(245,180,0,.16);border:1px solid rgba(245,180,0,.5);
+  color:#ffd54a;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase
+}
+
+@keyframes qrRatt{0%{transform:scale(1)}42%{transform:scale(1.045)}75%{transform:scale(.99)}100%{transform:scale(1)}}
+@keyframes qrBrickaPop{0%{transform:scale(1) rotate(0deg)}45%{transform:scale(1.24) rotate(-6deg)}100%{transform:scale(1) rotate(0deg)}}
 @keyframes qrFel{10%,90%{transform:translateX(-2px)}20%,80%{transform:translateX(4px)}30%,50%,70%{transform:translateX(-7px)}40%,60%{transform:translateX(7px)}}
 @keyframes qrFragaIn{from{opacity:0;transform:translateX(-50%) translateY(-8px)}to{opacity:1;transform:translateX(-50%)}}
 @keyframes qrOptIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@keyframes qrPoang{0%{transform:scale(1)}35%{transform:scale(1.18)}100%{transform:scale(1)}}
+@keyframes qrPoang{0%{transform:scale(1)}38%{transform:scale(1.18)}100%{transform:scale(1)}}
 @keyframes qrSkarm{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes qrPuls{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes qrNavPop{0%{transform:scale(.82)}55%{transform:scale(1.12)}100%{transform:scale(1)}}
+@keyframes qrGlans{0%,72%{transform:translateX(-160%) skewX(-18deg)}100%{transform:translateX(360%) skewX(-18deg)}}
+@keyframes qrFlyPoang{0%{opacity:0;transform:translate(-50%,-20%) scale(.72)}18%{opacity:1;transform:translate(-50%,-55%) scale(1.12)}100%{opacity:0;transform:translate(-50%,-165%) scale(.95)}}
+@keyframes qrKomboIn{0%{opacity:0;transform:translateX(-50%) translateY(8px) scale(.86)}16%{opacity:1;transform:translateX(-50%) translateY(0) scale(1.05)}28%{transform:translateX(-50%) translateY(0) scale(1)}80%{opacity:1;transform:translateX(-50%) translateY(0) scale(1)}100%{opacity:0;transform:translateX(-50%) translateY(-8px) scale(.95)}}
 @keyframes qrFacit{from{opacity:0;transform:translate(-50%,-44%) scale(.96)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
 @keyframes qrResHero{from{opacity:0;transform:scale(.92) translateY(14px)}to{opacity:1;transform:none}}

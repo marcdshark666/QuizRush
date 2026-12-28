@@ -276,7 +276,8 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 .qr-intro .kort{border:1px solid var(--p-line2);border-radius:18px;background:var(--p-s1);box-shadow:0 24px 64px rgba(0,0,0,.55)}
 .qr-intro h2{font-size:20px;letter-spacing:-.015em}
 .qr-intro li i{flex:none;width:32px;height:32px;display:grid;place-items:center;border-radius:9px;background:var(--p-s3);border:1px solid var(--p-line);font-size:17px;color:var(--p-text)}
-.qr-intro button,.qr-forklar button{border-radius:var(--p-r);background:var(--p-acc);color:var(--p-acc-ink);font-weight:700;letter-spacing:.04em}
+.qr-intro button,.qr-forklar #qr-forklar-ok{border-radius:var(--p-r);background:var(--p-acc);color:var(--p-acc-ink);font-weight:700;letter-spacing:.04em}
+.qr-forklar button.qr-hogt,.qr-forklar button.qr-tr-knapp{background:var(--p-s2);color:var(--p-text);border:1px solid var(--p-line2)}
 .qr-toast{border-radius:12px;background:var(--p-s2);border:1px solid var(--p-line2)}
 .qr-marke{border-radius:14px}
 .qr-marke.har{box-shadow:none;border-color:var(--p-acc-line)}
@@ -300,9 +301,16 @@ html #qr-splash #qs-start:focus-visible{outline:2px solid var(--p-acc-line)!impo
 
 /* Dator: flikraden samlas i mitten i stället för att spridas över hela bredden. */
 @media (min-width:720px){.bottom-nav{justify-content:center;gap:28px}.nav-item{flex:0 1 120px}}
-/* Mobilprestanda (2026-12-28): ingen backdrop-filter på header/nav på pekskärmar — mjukare 60fps-scroll. */
+/* Mobilprestanda (2026-12-28): ingen backdrop-filter på header/nav/spel-HUD på pekskärmar — mjukare 60fps. */
 @media (pointer:coarse),(max-width:820px){
-  .app-header,.bottom-nav,.qr-intro{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  .app-header,.bottom-nav,.qr-intro,
+  #game-screen .hud-stat,#game-screen #hud-world-badge,#game-screen #streak-hud,#game-screen .q-strip .q-text,#game-screen .q-opt,#game-screen .qr-forklar{
+    -webkit-backdrop-filter:none!important;backdrop-filter:none!important
+  }
   .app-header{background:var(--p-bg)}
   .bottom-nav{background:var(--p-s1)}
+  #game-screen .q-strip .q-text{background:rgba(8,12,16,.86)}
+  #game-screen .q-opt{background:rgba(8,12,16,.84)}
+  #game-screen .hud-stat{background:rgba(16,14,18,.88)}
+  #game-screen #streak-hud,#game-screen #hud-world-badge{background:rgba(6,10,16,.82)}
 }

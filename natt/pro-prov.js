@@ -87,7 +87,7 @@ const q = require('../quizcli.js');
     ok('Frågan togs bort ur quizet', await ev("QRPro.bibLas().some(x=>x.fragor.length===2)&&document.querySelectorAll('#qr-lasa .qr-lk').length===2"));
     await ev("document.querySelector('#qr-lasa .qr-lasa-x').click()");
     ok('Kortvyn stängs', await ev("!document.getElementById('qr-lasa')"));
-    await ev("document.querySelector('.qr-fardiga-rad button:not([data-miljonar])').click()"); await q.sov(7000);
+    await ev("document.querySelector('.qr-fardiga-rad button:not([data-miljonar]):not([data-varld]):not([data-dagliga])').click()"); await q.sov(7000);
     ok('Snabbspel startar en runda med tio frågor', await ev("curGame&&curGame.qs.length===10&&curGame.answering"));
     ok('Frågeremsan får frågans språk för avstavning', await ev("document.getElementById('q-strip').lang"), await ev("document.getElementById('q-strip').lang"));
     await ev("(()=>{const g=curGame,qq=g.qs[g.cur];g._answer((qq.correct+1)%4)})()"); await q.sov(1200);

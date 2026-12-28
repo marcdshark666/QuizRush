@@ -43,6 +43,8 @@ const q = require('../quizcli.js');
     // --- raden ritas som text (ingen HTML ur titeln körs)
     await ev("QRPro.bibLaggTill({titel:'<img src=x onerror=alert(1)> elak',fragor:[{question:'Elak fråga?',options:['a','b','c','d'],correct:0}]});QRPro.malaHem()");
     ok('Titeln ritas som text, inte HTML', await ev("document.querySelectorAll('.qr-bib-titel img,.qr-bib-titel b').length===0"));
+    // Sedan 2026-12-28 spelar biblioteket bara osedda frågor (natt/repris-prov.js prövar det). Här prövas urvalet och studieläget, så sedda-lagret nollställs.
+    await ev(`QRSedda.tabort(${fragor}.map(x=>QRSedda.hash(x.question)));true`);
     // --- urval: senast fel först
     ok('Urvalet tar svaga frågor först', (await ev(`(()=>{const p=QRPro.bibLas().find(x=>x.fragor.length===3);const bank=JSON.parse(localStorage.getItem('quizrush_bank')||'{}');const fel=Object.values(bank).filter(x=>x.fel>0&&(x.steg||0)===0).map(x=>x.q.question);if(!fel.length)return 'ingen fel i banken';const v=QRPro.valjFragor(p,1)[0].question;return fel.includes(v)?true:'valde '+v})()`)) === true);
     // --- studieläge
@@ -75,7 +77,7 @@ const q = require('../quizcli.js');
     ok('Sviten bryts av en överhoppad dag', await ev("(()=>{const t=new Date();t.setDate(t.getDate()-2);const k=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');const d={d:{}};d.d[k]=[5,5];return QRPro.svitNu(d)===0})()"));
     // --- omgång 2: färdiga quiz, kort, dålig fråga, veckan, delning
     ok('Färdiga quiz: alla frågor giltiga på båda språken', (await ev("(()=>{let fel=[];for(const d of QRPro.FARDIGA)for(const s of ['sv','en']){const l=d.fragor[s];if(!l||l.length<8)fel.push(d.id+s+' få');for(const q of l){if(q.options.length!==4||new Set(q.options).size!==4||q.correct!==0||!q.explanation||!q.topic)fel.push(d.id+s+': '+q.question)}if(d.fragor.sv.length!==d.fragor.en.length)fel.push(d.id+' olika antal')}return fel.join(' | ')||true})()")) === true);
-    ok('Snabbspel ritas på hemskärmen', await ev("document.querySelectorAll('.qr-fardiga-rad button:not([data-miljonar]):not([data-varld])').length===QRPro.FARDIGA.length"));
+    ok('Snabbspel ritas på hemskärmen', await ev("document.querySelectorAll('.qr-fardiga-rad button:not([data-miljonar]):not([data-varld]):not([data-dagliga])').length===QRPro.FARDIGA.length"));
     ok('Veckodiagrammet ritas', await ev("document.querySelectorAll('.qr-vecka .kol').length===7"));
     await ev("QRPro.visaKort(QRPro.bibLas().find(x=>x.fragor.length===3).id)"); await q.sov(200);
     ok('Kortvyn öppnas med tre kort', await ev("document.querySelectorAll('#qr-lasa .qr-lk').length===3"));
@@ -119,6 +121,7 @@ const q = require('../quizcli.js');
     await ev("location.hash='#q='+'A'.repeat(40)"); await q.sov(700);
     ok('En trasig länk ger ett besked, inget fel', await ev("!!document.querySelector('.qr-toast')"));
     ok('Val av frågor per runda i biblioteket', await ev("(()=>{const k=[...document.querySelectorAll('.qr-bib-val button')].find(b=>b.textContent==='25');k.click();return selectedQCount===25&&[...document.querySelectorAll('.qr-bib-val button')].find(b=>b.textContent==='25').getAttribute('aria-pressed')==='true'})()"));
+    await ev("QRSedda.tabort([].concat(...QRPro.bibLas().map(p=>p.fragor.map(x=>QRSedda.hash(x.question)))));true");   // biblioteket spelar bara osedda frågor: gör dem osedda för just det här provet
     await ev("document.querySelector('.qr-bib-val .mix').click()"); await q.sov(800);
     ok('«Blanda alla» tar frågor ur flera quiz', await ev("(()=>{const n=curGame.qs.length;const alla=new Set();for(const p of QRPro.bibLas())for(const x of p.fragor)alla.add(x.question);return n===Math.min(25,alla.size)&&n>3})()"), await ev("curGame.qs.length"));
     await ev("curGame.cleanup();showScreen('upload');setQCount(10)");

@@ -44,28 +44,41 @@
   function seddaLas() { try { var o = JSON.parse(localStorage.getItem(SEDDA) || '{}'); return (o && typeof o === 'object') ? o : {}; } catch (e) { return {}; } }
   function seddaSpara(o) { try { localStorage.setItem(SEDDA, JSON.stringify(o)); } catch (e) {} }
 
-  /** En fråga på nivå n som spelaren inte sett (börjar om när hela nivån är genomgången). utom = hashar som redan ligger i rundan. */
+  /** En fråga på nivå n som spelaren inte sett. Inga osedda kvar: avvisar med e.slut (ingen tyst nollställning, användaren väljer själv). utom = hashar som redan ligger i rundan. */
+  function seddSomSedd(h) { try { return !!(window.QRSedda && window.QRSedda.harHash(h)); } catch (e) { return false; } }
   function franNiva(n, m, utom) {
     var info = m.niva[n];
     if (!info) return Promise.reject(new Error('nivå saknas ' + n));
     var sedda = seddaLas(), set = {}; (sedda[n] || []).forEach(function (h) { set[h] = 1; });
     var ordning = blanda(Array.from({ length: info.s }, function (_, i) { return i + 1; }));
-    var forsok = function (i, omstart) {
-      if (i >= ordning.length) {
-        if (omstart) return Promise.reject(new Error('inga frågor på nivå ' + n));
-        sedda[n] = (sedda[n] || []).slice(-60); seddaSpara(sedda); set = {}; (sedda[n]).forEach(function (h) { set[h] = 1; });     // allt sett: börja om, men de 60 senaste kommer inte direkt igen
-        return forsok(0, true);
-      }
+    var forsok = function (i) {
+      if (i >= ordning.length) { var e = new Error('slut på osedda frågor på nivå ' + n); e.slut = { niva: n }; return Promise.reject(e); }
       return hamta(BAS + 'L' + pad(n) + '-' + ordning[i] + '.json').then(function (lista) {
-        var kandidater = lista.filter(function (q) { var h = hash(q[0]); return !set[h] && !utom[h]; });
-        if (!kandidater.length) return forsok(i + 1, omstart);
+        var kandidater = lista.filter(function (q) { var h = hash(q[0]); return !set[h] && !utom[h] && !seddSomSedd(h); });
+        if (!kandidater.length) return forsok(i + 1);
         var val = kandidater[slump(kandidater.length)];
         var s2 = seddaLas(), l2 = s2[n] || (s2[n] = []), h2 = hash(val[0]);
-        if (l2.indexOf(h2) < 0) { l2.push(h2); seddaSpara(s2); }     // sedd redan när den dras: även avbrutna rundor räknas, ingen repris förrän nivån är genomgången
+        if (l2.indexOf(h2) < 0) { l2.push(h2); seddaSpara(s2); }     // sedd redan när den dras: även avbrutna rundor räknas, ingen repris
+        try { if (window.QRSedda) window.QRSedda.markeraHash(h2); } catch (e) {}
         return val;
       });
     };
-    return forsok(0, false);
+    return forsok(0);
+  }
+  /** Användaren väljer «Börja om» på nivå n (eller 'alla'): bara då rensas de sedda frågorna på nivån. */
+  function borjaOmNiva(n) {
+    var s = seddaLas();
+    Object.keys(s).forEach(function (k) { if (n === 'alla' || String(k) === String(n)) delete s[k]; });
+    seddaSpara(s);
+    // Även hashar som bara kom in via andra lägen (delat lager) ska bort för just de här frågorna, annars står nivån kvar som slut.
+    return meta().then(function (m) {
+      var jobb = [];
+      for (var k = 1; k <= NIVAER; k++) {
+        if (!(n === 'alla' || String(k) === String(n)) || !m.niva[k]) continue;
+        for (var i = 1; i <= m.niva[k].s; i++) jobb.push(hamta(BAS + 'L' + pad(k) + '-' + i + '.json').then(function (l) { return l.map(function (q) { return hash(q[0]); }); }, function () { return []; }));
+      }
+      return Promise.all(jobb).then(function (r) { var alla = []; r.forEach(function (x) { alla = alla.concat(x); }); try { if (window.QRSedda) window.QRSedda.tabort(alla); } catch (e) {} return alla.length; });
+    });
   }
 
   function tillSpelfraga(rad, n, m) {
@@ -84,6 +97,7 @@
 
   function markeraSedda(qs) {
     var s = seddaLas();
+    try { qs.forEach(function (q) { if (q._milj && window.QRSedda) window.QRSedda.markeraHash(q._hash); }); } catch (e) {}
     qs.forEach(function (q) { if (!q._milj) return; var a = s[q._milj] || (s[q._milj] = []); if (a.indexOf(q._hash) < 0) a.push(q._hash); });
     seddaSpara(s);
   }
@@ -101,12 +115,14 @@
   }
   function byggOvning(antal) {
     return meta().then(function (m) {
-      var utom = {}, ut = [], rader = [];
-      for (var i = 0; i < antal; i++) rader.push(1 + slump(NIVAER));
-      // en i taget, så inga två dubbletter hamnar i samma runda
+      var utom = {}, ut = [], nivaer = []; for (var n = 1; n <= NIVAER; n++) nivaer.push(n);
+      // en i taget, så inga två dubbletter hamnar i samma runda; en nivå utan osedda frågor hoppas över
       var nasta = function (i) {
-        if (i >= rader.length) return ut;
-        return franNiva(rader[i], m, utom).then(function (rad) { var q = tillSpelfraga(rad, rader[i], m); utom[q._hash] = 1; ut.push(q); return nasta(i + 1); });
+        if (i >= antal) return ut;
+        if (!nivaer.length) { if (ut.length) return ut; var e = new Error('slut på osedda frågor'); e.slut = { niva: 'alla' }; return Promise.reject(e); }
+        var niv = nivaer[slump(nivaer.length)];
+        return franNiva(niv, m, utom).then(function (rad) { var q = tillSpelfraga(rad, niv, m); utom[q._hash] = 1; ut.push(q); return nasta(i + 1); },
+          function (e) { if (e && e.slut) { nivaer.splice(nivaer.indexOf(niv), 1); return nasta(i); } throw e; });
       };
       return nasta(0);
     });
@@ -209,6 +225,16 @@
       launchGame(qs, { kalla: 'miljonar', ordning: typ === 'stege' });
     }).catch(function (e) {
       vantande = null;
+      if (e && e.slut && window.QRSedda) {
+        var niv = e.slut.niva;
+        window.QRSedda.slut({
+          text: niv === 'alla' ? (sv() ? 'Du har sett alla frågor i miljonärsbanken.' : 'You have seen every question in the millionaire bank.') : (sv() ? 'Du har sett alla frågor på nivå ' + niv + ' (' + kr(STEG[niv - 1]) + ').' : 'You have seen every question on level ' + niv + '.'),
+          borjaOm: function () { borjaOmNiva(niv).then(function () { starta(typ); }, function () { starta(typ); }); },
+          repetera: function () { try { window.QRPro.repetera(); } catch (x) {} },
+          antalRep: (function () { try { return window.QRPro.repAntal().forfallna; } catch (x) { return 0; } })()
+        });
+        return;
+      }
       toast(sv() ? 'Kunde inte hämta frågorna. Kolla nätet och försök igen.' : 'Could not load the questions. Check your connection and try again.');
       try { console.warn('miljonar', e); } catch (x) {}
     });

@@ -65,7 +65,24 @@
   function seddaLas() { try { var o = JSON.parse(localStorage.getItem(SEDDA) || '{}'); return (o && typeof o === 'object') ? o : {}; } catch (e) { return {}; } }
   function seddaSpara(o) { try { localStorage.setItem(SEDDA, JSON.stringify(o)); } catch (e) {} }
   function radHash(kat, b) { return hash(kat + '|' + b[0] + '|' + b[1] + '|' + (b[2] || '') + '|' + (b[4] ? JSON.stringify(b[4]) : '')); }
-  function markera(kat, h) { var s = seddaLas(), l = s[kat] || (s[kat] = []); if (l.indexOf(h) < 0) { l.push(h); if (l.length > 8000) l.splice(0, l.length - 8000); seddaSpara(s); } }
+  function markera(kat, h) {
+    var s = seddaLas(), l = s[kat] || (s[kat] = []); if (l.indexOf(h) < 0) { l.push(h); if (l.length > 8000) l.splice(0, l.length - 8000); seddaSpara(s); }
+    try { if (window.QRSedda) window.QRSedda.markeraHash('v' + h); } catch (e) {}
+  }
+  function delad(h) { try { return !!(window.QRSedda && window.QRSedda.harHash('v' + h)); } catch (e) { return false; } }
+  /** Användaren väljer «Börja om» för en kategori (eller 'alla'): först då rensas sedda i kategorin, även i det delade lagret. */
+  function borjaOm(kat) {
+    var s = seddaLas(), kats = (kat && kat !== 'alla') ? [kat] : KAT;
+    kats.forEach(function (k) { delete s[k]; }); seddaSpara(s);
+    return meta().then(function (m) {
+      var jobb = [];
+      kats.forEach(function (k) {
+        var info = m.kategorier[k]; if (!info) return;
+        for (var n = 1; n <= info.s; n++) jobb.push(hamta(BAS + k + '-' + n + '.json').then(function (bas) { return bas.map(function (b) { return 'v' + radHash(k, b); }); }, function () { return []; }));
+      });
+      return Promise.all(jobb).then(function (r) { var alla = []; r.forEach(function (x) { alla = alla.concat(x); }); try { if (window.QRSedda) window.QRSedda.tabort(alla); } catch (e) {} return alla.length; });
+    });
+  }
 
   function tillFraga(b, t, m, kat, L) {
     var lit = b[4] || null;
@@ -91,10 +108,8 @@
     var sedda = seddaLas(), set = {}; (sedda[kat] || []).forEach(function (h) { set[h] = 1; });
     var ordning = blanda(Array.from({ length: info.s }, function (_, i) { return i + 1; }));
     var forsok = function (i, omstart) {
-      if (i >= ordning.length) {
-        if (omstart) return Promise.reject(new Error('inga frågor i ' + kat + ' på ' + L));
-        sedda[kat] = (sedda[kat] || []).slice(-60); seddaSpara(sedda); set = {}; sedda[kat].forEach(function (h) { set[h] = 1; });
-        return forsok(0, true);
+      if (i >= ordning.length) {     // inga osedda kvar: ingen tyst nollställning, användaren väljer själv (QRSedda.slut)
+        var e = new Error('slut på osedda frågor i ' + kat + ' på ' + L); e.slut = { kat: kat }; return Promise.reject(e);
       }
       var n = ordning[i];
       return Promise.all([hamta(BAS + kat + '-' + n + '.json'), hamta(BAS + kat + '-' + n + '.' + L + '.json').catch(function () { return null; })]).then(function (r) {
@@ -104,7 +119,7 @@
         for (var k = 0; k < bas.length; k++) {
           if (!txt[k]) continue;
           var h = radHash(kat, bas[k]);
-          if (set[h] || utom[h]) continue;
+          if (set[h] || utom[h] || delad(h)) continue;
           (bas[k][2] ? med : utan).push(k);
         }
         var lista = o.onlyText ? utan : ((med.length && (!utan.length || Math.random() < 0.6)) ? med : (utan.length ? utan : med));
@@ -132,10 +147,14 @@
       var utom = {}, ut = [], reserv = [];
       var nasta = function (i) {
         if (i >= antal) return reservera(0);
-        return dra(kats[i % kats.length], L, m, utom).then(function (q) { ut.push(q); return nasta(i + 1); });
+        if (!kats.length) { if (ut.length) { ut._kort = true; return reservera(0); } var e = new Error('slut på osedda frågor'); e.slut = { kat: o.kat || 'alla' }; return Promise.reject(e); }
+        var kat = kats[i % kats.length];
+        return dra(kat, L, m, utom).then(function (q) { ut.push(q); return nasta(i + 1); },
+          function (e) { if (e && e.slut) { kats.splice(kats.indexOf(kat), 1); return nasta(i); } throw e; });
       };
       var reservera = function (i) {
         if (i >= 4) { ut._reserv = reserv; return ut; }
+        if (!kats.length) { ut._reserv = reserv; return ut; }
         return dra(kats[i % kats.length], L, m, utom, { onlyText: true, reserv: true }).then(function (q) { reserv.push(q); return reservera(i + 1); }, function () { return reservera(i + 1); });
       };
       return nasta(0);
@@ -257,9 +276,20 @@
       if (klar) return; klar = true;
       installera();
       window._qrVReserv = qs._reserv || [];
+      if (qs._kort) toast(sv() ? 'Bara ' + qs.length + ' nya frågor fanns kvar.' : 'Only ' + qs.length + ' new questions were left.');
       launchGame(qs, { kalla: 'varld' });
       return qs;
     }).catch(function (e) {
+      if (e && e.slut && window.QRSedda) {
+        var kk = e.slut.kat;
+        window.QRSedda.slut({
+          text: kk === 'alla' ? (sv() ? 'Du har sett alla frågor i Världen på det här språket.' : 'You have seen every World question in this language.') : (sv() ? 'Du har sett alla frågor i kategorin.' : 'You have seen every question in this category.'),
+          borjaOm: function () { borjaOm(kk).then(function () { starta(o); }, function () { starta(o); }); },
+          repetera: function () { try { window.QRPro.repetera(); } catch (x) {} },
+          antalRep: (function () { try { return window.QRPro.repAntal().forfallna; } catch (x) { return 0; } })()
+        });
+        return;
+      }
       toast(sv() ? 'Kunde inte hämta frågorna. Kolla nätet och försök igen.' : 'Could not load the questions. Check your connection and try again.');
       try { console.warn('varld', e); } catch (x) {}
     });

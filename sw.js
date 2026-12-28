@@ -12,18 +12,19 @@
  * Höj CACHE när något av det som ligger i SKAL byts ut — gamla cachar städas
  * bort vid activate.
  */
-const CACHE = 'quizrush-v24'; // v24: Varlden (bildfragor ur Wikidata/Commons, varld.js + varld/d); v23: miljonar: fraga sedd nar den dras, ingen repris forran niva genomgangen; v22: oversatt-knapp (svenska fragor, alternativ, forklaring) + api/translate; v21: valet Ingen nedräkning (obegränsad tid); v20: hogtalarknappar vid alternativ, facit och bibliotek; v19: karta i facit; v18: lasupp-knapp vid fragan + auto-val; v17: fler geografi- och astronomifakta (2026-12-27); v15: säljsidor (om, integritet, villkor) 2026-12-26 (v14: Miljonärsläget)
+const CACHE = 'quizrush-v25'; // v25 (dagliga i sedda-lagret): sedda.js - gemensamt lager sedda fragor + Leitner-repetition (ingen fraga tva ganger); v24: Varlden (bildfragor ur Wikidata/Commons, varld.js + varld/d); v23: miljonar: fraga sedd nar den dras, ingen repris forran niva genomgangen; v22: oversatt-knapp (svenska fragor, alternativ, forklaring) + api/translate; v21: valet Ingen nedräkning (obegränsad tid); v20: hogtalarknappar vid alternativ, facit och bibliotek; v19: karta i facit; v18: lasupp-knapp vid fragan + auto-val; v17: fler geografi- och astronomifakta (2026-12-27); v15: säljsidor (om, integritet, villkor) 2026-12-26 (v14: Miljonärsläget)
 const SKAL = [
   './',
   './index.html',
   './js-gltfloader.js',
   './egna-ikoner.js',
+  './sedda.js',
   './miljonar.js',
   './varld.js',
-  './karta.js',
   './dagliga.js',
   './anim.js',
   './anim.css',
+  './karta.js',
   './karta-data.js',
   './om.html',
   './integritet.html',

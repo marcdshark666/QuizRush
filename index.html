@@ -21,7 +21,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="js-gltfloader.js"></script><!-- three r128 GLTFLoader (local copy) -->
-  <script src="miljonar.js"></script><script src="varld.js"></script><!-- Världen: Trivial Pursuit-aktigt läge med bildfrågor ur Wikidata/Commons (2026-12-27) -->
+  <script src="sedda.js"></script><!-- gemensamt lager för sedda frågor (2026-12-28) --><script src="miljonar.js"></script><script src="varld.js"></script><!-- Världen: Trivial Pursuit-aktigt läge med bildfrågor ur Wikidata/Commons (2026-12-27) -->
   <!-- Miljonärsläget: stor frågebank i miljonärsstil (2026-12-26) -->
   <script src="egna-ikoner.js" defer></script><!-- egna animerade ikoner i stallet for telefonens emojis -->
   <link rel="stylesheet" href="anim.css"><script src="dagliga.js"></script><script src="anim.js" defer></script><!-- Dagens nya fragor + animationer (2026-12-28) -->
@@ -2988,6 +2988,23 @@ startBtn.addEventListener('click',async()=>{
       else titel=text.replace(/\s+/g,' ').trim().split(' ').slice(0,7).join(' ');
     }catch(e){}
     if(window._qrLuckor&&selectedQCount===QR_ALLA){const L=window._qrLuckor,sv=(document.documentElement.lang||navigator.language||'').toLowerCase().startsWith('sv');showError(sv?(L.luckor+' av '+L.n+' delar kunde inte läsas av AI:n just nu, så de saknas. Kör igen för att få med allt.'):(L.luckor+' of '+L.n+' parts could not be read by the AI just now and are missing. Run again to include everything.'))}
+    // Ingen fråga två gånger (2026-12-28): AI-frågor som användaren redan sett filtreras bort och ersätts av nya.
+    try{
+      const S=window.QRSedda,svL=(document.documentElement.lang||navigator.language||'').toLowerCase().startsWith('sv');
+      const PP=new URLSearchParams(location.search);
+      if(S&&!PP.get('demo')&&!PP.get('selftest')&&!PP.get('bench')&&q&&q.length){
+        const totalt=q.length,tagna={};let nya=q.filter((x)=>!S.har(x.question));nya.forEach((x)=>{tagna[S.hash(x.question)]=1});
+        for(let f=0;f<2&&nya.length<totalt&&selectedQCount!==QR_ALLA&&q[0].ai;f++){
+          setLoading(svL?'Letar efter nya frågor...':'Looking for new questions...');
+          let extra=null;try{extra=await buildQuiz(text,msg=>setLoading(msg))}catch(e){break}
+          for(const x of (extra||[])){const h=S.hash(x.question);if(!S.har(x.question)&&!tagna[h]&&nya.length<totalt){tagna[h]=1;nya.push(x)}}
+        }
+        loadingMsg.style.display='none';
+        if(!nya.length){showError(svL?'Du har redan sett alla frågor AI:n kunde skriva ur det här materialet. Lägg till nytt material, eller repetera dina svaga frågor på hemskärmen.':'You have already seen every question the AI could write from this material. Add new material, or repeat your weak questions on the home screen.');return}
+        if(nya.length<totalt)showError(svL?('Bara '+nya.length+' nya frågor fanns att hämta ur materialet. Resten har du redan sett.'):('Only '+nya.length+' new questions could be made from this material. You have already seen the rest.'));
+        q=nya;
+      }
+    }catch(e){console.warn('sedda',e)}
     launchGame(q,{kalla:'ny',titel,enkel:!q[0]||!q[0].ai,ordning:selectedQCount===QR_ALLA&&!!q[0]&&!!q[0].ai});
   }catch(e){
     showError(e.message||'Something went wrong. Try different content.');
@@ -9288,18 +9305,31 @@ refreshWorldSelector();
       for(const k of kvar.slice(0,Math.ceil(kvar.length*.15)))delete b[k];
     }
   }
-  function bankUppdatera(q,ratt){
+  // Leitner (2026-12-28): fel eller rätt efter 50/50 = tillbaka till låda 1 (förfaller om 1 dag). Rätt på en förfallen fråga
+  // i repetitionsläget = upp en låda (1, 3, 7, 14, 30 dagar); rätt i låda 5 = klar (lämnar kön).
+  const LADOR=[1,3,7,14,30];
+  function bankUppdatera(q,ratt,hjalp,rep){
     if(!q||!q.question||!Array.isArray(q.options))return;
     const b=bankLas(),k=nyckelFor(q);
     const p=b[k]||{q:{question:q.question,options:q.options,correct:q.correct,explanation:q.explanation||''},fel:0,ratt:0,steg:0};
-    if(ratt){p.ratt++;p.steg=Math.min((p.steg||0)+1,5);p.nasta=new Date(Date.now()+[DAG,3*DAG,7*DAG,16*DAG,35*DAG][Math.min(p.steg,4)-1||0]).toISOString()}
-    else{p.fel++;p.steg=0;p.nasta=new Date(Date.now()+10*60000).toISOString()}
+    const nu=Date.now();
+    if(ratt&&!hjalp){
+      p.ratt++;p.steg=Math.min((p.steg||0)+1,5);
+      if(p.fel>0&&!p.klar&&rep&&(!p.nasta||Date.parse(p.nasta)<=nu)){      // bara en förfallen fråga i repetitionsläget flyttas upp
+        const l=Math.max(1,p.lada||p.steg||1);
+        if(l>=LADOR.length){p.klar=true;p.nasta=null;p.lada=LADOR.length}
+        else{p.lada=l+1;p.nasta=new Date(nu+LADOR[p.lada-1]*DAG).toISOString()}
+      }
+    }else{
+      p.fel++;p.steg=0;p.klar=false;p.lada=1;p.nasta=new Date(nu+LADOR[0]*DAG).toISOString();
+    }
     p.senast=new Date().toISOString();p.varld=(curGame&&curGame.worldId)||null;
     b[k]=p;bankSkriv(b);
   }
+  window._qrBankUppdatera=bankUppdatera;                    // PRO-blocket (en annan funktionsrymd) når den via QRPro
   function bankMogna(){
     const nu=Date.now(),b=bankLas();
-    return Object.values(b).filter((p)=>p&&p.q&&(!p.nasta||Date.parse(p.nasta)<=nu)&&p.fel>0)
+    return Object.values(b).filter((p)=>p&&p.q&&!p.klar&&(!p.nasta||Date.parse(p.nasta)<=nu)&&p.fel>0)
       .sort((a,c)=>(c.fel-c.ratt)-(a.fel-a.ratt)).map((p)=>p.q);
   }
   function malaRepetitionsknapp(){
@@ -9314,7 +9344,7 @@ refreshWorldSelector();
         const q=bankMogna().slice(0,12);
         if(!q.length)return;
         document.getElementById('results-screen').classList.remove('active');
-        launchGame(q);                                  // samma väg som «RUN AGAIN»
+        launchGame(q,{kalla:'rep'});                    // repetitionsläget: bara förfallna frågor
       });
       host.appendChild(b);
     }
@@ -9358,9 +9388,9 @@ refreshWorldSelector();
   try{
     const _svar=QuizGame.prototype._answer;
     QuizGame.prototype._answer=function(idx){
-      const svarade=this.answering,q=this.qs[this.cur];
+      const svarade=this.answering,q=this.qs[this.cur],hj=(this._halvFraga===this.cur)||!!this._fryst,repl=!!this._rep;   // hjälp = 50:50 eller frysning på just den här frågan
       const ut=_svar.call(this,idx);
-      if(svarade&&q){try{bankUppdatera(q,idx===q.correct)}catch(e){}}
+      if(svarade&&q){try{if(hj){this._hjalpTexter=this._hjalpTexter||{};this._hjalpTexter[q.question]=1}bankUppdatera(q,idx===q.correct,hj,repl)}catch(e){}}
       return ut;
     };
     const _start=QuizGame.prototype.start;
@@ -9600,7 +9630,7 @@ refreshWorldSelector();
   const bankLas=()=>{const b=LS.get(BANK,{});return (b&&typeof b==='object')?b:{}};
   function bankMogna(){
     const nu=Date.now(),b=bankLas();
-    return Object.values(b).filter((p)=>p&&p.q&&giltig(p.q)&&(!p.nasta||Date.parse(p.nasta)<=nu)&&p.fel>0)
+    return Object.values(b).filter((p)=>p&&p.q&&!p.klar&&giltig(p.q)&&(!p.nasta||Date.parse(p.nasta)<=nu)&&p.fel>0)
       .sort((a,c)=>(c.fel-c.ratt)-(a.fel-a.ratt)).map((p)=>p.q);
   }
 
@@ -9644,8 +9674,10 @@ refreshWorldSelector();
     return post.fragor.length?kan/post.fragor.length:0;
   }
   /** Vilka frågor ska spelas? Senast fel först, sedan osedda, sist det man redan kan. */
+  const osedda=(l)=>{try{return window.QRSedda?l.filter((q)=>!window.QRSedda.har(q.question)):l}catch(e){return l}};
   function valjFragor(post,antal){
     const bank=bankLas();
+    post={fragor:osedda(post.fragor)};                   // en sedd fråga kommer aldrig igen här; bara repetitionsläget får visa den
     const vikt=(q)=>{const p=bank[nyckelFor(q)];if(!p)return 1;if((p.steg||0)===0&&p.fel>0)return 0;return 2+(p.steg||0)};
     const lista=blanda(post.fragor.slice()).sort((a,c)=>vikt(a)-vikt(c));
     return lista.slice(0,Math.max(1,Math.min(antal||10,lista.length)));
@@ -9654,7 +9686,9 @@ refreshWorldSelector();
     const post=bibLas().find((x)=>x.id===id);if(!post)return;
     lasUppLjud();
     if(selectedQCount===QR_ALLA)return launchGame(post.fragor.filter(giltig),{kalla:'bib',id,ordning:!!post.fragor[0]&&!!post.fragor[0].ai});   // hela quizet i sparad ordning
-    launchGame(valjFragor(post,(typeof selectedQCount==='number'&&selectedQCount)||10),{kalla:'bib',id});
+    const val=valjFragor(post,(typeof selectedQCount==='number'&&selectedQCount)||10);
+    if(!val.length)return visaSlutBib(post.fragor,()=>spelaBib(id));
+    launchGame(val,{kalla:'bib',id});
   }
   function exportera(post){
     const data=JSON.stringify({format:'quizrush-quiz',version:1,titel:post.titel,svarighet:post.svarighet,fragor:post.fragor},null,1);
@@ -9700,6 +9734,44 @@ refreshWorldSelector();
     return n;
   }
 
+  // ---------------------------------------------------------------- repetitionsläget (Leitner) och «slut på bank»
+  /** Kön = frågor som svarats fel (eller rätt efter 50/50) och inte klarats av. forfallna = de som är dags att repetera nu. */
+  function repAntal(){
+    const nu=Date.now(),b=bankLas();let total=0,forfallna=0,nasta=null;
+    for(const p of Object.values(b)){
+      if(!p||!p.q||p.klar||!(p.fel>0)||!giltig(p.q))continue;
+      total++;const t=p.nasta?Date.parse(p.nasta):0;
+      if(!p.nasta||t<=nu)forfallna++;else if(nasta==null||t<nasta)nasta=t;
+    }
+    return {total,forfallna,nasta};
+  }
+  /** Det enda läget (förutom «öva på mina fel») som får visa en redan sedd fråga: bara förfallna. */
+  function repetera(){
+    const q=bankMogna().slice(0,20);
+    if(!q.length){const n=repAntal();toast(n.total?T('Nothing is due for review yet'):T('No weak questions to repeat'));return false}
+    const e=document.getElementById('qr-sedda-dlg');if(e)e.remove();
+    const r=document.getElementById('results-screen');if(r)r.classList.remove('active');
+    launchGame(q,{kalla:'rep'});return true;
+  }
+  function visaSlutBib(alla,omstart,text){
+    if(!window.QRSedda){return}
+    window.QRSedda.slut({
+      text:text||T('You have played every question in this quiz. You never get the same question twice unless you choose to repeat.'),
+      borjaOm:()=>{window.QRSedda.tabort(alla.map((q)=>window.QRSedda.hash(q.question)));omstart()},
+      repetera,antalRep:repAntal().forfallna});
+  }
+
+  /** Etikett «🔁 Repetition» i frågeraden när rundan är ett repetitionsläge. */
+  function repEtikett(g){
+    const rad=document.querySelector('#q-strip .q-progress'),tal=document.getElementById('q-count');
+    if(!rad)return;
+    const gammal=rad.querySelector('.qr-rep');if(gammal)gammal.remove();
+    if(!g||!g._rep)return;
+    const r=el('span','qr-rep','🔁 '+T('Repetition'));
+    r.style.cssText='white-space:nowrap;font-size:12px;font-weight:800;letter-spacing:.3px;color:var(--oasis-glow,#26e6ff);text-shadow:0 1px 4px rgba(0,0,0,.8);margin-right:6px';
+    if(tal&&tal.parentNode===rad)rad.insertBefore(r,tal);else rad.appendChild(r);
+  }
+
   // ---------------------------------------------------------------- hemskärmen
   function malaHem(){
     const rot=document.getElementById('qr-hem');if(!rot)return;
@@ -9715,9 +9787,11 @@ refreshWorldSelector();
       rot.appendChild(st);
       try{malaVecka(rot,d)}catch(e){}
     }
-    if(mogna.length){
-      const k=el('button','qr-ovaknapp','🎯 '+T('PRACTICE MISSED')+' ('+Math.min(12,mogna.length)+')');k.type='button';
-      k.addEventListener('click',()=>{const q=bankMogna().slice(0,12);if(!q.length)return;lasUppLjud();launchGame(q,{kalla:'ovning'})});
+    const ko=repAntal();
+    if(ko.total>0){
+      const k=el('button','qr-ovaknapp','🔁 '+T('REPEAT WEAK QUESTIONS')+' ('+ko.forfallna+' '+T('due')+')');k.type='button';k.id='qr-rep-hem';
+      if(!ko.forfallna)k.style.opacity='.6';
+      k.addEventListener('click',()=>{lasUppLjud();repetera()});
       rot.appendChild(k);
     }
     const kort=el('div','upload-card qr-bib');kort.style.background='var(--bg-card)';
@@ -9737,7 +9811,9 @@ refreshWorldSelector();
       if(bib.length>1){
         const mix=el('button','mix','🔀 '+T('Mix all'));mix.type='button';mix.title=T('Weakest and new questions from every quiz');
         mix.addEventListener('click',()=>{const alla=[];const sedd=new Set();for(const p of bibLas())for(const q of p.fragor){const k=nyckelFor(q);if(!sedd.has(k)){sedd.add(k);alla.push(q)}}
-          if(!alla.length)return;lasUppLjud();launchGame(valjFragor({fragor:alla},nu),{kalla:'ovning'})});
+          if(!alla.length)return;lasUppLjud();const val=valjFragor({fragor:alla},nu);
+          if(!val.length)return visaSlutBib(alla,()=>mix.click());
+          launchGame(val,{kalla:'bibmix'})});
         val.appendChild(mix);
       }
       kort.appendChild(val);
@@ -9877,12 +9953,31 @@ refreshWorldSelector();
 
   // ---------------------------------------------------------------- hakar
   let aktiv=null;   // {kalla:'bib',id} när rundan kommer ur biblioteket
+  let aktivKalla='';
+  // Läget avgör om en sedd fråga får visas igen: bara repetition (Leitner), «öva på mina fel» och «kör igen» (bara missade) får det.
+  const REPLAGEN={rep:1,ovning:1,igen:1};
+  const SEDDKALLOR={ny:1,bib:1,bibmix:1,demo:1,fardig:1};      // Miljonär och Världen filtrerar själva när de drar frågor
+  const TORR=PROV||!!P.get('demo');
   try{
     const _launch=launchGame;
     launchGame=function(q,info){
       info=info||{};
       let bas=Array.isArray(q)?q.filter(giltig):[];
       if(!bas.length)return _launch(q);                       // låt spelet hantera det udda som förut
+      if(info.kalla==='igen'&&!TORR){
+        // «Kör igen» är ett repetera-val: bara frågor som gick fel eller krävde hjälp, aldrig de rätta.
+        const g=curGame,fel={};
+        try{(g.results||[]).forEach((r)=>{if(r&&!r.isCorrect)fel[r.question]=1});Object.keys(g._hjalpTexter||{}).forEach((k)=>{fel[k]=1})}catch(e){}
+        const miss=bas.filter((x)=>fel[x.question]);
+        if(!miss.length){toast(T('No missed questions to repeat — pick a new quiz'),3600);return}
+        bas=miss;
+      }
+      if(SEDDKALLOR[info.kalla]&&!TORR&&window.QRSedda){
+        const nya=osedda(bas);
+        if(!nya.length){visaSlutBib(bas,()=>launchGame(q,info));return}
+        bas=nya;
+      }
+      aktivKalla=info.kalla||'';
       if(info.kalla==='ny'&&!PROV){const id=bibLaggTill({titel:info.titel,fragor:bas,svarighet:selectedDifficulty,enkel:info.enkel});aktiv=id?{kalla:'bib',id}:null}
       else if(info.kalla==='bib')aktiv={kalla:'bib',id:info.id};
       else if(info.kalla!=='igen')aktiv=null;
@@ -9896,6 +9991,7 @@ refreshWorldSelector();
       const m=HJ[this.difficulty]||HJ.easy;
       const fr=this.utanTid?0:m[1];                       // utan klocka finns inget att frysa
       this._hj={halv:m[0],frys:fr,halvMax:m[0],frysMax:fr};
+      this._kalla=aktivKalla;this._rep=!!REPLAGEN[aktivKalla];this._hjalpTexter={};
       this._bib=aktiv;                                   // rundans källa följer med rundan (nästa start kan byta «aktiv»)this._halvFraga=-1;this._fryst=false;frysVisa(false);
       const ut=_start.apply(this,arguments);
       try{malaHjalp(this)}catch(e){}
@@ -9909,6 +10005,11 @@ refreshWorldSelector();
       }
       const ut=_visa.apply(this,arguments);
       try{malaHjalp(this)}catch(e){}
+      try{
+        const q0=this.qs&&this.qs[this.cur];
+        if(q0&&!this._rep&&!q0._v&&!q0._milj&&window.QRSedda)window.QRSedda.markera(q0.question);   // Miljonär och Världen markerar själva när de drar (Världens frågetext är en mall)     // visad = sedd, gäller alla lägen utom repetition
+        repEtikett(this);
+      }catch(e){}
       return ut;
     };
     const _svar=QuizGame.prototype._answer;
@@ -10619,7 +10720,7 @@ refreshWorldSelector();
     document.querySelectorAll('#diff-selector .diff-btn,#qcount-selector .diff-btn,#world-selector .diff-btn').forEach((b)=>b.addEventListener('click',()=>setTimeout(spara,0)));
   }catch(e){varna('valen',e)}
 
-  window.QRPro={markeKoll,malaMarken,MARKE_LISTA,malAntal,kopiera,lankFor,packaUpp,taEmotLank,visaKort,taBortFraga,FARDIGA,malaHem,bibLas,bibLaggTill,valjFragor,blandadKopia,svitNu,dagLas,toast};
+  window.QRPro={repetera,repAntal,bankMogna,bankUppdatera:window._qrBankUppdatera,nyckelFor,osedda,markeKoll,malaMarken,MARKE_LISTA,malAntal,kopiera,lankFor,packaUpp,taEmotLank,visaKort,taBortFraga,FARDIGA,malaHem,bibLas,bibLaggTill,valjFragor,blandadKopia,svitNu,dagLas,toast};
   try{malaHem()}catch(e){varna('hemskärmen',e)}
 })();
 
@@ -10694,7 +10795,7 @@ refreshWorldSelector();
     'QUEST':'SPELA','SHOP':'BUTIK','RANKS':'RANKING','HERO':'HJÄLTE',
     // biblioteket och dagens läge
     'day streak':'dagar i rad','answered today':'svar i dag','due for review':'att repetera',
-    'PRACTICE MISSED':'ÖVA PÅ MISSADE','Saved on this device':'Sparat på enheten','MY QUIZZES':'MINA QUIZ',
+    'PRACTICE MISSED':'ÖVA PÅ MISSADE','REPEAT WEAK QUESTIONS':'REPETERA SVAGA FRÅGOR','due':'förfallna','Repetition':'Repetition','Nothing is due for review yet':'Inget är förfallet än. Frågorna dyker upp här när det är dags.','No weak questions to repeat':'Inga svaga frågor att repetera','No missed questions to repeat — pick a new quiz':'Inga missade frågor att repetera. Välj ett nytt quiz.','You have played every question in this quiz. You never get the same question twice unless you choose to repeat.':'Du har spelat alla frågor i det här quizet. Du får aldrig samma fråga två gånger, om du inte själv väljer att repetera.','Saved on this device':'Sparat på enheten','MY QUIZZES':'MINA QUIZ',
     'Every quiz you generate is saved here, so you can replay it offline without waiting for the AI.':'Varje quiz du skapar sparas här, så att du kan spela det igen utan nät och utan att vänta på AI:n.',
     'question':'fråga','questions':'frågor','best':'bäst','played':'spelat','Play':'Spela','Plays':'Spelar',
     'weakest and new questions first':'svagaste och nya frågor först','Mastered':'Kan','Rename':'Byt namn','Export':'Exportera','Delete':'Ta bort',

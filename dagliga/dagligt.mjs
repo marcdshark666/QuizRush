@@ -228,7 +228,7 @@ async function publicera(datum) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'quizrush-deploy-'));
   const tarfil = path.join(tmp, '..', path.basename(tmp) + '.tar');
   const g1 = git('archive', '--format=tar', '-o', tarfil, 'HEAD');
-  const ex = g1.status === 0 ? spawnSync('tar', ['-xf', tarfil, '-C', tmp], { encoding: 'utf8', windowsHide: true, timeout: 120000 }) : g1;
+  const ex = g1.status === 0 ? spawnSync(fs.existsSync((process.env.SystemRoot || 'C:\\Windows') + '\\System32\\tar.exe') ? (process.env.SystemRoot || 'C:\\Windows') + '\\System32\\tar.exe' : 'tar', ['-xf', tarfil, '-C', tmp], { encoding: 'utf8', windowsHide: true, timeout: 120000 }) : g1;
   try { fs.rmSync(tarfil, { force: true }); } catch { /* */ }
   if (ex.status !== 0) { logg('FEL export av HEAD: ' + (ex.stderr || '').slice(-200)); return 5; }
   fs.cpSync(path.join(ROT, '.vercel'), path.join(tmp, '.vercel'), { recursive: true });

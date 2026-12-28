@@ -1,0 +1,37 @@
+/* Quiz Rush – animationer (2026-12-28). Små, snabba och billiga: bara transform/opacity, korta tider.
+ * Allt ligger bakom prefers-reduced-motion: no-preference OCH html:not(.qr-lagfx) (anim.js sätter .qr-lagfx på svaga
+ * enheter / dataspar-läge / när spelaren valt lågeffekt). Inga ändringar av spelets logik. */
+@media (prefers-reduced-motion:no-preference){
+  html:not(.qr-lagfx) .q-opt.correct:not(.qr-ny){animation:qrRatt .5s cubic-bezier(.34,1.56,.64,1)}
+  html:not(.qr-lagfx) .q-opt.wrong:not(.qr-ny){animation:qrFel .42s cubic-bezier(.36,.07,.19,.97)}
+  html:not(.qr-lagfx) .q-opt.correct.disabled,html:not(.qr-lagfx) .q-opt.wrong.disabled{opacity:1}
+  html:not(.qr-lagfx) .q-strip .q-text.qr-in{animation:qrFragaIn .26s ease-out}
+  html:not(.qr-lagfx) .q-opt.qr-in{animation:qrOptIn .26s ease-out backwards}
+  html:not(.qr-lagfx) .q-opt.qr-in:nth-child(2){animation-delay:.04s}
+  html:not(.qr-lagfx) .q-opt.qr-in:nth-child(3){animation-delay:.08s}
+  html:not(.qr-lagfx) .q-opt.qr-in:nth-child(4){animation-delay:.12s}
+  html:not(.qr-lagfx) .hud-stat.score.qr-bump{animation:qrPoang .38s ease-out}
+  html:not(.qr-lagfx) .hud-stat.life.qr-bump{animation:qrPuls .4s ease-out}
+  html:not(.qr-lagfx) .qr-forklar{animation:qrFacit .3s cubic-bezier(.2,.9,.3,1.2)}
+  html:not(.qr-lagfx) .qr-forklar .qf-rad{animation:qrOptIn .3s ease-out backwards}
+  html:not(.qr-lagfx) .qr-forklar .qf-rad:nth-of-type(2){animation-delay:.08s}
+  html:not(.qr-lagfx) .qr-forklar .qf-text{animation:qrOptIn .3s ease-out .16s backwards}
+  html:not(.qr-lagfx) #results-screen.active .result-hero{animation:qrResHero .5s cubic-bezier(.2,.9,.3,1.15)}
+  html:not(.qr-lagfx) #results-screen.active .mini-stat{animation:qrOptIn .38s ease-out backwards}
+  html:not(.qr-lagfx) #results-screen.active .mini-stat:nth-child(2){animation-delay:.07s}
+  html:not(.qr-lagfx) #results-screen.active .mini-stat:nth-child(3){animation-delay:.14s}
+  html:not(.qr-lagfx) #results-screen.active .mini-stat:nth-child(4){animation-delay:.21s}
+  html:not(.qr-lagfx) .big-btn:active,html:not(.qr-lagfx) .qr-fardiga-rad button:active,html:not(.qr-lagfx) #qr-forklar-ok:active{transform:scale(.96);transition:transform .08s}
+  html:not(.qr-lagfx) .qr-fardiga-rad button{transition:transform .15s,border-color .2s,background .2s}
+  html:not(.qr-lagfx) .qr-fardiga-rad button:hover{transform:translateY(-2px)}
+  html:not(.qr-lagfx) .qr-dag-ny{animation:qrPuls 1.8s ease-in-out infinite}
+}
+#qr-konfetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9990}
+@keyframes qrRatt{0%{transform:scale(1);box-shadow:0 0 0 0 rgba(0,230,118,.55)}45%{transform:scale(1.045);box-shadow:0 0 0 10px rgba(0,230,118,0)}100%{transform:scale(1);box-shadow:0 0 0 0 rgba(0,230,118,0)}}
+@keyframes qrFel{10%,90%{transform:translateX(-2px)}20%,80%{transform:translateX(4px)}30%,50%,70%{transform:translateX(-7px)}40%,60%{transform:translateX(7px)}}
+@keyframes qrFragaIn{from{opacity:0;transform:translateX(-50%) translateY(-8px)}to{opacity:1;transform:translateX(-50%)}}
+@keyframes qrOptIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes qrPoang{0%{transform:scale(1)}35%{transform:scale(1.18)}100%{transform:scale(1)}}
+@keyframes qrPuls{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes qrFacit{from{opacity:0;transform:translate(-50%,-44%) scale(.96)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@keyframes qrResHero{from{opacity:0;transform:scale(.92) translateY(14px)}to{opacity:1;transform:none}}

@@ -75,3 +75,9 @@ Kör Chrome-proven ett i taget — datorn har ont om minne.
 
 ## Världen (2026-12-27)
 Spelläge med bild- och textfrågor från hela världen (ca 11 000 frågor, 13 språk) ur Wikidata/Wikipedia/Commons. `node varld/bygg.mjs` bygger varld/d/ (offline, ingen AI, cache i varld/cache/ checkas inte in); klient: varld.js; prov: natt/varld-prov.js. Bilder hotlinkas från upload.wikimedia.org (fria Commons-licenser, "Foto: Wikimedia Commons").
+
+## Dagens nya frågor och animationer (2026-12-28)
+- **Dagens nya frågor:** knappen på hemskärmen (`dagliga.js`) spelar ca 10 nya frågor per dag ur `dagliga/d/YYYY-MM-DD.json` (+ `index.json`). Byggs av `node dagliga/dagligt.mjs` ur Open Trivia DB (CC BY-SA 4.0, engelska, 1 anrop / 5 s) och Wikidata (CC0, svenska huvudstads- och världsdelsfrågor). Ingen AI, ingen översättning (översätt-knappen finns i spelet), inga nycklar. Dedupe mot alla befintliga banker med samma hash som `miljonar.js`; olämpliga frågor filtreras. Sedda frågor ligger som hashar i `quizrush_dagliga_sedda`, «NY»-märke tills dagens är spelade. Källrad med länkar på hemskärmen och resultatskärmen.
+- **Daglig körning:** schemalagd uppgift `QuizRush-Dagliga-Fragor` (07:30, vanlig användare) kör `node dagliga/dagligt.mjs --publicera`: bygg, prov, backup-tagg `fore-deploy-...`, commit av bara `dagliga/d`, vanlig push, `quizcli deploy --ja` (hoppas över om någon annan har ocommittade ändringar i spelfilerna). Logg: `dagliga/logg.txt`.
+- **Animationer:** `anim.css` + `anim.js` (MutationObserver, ingen ändring av spelets logik): puls/skak på rätt/fel, fråge- och alternativövergång, poängräknare, facit, resultatskärm, knapptryck, confetti vid FEVER och bra resultat. Av vid `prefers-reduced-motion`, dataspar, svag enhet eller `quizrush_vy.lagfx`.
+- Prov: `node natt/dagliga-prov.js` (`--bara-data` utan webbläsare).

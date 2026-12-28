@@ -24,6 +24,7 @@
   <script src="miljonar.js"></script><script src="varld.js"></script><!-- Världen: Trivial Pursuit-aktigt läge med bildfrågor ur Wikidata/Commons (2026-12-27) -->
   <!-- Miljonärsläget: stor frågebank i miljonärsstil (2026-12-26) -->
   <script src="egna-ikoner.js" defer></script><!-- egna animerade ikoner i stallet for telefonens emojis -->
+  <link rel="stylesheet" href="anim.css"><script src="dagliga.js"></script><script src="anim.js" defer></script><!-- Dagens nya fragor + animationer (2026-12-28) -->
   <!-- pdf.js is only needed when a PDF is uploaded — defer it off the critical path -->
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <style>
@@ -10406,6 +10407,7 @@ refreshWorldSelector();
     const antal=MARKE_LISTA.filter((m)=>har[m.id]).length;
     const h=el('h2','qr-marken-rubrik','🏅 '+T('BADGES')+' ');h.appendChild(el('small',null,antal+'/'+MARKE_LISTA.length));rot.appendChild(h);
     const nat=el('div','qr-marken-nat');
+    try{if(window.QRDagliga)window.QRDagliga.knappar(rad,sv)}catch(e){varna('dagliga',e)}   // Dagens nya frågor (2026-12-28)
     for(const m of MARKE_LISTA){
       const k=el('div','qr-marke'+(har[m.id]?' har':''));
       k.appendChild(el('i',null,har[m.id]?m.ikon:'🔒'));k.appendChild(el('b',null,T(m.namn)));k.appendChild(el('span',null,T(m.text)));

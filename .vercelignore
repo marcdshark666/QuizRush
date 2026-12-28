@@ -42,3 +42,7 @@ varld/cache
 varld/bygg.mjs
 varld/*.log
 varld/stickprov.txt
+
+# Dagens nya fragor: bygget och loggen publiceras inte, bara dagliga/d/*.json (2026-12-28)
+dagliga/dagligt.mjs
+dagliga/logg.txt

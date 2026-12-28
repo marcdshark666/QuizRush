@@ -205,7 +205,7 @@
     var H = Math.min(window.innerHeight * 0.24, 190), top = 84;
     var box = document.createElement('div'); box.id = 'qr-v-bild';
     var im = document.createElement('img'); im.alt = ''; im.loading = 'lazy'; im.decoding = 'async'; im.referrerPolicy = 'no-referrer'; im.src = q._v.bild;
-    im.addEventListener('error', function () { box.remove(); t.style.top = ''; });
+    im.addEventListener('error', function () { rensaBild(strip); });
     var sm = document.createElement('small'); sm.textContent = 'Foto: Wikimedia Commons';
     box.appendChild(im); box.appendChild(sm); strip.appendChild(box);
     var ny = (top + H + 8) + 'px'; t.style.top = ny;
@@ -258,7 +258,7 @@
         try { if (fore) fore(kort, q, g); } catch (e) {}
         try {
           if (q && q._v && q._v.bild) {
-            var im = document.createElement('img'); im.className = 'qr-v-foto'; im.alt = ''; im.loading = 'lazy'; im.src = q._v.bild;
+            var im = document.createElement('img'); im.className = 'qr-v-foto'; im.alt = ''; im.loading = 'lazy'; im.referrerPolicy = 'no-referrer'; im.src = q._v.bild;
             im.addEventListener('error', function () { im.remove(); });
             var a = document.createElement('a'); a.className = 'qr-v-kred'; a.href = filSida(q._v.fil); a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Foto: Wikimedia Commons';
             kort.insertBefore(a, kort.firstChild); kort.insertBefore(im, kort.firstChild);

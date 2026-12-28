@@ -37,7 +37,7 @@
     }
     return cache[url];
   }
-  function meta() { return metaP || (metaP = hamta(BAS + 'meta.json')); }
+  function meta() { return metaP || (metaP = hamta(BAS + 'meta.json').catch(function (e) { metaP = null; throw e; })); }
 
   // ---- sedda frågor (lagras som korta hashar per nivå, aldrig själva texten)
   function hash(s) { s = String(s).toLowerCase().replace(/\s+/g, ' ').trim(); var h = 5381; for (var i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0; return h.toString(36); }
@@ -141,14 +141,20 @@
       var _visa = QuizGame.prototype._showQ;
       QuizGame.prototype._showQ = function () {
         var ut = _visa.apply(this, arguments);
-        try { if (this._milj) etikett(this); } catch (e) {}
+        try { if (this._milj) etikett(this); else rensaEtikett(); } catch (e) {}
         return ut;
       };
       var _slut = QuizGame.prototype._end;
       QuizGame.prototype._end = function (won) {
         var forst = !this._slut;
         var ut = _slut.apply(this, arguments);
-        try { if (forst && this._milj) { var sj = this; markeraSedda(sj.qs.slice(0, Math.min(sj.results.length + 1, sj.qs.length))); setTimeout(function () { resultat(sj, won); }, 950); } } catch (e) {}
+        try {
+          if (forst) {
+            rensaEtikett();
+            var g = document.getElementById('qr-milj-res'); if (g) g.remove();
+            if (this._milj) { var sj = this; markeraSedda(sj.qs.slice(0, Math.min(sj.results.length + 1, sj.qs.length))); setTimeout(function () { resultat(sj, won); }, 950); }
+          }
+        } catch (e) {}
         return ut;
       };
     } catch (e) { try { console.warn('miljonar', e); } catch (x) {} }
@@ -165,6 +171,13 @@
       '.qr-milj-res b{display:block;font-size:26px;color:var(--relic-glow,#fd9000);margin-bottom:2px}' +
       '.qr-milj-res span{font-size:13px;color:var(--text-dim,#9aa7b5)}';
     document.head.appendChild(s);
+  }
+
+  function rensaEtikett() {
+    var rad = document.querySelector('#q-strip .q-progress');
+    if (!rad) return;
+    var gammal = rad.querySelector('.qr-milj'); if (gammal) gammal.remove();
+    rad.classList.remove('qr-milj-rad');
   }
 
   /** Beloppet för aktuell fråga sitter i förloppsraden, mellan prickarna och räknaren (där ryms det utan att täcka HUD:en). */

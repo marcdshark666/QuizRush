@@ -85,18 +85,21 @@
     return d;
   }
 
+  var resObs = null;
   function resultatKalla() {
     var scr = document.getElementById('results-screen'); if (!scr || !window.MutationObserver) return;
-    var mo = new MutationObserver(function () {
+    if (resObs) return;
+    resObs = new MutationObserver(function () {
       if (!scr.classList.contains('active')) return;
-      mo.disconnect();
       try {
-        var hero = document.getElementById('result-hero'); if (!hero) return;
         var g = document.getElementById('qr-dag-res'); if (g) g.remove();
+        var cg = window.curGame || (typeof curGame !== 'undefined' ? curGame : null);
+        if (!cg || !cg.qs || !cg.qs[0] || !cg.qs[0]._dag) return;
+        var hero = document.getElementById('result-hero'); if (!hero) return;
         var r = kallrad('qr-dag-res'); r.id = 'qr-dag-res'; hero.appendChild(r);
       } catch (e) {}
     });
-    mo.observe(scr, { attributes: true, attributeFilter: ['class'] });
+    resObs.observe(scr, { attributes: true, attributeFilter: ['class'] });
   }
 
   function starta() {

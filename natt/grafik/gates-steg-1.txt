@@ -1,0 +1,56 @@
+=== node quizcli.js audit --ingen-farg
+  ✓ Nyckeln läses ur miljön
+  ✓ Modellkedja  gemini-flash-lite-latest → gemini-3.5-flash-lite → gemini-3.5-flash → gemini-flash-latest
+  ✓ .vercelignore skyddar funktionen  package.json och server.js deployas inte
+  ✓ Världar  jungle→boulder underwater→shark city→police snakepit→snake arctic→bear ocean→orca dragon→drake hospital→bed
+  ─────────────────────────────────────
+  20 kontroller · 0 fel · 0 varningar
+exit=0
+=== node quizcli.js smoke --all --ingen-farg
+  ✓ arctic  start 556 ms · ANGLE (Google, Vulkan 1.3.0  · 304 objekt · 250 draw calls
+  ✓ ocean  start 667 ms · ANGLE (Google, Vulkan 1.3.0  · 366 objekt · 252 draw calls
+  ✓ dragon  start 514 ms · ANGLE (Google, Vulkan 1.3.0  · 336 objekt · 266 draw calls
+  ✓ hospital  start 415 ms · ANGLE (Google, Vulkan 1.3.0  · 267 objekt · 209 draw calls
+  ────────────────────────────────────
+  8 kontroller · 0 fel · 0 varningar
+exit=0
+=== node quizcli.js prov --ingen-farg
+  ✓ 50:50 tar bort två fel svar  2 borta
+  ✓ Frysningen stoppar klockan  före 166, efter 166
+  ✓ Biblioteket ritas på hemskärmen
+  ✓ Dagens svar räknas  {"2026-12-29":[2,0]}
+  ─────────────────────────────────────
+  20 kontroller · 0 fel · 0 varningar
+exit=0
+=== node natt/pro-prov.js
+OK  Uppläsning är av som standard — []
+OK  Påslagen: nästa fråga läses upp på frågans språk — 1["sv-SE|Vad heter Sveriges huvudstad och var ligger den?. 1: Bergen. 2: Stockholm. 3: Oslo. 4: Malmö"]
+OK  Svaret tystar uppläsningen
+OK  Språkknappen överst byter språk
+OK  Inga konsolfel
+64 kontroller, 3 fel
+exit=1
+=== node natt/miljonar-prov.js
+OK  Vinsttrappa
+OK  meta.json läses
+OK  Stege: 15 giltiga frågor — {"n":15,"ok":true}
+OK  Övning: 20 unika frågor — {"n":20,"u":20}
+OK  Ingen repris över 30 stegar — {"dup":0,"n1":30}
+6 kontroller, 0 fel
+exit=0
+=== node natt/varld-prov.js
+OK  Bild visas ovanför frågan (upload.wikimedia.org) — https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Unknown_greek_pushkin.jpg/500px-Unknown_greek_pushkin.jpg
+OK  Fyra alternativ i spelvyn
+OK  Tangent 2 besvarar frågan (facit syns)
+OK  Livlina 50:50 (tangent 5) fungerar — 2 borta, knapp true
+OK  Bildfel: frågan visas ändå (reserv/utan bild), 4 alternativ, ingen trasig bild — {"q":true,"opts":4,"bild":false,"res":3}
+14 kontroller, 0 fel
+exit=0
+=== node natt/repris-prov.js
+OK  Slut på bank: dialog med «Börja om», ingen tyst nollställning — {"dlg":true,"om":true,"stang":true,"antalEfter":88}
+OK  «Börja om» (användaren trycker själv) startar om quizet — {"startad":true,"kalla":"bib"}
+OK  Miljonär: slut på nivå avvisas (ingen tyst reset) — {"slut":true,"n1":724}
+OK  Migrering behåller gamla nycklar och raderar inget — {"mig":true,"kvar":true,"tak":true,"nyast":true,"aldsta":true}
+OK  Tak 20 000, äldsta ut — {"mig":true,"kvar":true,"tak":true,"nyast":true,"aldsta":true}
+17 kontroller, 0 fel
+exit=0

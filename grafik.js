@@ -9,6 +9,7 @@
  *
  *   steg 1  instansierade miljoer (InstancedMesh med variation per instans)
  *   steg 2  PBR: procedurella farg-/normal-/roughness-/emissive-kartor
+ *   steg 3  planar reflektion, vata ytor, lampor med tak, kaustik, lovskugga (+ HDR-RT-kedjan)
  */
 (function () {
   'use strict';
@@ -191,10 +192,149 @@
     var tiler = e.groundTiles || [], sedda = [];
     for (var i = 0; i < tiler.length; i++) tiler[i].grp.traverse(function (o) {
       var m = o.isMesh && o.material; if (!m || m.isMeshBasicMaterial || !m.map || !m.map.image || sedda.indexOf(m) >= 0) return;
-      sedda.push(m);
+      sedda.push(m); st.restore.push({ m: m, bump: m.bumpMap, nrm: m.normalMap, rgh: m.roughnessMap, nsc: m.normalScale.clone() });
       var k = kartorFranDuk(m.map.image); st.extra.push(k.normal, k.rough);
       m.bumpMap = null; m.normalMap = k.normal; m.normalScale = new THREE.Vector2(.7, .7); m.roughnessMap = k.rough; m.needsUpdate = true;
     });
+  }
+
+  // ------------------------------------------------------------ efterbehandling (HDR-RT -> skarm)
+  // Scenen ritas till ett halvfloat-RT (spelets egen ACES-tonmappning ligger kvar i
+  // materialen), sedan en helskarmspass som kodar till sRGB. Steg 4 och 6 bygger vidare.
+  function mkRT(w, h, samples, depth) {
+    var T = THREE, o = { minFilter: T.LinearFilter, magFilter: T.LinearFilter, format: T.RGBAFormat, type: T.HalfFloatType, depthBuffer: !!depth, stencilBuffer: false };
+    var t = samples > 0 ? new T.WebGLMultisampleRenderTarget(w, h, o) : new T.WebGLRenderTarget(w, h, o);
+    if (samples > 0) t.samples = samples; t.texture.generateMipmaps = false; return t;
+  }
+  function stodPost(r) {
+    try { var gl = r.getContext(); return !!(r.capabilities.isWebGL2 && (gl.getExtension('EXT_color_buffer_float') || gl.getExtension('EXT_color_buffer_half_float'))); } catch (e) { return false; }
+  }
+  var VERT_QUAD = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }';
+  var FRAG_SAM = [
+    'precision highp float; varying vec2 vUv; uniform sampler2D tS;',
+    'vec3 sRGB(vec3 c){ return mix(c * 12.92, 1.055 * pow(max(c, vec3(0.0)), vec3(1.0 / 2.4)) - .055, step(vec3(.0031308), c)); }',
+    'void main(){ vec3 c = texture2D(tS, vUv).rgb;',
+    '  c = sRGB(clamp(c, 0.0, 1.0));',
+    '  c += (fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233))) * 43758.5453) - .5) / 255.0;',
+    '  gl_FragColor = vec4(c, 1.0); }'
+  ].join('\n');
+  function postInit(e, st) {
+    var T = THREE, r = e.renderer;
+    if (!stodPost(r)) return false;
+    st.w = 0; st.h = 0; st.qc = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1); st.qs = new T.Scene();
+    st.sam = new T.ShaderMaterial({ vertexShader: VERT_QUAD, fragmentShader: FRAG_SAM, uniforms: { tS: { value: null } }, depthTest: false, depthWrite: false });
+    st.quad = new T.Mesh(new T.PlaneGeometry(2, 2), st.sam); st.quad.frustumCulled = false; st.qs.add(st.quad);
+    st.mats.push(st.sam); st.extra.push(st.quad.geometry);
+    r.info.autoReset = false; st.post = true; return true;
+  }
+  function postStorlek(e, st) {
+    var r = e.renderer, v = st.v2 || (st.v2 = new THREE.Vector2()); r.getDrawingBufferSize(v);
+    if (v.x === st.w && v.y === st.h && st.rt) return;
+    st.w = v.x; st.h = v.y;
+    if (st.rt) st.rt.dispose();
+    var ms = (r.capabilities.isWebGL2 && !mobil()) ? (st.niva === 'hog' ? 4 : 2) : 0;
+    st.rt = mkRT(st.w, st.h, ms, true); st.sam.uniforms.tS.value = st.rt.texture;
+  }
+
+  // ------------------------------------------------------------ steg 3: reflektion + ljus
+  // Planar reflektion (egen enkel Reflector: spegelkamera -> halvupplost RT som
+  // marken samplar projektivt), vata ytor, lampor med hus/tak, kaustik under vatten
+  // och lovskugga i djungeln. Allt injiceras i markens befintliga material.
+  var REFL = { city: { k: .95, r: .5 }, hospital: { k: .6, r: .5 }, arctic: { k: .45, r: .5 } };
+  var KAUSTIK = { underwater: 1, ocean: .6 };
+  var LOVSKUGGA = { jungle: 1 };
+
+  function glattaMark(e, st) {
+    var wc = e.worldId, T = THREE;
+    var U = st.U = {
+      qrRefl: { value: null }, qrM: { value: new T.Matrix4() }, qrK: { value: 0 },
+      qrT: { value: 0 }, qrZ: { value: 0 }, qrC: { value: KAUSTIK[wc] || 0 }, qrD: { value: LOVSKUGGA[wc] || 0 }
+    };
+    var rf = REFL[wc];
+    if (rf) {
+      U.qrK.value = rf.k;
+      var mob = mobil();
+      st.reflRes = (st.niva === 'hog' ? rf.r : rf.r * .66) * (mob ? .8 : 1); st.reflVar = (mob && st.niva !== 'hog') ? 2 : 1; st.reflN = 0;
+      st.reflOn = true;
+    }
+    var rakna = 0;
+    for (var i = 0; i < (e.groundTiles || []).length; i++) e.groundTiles[i].grp.traverse(function (o) {
+      var m = o.isMesh && o.material; if (!m || !m.isMeshStandardMaterial || m._qrG) return;
+      m._qrG = 1; rakna++;
+      st.restore.push({ m: m, bump: m.bumpMap, nrm: m.normalMap, rgh: m.roughnessMap, obc: m.onBeforeCompile, key: m.customProgramCacheKey, rf: m.roughness, mt: m.metalness });
+      if (wc === 'city') {
+        // vat asfalt: pussel (lag roughness) i brus, annars matt-glansig
+        var pm = pussel(); st.extra.push(pm); m.roughnessMap = pm; m.roughness = 1; m.metalness = .1;
+      } else if (wc === 'hospital') { m.roughness = .55; }
+      m.onBeforeCompile = function (sh) {
+        for (var k in U) sh.uniforms[k] = U[k];
+        var deklar = 'uniform sampler2D qrRefl; uniform mat4 qrM; uniform float qrK, qrT, qrZ, qrC, qrD; varying vec3 vQrW;\n';
+        sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vQrW;')
+          .replace('#include <project_vertex>', '#include <project_vertex>\n vQrW = (modelMatrix * vec4(transformed, 1.0)).xyz;');
+        var pre = '', post = '';
+        if (KAUSTIK[wc]) pre += '{ vec2 q = vQrW.xz * .55 + vec2(0.0, qrZ * .55); float ca = 0.0;\n for (int i = 0; i < 3; i++) { q += vec2(sin(q.y * 1.9 + qrT * .8 + float(i) * 1.7), cos(q.x * 1.7 - qrT * .6 + float(i) * 2.3)) * .5; ca += abs(sin(q.x * 2.6) * sin(q.y * 2.4)); }\n ca = pow(clamp(ca / 2.2, 0.0, 1.0), 3.0); gl_FragColor.rgb += vec3(.18, .5, .65) * ca * qrC; }\n';
+        if (LOVSKUGGA[wc]) pre += '{ vec2 q = vQrW.xz * .9 + vec2(0.0, qrZ * .9); float d = sin(q.x * 1.1 + sin(q.y * .9 + qrT * .15)) + sin(q.y * 1.3 + sin(q.x * .7 - qrT * .1)) * .8;\n gl_FragColor.rgb *= 1.0 - qrD * (1.0 - smoothstep(-.7, .8, d)) * .42; }\n';
+        if (rf) post = '{ vec4 rp = qrM * vec4(vQrW, 1.0); vec3 rc = texture2D(qrRefl, rp.xy / rp.w).rgb;\n float fr = pow(1.0 - clamp(dot(normalize(vViewPosition), normal), 0.0, 1.0), 3.0);\n float kk = qrK * (.22 + .78 * fr) * clamp(1.0 - roughnessFactor * 1.2, 0.0, 1.0);\n gl_FragColor.rgb = mix(gl_FragColor.rgb, rc, clamp(kk, 0.0, 1.0)); }\n';
+        sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\n' + deklar)
+          .replace('#include <tonemapping_fragment>', pre + '#include <tonemapping_fragment>\n' + post);
+      };
+      m.customProgramCacheKey = function () { return 'qrmark-' + wc; };
+      m.needsUpdate = true;
+    });
+  }
+  function pussel() {
+    var N = 128, c = canv(N), x = c.getContext('2d'), im = x.createImageData(N, N);
+    for (var y = 0; y < N; y++) for (var xx = 0; xx < N; xx++) {
+      var n = fbm(xx / N, y / N, 3, 21, 4), p = ss(.5, .64, n), g = (.14 + .5 * p + .1 * fbm(xx / N, y / N, 16, 5, 2)) * 255, o = (y * N + xx) * 4;
+      im.data[o] = g; im.data[o + 1] = g; im.data[o + 2] = g; im.data[o + 3] = 255;
+    }
+    x.putImageData(im, 0, 0); return tex(c, false);
+  }
+
+  // Speglingspasset: marken doljs, kameran speglas i y=0, bilden hamnar i st.reflRT.
+  function reflPass(e, st) {
+    var T = THREE, r = e.renderer, cam = e.camera;
+    var w = Math.max(64, Math.round(st.w * st.reflRes)), h = Math.max(64, Math.round(st.h * st.reflRes));
+    if (!st.reflRT || st.reflRT.width !== w || st.reflRT.height !== h) {
+      if (st.reflRT) st.reflRT.dispose();
+      st.reflRT = mkRT(w, h, 0, true); st.U.qrRefl.value = st.reflRT.texture;
+      if (!st.vcam) st.vcam = new T.PerspectiveCamera();
+    }
+    var vc = st.vcam, p = cam.position, d = st.tmp1 || (st.tmp1 = new T.Vector3());
+    cam.updateMatrixWorld(); cam.getWorldDirection(d);
+    vc.position.set(p.x, -p.y, p.z); vc.up.set(0, -1, 0); vc.lookAt(p.x + d.x, -p.y - d.y, p.z + d.z);
+    vc.projectionMatrix.copy(cam.projectionMatrix); vc.near = cam.near; vc.far = cam.far; vc.updateMatrixWorld();
+    var M = st.U.qrM.value; M.set(.5, 0, 0, .5, 0, .5, 0, .5, 0, 0, .5, .5, 0, 0, 0, 1);
+    M.multiply(vc.projectionMatrix); M.multiply(vc.matrixWorldInverse);
+    var tiles = e.groundTiles || [], i;
+    for (i = 0; i < tiles.length; i++) tiles[i].grp.visible = false;
+    var sa = r.shadowMap.autoUpdate; r.shadowMap.autoUpdate = false;
+    var vis = st.root ? st.root.visible : true;
+    r.setRenderTarget(st.reflRT); r.render(e.scene, vc);
+    r.shadowMap.autoUpdate = sa; r.setRenderTarget(null);
+    for (i = 0; i < tiles.length; i++) tiles[i].grp.visible = true;
+  }
+
+  // Gatlampor med mast, arm, tak (hus) och gloedlampa (HDR). Bara city.
+  function byggLampor(e, st) {
+    if (e.worldId !== 'city') return;
+    var T = THREE, G = st.geos;
+    var mPole = new T.MeshStandardMaterial({ color: 0x20242c, roughness: .55, metalness: .6 }), mBulb = new T.MeshBasicMaterial({ color: 0xffffff, fog: true });
+    ringMaterial(st, mPole, 'p'); ringMaterial(st, mBulb, 'b'); st.mats.push(mPole, mBulb); st.lampor = [];
+    var m = new T.Matrix4(), q = new T.Quaternion(), pos = new T.Vector3(), sk = new T.Vector3(), c = new T.Color(), id = new T.Quaternion();
+    var NZ = Math.round(PERIOD / 9), N = NZ * 2, r = slump(hash('lampor'));
+    var pole = new T.InstancedMesh(G.cyl, mPole, N), arm = new T.InstancedMesh(G.box, mPole, N), tak = new T.InstancedMesh(G.box, mPole, N), bulb = new T.InstancedMesh(G.kula, mBulb, N), j = 0;
+    for (var zi = 0; zi < NZ; zi++) for (var s = -1; s <= 1; s += 2) {
+      var z = ZFAR + zi * 9 + (s > 0 ? 4.5 : 0) + (r() - .5) * 2, x = s * 4.3;
+      pos.set(x, 0, z); sk.set(.07, 5.4, .07); m.compose(pos, id, sk); pole.setMatrixAt(j, m);
+      pos.set(x - s * .55, 5.3, z); sk.set(1.1, .07, .07); m.compose(pos, id, sk); arm.setMatrixAt(j, m);
+      pos.set(x - s * 1.1, 5.28, z); sk.set(.8, .1, .38); m.compose(pos, id, sk); tak.setMatrixAt(j, m);
+      pos.set(x - s * 1.1, 5.2, z); sk.set(.14, .14, .14); m.compose(pos, id, sk); bulb.setMatrixAt(j, m);
+      c.setRGB(7, 5.2, 3.2); bulb.setColorAt(j, c);
+      st.lampor.push({ x: x - s * 1.1, y: 5.2, z: z, s: s });
+      j++;
+    }
+    [pole, arm, tak, bulb].forEach(function (im) { im.instanceMatrix.needsUpdate = true; if (im.instanceColor) im.instanceColor.needsUpdate = true; im.frustumCulled = false; im.userData.ingenSkugga = true; st.root.add(im); });
   }
 
   function geometrier() {
@@ -213,8 +353,10 @@
   // Instanserna ligger i en ring langs z (PERIOD enheter) och flyttas i vertex-
   // shadern: varje instans wrappar for sig vid ZFAR, utan en enda extra draw call.
   // En InstancedMesh per recept = 3-5 anrop per varld, oavsett hur manga tusen.
-  function ringMaterial(st, mat) {
+  function ringMaterial(st, mat, nyckel) {
+    var tidigare = mat.onBeforeCompile;
     mat.onBeforeCompile = function (sh) {
+      if (tidigare && tidigare !== Object.getPrototypeOf(mat).onBeforeCompile) tidigare.call(mat, sh);
       sh.uniforms.uScroll = st.uScroll;
       sh.vertexShader = 'uniform float uScroll;\n' + sh.vertexShader.replace('#include <project_vertex>',
         'vec4 mvPosition = vec4( transformed, 1.0 );\n' +
@@ -223,7 +365,7 @@
         ' mvPosition.z += (' + ZFAR.toFixed(1) + ' + mod(zi - uScroll - ' + ZFAR.toFixed(1) + ', ' + PERIOD.toFixed(1) + ')) - zi;\n' +
         '#endif\n mvPosition = modelViewMatrix * mvPosition;\n gl_Position = projectionMatrix * mvPosition;');
     };
-    mat.customProgramCacheKey = function () { return 'qrg-ring'; };
+    mat.customProgramCacheKey = function () { return 'qrg-ring-' + (nyckel || ''); };
   }
 
   function byggInstanser(e, st) {
@@ -234,8 +376,8 @@
     var c = new T.Color(), m = new T.Matrix4(), q = new T.Quaternion(), eul = new T.Euler(), pos = new T.Vector3(), sk = new T.Vector3();
     for (var k = 0; k < recept.length; k++) {
       var rc = recept[k];
-      var mat = new T.MeshLambertMaterial({ color: 0xffffff });
-      ringMaterial(st, mat); st.mats.push(mat);
+      var mat = materialFor(rc, st);
+      ringMaterial(st, mat, rc.t); st.mats.push(mat);
       var n = Math.round(rc.n * mult), r = slump(hash(wc + ':' + k));
       var im = new T.InstancedMesh(G[rc.g], mat, n);
       for (var j = 0; j < n; j++) {
@@ -261,11 +403,13 @@
   Q.bygg = function (e) {
     Q.riv(e);
     var niva = Q.niva();
-    var st = { niva: niva, mats: [], geos: null, extra: [], t0: performance.now(), ramar: 0, summa: 0, uScroll: { value: 0 } };
+    var st = { niva: niva, mats: [], geos: null, extra: [], restore: [], t0: performance.now(), ramar: 0, summa: 0, uScroll: { value: 0 } };
     e._gfx = st;
     if (niva === 'lag') return;
     st.root = new THREE.Group(); st.root.name = 'qr-grafik'; e.scene.add(st.root);
     try { byggInstanser(e, st); } catch (err) { console.warn('grafik: instanser', err); }
+    try { pbrMark(e, st); } catch (err) { console.warn('grafik: pbr', err); }
+    try { if (!st.geos) st.geos = geometrier(); if (postInit(e, st)) { glattaMark(e, st); byggLampor(e, st); } } catch (err) { console.warn('grafik: post/reflektion', err); st.post = false; st.reflOn = false; }
     Q.uppdatera(e);
   };
 
@@ -275,10 +419,15 @@
   };
 
   Q.rita = function (e) {
-    var st = e._gfx;
-    if (st && st.niva !== 'lag') Q.uppdatera(e);
-    e.renderer.render(e.scene, e.camera);
-    if (st) Q._mat(e, st);
+    var st = e._gfx, r = e.renderer;
+    if (!st || st.niva === 'lag' || !st.post) { r.render(e.scene, e.camera); if (st) Q._mat(e, st); return; }
+    Q.uppdatera(e);
+    r.info.reset(); postStorlek(e, st);
+    var U = st.U; if (U) { U.qrT.value = performance.now() / 1000; U.qrZ.value = e.scrollPos || 0; }
+    if (st.reflOn && (st.reflN++ % st.reflVar) === 0) reflPass(e, st);
+    r.setRenderTarget(st.rt); r.render(e.scene, e.camera);
+    r.setRenderTarget(null); r.render(st.qs, st.qc);
+    Q._mat(e, st);
   };
 
   // Auto: mat bildrutetid de forsta sekunderna; for langsamt = ett steg ner.
@@ -308,6 +457,14 @@
       for (var k in (st.geos || {})) st.geos[k].dispose();
       st.mats.forEach(function (m) { m.dispose(); });
       st.extra.forEach(function (x) { try { x.dispose(); } catch (err) { } });
+      for (var ri = st.restore.length - 1; ri >= 0; ri--) {
+        var rs = st.restore[ri], mm = rs.m;
+        if ('bump' in rs) { mm.bumpMap = rs.bump; mm.normalMap = rs.nrm; mm.roughnessMap = rs.rgh; if (rs.nsc) mm.normalScale.copy(rs.nsc); }
+        if ('obc' in rs) { mm.onBeforeCompile = rs.obc; mm.customProgramCacheKey = rs.key || Object.getPrototypeOf(mm).customProgramCacheKey; mm.roughness = rs.rf; mm.metalness = rs.mt || 0; }
+        mm._qrG = 0; mm.needsUpdate = true;
+      }
+      if (st.rt) st.rt.dispose(); if (st.reflRT) st.reflRT.dispose();
+      if (st.post) { e.renderer.info.autoReset = true; e.renderer.setRenderTarget(null); }
     } catch (err) { }
     e._gfx = null;
   };

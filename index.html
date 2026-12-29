@@ -6126,7 +6126,8 @@ class JungleEngine{
 
   _animate(){
     if(!this.running)return;this._raf=requestAnimationFrame(this._boundAnimate);
-    const dt=Math.min(this.clock.getDelta(),.05),t=this.clock.getElapsedTime();
+    let dt=Math.min(this.clock.getDelta(),.05);const t=this.clock.getElapsedTime();
+    if(this._gfx&&window.QRGrafik)dt=QRGrafik.dt(this,dt); // hit-stop (grafik steg 6)
 
     // Animated canvas background — var 4:e ruta (~15fps) på mobil, var 2:a (~30fps) på dator.
     const bgMask=this._mobil()?3:1;

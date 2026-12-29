@@ -1,0 +1,8 @@
+jungle|lag         {"p50":4.8,"p95":11.5,"calls":278,"fel":0}
+jungle|normal      {"p50":7.2,"p95":10.2,"calls":460,"fel":0}
+city|lag           {"p50":5.4,"p95":11.4,"calls":186,"fel":0}
+city|normal        {"p50":2.3,"p95":4.2,"calls":329,"fel":0}
+underwater|lag     {"p50":1.4,"p95":1.7,"calls":223,"fel":0}
+underwater|normal  {"p50":1.6,"p95":2.1,"calls":345,"fel":0}
+hospital|lag       {"p50":1.2,"p95":1.4,"calls":220,"fel":0}
+hospital|normal    {"p50":1.4,"p95":1.9,"calls":536,"fel":0}

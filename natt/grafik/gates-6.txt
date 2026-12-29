@@ -1,0 +1,8 @@
+audit ::   ─────────────────────────────────────   20 kontroller · 0 fel · 0 varningar 
+smoke ::   ────────────────────────────────────   8 kontroller · 0 fel · 0 varningar 
+prov ::   ─────────────────────────────────────   20 kontroller · 0 fel · 0 varningar 
+pro-prov :: OK  Inga konsolfel 64 kontroller, 0 fel 
+miljonar-prov :: OK  Ingen repris över 30 stegar — {"dup":0,"n1":30} 6 kontroller, 0 fel 
+varld-prov :: OK  Bildfel: frågan visas ändå (reserv/utan bild), 4 alternativ, ingen trasig bild — {"q":true,"opts":4,"bild":false,"res":3} 14 kontroller, 0 fel 
+repris-prov :: OK  Tak 20 000, äldsta ut — {"mig":true,"kvar":true,"tak":true,"nyast":true,"aldsta":true} 17 kontroller, 0 fel 
+KLAR

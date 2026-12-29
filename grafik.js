@@ -9,7 +9,8 @@
  *
  *   steg 1  instansierade miljoer (InstancedMesh med variation per instans)
  *   steg 2  PBR: procedurella farg-/normal-/roughness-/emissive-kartor
- *   steg 3  planar reflektion, vata ytor, lampor med tak, kaustik, lovskugga (+ HDR-RT-kedjan)
+ *   steg 3  planar reflektion, vata ytor, lampor med tak, kaustik, lovskugga  (+ HDR-RT-kedjan)
+ *   steg 4  emissive material (HDR-farger) + bloom (ljuspass + tva nivaer gaussblur)
  */
 (function () {
   'use strict';
@@ -58,23 +59,27 @@
       { t: 'organic', g: 'kula', n: 16, x0: 3.2, x1: 9, s0: .5, s1: 1.3, h0: .4, h1: .9, y: .3, col: C(.3, .55, .17, .08, .1), rough: .8 },
       { t: 'rock', g: 'sten', n: 22, x0: 2.5, x1: 9, s0: .08, s1: .42, h0: .05, h1: .3, y: .04, col: C(.1, .12, .3, .08, .16), rough: .95, rot: 1 },
       { t: 'bark', g: 'cyl', n: 6, x0: 8, x1: 14, s0: .35, s1: .75, h0: 7, h1: 13, y: 0, col: C(.08, .4, .14, .04, .06), rough: .95 },
-      { t: 'organic', g: 'kula', n: 5, x0: 9, x1: 15, s0: 2.2, s1: 3.6, h0: 1.5, h1: 2.4, y: 10, col: C(.3, .55, .15, .06, .08), rough: .85 }
+      { t: 'organic', g: 'kula', n: 5, x0: 9, x1: 15, s0: 2.2, s1: 3.6, h0: 1.5, h1: 2.4, y: 10, col: C(.3, .55, .15, .06, .08), rough: .85 },
+      { t: 'organic', lys: 3.2, g: 'ico', n: 22, x0: 2.4, x1: 8, s0: .05, s1: .13, h0: .05, h1: .1, y: .08, col: pal([[.5, .9, .6], [.82, .8, .62], [.14, .9, .6]]), rough: 1, rot: 1 }
     ],
     underwater: [
       { t: 'organic', g: 'kon4', n: 44, x0: 2.6, x1: 9, s0: .06, s1: .14, h0: 1.2, h1: 3.8, y: 0, col: C(.33, .6, .2, .06, .1), rough: .7 },
       { t: 'coral', g: 'ico', n: 16, x0: 2.8, x1: 9, s0: .2, s1: .75, h0: .15, h1: .7, y: .1, col: pal([[.95, .6, .55], [.06, .8, .55], [.78, .5, .5], [.13, .8, .55], [.5, .6, .45]]), rough: .6, rot: 1 },
       { t: 'coral', g: 'cyl', n: 10, x0: 3, x1: 9.5, s0: .07, s1: .16, h0: .5, h1: 1.5, y: 0, col: pal([[.92, .7, .55], [.1, .85, .55], [.55, .6, .5]]), rough: .55 },
-      { t: 'rock', g: 'sten', n: 12, x0: 2.5, x1: 9, s0: .08, s1: .3, h0: .05, h1: .22, y: .03, col: C(.1, .2, .3, .05, .12), rough: .95, rot: 1 }
+      { t: 'rock', g: 'sten', n: 12, x0: 2.5, x1: 9, s0: .08, s1: .3, h0: .05, h1: .22, y: .03, col: C(.1, .2, .3, .05, .12), rough: .95, rot: 1 },
+      { t: 'organic', lys: 3.4, g: 'kula', n: 22, x0: 2.5, x1: 9, s0: .08, s1: .26, h0: .08, h1: .26, y: 1.2, yv: 3.6, col: pal([[.5, .9, .6], [.86, .8, .62], [.58, .9, .62]]), rough: 1 }
     ],
     city: [
       { t: 'fasad', g: 'box', n: 12, x0: 9.5, x1: 18, s0: 2.2, s1: 4.8, h0: 9, h1: 30, y: 0, col: C(.62, .12, .5, .06, .12), rough: .8, djup: 4, yaw0: 1 },
       { t: 'metal', g: 'box', n: 9, x0: 2.6, x1: 6.5, s0: .3, s1: .85, h0: .3, h1: .8, y: 0, col: C(.08, .4, .3, .04, .1), rough: .9 },
       { t: 'metal', g: 'kon5', n: 8, x0: 2.4, x1: 3.4, s0: .16, s1: .2, h0: .45, h1: .55, y: 0, col: C(.06, .95, .5, .02, .04), rough: .6 },
-      { t: 'rock', g: 'sten', n: 22, x0: 2.5, x1: 7, s0: .05, s1: .2, h0: .03, h1: .14, y: .02, col: C(.1, .05, .22, .02, .1), rough: .95, rot: 1 }
+      { t: 'rock', g: 'sten', n: 22, x0: 2.5, x1: 7, s0: .05, s1: .2, h0: .03, h1: .14, y: .02, col: C(.1, .05, .22, .02, .1), rough: .95, rot: 1 },
+      { t: 'organic', lys: 4.5, g: 'box', n: 6, x0: 6.0, x1: 6.8, s0: .22, s1: .3, h0: 1.4, h1: 2.6, y: 3.2, yv: 4.5, col: pal([[.92, .95, .6], [.5, 1, .6], [.12, .95, .6], [.78, .95, .6]]), rough: 1, yaw0: 1 }
     ],
     snakepit: [
       { t: 'rock', g: 'kon6', n: 26, x0: 3, x1: 10, s0: .25, s1: .7, h0: 1, h1: 4, y: 0, col: C(.04, .5, .16, .04, .08), rough: .9 },
-      { t: 'rock', g: 'sten', n: 26, x0: 2.5, x1: 9, s0: .1, s1: .45, h0: .08, h1: .35, y: .04, col: C(.05, .35, .15, .04, .1), rough: .95, rot: 1 }
+      { t: 'rock', g: 'sten', n: 26, x0: 2.5, x1: 9, s0: .1, s1: .45, h0: .08, h1: .35, y: .04, col: C(.05, .35, .15, .04, .1), rough: .95, rot: 1 },
+      { t: 'rock', lys: 2.8, g: 'ico', n: 12, x0: 3, x1: 9, s0: .05, s1: .11, h0: .05, h1: .1, y: .06, col: pal([[.3, 1, .55], [.12, 1, .55]]), rough: 1, rot: 1 }
     ],
     arctic: [
       { t: 'ice', g: 'kon5', n: 26, x0: 3, x1: 11, s0: .2, s1: .55, h0: .9, h1: 3.6, y: 0, col: C(.56, .45, .78, .04, .1), rough: .25 },
@@ -83,11 +88,13 @@
     ],
     ocean: [
       { t: 'rock', g: 'sten', n: 26, x0: 2.6, x1: 10, s0: .15, s1: .6, h0: .1, h1: .4, y: .05, col: C(.6, .45, .09, .04, .05), rough: .95, rot: 1 },
-      { t: 'rock', g: 'kon5', n: 22, x0: 3, x1: 10, s0: .05, s1: .12, h0: 1.2, h1: 3.4, y: 0, col: C(.55, .5, .12, .05, .06), rough: .8 }
+      { t: 'rock', g: 'kon5', n: 22, x0: 3, x1: 10, s0: .05, s1: .12, h0: 1.2, h1: 3.4, y: 0, col: C(.55, .5, .12, .05, .06), rough: .8 },
+      { t: 'organic', lys: 3.0, g: 'kula', n: 18, x0: 2.5, x1: 9, s0: .08, s1: .22, h0: .08, h1: .22, y: 1.0, yv: 3.5, col: pal([[.52, .9, .6], [.6, .9, .62]]), rough: 1 }
     ],
     dragon: [
       { t: 'scale', g: 'kon6', n: 18, x0: 3.2, x1: 11, s0: .3, s1: .8, h0: 1.4, h1: 5, y: 0, col: C(.02, .3, .07, .03, .05), rough: .55 },
-      { t: 'rock', g: 'sten', n: 26, x0: 2.5, x1: 9, s0: .1, s1: .5, h0: .1, h1: .4, y: .04, col: C(.03, .5, .1, .03, .06), rough: .9, rot: 1 }
+      { t: 'rock', g: 'sten', n: 26, x0: 2.5, x1: 9, s0: .1, s1: .5, h0: .1, h1: .4, y: .04, col: C(.03, .5, .1, .03, .06), rough: .9, rot: 1 },
+      { t: 'rock', lys: 3.6, g: 'ico', n: 22, x0: 2.5, x1: 9, s0: .06, s1: .16, h0: .06, h1: .12, y: .05, col: pal([[.04, 1, .55], [.08, 1, .55]]), rough: 1, rot: 1 }
     ]
   };
 
@@ -180,7 +187,7 @@
     var T = THREE, o = { color: 0xffffff, roughness: rc.rough, metalness: rc.t === 'metal' ? .5 : 0 };
     var tx = gen(rc.t);
     o.map = tx.map; o.normalMap = tx.normal; o.roughnessMap = tx.rough;
-    if (tx.emis) { o.emissiveMap = tx.emis; o.emissive = new T.Color(0xffffff); o.emissiveIntensity = 1.3; }
+    if (tx.emis) { o.emissiveMap = tx.emis; o.emissive = new T.Color(0xffffff); o.emissiveIntensity = 2.1; }
     var m = new T.MeshStandardMaterial(o); m.normalScale = new T.Vector2(.9, .9);
     if (rc.t === 'fasad') m.onBeforeCompile = function (sh) {
       sh.vertexShader = sh.vertexShader.replace('#include <uv_vertex>', '#include <uv_vertex>\n#ifdef USE_INSTANCING\n vec3 qrS = vec3(length(instanceMatrix[0].xyz), length(instanceMatrix[1].xyz), length(instanceMatrix[2].xyz));\n float qrU = abs(normal.x) > .5 ? qrS.z : qrS.x;\n vUv = uv * vec2(qrU, qrS.y) / vec2(7.2, 13.0);\n#endif');
@@ -210,30 +217,68 @@
     try { var gl = r.getContext(); return !!(r.capabilities.isWebGL2 && (gl.getExtension('EXT_color_buffer_float') || gl.getExtension('EXT_color_buffer_half_float'))); } catch (e) { return false; }
   }
   var VERT_QUAD = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }';
-  var FRAG_SAM = [
-    'precision highp float; varying vec2 vUv; uniform sampler2D tS;',
+  // Bloom-parametrar per varld: troskel/knae (pa ACES-mappade varden), styrka pa tva nivaer.
+  var BLOOM = {
+    jungle: { thr: .8, knee: .25, a: .32, b: .3 }, underwater: { thr: .5, knee: .3, a: .75, b: .7 }, city: { thr: .55, knee: .3, a: .85, b: .75 },
+    snakepit: { thr: .6, knee: .3, a: .55, b: .5 }, arctic: { thr: .82, knee: .2, a: .3, b: .28 }, ocean: { thr: .5, knee: .3, a: .7, b: .65 },
+    dragon: { thr: .55, knee: .3, a: .85, b: .8 }, hospital: { thr: .86, knee: .15, a: .28, b: .22 }
+  };
+  var FRAG_UT = [
+    'precision highp float; varying vec2 vUv; uniform sampler2D tS, tB1, tB2; uniform float uA, uB;',
     'vec3 sRGB(vec3 c){ return mix(c * 12.92, 1.055 * pow(max(c, vec3(0.0)), vec3(1.0 / 2.4)) - .055, step(vec3(.0031308), c)); }',
     'void main(){ vec3 c = texture2D(tS, vUv).rgb;',
+    '  c += texture2D(tB1, vUv).rgb * uA + texture2D(tB2, vUv).rgb * uB;',
     '  c = sRGB(clamp(c, 0.0, 1.0));',
     '  c += (fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233))) * 43758.5453) - .5) / 255.0;',
     '  gl_FragColor = vec4(c, 1.0); }'
   ].join('\n');
+  var FRAG_LJUS = [
+    'precision highp float; varying vec2 vUv; uniform sampler2D tS; uniform vec2 uTx; uniform float uThr, uKnee;',
+    'void main(){ vec3 c = (texture2D(tS, vUv + uTx * vec2(-1.0, -1.0)).rgb + texture2D(tS, vUv + uTx * vec2(1.0, -1.0)).rgb + texture2D(tS, vUv + uTx * vec2(-1.0, 1.0)).rgb + texture2D(tS, vUv + uTx * vec2(1.0, 1.0)).rgb) * .25;',
+    '  float l = max(c.r, max(c.g, c.b)); float rq = clamp(l - uThr + uKnee, 0.0, 2.0 * uKnee); rq = rq * rq / (4.0 * uKnee + 1e-4);',
+    '  float k = max(rq, l - uThr) / max(l, 1e-4); gl_FragColor = vec4(c * k, 1.0); }'
+  ].join('\n');
+  var FRAG_SUDD = [
+    'precision highp float; varying vec2 vUv; uniform sampler2D tS; uniform vec2 uDir;',
+    'void main(){ vec3 c = texture2D(tS, vUv).rgb * .227027 + (texture2D(tS, vUv + uDir * 1.3846153846).rgb + texture2D(tS, vUv - uDir * 1.3846153846).rgb) * .3162162 + (texture2D(tS, vUv + uDir * 3.2307692308).rgb + texture2D(tS, vUv - uDir * 3.2307692308).rgb) * .0702703;',
+    '  gl_FragColor = vec4(c, 1.0); }'
+  ].join('\n');
+  function qmat(frag, uni) { return new THREE.ShaderMaterial({ vertexShader: VERT_QUAD, fragmentShader: frag, uniforms: uni, depthTest: false, depthWrite: false }); }
   function postInit(e, st) {
     var T = THREE, r = e.renderer;
     if (!stodPost(r)) return false;
+    var bl = BLOOM[e.worldId] || BLOOM.jungle; st.bl = bl;
     st.w = 0; st.h = 0; st.qc = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1); st.qs = new T.Scene();
-    st.sam = new T.ShaderMaterial({ vertexShader: VERT_QUAD, fragmentShader: FRAG_SAM, uniforms: { tS: { value: null } }, depthTest: false, depthWrite: false });
-    st.quad = new T.Mesh(new T.PlaneGeometry(2, 2), st.sam); st.quad.frustumCulled = false; st.qs.add(st.quad);
-    st.mats.push(st.sam); st.extra.push(st.quad.geometry);
+    st.mUt = qmat(FRAG_UT, { tS: { value: null }, tB1: { value: null }, tB2: { value: null }, uA: { value: bl.a }, uB: { value: bl.b } });
+    st.mLjus = qmat(FRAG_LJUS, { tS: { value: null }, uTx: { value: new T.Vector2() }, uThr: { value: bl.thr }, uKnee: { value: bl.knee } });
+    st.mSudd = qmat(FRAG_SUDD, { tS: { value: null }, uDir: { value: new T.Vector2() } });
+    st.quad = new T.Mesh(new T.PlaneGeometry(2, 2), st.mUt); st.quad.frustumCulled = false; st.qs.add(st.quad);
+    st.mats.push(st.mUt, st.mLjus, st.mSudd); st.extra.push(st.quad.geometry);
     r.info.autoReset = false; st.post = true; return true;
   }
   function postStorlek(e, st) {
     var r = e.renderer, v = st.v2 || (st.v2 = new THREE.Vector2()); r.getDrawingBufferSize(v);
     if (v.x === st.w && v.y === st.h && st.rt) return;
     st.w = v.x; st.h = v.y;
-    if (st.rt) st.rt.dispose();
+    ['rt', 'bA', 'bB', 'cA', 'cB'].forEach(function (k) { if (st[k]) st[k].dispose(); });
     var ms = (r.capabilities.isWebGL2 && !mobil()) ? (st.niva === 'hog' ? 4 : 2) : 0;
-    st.rt = mkRT(st.w, st.h, ms, true); st.sam.uniforms.tS.value = st.rt.texture;
+    st.rt = mkRT(st.w, st.h, ms, true);
+    var w4 = Math.max(16, st.w >> 2), h4 = Math.max(16, st.h >> 2), w8 = Math.max(8, st.w >> 3), h8 = Math.max(8, st.h >> 3);
+    st.bA = mkRT(w4, h4, 0, false); st.bB = mkRT(w4, h4, 0, false); st.cA = mkRT(w8, h8, 0, false); st.cB = mkRT(w8, h8, 0, false);
+    st.dim = { w4: w4, h4: h4, w8: w8, h8: h8 };
+  }
+  function qpass(r, st, mat, mal) { st.quad.material = mat; r.setRenderTarget(mal); r.render(st.qs, st.qc); }
+  // ljuspass -> blur (1/4) -> blur (1/8) -> sammansattning pa skarmen
+  function bloomOchUt(e, st) {
+    var r = e.renderer, d = st.dim, mL = st.mLjus, mS = st.mSudd;
+    mL.uniforms.tS.value = st.rt.texture; mL.uniforms.uTx.value.set(.5 / st.w * 2, .5 / st.h * 2);
+    qpass(r, st, mL, st.bA);
+    mS.uniforms.tS.value = st.bA.texture; mS.uniforms.uDir.value.set(1 / d.w4, 0); qpass(r, st, mS, st.bB);
+    mS.uniforms.tS.value = st.bB.texture; mS.uniforms.uDir.value.set(0, 1 / d.h4); qpass(r, st, mS, st.bA);
+    mS.uniforms.tS.value = st.bA.texture; mS.uniforms.uDir.value.set(1 / d.w8, 0); qpass(r, st, mS, st.cA);
+    mS.uniforms.tS.value = st.cA.texture; mS.uniforms.uDir.value.set(0, 1 / d.h8); qpass(r, st, mS, st.cB);
+    var U = st.mUt.uniforms; U.tS.value = st.rt.texture; U.tB1.value = st.bA.texture; U.tB2.value = st.cB.texture;
+    qpass(r, st, st.mUt, null);
   }
 
   // ------------------------------------------------------------ steg 3: reflektion + ljus
@@ -376,8 +421,8 @@
     var c = new T.Color(), m = new T.Matrix4(), q = new T.Quaternion(), eul = new T.Euler(), pos = new T.Vector3(), sk = new T.Vector3();
     for (var k = 0; k < recept.length; k++) {
       var rc = recept[k];
-      var mat = materialFor(rc, st);
-      ringMaterial(st, mat, rc.t); st.mats.push(mat);
+      var mat = rc.lys ? new T.MeshBasicMaterial({ color: 0xffffff }) : materialFor(rc, st);
+      ringMaterial(st, mat, rc.lys ? 'lys' : rc.t); st.mats.push(mat);
       var n = Math.round(rc.n * mult), r = slump(hash(wc + ':' + k));
       var im = new T.InstancedMesh(G[rc.g], mat, n);
       for (var j = 0; j < n; j++) {
@@ -385,13 +430,13 @@
         var x = side * (rc.x0 + r() * (rc.x1 - rc.x0));
         var z = ZFAR + r() * PERIOD;
         var w = rc.s0 + r() * (rc.s1 - rc.s0), h = rc.h0 + r() * (rc.h1 - rc.h0);
-        pos.set(x, rc.y, z);
+        pos.set(x, rc.y + (rc.yv ? r() * rc.yv : 0), z);
         if (rc.rot) eul.set(r() * 6.28, r() * 6.28, r() * 6.28); else eul.set((r() - .5) * .22, r() * 6.28, (r() - .5) * .22);
         q.setFromEuler(eul);
         if (rc.g === 'sten') sk.set(w, Math.max(.04, w * (.35 + r() * .5)), w * (.7 + r() * .6));
         else sk.set(w, h, w * (rc.g === 'ico' ? .7 + r() * .6 : 1));
         m.compose(pos, q, sk); im.setMatrixAt(j, m);
-        rc.col(r, c); im.setColorAt(j, c);
+        rc.col(r, c); if (rc.lys) c.multiplyScalar(rc.lys); im.setColorAt(j, c);
       }
       im.instanceMatrix.needsUpdate = true; if (im.instanceColor) im.instanceColor.needsUpdate = true;
       im.frustumCulled = false; im.castShadow = false; im.receiveShadow = false; im.userData.ingenSkugga = true;
@@ -426,7 +471,7 @@
     var U = st.U; if (U) { U.qrT.value = performance.now() / 1000; U.qrZ.value = e.scrollPos || 0; }
     if (st.reflOn && (st.reflN++ % st.reflVar) === 0) reflPass(e, st);
     r.setRenderTarget(st.rt); r.render(e.scene, e.camera);
-    r.setRenderTarget(null); r.render(st.qs, st.qc);
+    bloomOchUt(e, st);
     Q._mat(e, st);
   };
 
@@ -463,7 +508,7 @@
         if ('obc' in rs) { mm.onBeforeCompile = rs.obc; mm.customProgramCacheKey = rs.key || Object.getPrototypeOf(mm).customProgramCacheKey; mm.roughness = rs.rf; mm.metalness = rs.mt || 0; }
         mm._qrG = 0; mm.needsUpdate = true;
       }
-      if (st.rt) st.rt.dispose(); if (st.reflRT) st.reflRT.dispose();
+      ['rt', 'bA', 'bB', 'cA', 'cB', 'reflRT'].forEach(function (k) { if (st[k]) st[k].dispose(); });
       if (st.post) { e.renderer.info.autoReset = true; e.renderer.setRenderTarget(null); }
     } catch (err) { }
     e._gfx = null;
